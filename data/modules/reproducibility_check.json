@@ -4,6 +4,7 @@
  "looked_at": [
   "15075_v1",
   "16356_v4",
+  "16384_v2",
   "16394_v2",
   "16407_v1",
   "16411_v3",
@@ -66,6 +67,170 @@
     }
    ],
    "scripts": 6
+  },
+  {
+   "id": "16384_v2",
+   "title": "The Loita Forest Avifauna as a Functionally and Phylogenetically Standard Rift Valley Afromontane Community",
+   "url": "https://ecoevorxiv.org/repository/view/16384/",
+   "published": "2026-11-30T17:04:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "000_Cleaning Okala data.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'Data/data-final.csv' does not exist in current working directory: '/sandbox/R scripts preprint'.",
+     "missing_files": null
+    },
+    {
+     "file": "000_eBd-filters-sophisticated-unfiltered (for unfiltered comm matrices).R",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "Error in fread(file.path(ebd_dir, \"ebd_KE_smp_relJan-2026.txt\"), sep = \"\\t\", : External command failed with exit code 127. This can happen when the disk is full in the temporary directory ('/tmp/Rtmph2COvj'). See ?fread for the tmpdir argument.",
+     "missing_files": "ebd_ke_smp_reljan-2026.txt, ebd_tz_smp_reljan-2026.txt"
+    },
+    {
+     "file": "000_eBd-filters-sophisticated.R",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "Error in fread(file.path(ebd_dir, \"ebd_KE_smp_relJan-2026.txt\"), sep = \"\\t\", : External command failed with exit code 127. This can happen when the disk is full in the temporary directory ('/tmp/Rtmp7hE8ct'). See ?fread for the tmpdir argument.",
+     "missing_files": "ebd_ke_smp_reljan-2026.txt, ebd_tz_smp_reljan-2026.txt"
+    },
+    {
+     "file": "00_NEW_fix_B1_dates.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "00_NEW_fix_D8_date_format.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "01_birdtree_names.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'input_dir' not found",
+     "missing_files": null
+    },
+    {
+     "file": "01_NEW_build_master_crosswalk.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "ebird_taxonomy_v2025.csv, ebird_taxonomy_v2021.csv, avonet ebird species.csv, avonet taxonomy.csv, avonet_name_translation.csv, allbirdsericson1_first_tree.tre, birdtree_names.r"
+    },
+    {
+     "file": "10_Loita species list production & community matrices.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in fread(file.path(base_dir, \"data-preprint-corrected.csv\"), sep = \";\", : File 'inputs/data-preprint-corrected.csv' does not exist or is non-readable. getwd()=='/sandbox/R scripts preprint'",
+     "missing_files": "xw_helpers.r, data-preprint-corrected.csv"
+    },
+    {
+     "file": "11_Overlap-forests.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in eval(e, envir = env) : These expected files were not found: inputs/Aberdare_specieslist_OctNov_Day.csv inputs/Kilimanjaro_specieslist_OctNov_Day.csv inputs/Ngong_specieslist_OctNov_Day.csv inputs/Species_list_Loita_FINAL.csv",
+     "missing_files": "xw_helpers.r"
+    },
+    {
+     "file": "13_Phylogeny2.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "xw_helpers.r, allbirdsericson1_first_tree.tre"
+    },
+    {
+     "file": "14_Phylogeny-unfiltered.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "xw_helpers.r, allbirdsericson1_first_tree.tre"
+    },
+    {
+     "file": "15_Phylogeny3.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in fread(file = species_path, sep = \",\", header = TRUE) : File 'inputs/Aberdare_specieslist_OctNov_Day.csv' does not exist or is non-readable. getwd()=='/sandbox/R scripts preprint'",
+     "missing_files": "xw_helpers.r"
+    },
+    {
+     "file": "17_FD and Q.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in fread(file = avonet_path) : File 'inputs/AVONET eBird species.csv' does not exist or is non-readable. getwd()=='/sandbox/R scripts preprint'",
+     "missing_files": "xw_helpers.r"
+    },
+    {
+     "file": "18_FD and Q (null).R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in fread(file = avonet_path) : File 'inputs/AVONET eBird species.csv' does not exist or is non-readable. getwd()=='/sandbox/R scripts preprint'",
+     "missing_files": "xw_helpers.r"
+    },
+    {
+     "file": "21_FD and Q - unfiltered (null).R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in fread(file = avonet_path) : File 'inputs/AVONET eBird species.csv' does not exist or is non-readable. getwd()=='/sandbox/R scripts preprint'",
+     "missing_files": "xw_helpers.r"
+    },
+    {
+     "file": "23_FD and Q - subsampled (null).R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in fread(file = avonet_path) : File '/sandbox/R scripts preprint/inputs/AVONET eBird species.csv' does not exist or is non-readable. getwd()=='/sandbox/R scripts preprint'",
+     "missing_files": "xw_helpers.r"
+    },
+    {
+     "file": "24_Exploratory - ALL + tests.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! '/sandbox/R scripts preprint/inputs/AVONET eBird species.csv' does not exist.",
+     "missing_files": "xw_helpers.r"
+    },
+    {
+     "file": "25_NEW_Exploratory - Overlap-forests_seeded.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! '/sandbox/R scripts preprint/inputs/AVONET eBird species.csv' does not exist.",
+     "missing_files": "xw_helpers.r"
+    },
+    {
+     "file": "26_Top 5 families - filtered and unfiltered.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'inputs/Avonet taxonomy.csv' does not exist in current working directory: '/sandbox/R scripts preprint'.",
+     "missing_files": "xw_helpers.r"
+    },
+    {
+     "file": "32_NEW_Species-by-devices (bars)_nowater.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! '/sandbox/R scripts preprint/inputs/data-preprint-corrected.csv' does not exist.",
+     "missing_files": "xw_helpers.r"
+    },
+    {
+     "file": "34_NEW_build_subhabitat_inputs.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'inputs/data-preprint-corrected.csv' does not exist in current working directory: '/sandbox/R scripts preprint'.",
+     "missing_files": "xw_helpers.r"
+    },
+    {
+     "file": "36_Top 5 families - loita subhabitats.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in eval(e, envir = env) : Some Loita sub-habitat files were not found: inputs/Forest_Interior_comm_matrix.csv inputs/Forest_Edge_comm_matrix.csv inputs/Woodland_comm_matrix.csv",
+     "missing_files": "xw_helpers.r"
+    }
+   ],
+   "scripts": 25
   }
  ]
 }

@@ -4,6 +4,7 @@
  "looked_at": [
   "15075_v1",
   "16356_v4",
+  "16384_v2",
   "16394_v2",
   "16407_v1",
   "16411_v3",
@@ -74,6 +75,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 6 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in paper_simulation_outputs.py, rda_reader.py, run_application.py, softclosure.py, test_application.py.\n-  A list of Python packages was found (requirements.txt).",
+   "findings": []
+  },
+  {
+   "id": "16384_v2",
+   "title": "The Loita Forest Avifauna as a Functionally and Phylogenetically Standard Rift Valley Afromontane Community",
+   "url": "https://ecoevorxiv.org/repository/view/16384/",
+   "published": "2026-11-30T17:04:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 26 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  install.packages() calls were found.\n-  Libraries/imports were loaded in multiple places in 18_FD and Q (null).R, 26_Top 5 families - filtered and unfiltered.R.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   }
  ]

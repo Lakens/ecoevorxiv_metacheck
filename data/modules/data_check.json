@@ -4,6 +4,7 @@
  "looked_at": [
   "15075_v1",
   "16356_v4",
+  "16384_v2",
   "16394_v2",
   "16407_v1",
   "16411_v3",
@@ -789,6 +790,41 @@
      "column": "r3_predicted_CRTE",
      "label": "Colliding column names",
      "detail": "Column name becomes \"r3_predicted_CRTE\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    }
+   ]
+  },
+  {
+   "id": "16384_v2",
+   "title": "The Loita Forest Avifauna as a Functionally and Phylogenetically Standard Rift Valley Afromontane Community",
+   "url": "https://ecoevorxiv.org/repository/view/16384/",
+   "published": "2026-11-30T17:04:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 43 files: 16 data, 26 code, 1 documentation.\n-  We found 1 tabular data file and extracted 29 columns from 1 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 29 columns; 4 columns have at least one potential issue (3 columns with no observed values (entirely empty); 1 column that look like geographic coordinates).",
+   "findings": [
+    {
+     "file": "Data preprint final.csv",
+     "column": "tags",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1720 values are missing."
+    },
+    {
+     "file": "Data preprint final.csv",
+     "column": "assigned_user",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1720 values are missing."
+    },
+    {
+     "file": "Data preprint final.csv",
+     "column": "assigned_user_species",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1720 values are missing."
+    },
+    {
+     "file": "Data preprint final.csv",
+     "column": "longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
     }
    ]
   }
