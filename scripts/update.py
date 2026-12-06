@@ -1,6 +1,7 @@
 # The scheduled run: lists EcoEvoRxiv preprints with its OAI-PMH list and reads
-# each one's page on EcoEvoRxiv, sends its file to the SURF server for metacheck's
-# checks, and saves the results in data/. GitHub runs it every hour (.github/workflows/update.yml).
+# each one's page on EcoEvoRxiv, sends its file to the SURF server for
+# metacheck's checks, and saves the results in data/. GitHub runs it every hour
+# (.github/workflows/update.yml).
 # Uses only the Python standard library.
 #
 #   python scripts/update.py [--minutes 50] [--max 0] [--data-dir data] [--site-dir .]
@@ -342,15 +343,21 @@ def download(url):
 
 
 def extra_details(pk):
-    # EcoEvoRxiv's JSON API (Janeway's) gives the publication time in UTC and
-    # the DOI; its list cannot be sorted or filtered, so it is read only per
-    # preprint here
+    # EcoEvoRxiv's JSON API (Janeway's) gives the publication time (with its
+    # time zone) and the DOI; its list cannot be sorted or filtered, so it is
+    # read only per preprint here
     try:
         rec = get(f"https://ecoevorxiv.org/api/preprints/{pk}/")
     except urllib.error.HTTPError:
         return {}
     doi = rec.get("preprint_doi")
-    return {"published": rec.get("date_published"),
+    # its times come in changing time zones too (Z, -08:00, 6 December 2026):
+    # saved in UTC, so the list of reports sorts them right
+    pub = rec.get("date_published")
+    if pub:
+        pub = (dt.datetime.fromisoformat(pub.replace("Z", "+00:00"))
+               .astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
+    return {"published": pub,
             "doi": f"https://doi.org/{doi}" if doi else None,
             "article_doi": rec.get("doi")}
 
@@ -1102,7 +1109,8 @@ def check_one(item, state, index, papers_dir, site_dir):
         "id": base, "version": version, "osf_id": osf_id,
         "url": PAGE.format(pk=base), "doi": rec["doi"], "article_doi": None,
         "title": rec["title"], "authors": rec["authors"],
-        "published": item.get("published") or rec["date"], "file": name,
+        "published": item.get("published") or (rec["date"] or "").replace("/", "-") or None,
+        "file": name,
     }
     preprint.update({k: v for k, v in extra_details(base).items() if v})
     save_result(osf_id, result, preprint, stored, index, papers_dir, site_dir)
