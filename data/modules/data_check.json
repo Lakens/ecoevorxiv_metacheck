@@ -4,6 +4,7 @@
  "looked_at": [
   "16420_v2",
   "16472_v1",
+  "16480_v1",
   "16487_v1",
   "16491_v1"
  ],
@@ -17,6 +18,155 @@
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://doi.org/10.17605/OSF.IO/WP7S2 (could not be listed: API rate limit exhausted: The OSF key provided by metacheck has reached OSF's limit. Please provide your own OSF key to continue (you can make one at https://osf.io/settings/tokens)).",
    "findings": []
+  },
+  {
+   "id": "16480_v1",
+   "title": "Damming evidence? A synthesis of beaver effects on fish in Alaska",
+   "url": "https://ecoevorxiv.org/repository/view/16480/",
+   "published": "2026-12-04T16:10:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 24 files: 2 data, 2 code, 1 documentation, 19 materials.\n-  We found 2 tabular data files and extracted 63 columns from 2 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 63 columns; 14 columns have at least one potential issue (7 columns of free text that may contain personal detail; 4 columns that look like geographic coordinates; 2 columns with inconsistent category casing; 1 column with numeric values stored as text). 2 of 2 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "Annotated bibliography Final.xlsx [Final Literature Used for Figs]",
+     "column": "Bibliographic Citation",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 204 characters, 100% distinct, 25% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Annotated bibliography Final.xlsx [Final Literature Used for Figs]",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Annotated bibliography Final.xlsx [Final Literature Used for Figs]",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Annotated bibliography Final.xlsx [Final Literature Used for Figs]",
+     "column": "Quote 1",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 299 characters, 100% distinct, 15% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Annotated bibliography Final.xlsx [Final Literature Used for Figs]",
+     "column": "Quote 2",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 215 characters, 100% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Annotated bibliography Final.xlsx [Species effects]",
+     "column": "Species (as written)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Arctic grayling/Arctic Grayling; Blackfish/blackfish"
+    },
+    {
+     "file": "Annotated bibliography Final.xlsx [Species effects]",
+     "column": "Evidence quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 286 characters, 88% distinct, 13% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Supplement S1 - Annotated bibliography.xlsx [S1A Annotated bibliography]",
+     "column": "Year",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 2 values cannot be parsed: \"Unpublished\", \"In press\""
+    },
+    {
+     "file": "Supplement S1 - Annotated bibliography.xlsx [S1A Annotated bibliography]",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Supplement S1 - Annotated bibliography.xlsx [S1A Annotated bibliography]",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Supplement S1 - Annotated bibliography.xlsx [S1A Annotated bibliography]",
+     "column": "Quote 1",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 288 characters, 100% distinct, 17% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Supplement S1 - Annotated bibliography.xlsx [S1A Annotated bibliography]",
+     "column": "Quote 2",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 201 characters, 100% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Supplement S1 - Annotated bibliography.xlsx [S1B Species effects]",
+     "column": "Species (as reported)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Arctic grayling/Arctic Grayling; Blackfish/blackfish"
+    },
+    {
+     "file": "Supplement S1 - Annotated bibliography.xlsx [S1B Species effects]",
+     "column": "Evidence quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 286 characters, 88% distinct, 13% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Annotated bibliography Final.xlsx",
+     "column": null,
+     "label": "Final Literature Used for Figs",
+     "detail": "856 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Annotated bibliography Final.xlsx",
+     "column": null,
+     "label": "Final Literature Used for Figs",
+     "detail": "15 columns are empty or have a blank header."
+    },
+    {
+     "file": "Annotated bibliography Final.xlsx",
+     "column": null,
+     "label": "Species effects",
+     "detail": "10 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplement S1 - Annotated bibliography.xlsx",
+     "column": null,
+     "label": "README",
+     "detail": "2 merged ranges (A1:B1, A2:B2) break the rectangular grid."
+    },
+    {
+     "file": "Supplement S1 - Annotated bibliography.xlsx",
+     "column": null,
+     "label": "README",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "Supplement S1 - Annotated bibliography.xlsx",
+     "column": null,
+     "label": "README",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Supplement S1 - Annotated bibliography.xlsx",
+     "column": null,
+     "label": "S1A Annotated bibliography",
+     "detail": "19 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplement S1 - Annotated bibliography.xlsx",
+     "column": null,
+     "label": "S1B Species effects",
+     "detail": "9 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplement S1 - Annotated bibliography.xlsx",
+     "column": null,
+     "label": "S1C Search terms",
+     "detail": "4 cells use fill colour to encode information; colour is lost on CSV export."
+    }
+   ]
   }
  ]
 }
