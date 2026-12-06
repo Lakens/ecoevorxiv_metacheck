@@ -1,16 +1,28 @@
 {
- "newest": "2026-12-06T17:16:07Z",
- "backfill_day": "2026-12-06",
- "backfill_sent": 0,
- "queue": [],
+ "newest": "2026-12-06T17:26:37Z",
+ "backfill_day": "2026-12-04",
+ "backfill_sent": 1,
+ "queue": [
+  {
+   "id": "16420_v2",
+   "published": null,
+   "source": "older"
+  }
+ ],
  "tries": {},
  "skipped": {},
  "failed": {},
  "listed": {
-  "16420": "2026-12-05T11:44:00Z",
-  "16487": "2026-12-05T12:07:00Z",
-  "16491": "2026-12-05T12:33:00Z"
+  "16420": "2026-12-05T19:44:00Z",
+  "16487": "2026-12-05T20:07:00Z",
+  "16491": "2026-12-05T20:33:00Z"
  },
  "rerun_failed": {},
- "again": {}
+ "again": {
+  "16487_v1": {
+   "tries": 0,
+   "checked": "2026-12-06T17:28:32+00:00",
+   "why": "We found 2 OSF links, but no accessible registrations. 2 OSF links could not be checked, because the OSF did not answer."
+  }
+ }
 }
