@@ -1,0 +1,2143 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Long-term plant redistribution in the Alps
+driven by temperature and climatic water deficit Author</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style></head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Long-term plant redistribution in the Alps driven by temperature and
+climatic water deficit Author
+</p>
+<p class="meta">
+2026-12-06 · Metacheck 0.5.2.3
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<a class="count fix" href="#fix"><b>2</b><span>to
+fix</span></a><a class="count improve" href="#improve"><b>2</b><span>to
+check</span></a><span class="count decide zero"><b>0</b><span>to decide
+by hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>12</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="fix">To fix <span class="n">(2)</span></h2>
+<div class="check fix">
+<div class="check-head">
+<p><span class="tag fix">To fix</span> <span class="check-title">Exact
+P-Values</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We found 3 imprecise <em>p</em> values out of 14 detected <em>p</em>
+values.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>Reporting <em>p</em> values imprecisely (e.g., <em>p</em> &lt; .05)
+reduces transparency, reproducibility, and re-use (e.g., in <em>p</em>
+value meta-analyses). Best practice is to report exact p-values with
+three decimal places (e.g., <em>p</em> = .032) unless <em>p</em> values
+are smaller than 0.001, in which case you can use <em>p</em> &lt;
+.001.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (e.g., “decreased at the <em>p</em>
+&lt; .05 significance threshold”).</p>
+<div style="max-height:8em;overflow:auto;">
+<table class="dt-static">
+<colgroup>
+<col style="width:10%" />
+<col style="width:90%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align:left;">
+P-Value
+</th>
+<th style="text-align:left;">
+Text
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+p &lt; 0.01
+</td>
+<td style="text-align:left;">
+Contrary to our expectations, most exhibited positive responses: Alpine
+generalists (estimate = 0.028, p &lt; 0.001), Alpine specialists
+(estimate = 0.037, p &lt; 0.001), lowland specialists (estimate = 0.029,
+p &lt; 0.001), and Mediterranean generalists (estimate = 0.019, p &lt;
+0.01; Fig. S1).
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p &lt; 0.01
+</td>
+<td style="text-align:left;">
+We found a positive responses to both warming and increasing water
+deficits were most prevalent among Mediterranean generalists (56% of
+species; Χ² = 27.3, p &lt; 0.01) and Alpine specialists (49%; Χ² = 14.5,
+p &lt; 0.01).
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p &lt; 0.01
+</td>
+<td style="text-align:left;">
+We found a positive responses to both warming and increasing water
+deficits were most prevalent among Mediterranean generalists (56% of
+species; Χ² = 27.3, p &lt; 0.01) and Alpine specialists (49%; Χ² = 14.5,
+p &lt; 0.01).
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>The APA manual states: Report exact <em>p</em> values (e.g.,
+<em>p</em> = .031) to two or three decimal places. However, report
+<em>p</em> values less than .001 as <em>p</em> &lt; .001. However, 2
+decimals is too imprecise for many use-cases (e.g., a <em>p</em> value
+meta-analysis), so report <em>p</em> values with three digits.</p>
+<p>American Psychological Association (2020). <em>Publication manual of
+the American Psychological Association</em>, 7 edition. American
+Psychological Association.</p>
+</div>
+</div>
+</details>
+</div>
+<div class="check fix">
+<div class="check-head">
+<p><span class="tag fix">To fix</span> <span class="check-title">Effect
+Sizes in t-tests and F-tests</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We found 1 t-test and/or F-test where effect sizes are not reported.
+Check these tests in the table below, and consider adding effect
+sizes.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>We recommend checking the sentences below, and add any missing effect
+sizes.</p>
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+At the species level, a 1 °C increase in mean annual temperature was
+associated with a significant overall increase in plant species
+occurrence probabilities by 0.9% (t = 16.2, p &lt; 0.001; Fig. S1).
+</td>
+</tr>
+</tbody>
+</table>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>For metascientific articles demonstrating that effect sizes are often
+not reported:</p>
+<ul>
+<li>Peng, C.-Y. J., Chen, L.-T., Chiang, H.-M., &amp; Chiang, Y.-C.
+(2013). The Impact of APA and AERA Guidelines on Effect Size Reporting.
+Educational Psychology Review, 25(2), 157–209. <a href="doi:%5B10.1007/s10648-013-9218-2" class="uri">doi:[10.1007/s10648-013-9218-2</a>](<a href="https://doi.org/10.1007/s10648-013-9218-2" class="uri">https://doi.org/10.1007/s10648-013-9218-2</a>).</li>
+</ul>
+<p>For educational material on reporting effect sizes:</p>
+<ul>
+<li><a href="https://matthewbjane.quarto.pub/guide-to-effect-sizes-and-confidence-intervals/">Guide
+to Effect Sizes and Confidence Intervals</a></li>
+</ul>
+</div>
+<div class="callout-tip" title="All detected and assessed stats" collapse="true">
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+Sentence
+</th>
+<th style="text-align:left;">
+Effect Size
+</th>
+<th style="text-align:left;">
+Reported Test
+</th>
+<th style="text-align:left;">
+Test Type
+</th>
+<th style="text-align:left;">
+d Coherence
+</th>
+<th style="text-align:left;">
+d Assumption
+</th>
+<th style="text-align:left;">
+d Coherence Note
+</th>
+<th style="text-align:left;">
+eta Coherence
+</th>
+<th style="text-align:left;">
+eta Assumption
+</th>
+<th style="text-align:left;">
+eta Coherence Note
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+At the species level, a 1 °C increase in mean annual temperature was
+associated with a significant overall increase in plant species
+occurrence probabilities by 0.9% (t = 16.2, p &lt; 0.001; Fig. S1).
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+t = 16.2
+</td>
+<td style="text-align:left;">
+t-test
+</td>
+<td style="text-align:left;">
+indeterminate
+</td>
+<td style="text-align:left;">
+none
+</td>
+<td style="text-align:left;">
+No parseable t(df)=value found.
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</details>
+</div>
+<h2 id="improve">To check <span class="n">(2)</span></h2>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Ethics Approval Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>1 of 1 paper appeared to report data about people or animals that
+need an ethics statement, and lacked one.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>The paper appears to analyse data about people, but we could not tell
+where the data came from. If the authors collected them, or obtained
+records for this study, an ethics statement is needed. If they come from
+an open resource such as UK Biobank or NHANES, it is not. We found no
+ethics statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>Plant data were obtained from the vegetation databases of the
+National Alpine Botanical Conservatory (CBNA) and the National
+Mediterranean Botanical Conservatory (CBNMed).</p>
+</blockquote>
+<blockquote>
+<p>Missing climatic indicators were supplemented with reanalysis-derived
+products from the Copernicus Climate Data Store (C3S; <a href="https://cds.climate.copernicus.eu/" class="uri">https://cds.climate.copernicus.eu/</a>).</p>
+</blockquote>
+</div>
+</details>
+</div>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Non-Significant P Value Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We found 3 non-significant p values that should be checked for
+appropriate interpretation.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>Meta-scientific research has shown nonsignificant p values are
+commonly misinterpreted. It is incorrect to infer that there is ‘no
+effect’, ‘no difference’, or that groups are ‘the same’ after p &gt;
+0.05.</p>
+<p>It is possible that there is a true non-zero effect, but that the
+study did not detect it. Make sure your inference acknowledges that it
+is possible that there is a non-zero effect. It is correct to include
+the effect is ‘not significantly’ different, although this just restates
+that p &gt; 0.05.</p>
+<p>Metacheck does not yet analyze automatically whether sentences which
+include non-significant p-values are correct, but we recommend manually
+checking the sentences below for possible misinterpreted non-significant
+p values.</p>
+<table class="dt-static">
+<colgroup>
+<col style="width:10%" />
+<col style="width:90%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align:left;">
+Text
+</th>
+<th style="text-align:left;">
+Sentence
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+p = 0.663
+</td>
+<td style="text-align:left;">
+Warming consistently promoted Mediterranean generalists (estimate =
+0.025, p &lt; 0.001), Alpine specialists (estimate = 0.017, p &lt;
+0.001), and lowland species (estimate = 0.017, p &lt; 0.001), whereas no
+significant response was detected for broadly distributed cold-adapted
+species (generalists : p = 0.6…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = 0.593
+</td>
+<td style="text-align:left;">
+Warming consistently promoted Mediterranean generalists (estimate =
+0.025, p &lt; 0.001), Alpine specialists (estimate = 0.017, p &lt;
+0.001), and lowland species (estimate = 0.017, p &lt; 0.001), whereas no
+significant response was detected for broadly distributed cold-adapted
+species (generalists : p = 0.6…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = 0.45
+</td>
+<td style="text-align:left;">
+By contrast, generalist species responded negatively (estimate = -0.013,
+p &lt; 0.001), while lowland generalists showed no significant response
+(estimate = 0.004, p = 0.45).
+</td>
+</tr>
+</tbody>
+</table>
+<p><em>Cells longer than 300 characters are cut (…).</em></p>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>For metascientific articles demonstrating the rate of
+misinterpretations of non-significant results is high, see:</p>
+<p>Aczel B, Palfi B, Szollosi A, Kovacs M, Szaszi B, Szecsi P, Zrubka M,
+Gronau Q, van den Bergh D, Wagenmakers E (2018). “Quantifying Support
+for the Null Hypothesis in Psychology: An Empirical Investigation.”
+<em>Advances in Methods and Practices in Psychological Science</em>,
+<b>1</b>(3), 357–366.
+<a href="https://doi.org/10.1177/2515245918773742">doi:10.1177/2515245918773742</a>.</p>
+<p>Murphy S, Merz R, Reimann L, Fernández A (2025). “Nonsignificance
+misinterpreted as an effect’s absence in psychology: Prevalence and
+temporal analyses.” <em>Royal Society Open Science</em>, <b>12</b>(3),
+242167.
+<a href="https://doi.org/10.1098/rsos.242167">doi:10.1098/rsos.242167</a>.</p>
+<p>For educational material on preventing the misinterpretation of p
+values, see <a href="https://lakens.github.io/statistical_inferences/01-pvalue.html#sec-misconception1">Improving
+Your Statistical Inferences</a>.</p>
+</div>
+</div>
+</details>
+</div>
+<h2 id="na">Not applicable <span class="n">(12)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-10">Repository Check</a></p>
+</div>
+<div class="d">
+<ul>
+<li>The paper links to or names a repository registered at re3data.org
+(EMEP), which we list but cannot read.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-14">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</div>
+</div>
+</details>
+<details id="detail-10">
+<summary>
+Repository Check
+</summary>
+<div class="fold">
+<h4 id="repositories-we-recognise-but-cannot-read">Repositories we
+recognise but cannot read</h4>
+<p>The paper links to or names a repository registered at re3data.org
+that metacheck does not read. We list it, but cannot check its files or
+whose deposit it is.</p>
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+Repository
+</th>
+<th style="text-align:left;">
+Found
+</th>
+<th style="text-align:left;">
+Access
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+<a href="https://emep.int/mscw/mscw_moddata.html" target="_blank">EMEP</a>
+</td>
+<td style="text-align:left;">
+linked
+</td>
+<td style="text-align:left;">
+open
+</td>
+</tr>
+</tbody>
+</table>
+<h4 id="whose-deposits">Whose Deposits</h4>
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+Repository
+</th>
+<th style="text-align:left;">
+Cited in
+</th>
+<th style="text-align:left;">
+Whose
+</th>
+<th style="text-align:left;">
+Why
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+<a href="https://emep.int/mscw/mscw_moddata.html" target="_blank">emep.int/mscw/mscw_moddata.html</a>
+</td>
+<td style="text-align:left;">
+text
+</td>
+<td style="text-align:left;">
+the authors’, for this paper
+</td>
+<td style="text-align:left;">
+a link in the main text, not shown to be anyone else’s
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://doi.org/10.5281/zenodo.3553579" target="_blank">doi.org/10.5281/zenodo.3553579</a>
+</td>
+<td style="text-align:left;">
+reference list
+</td>
+<td style="text-align:left;">
+a publication, not a deposit
+</td>
+<td style="text-align:left;">
+a publication in a repository (its record says so), without data or code
+files
+</td>
+</tr>
+</tbody>
+</table>
+<p>README files were found in all repositories.</p>
+</div>
+</details>
+<details id="detail-14">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 57 references with DOIs. No references with comments in
+PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 57 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 57 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (Stevens:
+nominal/ordinal/interval/ratio), <code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+studies in the FLoRA (FORRT Library of Replication Attempts) database
+based on the DOI. If a study in the database is found, a reminder is
+provided that a replication or reproduction of the original study
+exists, and should be cited. No reminder is given when the paper already
+cites that replication or reproduction (matched by its DOI).</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/FLoRA/" class="uri">https://forrt.org/FLoRA/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Over the past half-century, climate change has triggered profound ecological shifts, with plant species&#x27; redistributions among its most consistent responses. However, biodiversity responses emerge from multiple interacting drivers, including temperature, precipitation, and land use. The resulting synergistic and antagonistic effects can obscure the contribution of individual drivers to changes in species distributions. Using a 30-year dataset documenting spatial and temporal changes in the occurrence of 4,250 plant species across the French Alps, we applied a causal inference framework to quantify the dominant factors shaping floristic change. Mean annual temperature and climatic water deficit emerged as the two most influential climatic drivers, increasing occurrence probabilities across species. Responses varied systematically among biogeographic groups with Mediterranean generalists and Alpine specialists responded positively to both drivers, whereas lowland species were mainly sensitive to temperature. Spatial analyses revealed that positive responses to temperature and climatic water deficit co-occurred, particularly along the southern and western margins of the study area. These findings highlight the importance of spatially explicit attribution and considering species&#x27; climatic context. As warming and hydric variability intensify in the Alps, these contrasting responses may become more pronounced, with potential consequences for vegetation redistribution. Continued monitoring and integrative approaches are needed to anticipate biodiversity change. Other factors, particularly land-use change, may also contribute substantially to observed distributional shifts and warrant further investigation.</p>
+<h3>Introduction:</h3>
+<p>Rising temperatures are driving plant range shifts toward higher elevations and latitudes (Chen et al., 2011; Gottfried et al., 2012; Lenoir &amp; Svenning, 2015; Parmesan &amp; Yohe, 2003). Beyond temperature alone, climate-related changes such as altered snow regimes and increasing drought frequency further shape vegetation dynamics (Corona-Lozada et al., 2019). In parallel, biodiversity is also influenced by non-climatic pressures, including land-cover change, nitrogen deposition, pollution, and overexploitation (Duchenne et al., 2021; Guo et al., 2018; IPBES, 2019; Jaureguiberry et al., 2022; Sanczuk et al., 2024). Climate warming is therefore widely recognised as a &quot;direct driver that amplifies the effects of other drivers on nature and human well-being&quot; (IPBES, 2019), indicating that temperature increases rarely operate in isolation. Instead, biodiversity responses emerge from the interaction of multiple, intertwined drivers, generating synergistic and antagonistic effects where combined impacts differ from the sum of individual contributions (Brook et al., 2008; Craine et al., 2012). For instance, warm summers may enhance mountain grassland productivity when water is not limiting, whereas the combination of high temperatures and strong water deficit can accelerate plant senescence (Corona-Lozada et al., 2019). Yet, quantifying the independent contribution of each driver is a prerequisite rather than an alternative to this view, since synergistic and antagonistic effects are themselves defined as departures from the additive combination of individual effects (Côté et al., 2016). A central challenge in ecology is therefore to disentangle the relative contribution of climate warming from that of other concurrent drivers in shaping biodiversity change.</p>
+<p>Another crucial aspect of biodiversity responses to climate change is their spatial heterogeneity. At macroecological scales, temperature declines nearly linearly with increasing elevation and latitude, facilitating the investigation of broad geographical responses to warming (De Frenne et al., 2013). However, these large-scale patterns often weaken at regional scales, particularly in mountain systems where topography generates pronounced climatic contrasts over short distances. For example, summer temperatures can differ by several tens of degrees between valley bottoms and north-facing slopes, leading to substantial spatial variation in community responses to climate change. As a consequence, plant responses to global change drivers can differ markedly between biogeographic affinities (Corona-Lozada et al., 2019; Duchenne et al., 2021) suggesting that biodiversity change emerges primarily from the spatial reorganization of communities rather than from uniform species-level responses. Capturing this variability therefore requires accounting for local baseline environmental conditions (Oedekoven et al., 2017) and analytical frameworks capable of quantifying spatial heterogeneity in community responses across heterogeneous landscapes.</p>
+<p>Long-term observational data provide valuable opportunities to investigate such responses across broad spatial and temporal scales. When combined with causal inference frameworks, which make explicit assumptions about causal mechanisms to isolate the effects of individual drivers, such data can yield generalisable insights into climate-driven ecological change (Gonzalez et al., 2023; Schrodt et al., 2025). A critical step in this process is the formalisation of causal assumptions through directed acyclic graphs (DAGs), which make explicit the hypothesised relationships among variables, identify potential confounders, and guide the selection of appropriate adjustment sets (Arif &amp; MacNeil, 2022; Huntington-Klein, 2021). Although still relatively uncommon in ecology, their ability to isolate the effects of individual drivers holds considerable promise for ecological applications (e.g. Dee et al., 2023; Dudney et al., 2025). While most causal approaches summarize effects through the average treatment effect (ATE), such effects are rarely homogeneous in observational ecological datasets and instead vary substantially across space and time (Gelman et al., 2024). Because species&#x27; exposure to climatic drivers varies across environmental gradients (Chen et al.https://www.zotero.org/google-docs/?v2ojG5 2011) , explicitly accounting for this heterogeneity within causal inference frameworks remains a key methodological challenge. Combining long-term observational data with causal inference approaches and species biogeographic affinities, can therefore provide a powerful framework for analysing large-scale datasets while accommodating the spatial variability inherent in driver effects.</p>
+<p>Here, we quantified the independent contributions of multiple climatic drivers (mean annual temperature, water deficit, nitrogen deposition, and drought frequency) to vegetation dynamics across several biogeographic regions in the French Alps over the past three decades, and examine how these effects vary through space. Despite covering less than 10% of the national territory, the French Alps harbour more than 60% of France&#x27;s plant species across a remarkable diversity of climatic conditions, including Alpine, Mediterranean and continental climates (Ozenda, 1985). Mountain regions are particularly sensitive to ongoing climate changehttps://www.zotero.org/google-docs/?37NHXp experiencing more pronounced temperature increases than lowland areas, a phenomenon known as elevation-dependent warming (Pepin et al., 2015) , which is projected to intensify in the coming decades (Dumont et al., 2025). In addition to rising temperatureshttps://www.zotero.org/google-docs/?VrbtV7 the French Alps have undergone marked changes in precipitation regimes, including a significant decline in summer rainfall (Gobiet et al., 2014) , increasing the frequency and intensity of drought events in the last decades. Vegetation in this region has already responded to these drivers, with substantial elevation-dependent biodiversity redistribution over the past 30 years largely, including significant shifts in species&#x27; elevational ranges (Goury et al., 2025; Goury et al., in review). Together, these rapid and spatially heterogeneous climatic and concurrent vegetation changes make the French Alps a particularly relevant system for disentangling the independent and combined effects of multiple climatic drivers on plant distribution dynamics.</p>
+<p>Within this context, we hypothesise that climatic drivers are the primary determinants of recent vegetation change in the French Alps, with temperature acting as the dominant driver, while climatic water deficit also plays a significant, albeit secondary, role. In contrast, we expect non-climatic drivers, such as nitrogen deposition, to have comparatively marginal effects. Together, these two climatic dimensions reflect vegetation shifts along a continuum between energy-limited and water-limited conditions, with responses expected to vary according to species biogeographic affinities. In high-elevation environments, where low temperatures historically constrain plant establishment, climate warming may relax energy limitation and facilitate the expansion of Alpine species. Conversely, in lowland and Mediterranean-influenced regions, increasing temperatures combined with higher climatic water deficit are expected to reinforce water limitation and thermal stress, particularly for species adapted to cooler conditions. By applying a causal inference framework that explicitly accounts for spatial variability across and within biogeographic areas, our study aims to disentangle how these interacting climatic constraints contribute to species-level redistribution across the French Alps.</p>
+<h3>Method:</h3>
+<h3>2.1 Study area.</h3>
+<p>This study was carried out in the French Alps, a region spanning 40,800 km² and characterized by diverse environmental conditions arising from the interplay of continental, oceanic, and Mediterranean climate influences, coupled with steep elevational gradients. Elevation ranges from sea level up to 4,810 m a.s.l., with a mean elevation of approximately 1,163 m a.s.l. This environmental diversity, combined with the rapid and spatially heterogeneous climatic changes described above, makes the French Alps an ideal system for disentangling the independent contributions of multiple climatic drivers to vegetation dynamics.</p>
+<h3>2.2 Temporal plant distribution data.</h3>
+<p>Plant data were obtained from the vegetation databases of the National Alpine Botanical Conservatory (CBNA) and the National Mediterranean Botanical Conservatory (CBNMed). These databases together compile over 9.5 million botanical records, collected between 1992 and 2022 across the French Alps and neighbouring Mediterranean regions. These databases contain systematically collected occurrence records and vegetation surveys (over 97% of all records), as well as historical sources such as herbarium specimens and archival records. Botanical surveys were conducted by professional botanists using standardized protocols designed to capture the diversity of habitats within 5 × 5 km grid cells, providing broad spatial coverage of the French Alps. Following taxonomic harmonization and quality control, our analyses included 4,250 vascular plant species. This original dataset was carefully corrected for spatio-temporal biases in record effort that typically come with such long-term databases (https://www.zotero.org/google-docs/?HUiDeF Goury et al., 2025 Goury et al., , 2026 https://www.zotero.org/google-docs/?HUiDeF) and we use the resulting dataset of temporal plant species distributions (Goury et al. in review) here to attribute temporal distribution trends to their drivers. More specificallyhttps://www.zotero.org/google-docs/?XFX6Vw species occurrence probabilities were reconstructed following the approach of (Bijlsma, 2013) and later applied by (Eichenberg et al., 2021) , using outputs from the Frescalo algorithm (Hill, 2012). Concretely, the Frescalo algorithm corrects for spatial and temporal sampling biases using a two-step approach based on neighbourhoods composed of geographically (within a 35 km radius of the focal grid cell) and ecologically similar grid cells (see Goury et al., 2026). First, species frequencies are standardised across neighbourhoods to place them on a common sampling scale, thereby correcting for spatial variation in sampling effort in a time-independent manner corresponding to the modelled frequencies. Second, the algorithm estimates, for each species and time period, a spatially independent temporal correction factor that reflects deviations in species frequency relative to the most common species and their modelled frequencies across the entire study area. We then combined these spatially corrected frequencies with the temporal correction factors to estimate &quot;true&quot; occurrence probabilities while controlling for uneven sampling effort. Distributions were predicted for six time periods (five-year intervals) between 1992 and 2022 across 2,728 grid cells (5 x 5 km) covering the whole study area.</p>
+<h3>2.3 Environmental data.</h3>
+<p>To capture the multiple climatic drivers hypothesised to influence vegetation dynamics, we compiled environmental data from several sources. For temperature, we extracted mean annual temperature (Bio1) from the CHELSA v1.2 dataset (Karger et al., 2017 https://www.zotero.org/google-docs/?vRdkaO 30-arcsec resolution; http://chelsa-climate.org/). As an additional indicator of hydric stress, drought frequency (monthly counts of anomalously low precipitation) was obtained from the Copernicus Climate Change Service (C3S; https://cds.climate.copernicus.eu/). Climatic water deficit, defined as the difference between monthly reference evapotranspiration and actual evapotranspiration, was extracted from the TerraClimate dataset (Abatzoglou et al., 2018). Unlike drought frequency, which is an indirect indicator of hydric stress based on precipitation alone, climatic water deficit constitutes a direct measure of plant water stress that additionally integrates wind speed and solar radiation. These two hydric variables were weakly negatively correlated (Pearson&#x27;s r = -0.10), while mean annual temperature showed no correlation with drought frequency and climatic water deficit (Pearson&#x27;s r = -0.01 and 0.03 respectively). Atmospheric nitrogen deposition (oxidized and reduced forms) was quantified for each grid cell using EMEP gridded outputs (https://emep.int/mscw/mscw_moddata.html), summing wet and dry deposition (kg ha⁻¹ yr⁻¹). All variables were aggregated using the mean to match the 5 × 5 km resolution of the plant distribution data. Mean values per grid cell were calculated for each of six five-year periods using zonal statistics (terra package in R).</p>
+<p>For land cover, we calculated a time-series covering a period of five years from 1992 to 2022 (30 m resolution) from (Zhang et al., 2024). We considered land-cover categories that we expected to strongly affect plant range shifts. We extracted three categories: urban, forest (including all open/closed, evergreen/deciduous, broadleaved/needle-leaved, and mixed-forest subclasses), and grassland (grassland and herbaceous cover). For each grid cell and year, we quantified the proportion of 30-m cells belonging to each land-cover class, then averaged these proportions across the six five-year periods of the study interval.</p>
+<h3>2.4 Statistical analyses:</h3>
+<p>Our analytical approach followed the causal inference framework outlined in the introduction, with the dual aim of isolating the independent effect of each climatic driver on plant species distributions and explicitly accounting for the spatial heterogeneity of these effects across the French Alps. For each species and each driver considered independently, we quantified how temporal changes in a given driver influenced species occurrence frequency. We implemented a one-way fixed effect model adapted to spatiotemporal (i.e., longitudinal or panel) data, which allows for the control of both observed and unobserved sources of confounding (Dee et al., 2023; Larsen et al., 2019). By repeatedly observing the same grid cells over time, this framework exploits period-to-period deviations from each grid cell&#x27;s mean driver value to estimate its effect on the response variable under specific assumptions, even when some covariates are not measured. These &quot;fixed-effects&quot; or &quot;within&quot; estimators relax a key assumption that is often implicit in ecological studies, namely, that all relevant confounders must be explicitly observed and measured (Angrist &amp; Pischke, 2009). A limitation of the within estimator is that it estimates an average treatment effect and does not explicitly account for heterogeneity in treatment effects among sites. Consequently, sites with particularly large or small treatment effects may have a disproportionate influence on the estimated average effect.</p>
+<h3>2.4.1 One-Way Fixed Effect estimators.</h3>
+<p>Each grid cell is characterised by environmental conditions that may confound the relationship between environmental drivers and species occurrence. For example, elevation may influence both species frequencies and environmental conditions such as temperature, resulting in a correlation between the site effect and the environmental covariates. A standard random effects model assumes that site specific effects are independent of the covariates. This assumption may therefore be violated when environmental conditions differ systematically among sites. We therefore use site fixed effects to account for systematic differences among grid cells when estimating the effects of environmental drivers. Therefore, considering such confounding factors, fixed-effects models provide a more suitable framework to address this issue (Angrist and Pischke, 2009). In our case, fixed effects correspond to categorical covariates identifying each grid cell controlling for all time-invariant differences among grid cells, such as elevation, geology, or long-term habitat characteristics, that could otherwise bias driver effect estimates (Dee et al., 2023). Rather than comparing species frequencies among grid cells exposed to different levels of a driver, we estimate within-grid-cell variation over time. Specifically, the model relates year-to-year deviations in a driver from its grid cell specific mean to corresponding deviations in species frequency from its grid-cell-specific mean. These within-grid-cell estimates are then aggregated across all grid cells to obtain the overall ATE. This general framework is formalised as : where indicates a grid cell and indexes the respective time periods.</p>
+<p>This equation 𝑖 𝑡 estimates the slope after rescaling both X and Y through their within-grid-cell anomalies. β 1</p>
+<h3>2.4.2 Driver importance.</h3>
+<p>To estimate the effect of a specific driver on spatio-temporal changes in plant species occurrence frequency while simultaneously controlling for confounders, we thus applied a one-way fixed effect estimator following the method from the equation 1 but including supplementary covariates as the following: where indicates a grid cell and indexes the respective time periods.</p>
+<p>The causal effect of a 𝑖 𝑡 given driver ( ) on the species occurrence probability ( ) that both vary through space and 𝑋 𝑖𝑡 𝑌 𝑖𝑡 time is estimated through the linear estimator , with the grid-cell fixed effect absorbing all β 1 µ 𝑖 time-invariant unobserved heterogeneity (see section 2.4.1 for mathematical implications).</p>
+<p>Please note that adding is equivalent to calculate anomalies for the outcome and the µ 𝑖 𝑌 𝑖𝑡 driver as shown in equation 1.</p>
+<p>We deliberately excluded a time fixed effect in order to 𝑋 𝑖𝑡 preserve and estimate the trend of a given driver over the last 30-year study period. Another limitation is that the fixed effects account only for time-invariant differences among sites. Time-varying factors that affect both the environmental driver and species frequencies may therefore remain potential sources of confounding. To reduce this risk, we included time-varying covariates that we expect to influence both and . For example, land cover 𝑋 𝑖𝑡 𝑌 𝑖𝑡 ( ) may influence both changes in plant species frequencies and local temperature 𝐿𝐶 𝑖𝑡 dynamics, such as through stronger warming in urbanised areas. We therefore included land cover as a time-varying covariate to reduce potential confounding of the estimated effect of . Because land cover ( ) may influence both changes in plant species frequencies and 𝑋 𝑖𝑡 𝐿𝐶 𝑖𝑡 local temperature dynamics (e.g., stronger warming in urbanised areas), it was included as a time-varying covariate to obtain unbiased estimates of . We have developed a case study β 1 and an overall DAG representation in Appendix 1 to provide a more detailed explanation of how and why we treated land cover in our analysis.</p>
+<p>Each driver was standardized by setting the mean to 0 and the variance to 1 and entered into an independent model so as to quantify its total causal effect in isolation. It is important to note that the total causal effects may include indirect pathways mediated through other correlated or non-focal variables not explicitly included in the model (see Appendix 1). Because each driver is analysed separately, shared variation among drivers is not partitioned, and part of the estimated effect may reflect combined or correlated influences and we may slightly overestimate (or underestimate) the causal estimates when focusing on co-occurring driver effects. As such, these estimates should not be interpreted as direct causal effects conditional on all other drivers. In total, we tested the independent contribution of six drivers: mean annual temperature (MAT), growing degree days (GDD), mean annual precipitation (MAP), water deficit, drought frequency, and nitrogen deposition. Sensitivity analyses were conducted to assess the potential threat of unobserved time-varying confounders, that is, variables that influence both the driver and species occurrence simultaneously (i.e., a variable that both influences Y and X; see section 2.4.5). Despite evident phylogenetic structure across species, we fit a separate model for each species using the feols package in R. We would like to highlight that although our causal framework allows stronger statistical attribution of observed changes to the environmental drivers considered, it still relies on observational data and does not by itself establish the underlying causal mechanisms, and the resulting estimates remain conditional on the assumptions of the model.</p>
+<h3>2.4.3 Biogeographic affinities of species.</h3>
+<p>As described in Section 2.4, our approach yields one effect estimate per species and per driver. As the environmental gradients are particularly pronounced in the French Alps, we chose to estimate the contribution of each driver across biogeographic clusters. This allowed us to focus on environmental variations specific to each cluster, rather than capturing the entire environmental gradient within the French Alps, and prevented us from overestimating the impact of the climatic variables used. To do so, we characterised species using three complementary metrics: two describing the mean and variability of the environmental conditions they occupy, and one describing their geographic range size, approximated by the number of occupied grid cells. For each species, we thus calculated the weighted (by species occurrence frequencies) mean and standard deviation of a set of climatic and environmental variables across the six time periods, including mean annual temperature (BIO1), temperature seasonality (BIO4), annual precipitation (BIO12), precipitation seasonality (BIO15), growing degree days (GDD), freezing degree days (FDD), drought frequency, nitrogen and sulfur deposition, land cover variables (urbanisation, forest, and grasslands), elevation. We added the number of pixels where species frequency exceeded zero as a proxy of the range size. This procedure produced a dataset containing one mean and one standard deviation per variable for each species, capturing both the average environmental conditions (i.e., niche position) and their variability (i.e., niche breadth) across species distributions. We then performed a principal component analysis (PCA) and a K-means clustering and applied the elbow method on this dataset in order to classify species into environmental groups (Fig. 1). In the following, the names assigned to each cluster were directly derived from the PCA and chosen to reflect their position within the climatic and environmental space. We acknowledge that these PCA-based groupings combine information on both species&#x27; climatic niche positions and range sizes, which may limit their interpretability. Moreover, PCA-derived biogeographic groups represent statistical clusters rather than discrete biological entities. However, our interpretation is primarily grounded in biogeographical frameworks, which support the use of these labels despite these limitations.</p>
+<h3>2.4.4 Mapping spatial responses</h3>
+<p>The causal framework described above relies primarily on the estimation of average treatment effects (ATEs), which provide estimates under the assumption of a spatially homogeneous response. Yet, grid-cell-level environmental conditions are expected to modulate these responses substantially. While ATEs provide a useful summary of species responses, they may mask important heterogeneity in the distribution of responses across species. For the most influential drivers identified (section 2.4.2), we therefore further investigated whether grid-cell baseline conditions (i.e., value of the first time period) modulated spatial variation occurrence probabilities responses. To do so, we explicitly incorporated both the baseline values of each grid cell&#x27;s driver, acting as a spatial component (Oedekoven et al., 2017), and the anomalies of each grid cell&#x27;s driver, acting as a temporal component as covariates into the initial model (see equation 2), to measure conditional ATE (CATE), which refines the estimation of the causal effect when there is heterogeneity between units that obscures the ATE.</p>
+<p>where indicates a grid cell and indexes the respective time periods. The coefficient 𝑖 𝑡 β 1 captured the temporal effect of the driver ( ) on species occurrence probability ( ), while 𝑋 𝑖𝑡 𝑌 𝑖𝑡 estimates the spatial modulation of this effect through the grid-cell baseline driver ( β 2 ) for each grid cell (defined as a fixed effect; ). To produce spatially explicit maps 𝑏𝑎𝑠𝑒𝑙𝑖𝑛𝑒 𝑖 µ 𝑖 of driver effects, we summed , representing the temporal effect and , representing the β 1 β 2 grid-cell-specific spatial modulation, for each grid cell, yielding a single varying estimate of the combined spatial and temporal effects of the driver. To ease the interpretation, we summed for each grid-cell and biogeographic affinities the species-specific spatial response to produce response maps.</p>
+<h3>2.4.5 Robustness analysis.</h3>
+<p>To assess the potential impact of violations of the assumption that no unobserved variables correlated with both driver ( ) and outcome ( ) vary simultaneously across space and 𝑋 𝑖𝑡 𝑌 𝑖𝑡 timehttps://www.zotero.org/google-docs/?t0v44b we conducted a sensitivity analysis following the approach proposed by Cinelli &amp; Hazlett, (2020) , implemented using the sensemakr package. This analysis estimates a robustness value, defined as the minimum strength of association that an omitted variable would need to have with both the treatment and the outcome in order to fully attenuate the estimated causal effect. For example, a robustness value of 0.05 indicates that an omitted confounder explaining as little as 5% of the residual variance in both and would be 𝑌 𝑖𝑡 𝑋 𝑖𝑡 enough to reduce the estimated effect to zero. In our study, such a confounder would need to be simultaneously correlated with a specific climatic driver and with a plant species occurrence probability, a condition that is unlikely to be met for most variables, though solar radiation represents a plausible candidate that may partially satisfy these criteria.</p>
+<h3>Results:</h3>
+<p>The PCA clustering yielded six distinct biogeographic affinity groups (Fig. 1). The first axis captured the elevational gradient, with positive values associated with high mean annual temperature and growing degree days, while the second axis reflected species geographic range size, with high positive values corresponding to broadly distributed species. At the thermal extremes of the first axis, Alpine specialist species (n = 298; e.g. Artemisia glacialis) were associated with cold, high-elevation conditions, whereas lowland specialists (n = 427; e.g. Linum maritimum) were linked to warm, low-elevation conditions. Both groups were characterised by low variability in growing degree days and temperature seasonality, as well as small geographical range sizes. The four remaining groups are Alpine generalists (n = 873; e.g. Campanula spicata), generalists (n = 1307; e.g. Abies alba), lowland generalists (n = 763; e.g. Papaver somniferum) and Mediterranean generalists (n = 570; e.g. Cistus albidus), all occupied larger geographical range sizes, but markedly differ in their thermal context: Alpine generalists were associated with cold-adapted species, Mediterranean generalists with warm-adapted species, and the generalist and lowland generalist groups occupied intermediate positions along the thermal gradient (Fig. 1). Consistent with our primary hypothesis, mean annual temperature (MAT) was the strongest driver of changes in species occurrence probabilities across the French Alps over the past 30 years, followed by climatic water deficit, both showing overall positive average effects. More specifically, species tend to respond similarly to temperature but differently to water deficit (Fig. 2). In contrast, nitrogen deposition and drought frequency exerted comparatively weaker influences and were associated with slightly negative average effects across species. Moreover, given the dominant and complementary roles of temperature and water deficit, subsequent analyses focus on these two drivers. At the species level, a 1 °C increase in mean annual temperature was associated with a significant overall increase in plant species occurrence probabilities by 0.9% (t = 16.2, p &lt; 0.001; Fig. S1). However, responses varied markedly among biogeographic groups. Warming consistently promoted Mediterranean generalists (estimate = 0.025, p &lt; 0.001), Alpine specialists (estimate = 0.017, p &lt; 0.001), and lowland species (estimate = 0.017, p &lt; 0.001), whereas no significant response was detected for broadly distributed cold-adapted species (generalists : p = 0.663; and Alpine generalists : p = 0.593; see Fig. S1).</p>
+<p>Responses to increasing climatic water deficit also differed among biogeographic groups. Contrary to our expectations, most exhibited positive responses: Alpine generalists (estimate = 0.028, p &lt; 0.001), Alpine specialists (estimate = 0.037, p &lt; 0.001), lowland specialists (estimate = 0.029, p &lt; 0.001), and Mediterranean generalists (estimate = 0.019, p &lt; 0.01; Fig. S1). By contrast, generalist species responded negatively (estimate = -0.013, p &lt; 0.001), while lowland generalists showed no significant response (estimate = 0.004, p = 0.45). This indicates that the consequences of increasing water stress are not uniform across species with different biogeographic affinities.</p>
+<p>To further characterise the combined effects of the two dominant climate-related variables, we examined the co-occurring distribution of species-level temperature and water deficit effects within each species biogeographic affinities group (Fig. 3). We found a positive responses to both warming and increasing water deficits were most prevalent among Mediterranean generalists (56% of species; Χ² = 27.3, p &lt; 0.01) and Alpine specialists (49%; Χ² = 14.5, p &lt; 0.01). Lowland specialists and lowland generalists responded predominantly positively to temperature increases (66% of species in both groups), while their responses to water deficit were weaker and more variable. Generalist and Alpine generalist species showed no consistent pattern of combined response, in line with their lack of significant average effects for either driver.</p>
+<p>The robustness of these results to potential omitted-variable bias was evaluated using sensitivity analyses, for which we varied the threshold of the potential omitted variable bias (Fig. S2). Temperature effects were generally consistent across robustness thresholds (Fig. S2): groups with initially significant effects, such as Mediterranean generalists, Alpine specialists, and both lowland specialists and lowland generalists, showed progressively stronger responses as the robustness threshold increased, while groups with initially neutral effects (generalists and Alpine generalists) remained stable. Water deficit effects showed greater variability across thresholds (Fig. S2), though initially significant effects were maintained across most biogeographic groups, with the exception of Alpine specialists.</p>
+<p>Figure 3: Co-occurring effects of temperature and water deficit on the French Alps flora over the past 30 years, shown across species biogeographic affinities. Each point represents the mean climatic effect estimated for a single species, while contour lines indicate the density of species within the bivariate effect space. Side density plots show the marginal distributions of temperature and water deficit effects within each group. Quadrant labels indicate the proportion of species exhibiting each combination of directional responses (e.g. positive effects of both temperature and water deficit). Please note that estimated effects for both temperature and water deficit were obtained from single-effect models and this representation shows only co-occurring effect distribution.</p>
+<p>Next, we examined how the causal effects of temperature and water deficit varied spatially across the French Alps. Temperature effects were generally stronger at higher elevation for generalists and lowland generalists, while for Alpine generalists they were more pronounced in the southern and western parts of the study area (Fig. S3), regions also characterised by higher variability in estimated effects (Fig. S4). Water deficit effects were predominantly positive at lower elevations, particularly in valley areas for Mediterranean generalist and lowland generalist species, while lowland specialists showed stronger positive responses in northern areas (Fig. S5), regions that also exhibited higher variability in effect estimates (Fig. S6). Alpine generalist species responded positively to water deficit primarily in southern and high-elevation areas, whereas generalist species were mostly negatively affected (Fig. S5). Along elevational gradients, temperature effects increased with elevation for both generalist and lowland generalist species (Fig. S7), while no clear elevational pattern was detected for water deficit effects (Fig. S8).</p>
+<p>When considering the combined spatial effects of both drivers, a large proportion of grid cells showed no detectable effect of either temperature or water deficit across several species biogeographic affinities (Fig. 4), particularly for Alpine specialists (67% of grid cells), Mediterranean generalists (49%), lowland generalists (52%), and lowland specialists (67%). Where spatial responses were detected, their nature differed markedly among groups: Alpine specialists responded primarily to temperature (violet colors; Fig. 4), whereas Mediterranean generalists and lowland specialists showed stronger spatial responses to water deficit (blue and orange colors; Fig. 4). Alpine generalists, generalists, and lowland generalists exhibited more spatially variable responses to both drivers. Spatially co-occurring positive responses to both temperature and water deficit were concentrated along the south-west margins of the study area. In the eastern, more mountainous parts of the French Alps, positive temperature responses combined with negative water deficit responses were characteristic of lowland generalist and generalist species, while the opposite pattern, negative temperature and positive water deficit responses, was observed for Alpine generalists. Grid cells showing no detectable effect of either driver were predominantly located in the External Alps, corresponding to the ridge-aligned outer mountain belt (Fig. 4). Together, these spatial patterns underscore the importance of site-level baseline environmental conditions in modulating species responses to climatic drivers, as anticipated by the heterogeneous structure of the French Alpine landscape described in the introduction.</p>
+<h3>Discussion:</h3>
+<p>Understanding which climatic drivers govern vegetation change remains a central challenge in ecology, particularly in mountain ecosystems where environmental gradients are steep and tightly interconnected. Using a unique 30-year dataset describing the distributional shifts of 4,250 plant species across the French Alps, we applied a causal inference framework to disentangle the independent effects of multiple climatic drivers on species-level redistribution. Mean annual temperature and climatic water deficit emerged as the primary drivers of vegetation change across the region. However, responses were strongly structured by species biogeographic affinities rather than being idiosyncratic: Mediterranean and alpine species generally benefited from increasing temperature and water deficit, whereas lowland species mainly tracked temperature changes. These climatic effects were also spatially heterogeneous, with the strongest spatially co-occurring responses taking place in the southern and western Alps. Interpreting temperature and climatic water deficit as proxies for underlying ecological constraints provides a more mechanistic interpretation of our results. In this framework, the estimated effects reflect shifts in the balance between energy and water limitation across space and time, rather than the isolated influence of individual climatic variables. We discuss these findings in the context of contemporary ecological theory, experimental evidence, and we consider their implications for the future reshuffling of alpine vegetation under ongoing climate change.</p>
+<p>The identification of temperature as the primary driver of plant species range shifts in the French Alps over the past three decades is consistent with a well-established body of evidence documenting climate-driven range shifts worldwide (Chen et al., 2011; Gottfried et al., 2012; Grabherr et al., 1994; Lenoir &amp; Svenning, 2015; Parmesan &amp; Yohe, 2003). Beyond temperature, however, our results highlight climatic water deficit as the second most influential driver of vegetation change, despite its comparatively limited consideration in the range-shift literature (Crimmins et al., 2011; Stephenson, 1990). Together, these findings support the long-standing view that plant distributions are jointly controlled by energy and water availability (Holdridge, 1967; Stephenson, 1990; Whittaker, 1975). They also suggest that climatic water deficit should be considered not simply as an episodic stressor, but as a major determinant of long-term vegetation reshuffling under climate change. One reason climatic water deficit may have remained comparatively underappreciated in the range-shift literature is that water limitation has often been viewed primarily through the lens of extreme drought events. Our results instead suggest that long-term increases in climatic water deficit can act as a chronic and cumulative filter on vegetation dynamics. This interpretation is consistent with evidence of widespread increases in atmospheric evaporative demand and water deficit across much of the Northern Hemisphere (McCabe &amp; Wolockhttps://www.zotero.org/google-docs/?dNRrJg 2015; Milly &amp; Dunne, 2016) , which could have profound consequences for the composition and redistribution of plant communities. Beyond temperature and water deficit, nitrogen deposition also emerged as a non-negligible contributor to vegetation change. This result aligns with previous evidence from forest ecosystems (Duarte et al.https://www.zotero.org/google-docs/?Dmh6Yl 2013; Sanczuk et al., 2024; Tipping et al., 2021; Verheyen et al., 2012) , and highlights that, even when climatic signals dominate, non-climatic anthropogenic drivers continue to contribute to long-term floristic reshuffling.</p>
+<p>Species responses to temperature and climatic water deficit followed clear biogeographic patterns, supporting the idea that climatic change reshuffles vegetation according to species&#x27; environmental affinities. Alpine specialist species, for instance, responded positively to both increasing temperature and water deficit. The positive effect of temperature is consistent with the expectation that high-elevation environments are primarily energy-limitedhttps://www.zotero.org/google-docs/?E22wy4 such that warming relaxes cold thermal constraint (Jolly et al., 2005) , and extends the effective growing season. The positive effect of water deficit is perhaps more surprising, given that studies of unusually warm summers have found that high water deficit can offset the benefits of warming for Alpine grassland productivity (Corona-Lozada et al., 2019; Cremonese et al., 2017). However, these studies focused on unusually warm summers, in which water deficit was particularly severe, whereas the more moderate increases captured over our 30-year study period may not yet have crossed the threshold at which water limitation becomes constraining for high-elevation species. This interpretation is further supported by the fact that high elevation Alpine ecosystems are generally energy-limited rather than water-limited. In those systems, snowmelt provides a sustained supply of soil water that may decouple soil moisture availability from atmospheric water demand, at least under current conditions (Jolly et al., 2005). Denissen et al., (2022) have shown that ecosystem limitation is shifting from energy to water with climate change where soil moisture declines, underscoring that the long-term trajectory of Alpine specialist species will likely hinge on changes in soil water availability rather than atmospheric water deficit alone.</p>
+<p>Mediterranean generalist species similarly showed positive responses to both warming and increase in climatic water deficit, echoing the &#x27;climatic bonus&#x27; described by Duchenne et al., (2021) for Mediterranean species under recent climate change. Within the French Alps, Mediterranean species occupy the cold edges of their thermal distributions, and are therefore likely to benefit substantially from warming that pushes conditions closer to their thermal optima of their home ranges. Furthermore, while these species experience strong water limitation in their core Mediterranean ranges, the water deficit levels encountered in the French Alps remains comparatively mild, such as that increases in water deficit may reflect improved energy conditions rather than physiological stress, a spatial context effect that our modelling framework was explicitly designed to capture. In contrast, lowland generalist and specialist species responded positively to temperature increases but showed no consistent response, or even a negative one, to increasing water deficit, consistent with our hypothesis that water limitation is more consequential at lower elevations where evaporative demand is already high (Jolly et al. 2005). The neutral-to-negative water deficit responses of generalist species further suggest that broadly distributed species, which span a wide range of thermal and hydric conditions, may already be experiencing water stress in portions of their ranges, making them more sensitive to further increases in evaporative demand. Together, these contrasting patterns highlight that the consequences of increasing water deficit are not uniform across the French Alps but are mediated by the baseline hydric conditions of each species&#x27; occupied niche, a finding with important implications for anticipating which communities are most vulnerable to future drying.</p>
+<p>The spatial analysis revealed substantial heterogeneity in driver effects both across and within biogeographic groups, reinforcing the importance of accounting for site-level environmental conditions in attribution analysis (Oedekoven et al., 2017). Temperature effects were most pronounced at higher elevations for warm-adapted species such as generalists and lowland generalists, consistent with the interpretation that rising temperatures are currently most beneficial at the cold margins of these species&#x27; distributions, a pattern that aligns with evidence of warm-demanding species expanding toward the colder edges of their ranges (Kuhn &amp; Gégout, 2019). For Alpine generalists, stronger temperature effects in the southern and western parts of the study area likely reflect the lower elevations and warmer baseline conditions characteristic of these regions, where even cold-adapted species encounter temperatures approaching the upper limits of their thermal comfort. Water deficit effects showed a complementary spatial structure. Positive responses to increasing water deficit were concentrated in valley areas for warm-adapted species, including lowland generalists and specialists, and generalists, where higher temperatures drive greater evaporative demand. In these contexts, the positive signal likely reflects the co-occurrence of warming and water deficit increase rather than a direct benefit of water stress, and may partly reflect the energy-limitation dynamic described above in a lowland context (Saatkamp et al., 2023). Conversely, Alpine generalists responded positively to water deficit primarily at high elevations and in southern areas, where increased evaporative demand may coincide with extended snow-free periods and longer growing seasons. The concentration of spatially co-occurring positive responses to both drivers along the south-western margins of the study area, and the prevalence of null responses in the External Alps, together suggest that the outer mountain belt currently acts as a buffer against the most pronounced climatic changes, though this may change as warming intensifies.</p>
+<p>Our observational causal framework complements, but also contrasts with, evidence from climate change experiments, particularly transplant studies in which plant communities are relocated along elevational gradients to simulate warming (Bektaş et al., 2025). A key distinction is that experimental studies generally assess short-term and relatively intense exposures to multiple drivers simultaneously. In contrast, our approach based on observational data captures long-term vegetation responses to gradual environmental change, which explains some apparent discrepancies between our results and experimental findings. Meta-analyses of transplant experiments have reported an overall positive effect of warming on plant biomass (Midolo &amp; Wellsteinhttps://www.zotero.org/google-docs/?P3fUJw 2020) , which is consistent with the positive effects of temperature on the occurrence of alpine species observed in our study. However, it is important to note that changes in biomass or productivity do not necessarily translate into changes in species occurrence or biodiversity. Likewisehttps://www.zotero.org/google-docs/?kK5EkG experimental studies suggest that water deficit tends to reduce plant growth, particularly in Alpine systems (Barnett et al., 2005; Bektaş et al., 2025; Buermann et al., 2013 Buermann et al., , 2018;; Töpper et al., 2018) , whereas we found positive independent effects of water deficit for Alpine specialist and generalist species. This apparent discrepancy most likely reflects the fact that experimental studies typically quantify the short-or transient-term responses of plant growth or community productivity under controlled manipulation, whereas our framework estimates the independent contribution of climatic drivers to long-term changes in species distribution. These longer-term distributional responses integrate multiple ecological processes, including demographic dynamics, colonization, local extinction, and shifts in competitive interactions. Therefore, they need not mirror short-term changes in biomass or productivity. Rather than representing a contradictionhttps://www.zotero.org/google-docs/?D1k27m this comparison highlights the complementarity of experimental and observational causal approaches for building robust causal understanding of biodiversity responses (Thomas et al., 2026) , and we advocate for greater integration of the two in future attribution studies.</p>
+<p>Our findings raise important questions about the future of plant communities in the French Alps under continued climate change. Warming in the European Alps is expected to accelerate beyond global mean rates, leading to further reduction in snow cover and a lengthening of the snow-free season at high elevations (Dumont et al. 2025). While the total annual precipitation is not projected to decline substantially, marked seasonal and spatial redistributions are anticipated, with decreasing summer rainfall at lower elevations in the southern Alps and increasing winter precipitation in the northern Alps. In light of our findings, these projections suggest divergent trajectories for different parts of the French Alps. High-elevation, energy-limited habitats, currently benefiting from warming, may progressively shift toward water limitation as snowmelt decreases and atmospheric water demand increases, potentially reversing the positive responses currently observed for Alpine specialist species (Denissen et al., 2022). However, this transition from energy to water limitation remains a hypothesis, as changes in snow dynamics, soil moisture buffering, and correlated climatic trends may also contribute to the responses observed. At lower elevations, continued warming combined with decreasing summer rainfall is likely to intensify water deficit beyond the thresholds at which lowland and Mediterranean species currently benefit, increasing the risk of drought-induced range contractions. The spatial disparities we identified, with the south-western margins of the study area already exhibiting the strongest co-occurring effects of warming and water deficit, suggest that these areas may serve as early indicators of the broader vegetation shifts to come. Taken together, our results underscore the urgency of monitoring both thermal and hydric drivers simultaneously across elevational gradients, and of incorporating their spatial heterogeneity into projections of future biodiversity change in mountain ecosystems.</p>
+<p>While our analysis focuses explicitly on four key drivers, we acknowledge that other factors, such as land use change, which were not considered in this study, may also contribute significantly to the observed distributional shifts and warrant further investigation&#x27;. We also dedicated a whole section of the Discussion to mentioning this point. &#x27;Nevertheless, we would like to emphasize that land use was not fully accounted for in this study. Nevertheless, land-use change remains one of the primary drivers of contemporary vegetation redistribution worldwide (Ameztegui et al., 2016; Montras-Janer et al., 2024; Guo et al., 2018). As discussed in Appendix 1, the causal relationship between changes in land cover and changes in the occurrence of a given plant species is inherently species-specific and may introduce circularity into the analysis. Despite this limitation, our results indicate that increases in forest and grassland cover were among the strongest predictors of changes in species occurrence, predominantly having negative effects. This is consistent with the findings of Nicoud et al., (2026), Gherig-Fasel et al., (2007) and Boulangeat et al., (2014), who showed that land abandonment is widely recognized as the main driver of woody encroachment in the Alps. Under certain conditions, this process can reduce local plant diversity by replacing open habitats with woody vegetation (Wieczorkowski &amp; Lehmann, 2022; Ratajczak et al., 2012). Consequently, in some habitats, particularly at the ecotone between subalpine forests and alpine grasslands, land-use change is likely to outweigh climate as the dominant driver of vegetation redistribution.</p>
+<p>Finally, our framework quantifies the total causal effect of each driver in isolation, and this design choice requires explicit consideration. Biodiversity responses arise from drivers acting simultaneously, and their combined impact often differs from the sum of their individual contributions (Brook et al., 2008). This does not make separate estimation dispensable, quite the opposite, in fact. Synergy and antagonism are defined as departures from an additive effects reference point, so unbiased estimates of each driver&#x27;s marginal contribution provide the baseline against which such departures must be measured. Notably, a systematic review of four decades of multiple-stressor research found that synergies are not the most prevalent interaction outcome and that additive and antagonistic effects are equally consequential for conservation (Côté et al., 2016). Attribution therefore proceeds in two steps: first, establishing how much each driver contributes on its own; then, asking whether their joint action amplifies or dampens these contributions. As such, it is important to be explicit about which of these two steps our analyses address. Following https://www.zotero.org/google-docs/?eGil2h interaction, the joint effect of intervening on two drivers simultaneously, should be distinguished from effect modification, which is the variation in the effect of a single driver across strata defined by a second variable. Our conditional treatment effects fall squarely in the second category: we demonstrate that the effects of temperature and climatic water deficit fluctuate among biogeographic groups and along baseline climatic gradients; however, each estimate refers to a single exposure. Consequently, the concentration of strong responses to both drivers along the southern and western margins of the study area identifies where these two constraints are most likely to interact, without quantifying the form of that interaction. The next logical step is to extend the present framework to joint exposures by modelling product terms between the anomalies of the two drivers within grid cells. However, this raises identification demands beyond those met here. It requires that no unobserved time-varying factor confounds the joint exposure and that the scale on which departures from independence are assessed is additive or multiplicative. We believe that making these requirements explicit is more informative than reporting interaction terms, which observational panel data can rarely identify with confidence.</p>
+<p>To conclude, this study provides robust quantitative evidence of the climatic driver contribution to vegetation range shifts across the French Alps. By combining three decades of plant distribution data from the French Alps with a causal inference framework to provide robust quantitative evidence that temperature and climatic water deficit are the two dominant drivers of recent vegetation change in this region. It also demonstrates that their effects are far from uniform. The responses of species were deeply structured by biogeographic affinity: energy-limited Alpine environments have benefited from the relaxation of cold thermal constraints so far, whereas species affiliated with lowlands and the Mediterranean are increasingly exposed to thermal and hydric stress, particularly in valley environments, where rising water deficit is emerging as a key structuring force. The spatial heterogeneity of these effects, both across and within biogeographic regions, highlights the fact that attribution analyses conducted at a single scale, or without taking species&#x27; climatic context into account, risk obscuring the very patterns that matter most for anticipating future biodiversity change. More broadly, our results demonstrate the importance of explicitly formalising causal assumptions and moving beyond average treatment effects towards spatially resolved estimates of driver impacts. As climate projections for the European Alps indicate accelerating warming, shrinking snow cover and increasing seasonal disparities in water availability, the divergent trajectories identified here for different biogeographic groups are likely to intensify. Continued monitoring and causal attribution across elevational and latitudinal gradients, integrating thermal and hydric drivers, is essential for predicting the species-level redistribution and for guiding conservation responses in mountain ecosystems.</p>
+<h3>Fig S2: Sensitivity analysis on the effect of robustness values on the temperature ATE.</h3>
+<p>The sensitivity analysis gave, for each species, a value between 0 and 1 corresponding to the percentage of correlation required between an omitted variable and the outcome in order to change the estimated coefficient. Lower the value is, less robust is the causal estimation. Each boxplot here shows the causal estimates for all species per biogeographic affinities(red), and for species with a robustness value above 0.05 (green), 0.1 (blue) and 0.2 (violet).</p>
+<h3>Appendix 1:</h3>
+<p>Case study: Why is it important to include land cover? In this case study, we aim to quantify the causal effect of temperature on changes in the probability of occurrence of a species that is currently shifting its range northward through valleys in the French Alps: Himantoglossum robertianum. For the purpose of this example, we focus on the valley near Grenoble, where temperature has strongly increased over the past 30 years (Fig. A1). To estimate the causal effect of temperature, we apply a one-way fixed-effects model (Fig. A2). By including spatial-unit fixed effects in the model, we control for all confounding variables that do not vary over time (e.g., elevation or topography; Fig A2). In practice, this specification amounts to regressing the within grid cell anomaly in the probability of occurrence of Himantoglossum robertianum against the within grid cell anomaly in temperature. Consequently, the mean probability of occurrence and mean temperature for each grid cell are centered around zero, thereby removing all between grid cell variation. However, variables that vary both across space and over time are not controlled for by this model structure alone. As a result, part of their variation may be absorbed either by the treatment variable or by the error term . To account for such spatiotemporal 𝑋 𝑖𝑡 ε 𝑖𝑡 confounding, additional covariates can be included in the model. For example, as shown in Fig. A1, both temperature and urbanization have increased across valley grid cells during the study period. Urbanization may therefore confound the relationship between temperature and the increase in occurrence probability of Himantoglossum robertianum. This northward-expanding species may respond positively to increasing temperatures, but it may also benefit from increasing urbanization, as it is a ruderal species that can take advantage of human disturbance to establish. As illustrated in the bottom-right panel of Fig. A1, if the model includes only temperature (i.e., ), the total causal effect of temperature on the 𝑌 ~ 𝑋 1 increase in occurrence probability of Himantoglossum robertianum would likely be overestimated because an important confounding variable, in this case the urbanisation, is omitted. By contrast, including urbanisation as an additional covariate (i.e., ) 𝑌 ~ 𝑋 1 + 𝑋 2 allows the model to account for spatiotemporal variation associated with this factor, thereby providing a more accurate estimate of the causal effect of temperature. Finally, it is worth noting that including covariates in the model generally reduces the causal estimated coefficient ( ) of the treatment variable , as part of the total variation previously attributed β 1 𝑋 𝑖𝑡 to temperature is now partly explained by these additional variables.</p>
+<p>Fig A1 : Case study of the occurrences probabilities changes of the occurrences probabilities of Himantoglossum robertianum in the valley around Grenoble and the associated changes in temperature and urbanisation variables.</p>
+<p>Case study: Why didn&#x27;t we investigate the causal effects of land cover changes? Let&#x27;s consider a grid cell of 5 x 5 km where there are plant species that are shifting their distributions upward. We could think about the Larix decidua, which is a tree that colonizes alpine meadows mostly in the southern part of the French Alps. Therefore, the occurrence probability for this specific grid-cell where Larix decidua are moving upward is thus increasing through time. On another hand, in this same grid-cell of 5 x 5 km, the forest land cover class is also increasing as the satellites are detecting the changes in land cover. From a causal point of view, we can state that the increases in the forest land cover class of that specific grid-cell is increasing because of the increases of the occurrences probabilities of the Larix decidua. Rather than having , where corresponds to the change in 𝑌 𝑖𝑡 ~ 𝐿𝐶 𝑖𝑡 𝑌 𝑖𝑡 occurrence probabilities of Larix decidua and is the change in forest class in that specific 𝐿𝐶 𝑖𝑡 grid-cell, we have . Now, let&#x27;s consider the same example but we consider another 𝐿𝐶 𝑖𝑡 ~ 𝑌 𝑖𝑡 species such Paradisea liliastrum, which is a species from sub-alpine meadows benefiting from high solar exposition. However, the raising of the upper forest edges on our grid-cell might negatively influence the Paradisea liliastrum species and now we might have 𝑌 𝑖𝑡 ~ 𝐿𝐶 𝑖𝑡 where corresponds to the change in occurrence probabilities of Paradisea liliastrum and 𝑌 𝑖𝑡 is the change in forest class in that specific grid-cell. Therefore, this case study suggests 𝐿𝐶 𝑖𝑡 that estimating the causal effect of the land cover changes within our study might have been uncorrected from a causal point of view for several species as the relationship between the occurrences probabilities and the land cover changes would have been reversed. Overall, the estimation of land cover causal effects remains circular in our study, which supports the fact that we included those variables only as confounders. However, for the sake of transparency, we have also estimated these effects (Fig. A2). We found, as expected, that land cover variables and especially forest and grassland cover changes play a significant role in changes in species occurrences probabilities.</p>
+<h3>Figure A2: Relative contribution of each driver to species&#x27; temporal changes over the past 30 years in the French Alps.</h3>
+<p>The left panel shows the sum of the absolute effects of all species for each driver, including mean annual temperature (MAT), water deficit, nitrogen deposition, drought, forest cover, grassland cover and urbanisation cover. The right panel represents the corresponding mean effect of all species for each driver.</p>
+<p>Final model: Why did we run a separate model for each driver? As mentioned in Section 2.4.2, the model used to estimate the causal effect of each focal driver is:</p>
+<p>Following the reasoning presented in the case study, we included land-cover covariates (changes in forest, grassland, and urbanization; Fig. A3) in the model. These variables are expected to influence both the response variable and the focal driver , and may 𝑌 𝑖𝑡 𝑋 𝑖𝑡 therefore act as confounders that could bias the estimated causal effect if omitted. In addition, we fit a separate model for each focal driver rather than including all drivers simultaneously in a single model. This choice allows us to estimate the total causal treatment effect of each focal driver. If all drivers were included in the same model, the estimated coefficients would instead represent the direct causal treatment effect of each driver, conditional on the presence of the other variables in the model. In such cases, shared variation among drivers would be partitioned among their respective coefficients, which typically leads to smaller estimated effects. Consequently, the estimated direct effect would depend on the specific set of variables included in the model. In this study, our objective was to estimate a global causal effect that is not conditional on the inclusion of other focal drivers. However, this approach also implies that the estimated effect may, in some cases, be slightly overestimated. For instance, when estimating the causal effect of temperature on changes in occurrence probabilities of the species X, the total causal effect may partially capture spatial and temporal variation associated with an unmeasured confounding variable (i.e., non-focal drivers) that is not included in the model (see Fig. A3). TRASH 1. How are the effects of temperature on plants staggered over time?</p>
+<p>a. Are immediate (short-run) temperature impacts greater to the persistent effects (long-run) on plant species? AND how those responses are distributed across clusters (with the spatial idea; i.e., alpine vs lowland specialist) b. Are there any spatial patterns in the short-term effects of temperature on species responses? (i.e., do hotter regions exhibit stronger short-term effects compared to alpine sites?)</p>
+<p>Question 3: How are the effects of temperature on plants staggered over time?</p>
+<p>We expect the long-term effects to be greater than the short-term effects. The &#x27;climatic debt&#x27; of species whose responses lag behind climatic changes has now been clearly demonstrated (Duchenne et al., 2021; Devictor et al., 2012; Lenoir et al., 2020; Chan et al., 2024). Therefore, over the past 30 years, long-term effects may have had a significant impact on species distribution, particularly in valleys and high-elevation sites where the climate has warmed considerably. Conversely, the short-term effects, corresponding to changes across two time periods separated by five years, are expected to be minimal, as species&#x27; dispersal abilities and biotic factors may strongly buffer the current effects of temperature.</p>
+<p>Question 3: How are the effects of temperature on plants staggered over time?</p>
+<p>Model: We used a long differences model which allows us to consider both short run effects (i.e., immediate effect) and long run effects (i.e., persistent effect). To do so, we used the pooled mean group estimator (Pesaran, Shin and Smith, 1999) which are based on autoregressive distributed lag (ARDL) and that allows to decompose the short runs dynamics for every site and to get a common effect value across all sites for the long-term effect. To perform this analysis, we used the PooledMeanGroup package.</p>
+<p>Paper in brief:</p>
+<p>Scientific questions: 1. Which drivers are the most important to explain changes in plant species distribution in the French Alps? 2. What impact do temperature increases have on the French Alpine flora? a. Are the responses of species homogeneous throughout the different clusters? b. Do generalists fare better than specialists? c. Are lowland species favoured over highland species? 3. Does the temperature increase have a similar influence on species depending on where we are on the species&#x27; temperature niche distribution? (side question) Hypotheses: Question 2: What impact do temperature increases have on the French Alpine flora?</p>
+<p>We expect strong variation of the temperature increases on the species responses. First, we expect generalists to be more favoured by the temperature increases compared to specialist species as they are adapted to a bigger range of temperature. Second, we expect that lowland species are increasingly disadvantaged by rising temperatures, which will become &#x27;extreme&#x27; for plants. Conversely, rising temperatures at high altitudes will create more favourable environmental conditions for plants, encouraging an increase in the frequency of certain species. This is summarised in the figures below:</p>
+<p>Fig X : Expectations of the effect of temperature increases on plant conditions in lowlands and highlands.</p>
+<h3>Question 3: Does the temperature increase have a similar influence on species depending on where we are on the species&#x27; temperature niche distribution?</h3>
+<p>We expect that an increase in temperature, depending on where it starts, may impact species responses. For example, an increase in temperature that tends to approach the mean temperature of the species&#x27; temperature distribution (red) may have a positive effect on species responses. Conversely, a temperature increase that is an extreme for a given species (blue) may negatively influence the species&#x27; responses. Methods: Question 1: What impact do temperature increases have on the French Alpine flora? Model: We used a one-way fixed effects model (OWFE), which considers site anomalies and allows us to directly consider all site-specific variables that do not vary over time. The model is as follows: 𝑌 𝑖𝑡 -𝑌 𝑖 = β 0 + β 1 (𝑋 𝑖𝑡 -𝑋 𝑖 ) + ε 𝑖𝑡 /! \ As a reminder: only one estimate per species ( is unique to every species). β 1</p>
+<p>Therefore, this analysis provides a single value for each species, showing the impact of temperature on its corrected frequencies. As these effects cannot be spatialised, we examine their impact across the clusters (explained below) to gain a deeper understanding of how temperature effects vary across different species archetypes.</p>
+<h3>Question 2: Does the temperature increase have a similar influence on species depending on where we are on the species&#x27; temperature niche distribution?</h3>
+<p>This question aims to examine whether the effect of a temperature increase is similar depending on its starting point. In other words, a temperature increase may either approach the average values encountered by the species in its niche or cause a deviation from these values, which can have very different effects.</p>
+<p>To test this hypothesis, we can integrate in the OWFE model an interaction term with β 1 which would be a binary value (0 or 1) that would tell us whether the temperature increase is moving towards the average (0) or away from it (1).</p>
+<p>I feel we do twice the same thing here, i.e. by grouping the species we attribute not onnly specialist and generalist but also thermophilie. But thermophilie is also in the delta niche position. If you instead plot the generalists and the specialists together maybe what we would see is that for the specialists you get a true inverse u-shape (green and blue together) saying that those specialised that are more in plots that are too cold for them profiprofit from warming and those that are too warm suffer from warming; On the other hand, putting the generalists together we see not much response of being too cold and slight disadvantage of being too warm (but not for everybody (i.e. full generalists).</p>
+<p>Maybe: Instead of colouring your groups you could colour the niche size of the species (i.e. the range of conditions under which it lives) and put all species together or make three plots super specialised, medium generalists and super generalists -&gt; This way we should see that the more specialist the more u-shaped response and the more generalist the less u-shaped and especially on the &quot;too cold&quot; site of the figure</p>
+<p>We compiled climatic data primarily from the CHELSA v1.2 dataset (Karger et al., 2017; 30-arcsec resolution; http://chelsa-climate.org/), extracting four bioclimatic variables: annual mean temperature (Bio1), temperature seasonality (Bio4), annual precipitation (Bio12), and precipitation seasonality (Bio15). Missing climatic indicators were supplemented with reanalysis-derived products from the Copernicus Climate Data Store (C3S; https://cds.climate.copernicus.eu/). From these datasets, we obtained additional variables such as growing degree days (GDD; cumulative daily temperatures above 5 °C), and drought frequency (monthly counts of anomalously low precipitation). Climatic water deficit, which corresponds to the difference between the monthly reference evapotranspiration and actual evapotranspiration, was extracted from the TerraClimate datasets (Abatzoglou et al., 2017). Atmospheric nitrogen (oxidized and reduced forms) were quantified for each site using EMEP gridded outputs (https://emep.int/mscw/mscw_moddata.html), summing wet and dry deposition (kg ha⁻¹ yr⁻¹). All variables were aggregated to match the 5 × 5 km resolution of the plant distribution data. Using zonal statistics (terra package), we calculated for each variable the mean values per 5 x 5 km site and for each of six consecutive five-year periods spanning 30 years.</p>
+<p>One possible story could go like this: 1.</p>
+<p>Most important variables are MAT and GDD (why do you look at both? How strong are they correlated? how did you decide which one to go on with) as well as Water deficit. But while direction of effect is more variable for water deficit (high sum but mean close to zero), MAT has in mean positive effect. So can we identify most important drivers? -&gt; yes temp and water (and GDD) 2. So we go on with these two drivers and want to understand different responses of different species based on their characteristics. you do this by grouping via the distribution of species; this can give you an idea of whether more thermophile/water loving or not and how tolerant they are to deviations from this optima; Does knowing this allows unravelling variable rsponses among species? -&gt; yes a bit 3. But finally, the species group is generalising and not taking into account that the species characteristics will interact with the local environmental conditions; so we want to go a step further and test whetehr thermophile species profit better under too cold conditions and maybe do not ptrofit at all anymore under already warm conditions …</p>
+<p>In our study, we sought to model how temporal variation in a single driver influences changes in species distributions. Because the observed data encompass a range of exposure levels as some grid cells experiencing substantial changes in a driver while others show little or no variation, the resulting estimate represents an average effect across all grid cells (i.e., ATE).</p>
+<h3>intro stat analysis</h3>
+<p>In this study, we aimed to quantify the total effect of individual drivers on plant species distributions in the French Alps. For each species and each driver considered independently, our objective was to quantify how temporal changes in a given driver influenced species frequency. In simple terms, we assessed whether a change in a specific driver at a given grid cell was associated with a concurrent change in the frequency of the focal species at that same grid cell. These grid cell level estimates were then averaged across the whole study area to obtain the mean effect of driver change on species frequency (i.e. the average treatment effect (ATE)). However, such an approach may overlook important unmeasured variables or fail to adequately account for confounding factors, potentially biasing effect estimates. Because climatic drivers often act simultaneously and may interact synergistically, isolating the effect of a single driver requires explicitly accounting for factors that influence both the response variable and the driver of interest. To address this issue, we implemented a causal inference framework adapted to spatiotemporal (i.e. longitudinal or panel) data, which allows for the control of both observed and unobserved sources of confounding (Dee et al., 2023; Larsen et al., 2019). By repeatedly observing the same grid cells over time, this framework exploits year-to-year deviations from each grid cell&#x27;s mean value of a driver to estimate its effect on the response variable under specific assumptions, even when some covariates are not measured. These &quot;fixed-effects&quot; or &quot;within&quot; estimators relax a key and often implicit assumption in ecological studies, that all relevant confounders must be explicitly observed and measured (Angrist and Pischke, 2009).</p>
+<h3>2.6.4 Species thermal context</h3>
+<p>So far, we quantified the effect of environmental drivers, and in particular temperature responses, independently for each species. We next aimed to determine whether the influence of temperature on species frequencies is modulated by the species&#x27; position within two distinct thermal contexts: (i) the regional temperature background of the French Alps and (ii) the species&#x27; broader European thermal niche. In contrast to the species niche described above (i.e., PCA), which was designed to group species expected to exhibit similar responses to environmental drivers, our objective here was to incorporate local environmental conditions. Specifically, we assessed the position (or distance) of each site relative to defined thermal references. The first reference corresponded to the temperature background of the French Alps and captured the relative position of species within a thermal context shared across all species. The second reference described the relative position of each species within the French Alps compared with its broader European temperature context, and was therefore species-specific.</p>
+<h3>2.6.4.1 Thermal context definition.</h3>
+<p>For each species, we defined two complementary temperature niches to further disentangle effects depending on a species&#x27; position within its thermal context. First, to characterize the thermal context shared by all species within the study area, we estimated the temperature background of the French Alps. This background was defined as the distribution of mean annual temperatures over the last 30 years across all sites, representing the range of temperatures potentially experienced by species in the region. Second, we estimated the European thermal niche of each species using temperature data derived from species distribution models (Deschamps et al., XXXX). As these models were available at a 1-km spatial resolution, temperature values were aggregated, through averages, to a 5-km resolution to match the resolution of our study.</p>
+<h3>2.6.4.2 Distance metric.</h3>
+<p>For each species and site, we extracted the mean temperature over the last 30 years within our study area sites and quantified its relative position within the species&#x27; thermal niche (i.e., both French Alps background and European thermal niches). Local temperature values were positioned within the European thermal niche distribution, and we calculated the upper-tail cumulative probability, corresponding to the proportion of niche temperatures exceeding the observed local temperature. This one-sided metric quantifies proximity to the warm edge of the species&#x27; thermal niche. For ease of interpretation, values were multiplied by -1, such that higher values indicate conditions closer to the upper thermal limit. The same procedure was applied using the temperature background of the study area instead of the European niche, allowing us to quantify the relative position of local temperatures within the regional thermal context.</p>
+<h3>2.6.4.3 Estimation of the thermal context distance effect.</h3>
+<p>To assess the effect of niche position on species&#x27; temperature responses, we used the same modelling framework as described above (i.e., by including a time-invariant site attributes; ). The model was µ 𝑖 specified as: where indicates a site and indexes the respective time periods.</p>
+<p>The coefficient 𝑖 𝑡 β 1 captures the marginal effect of temperature ( ) when niche position equals zero, while 𝑋 𝑖𝑡 β 2 represents the marginal effect of niche position ( ). The interaction term quantifies how 𝑍 𝑖𝑡 β 3 temperature responses vary along the niche gradient. Both temperature and niche position variables were standardized to facilitate comparison of effect sizes.</p>
+<h3>Variable Importance in Europe vs. CBNA</h3>
+<p>Variable Importance in Europe vs. CBNA</p>
+<h3>Fig SX:</h3>
+<p>Contribution of mean annual temperature, niche distances and their interaction on species temporal changes during the last 30 years in the French Alps.</p>
+<p>When comparing the species&#x27; temperature niche within the French Alps to the temperature range in the French Alps, the distance emerged as the most influential variable, while the interaction term showed only weak effects. In contrast, when comparing the temperature niche within the French Alps to the species&#x27; niche at the European scale, temperature and the interaction between temperature and distance appeared to be important drivers.</p>
+<p>Hm, I think you need to better explain here what the ecological take home message is and make the link to the other results</p>
+<h3>Distance variable effects in the French Alps</h3>
+<p>Fig XX : Variation of the marginal effect of the distance variable depending on the species niche position within the French Alps temperature ranges.</p>
+<p>Overall, lowland species (i.e., lowland specialists and generalists and Mediterranean generalists) and generalist species occupied the warmer portion of the temperature range in the French Alps, whereas alpine species (i.e., alpine specialists and generalists) were primarily associated with colder conditions. Mean distance effects were close to zero across most species clusters but were negative for Mediterranean species.</p>
+<p>Across the six species clusters, the distance effects showed no clear trend with shifts toward warmer temperature niches for Mediterranean generalists, Alpine generalists, and generalist species. In contrast, the distance effects decreased with shifts toward warmer niches for lowland species (both specialists and generalists), whereas the opposite pattern occurred for alpine specialist species.</p>
+<p>Effects across growth form: The different species growth forms within the Alpine plant species (both generalists and specialists) showed similar response to temperature increases, whereas most lowland species (i.e., lowland generalists and specialists and Mediterranean generalists) were positively impacted by temperature increases, graminoids were the most positively impacted, while woody plant species, especially shrubs, exhibited declining responses.</p>
+<p>Other possibilities: Temperature and climatic water deficit drive three decades of plants&#x27; species range shifts in the Alps Long-term vegetation shifts revealed temperature as the main driver in the French Alps Temperature and climatic water deficit as leading drivers of three decades of plant species range shifts in the Alps Go Go Go Saint Etienne! Qui s&#x27;est les plus forts, évidemment…</p>
+<h3>Acknowledgements:</h3>
+<p>We thank the expert botanists that contributed along the last 30 years to register and survey plants in the French Alps. The authors are thankful to Inês Santos Martins for proofreading the manuscript and for her advice. This research is a product of the IMPACTS working group funded by the Foundation for Research on Biodiversity (FRB) and the Ministry of Ecological Transition. This work was also funded through the European Union&#x27;s Horizon Europe (N° 101134954, Obsgession) and by the French National Research Agency under France 2030 (Dynabiod). RG, TM &amp; WT were funded through Biodiversa+, the European BiodiversityPartnership under the 2021-2022 BiodivProtect joint call for research proposals, co-funded by the EuropeanCommission (N° 101052342, PrioritIce). L.Dee acknowledges support from the US National Science Foundation (CAREER grant # 2340606).</p>
+<h3>Declaration of competing interest:</h3>
+<p>The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.</p>
+<h3>Supplementary files:</h3>
+<p>Figure S1: Average temperature (left) and water deficit (right) impacts on the French Alps flora across the last 30 years across species biogeographic affinities.</p>
+<h3>References</h3>
+<p>References: Abatzoglou, J. T., Dobrowski, S. Z., Parks, S. A., &amp; Hegewisch, K. C. (2018). TerraClimate, a high-resolution global dataset of monthly climate and climatic water balance from 1958-2015. Scientific Data, 5(1), 170191. https://doi.org/10.1038/sdata.2017.191</p>
+<p>Angrist, J. D., &amp; Pischke, J.-S. (2009). Mostly harmless econometrics: An empiricist&#x27;s companion. Princeton University Press.</p>
+<p>Arif, S., &amp; MacNeil, M. A. (2022). Predictive models aren&#x27;t for causal inference. Ecology Letters, 25(8), 1741-1745. https://doi.org/10.1111/ele.14033</p>
+<p>Barnett, T. P., Adam, J. C., &amp; Lettenmaier, D. P. (2005). Potential impacts of a warming climate on water availability in snow-dominated regions. Nature, 438(7066), 303-309. https://doi.org/10.1038/nature04141</p>
+<p>Bektaş, B., Rutten, G., Saillard, A., Friaud, R., Arnoldi, C., Renaud, J., Guéguen, M., Foulquier, A., Poulenard, J., Lyautey, E., Clement, J.-C., Thuiller, W., &amp; Münkemüller, T. (2025). Traits and functions of alpine plant communities respond strongly but not always sufficiently to in situ climate change. New Phytologist, n/a-n/a. https://doi.org/10.1111/nph.70503</p>
+<p>Bijlsma, R. J. (2013). The estimation of species richness of Dutch bryophytes between 1900 and 2011. Documentation of VBA-procedures based on the Frescalo program. https://research.wur.nl/en/publications/the-estimation-of-species-richness-of-dutch-bryophytes -between-19</p>
+<p>Brook, B., Sodhi, N., &amp; Bradshaw, C. (2008). Synergies among extinction drivers under global change. Trends in Ecology &amp; Evolution, 23(8), 453-460. https://doi.org/10.1016/j.tree.2008.03.011</p>
+<p>Buermann, W., Bikash, P. R., Jung, M., Burn, D. H., &amp; Reichstein, M. (2013). Earlier springs decrease peak summer productivity in North American boreal forests. Environmental Research Letters, 8(2), 024027. https://doi.org/10.1088/1748-9326/8/2/024027</p>
+<p>Buermann, W., Forkel, M., O&#x27;Sullivan, M., Sitch, S., Friedlingstein, P., Haverd, V., Jain, A. K., Kato, E., Kautz, M., Lienert, S., Lombardozzi, D., Nabel, J. E. M. S., Tian, H., Wiltshire, A. J., Zhu, D., Smith, W. K., &amp; Richardson, A. D. (2018). Widespread seasonal compensation effects of spring warming on northern plant productivity. Nature, 562(7725), 110-114. https://doi.org/10.1038/s41586-018-0555-7</p>
+<p>Chen, I.-C., Hill, J. K., Ohlemüller, R., Roy, D. B., &amp; Thomas, C. D. (2011). Rapid Range Shifts of Species Associated with High Levels of Climate Warming. Science, 333(6045), 1024-1026. https://doi.org/10.1126/science.1206432</p>
+<p>Cinelli, C., &amp; Hazlett, C. (2020). Making Sense of Sensitivity: Extending Omitted Variable Bias. Journal of the Royal Statistical Society Series B: Statistical Methodology, 82(1), 39-67. https://doi.org/10.1111/rssb.12348</p>
+<p>Corona-Lozada, M. C., Morin, S., &amp; Choler, P. (2019). Drought offsets the positive effect of summer heat waves on the canopy greenness of mountain grasslands. Agricultural and Forest Meteorology, 276-277, 107617. https://doi.org/10.1016/j.agrformet.2019.107617</p>
+<p>Côté, I. M., Darling, E. S., &amp; Brown, C. J. (2016). Interactions among ecosystem stressors and their importance in conservation. Proceedings of the Royal Society B: Biological Sciences, 283(1824), 20152592. https://doi.org/10.1098/rspb.2015.2592</p>
+<p>Craine, J. M., Ocheltree, T. W., Nippert, J. B., Towne, E. G., &amp; Et., A. (2012). Global diversity of drought tolerance and grassland climate-change resilience. Nature Climate Change. https://doi.org/10.1038/nclimate1634</p>
+<p>Cremonese, E., Filippa, G., Galvagno, M., Siniscalco, C., Oddi, L., Morra di Cella, U., &amp; Migliavacca, M. (2017). Heat wave hinders green wave: The impact of climate extreme on the phenology of a mountain grassland. Agricultural and Forest Meteorology, 247, 320-330. https://doi.org/10.1016/j.agrformet.2017.08.016</p>
+<p>Crimmins, S. M., Dobrowski, S. Z., Greenberg, J. A., Abatzoglou, J. T., &amp; Et., A. (2011). Changes in Climatic Water Balance Drive Downhill Shifts in Plant Species&#x27; Optimum Elevations. Science. https://doi.org/10.1126/science.1199040</p>
+<p>De Frenne, P., Graae, B. J., Rodríguez-Sánchez, F., Kolb, A., Chabrerie, O., Decocq, G., De Kort, H., De Schrijver, A., Diekmann, M., Eriksson, O., Gruwez, R., Hermy, M., Lenoir, J., Plue, J., Coomes, D. A., &amp; Verheyen, K. (2013). Latitudinal gradients as natural laboratories to infer species&#x27; responses to temperature. Journal of Ecology, 101(3), 784-795. https://doi.org/10.1111/1365-2745.12074</p>
+<p>Dee, L. E., Ferraro, P. J., Severen, C. N., Kimmel, K. A., Borer, E. T., Byrnes, J. E. K., Clark, A. T., Hautier, Y., Hector, A., Raynaud, X., Reich, P. B., Wright, A. J., Arnillas, C. A., Davies, K. F., MacDougall, A., Mori, A. S., Smith, M. D., Adler, P. B., Bakker, J. D., … Loreau, M. (2023). Clarifying the effect of biodiversity on productivity in natural ecosystems with longitudinal data and methods for causal inference. Nature Communications, 14(1), 2607. https://doi.org/10.1038/s41467-023-37194-5</p>
+<p>Denissen, J. M. C., Teuling, A. J., Pitman, A. J., Koirala, S., Migliavacca, M., Li, W., Reichstein, M., Winkler, A. J., Zhan, C., &amp; Orth, R. (2022). Widespread shift from ecosystem energy to water limitation with climate change. Nature Climate Change, 12(7), 677-684. https://doi.org/10.1038/s41558-022-01403-8</p>
+<p>Duarte, N., Pardo, L., &amp; Robin-Abbott, M. (2013). Susceptibility of Forests in the Northeastern USA to Nitrogen and Sulfur Deposition: Critical Load Exceedance and Forest Health. Water, Air, &amp; Soil Pollution, 224. https://doi.org/10.1007/s11270-012-1355-6</p>
+<p>Duchenne, F., Martin, G., &amp; Porcher, E. (2021). European plants lagging behind climate change pay a climatic debt in the North, but are favoured in the South. Ecology Letters, 24(6), 1178-1186. https://doi.org/10.1111/ele.13730</p>
+<p>Dudney, J., Dee, L. E., Heilmayr, R., Byrnes, J., &amp; Siegel, K. (2025). A Causal Inference Framework for Climate Change Attribution in Ecology. Ecology Letters, 28(8), e70192. https://doi.org/10.1111/ele.70192</p>
+<p>Dumont, M., Monteiro, D., Filhol, S., Gascoin, S., Marty, C., Hagenmuller, P., Morin, S., Choler, P., &amp; Thuiller, W. (2025). The European Alps in a changing climate: Physical trends and impacts. Comptes Rendus. Géoscience, 357(G1), 25-42. https://doi.org/10.5802/crgeos.288</p>
+<p>Eichenberg, D., Bowler, D. E., Bonn, A., Bruelheide, H., Grescho, V., Harter, D., Jandt, U., May, R., Winter, M., &amp; Jansen, F. (2021). Widespread decline in Central European plant diversity across six decades. Global Change Biology, 27(5), 1097-1110. https://doi.org/10.1111/gcb.15447</p>
+<p>Gelman, A., Hullman, J., &amp; Kennedy, L. (2024). Causal Quartets: Different Ways to Attain the Same Average Treatment Effect. The American Statistician, 78(3), 267-272. https://doi.org/10.1080/00031305.2023.2267597</p>
+<p>Gobiet, A., Kotlarski, S., Beniston, M., Heinrich, G., Rajczak, J., &amp; Stoffel, M. (2014). 21st century climate change in the European Alps-A review. Science of The Total Environment, 493, 1138-1151. https://doi.org/10.1016/j.scitotenv.2013.07.050</p>
+<p>Gonzalez, A., Chase, J. M., &amp; O&#x27;Connor, M. I. (2023). A framework for the detection and attribution of biodiversity change. Philosophical Transactions of the Royal Society B: Biological Sciences, 378(1881), 20220182. https://doi.org/10.1098/rstb.2022.0182</p>
+<p>Gottfried, M., Pauli, H., Futschik, A., Akhalkatsi, M., Barančok, P., Benito Alonso, J. L., Coldea, G., Dick, J., Erschbamer, B., Fernández Calzado, M. R., Kazakis, G., Krajči, J., Larsson, P., Mallaun, M., Michelsen, O., Moiseev, D., Moiseev, P., Molau, U., Merzouki, A., … Grabherr, G. (2012). Continent-wide response of mountain vegetation to climate change. Nature Climate Change, 2(2), 111-115. https://doi.org/10.1038/nclimate1329</p>
+<p>Goury, R., Bowler, D. E., Harrower, C., Münkemüller, T., Vallet, J., Yearsley, J. M., Thuiller, W., &amp; Pescott, O. L. (2026). A practical guide to species trend detection with unstructured data using local frequency scaling (Frescalo). Ecography, n/a(n/a), e08270. https://doi.org/10.1002/ecog.08270</p>
+<p>Goury, R., Thuiller, W., Abdulhak, S., Pache, G., Van Es, J., Bowler, D. E., Renaud, J., Violle, C., &amp; Münkemüller, T. (2025). Recent vegetation shifts in the French Alps with winners outnumbering losers. Journal of Ecology, 113(11), 3275-3292. https://doi.org/10.1111/1365-2745.70159</p>
+<p>Grabherr, G., Gottfried, M., &amp; Pauli, H. (1994). Climate effects on mountain plants. Nature, 369(6480), 448-448. https://doi.org/10.1038/369448a0</p>
+<p>Guo, F., Lenoir, J., &amp; Bonebrake, T. C. (2018). Land-use change interacts with climate to determine elevational species redistribution. Nature Communications, 9(1), 1315. https://doi.org/10.1038/s41467-018-03786-9</p>
+<p>Hill, M. O. (2012). Local frequency as a key to interpreting species occurrence data when recording effort is not known. Methods in Ecology and Evolution, 3(1), 195-205. https://doi.org/10.1111/j.2041-210X.2011.00146.x</p>
+<p>Holdridge, L. R. (1967). Life zone ecology (Rev. ed.). Tropical Science Center.</p>
+<p>Huntington-Klein, N. (2021). The Effect: An Introduction to Research Design and Causality (1st ed.). Chapman and Hall/CRC. https://www.perlego.com/book/3051027/the-effect-an-introduction-to-research-design-and-cau sality-pdf IPBES. (2019). Summary for policymakers of the global assessment report on biodiversity and ecosystem services. Zenodo. https://doi.org/10.5281/zenodo.3553579</p>
+<p>Jaureguiberry, P., Titeux, N., Wiemers, M., Bowler, D. E., Coscieme, L., Golden, A. S., Guerra, C. A., Jacob, U., Takahashi, Y., Settele, J., Díaz, S., Molnár, Z., &amp; Purvis, A. (2022). The direct drivers of recent global anthropogenic biodiversity loss. Science Advances, 8(45), eabm9982. https://doi.org/10.1126/sciadv.abm9982</p>
+<p>Jolly, W. M., Dobbertin, M., Zimmermann, N. E., &amp; Reichstein, M. (2005). Divergent vegetation growth responses to the 2003 heat wave in the Swiss Alps. Geophysical Research Letters, 32(18). https://doi.org/10.1029/2005GL023252</p>
+<p>Karger, D. N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R. W., Zimmermann, N. E., Linder, H. P., &amp; Kessler, M. (2017). Climatologies at high resolution for the earth&#x27;s land surface areas. Scientific Data, 4(1), 170122. https://doi.org/10.1038/sdata.2017.122</p>
+<p>Kuhn, E., &amp; Gégout, J.-C. (2019). Highlighting declines of cold-demanding plant species in lowlands under climate warming. Ecography, 42(1), 36-44. https://doi.org/10.1111/ecog.03469</p>
+<p>Larsen, A. E., Meng, K., &amp; Kendall, B. E. (2019). Causal analysis in control-impact ecological studies with observational data. Methods in Ecology and Evolution, 10(7), 924-934. https://doi.org/10.1111/2041-210X.13190</p>
+<p>Lenoir, J., &amp; Svenning, J. -C. (2015). Climate-related range shifts -a global multidimensional synthesis and new research directions. Ecography, 38(1), 15-28. https://doi.org/10.1111/ecog.00967</p>
+<p>McCabe, G. J., &amp; Wolock, D. M. (2015). Increasing Northern Hemisphere water deficit. Climatic Change, 132(2), 237-249. https://doi.org/10.1007/s10584-015-1419-x</p>
+<p>Midolo, G., &amp; Wellstein, C. (2020). Plant performance and survival across transplant experiments depend upon temperature and precipitation change along elevation. Journal of Ecology, 108(5), 2107-2120. https://doi.org/10.1111/1365-2745.13387</p>
+<p>Milly, P. C. D., &amp; Dunne, K. A. (2016). Potential evapotranspiration and continental drying. Nature Climate Change, 6(10), 946-949. https://doi.org/10.1038/nclimate3046</p>
+<p>Oedekoven, C. S., Elston, D. A., Harrison, P. J., Brewer, M. J., Buckland, S. T., Johnston, A., Foster, S., &amp; Pearce-Higgins, J. W. (2017). Attributing changes in the distribution of species abundance to weather variables using the example of British breeding birds. Methods in Ecology and Evolution, 8(12), 1690-1702. https://doi.org/10.1111/2041-210X.12811</p>
+<p>Ozenda, P. (with Internet Archive). (1985). La Végétation de la chaîne alpine dans l&#x27;espace montagnard européen. Paris ; New York ; Barcelone : Masson. http://archive.org/details/lavegetationdela0000ozen</p>
+<p>Parmesan, C., &amp; Yohe, G. (2003). A globally coherent fingerprint of climate change impacts across natural systems. Nature, 421(6918), 37-42. https://doi.org/10.1038/nature01286</p>
+<p>Pepin, N., Bradley, R. S., Diaz, H. F., Baraer, M., Caceres, E. B., Forsythe, N., Fowler, H., Greenwood, G., Hashmi, M. Z., Liu, X. D., Miller, J. R., Ning, L., Ohmura, A., Palazzi, E., Rangwala, I., Schöner, W., Severskiy, I., Shahgedanova, M., Wang, M. B., … Mountain Research Initiative EDW Working Group. (2015). Elevation-dependent warming in mountain regions of the world. Nature Climate Change, 5(5), 424-430. https://doi.org/10.1038/nclimate2563</p>
+<p>Saatkamp, A., Argagnon, O., Noble, V., Finocchiaro, M., &amp; Meineri, E. (2023). Climate change impacts on Mediterranean vegetation are amplified at low altitudes. Global Ecology and Biogeography, 32(7), 1113-1126. https://doi.org/10.1111/geb.13682</p>
+<p>Sanczuk, P., Verheyen, K., Lenoir, J., Zellweger, F., Lembrechts, J. J., Rodríguez-Sánchez, F., Baeten, L., Bernhardt-Römermann, M., De Pauw, K., Vangansbeke, P., Perring, M. P., Berki, I., Bjorkman, A. D., Brunet, J., Chudomelová, M., De Lombaerde, E., Decocq, G., Dirnböck, T., Durak, T., … De Frenne, P. (2024). Unexpected westward range shifts in European forest plants link to nitrogen deposition.</p>
+<p>Science, 386(6718), 193-198. https://doi.org/10.1126/science.ado0878</p>
+<p>Schrodt, F., Beck, M., Estopinan, J., Bowler, D. E., Fontaine, C., Gaüzère, P., Goury, R., Grenié, M., Martins, I. S., Morueta-Holme, N., Santini, L., Hedde, M., Martin, G., Porcher, E., Si-Moussi, S., Tzivanopoulos, M., Vernham, G., Violle, C., &amp; Thuiller, W. (2025). Advancing causal inference in ecology: Pathways for biodiversity change detection and attribution. Methods in Ecology and Evolution, 16(10), 2276-2304. https://doi.org/10.1111/2041-210X.70131</p>
+<p>Stephenson, N. L. (1990). Climatic Control of Vegetation Distribution: The Role of the Water Balance. The American Naturalist, 135(5), 649-670.</p>
+<p>Thomas, A., Thuiller, W., &amp; Gonzalez, A. (2026). Complementary causal approaches to support biodiversity change attribution. Nature Reviews Biodiversity, 2(5), 322-334. https://doi.org/10.1038/s44358-026-00146-0</p>
+<p>Tipping, E., Davies, J. A. C., Henrys, P. A., Jarvis, S. G., &amp; Smart, S. M. (2021). Long-term effects of atmospheric deposition on British plant species richness. Environmental Pollution, 281, 117017. https://doi.org/10.1016/j.envpol.2021.117017</p>
+<p>Töpper, J. P., Meineri, E., Olsen, S. L., Rydgren, K., Skarpaas, O., &amp; Vandvik, V. (2018). The devil is in the detail: Nonadditive and context-dependent plant population responses to increasing temperature and precipitation. Global Change Biology, 24(10), 4657-4666. https://doi.org/10.1111/gcb.14336</p>
+<p>VanderWeele, T. J. (2009). On the Distinction Between Interaction and Effect Modification. Epidemiology, 20(6), 863-871. https://doi.org/10.1097/EDE.0b013e3181ba333c</p>
+<p>Verheyen, K., Baeten, L., De Frenne, P., Bernhardt-Römermann, M., Brunet, J., Cornelis, J., Decocq, G., Dierschke, H., Eriksson, O., Hédl, R., Heinken, T., Hermy, M., Hommel, P., Kirby, K., Naaf, T., Peterken, G., Petřík, P., Pfadenhauer, J., Van Calster, H., … Verstraeten, G. (2012). Driving factors behind the eutrophication signal in understorey plant communities of deciduous temperate forests. Journal of Ecology, 100(2), 352-365. https://doi.org/10.1111/j.1365-2745.2011.01928.x</p>
+<p>Whittaker, R. H. (with Internet Archive). (1975). Communities and ecosystems. New York : Macmillan. http://archive.org/details/communitiesecos00whit</p>
+<p>Zhang, X., Zhao, T., Xu, H., Liu, W., Wang, J., Chen, X., &amp; Liu, L. (2024). GLC_FCS30D: The first global 30 m land-cover dynamics monitoring product with a fine classification system for the period from 1985 to 2022 generated using dense-time-series Landsat imagery and the continuous change-detection method. Earth System Science Data, 16(3), 1353-1381. https://doi.org/10.5194/essd-16-1353-2024</p>
+<p>Figure 1: Species grouping based on climatic and environmental features and their associated spatial distribution in the French Alps. Each point in the PCA represents a species, coloured according to its assigned group: Alpine specialists (green), Alpine generalists (red), lowland specialists (light blue), lowland generalists (violet), generalists (blue), and Mediterranean generalists (orange). Each map shows the sum of frequencies of all species within the corresponding group. The inset correlation circle indicates the six most important variables covered by the two axes.</p>
+<p>Figure 2: Relative contribution of each driver to species&#x27; temporal changes over the past 30 years in the French Alps. The left panel shows the sum of the absolute effects of all species for each driver, including mean annual temperature (MAT), water deficit, nitrogen deposition, and drought frequency. The middle panel represents the corresponding mean effect across all species for each driver -the mean ATE is lower than the sum of |ATE| because some species&#x27; effects have contrasting directions, especially for climatic water deficit. The right panel shows the standard deviation effect across all species for each driver.</p>
+<p>Fig4: Spatial patterns of the combined grid-cell-specific mean effects of temperature and water deficit on species occurrence across species biogeographic affinities in the French Alps. For each grid cell, values correspond to the mean spatio-temporal effect of both temperature and water deficit. Colours represent the joint direction and strength of the two climatic drivers: blue-ish tones indicate negative temperature effects, orange-red tones indicate positive temperature effects, and the vertical gradient reflects the magnitude and direction of water deficit effects (from negative to positive). Grey cells indicate grid cells where no clear effect of either driver was detected while white grid cells show areas where no species were present. The upper-right panel shows the study area, with lighter shading representing lower elevations and darker brown tones indicating higher elevations. The legend (bottom-right) illustrates how colour combinations correspond to the spatially co-occurring temperature (horizontal axis) and water deficit (vertical axis) effects.</p>
+<p>Fig S3: Spatial patterns of the mean temperature effect on changes in species occurrence probability across species biogeographic affinities in the French Alps. Blue tones indicate negative temperature effects on occurrence probability, whereas red tones indicate positive effects.</p>
+<p>Fig S4: Spatial patterns of the standard deviation of the temperature effect on changes in species occurrence probability across species biogeographic affinities in the French Alps. Blue colors indicate low variability in estimated temperature effects among species, whereas yellow colors indicate higher variability.</p>
+<p>Fig S5: Spatial patterns of the mean water deficit effect on changes in species occurrence probability across species biogeographic affinities in the French Alps. Blue tones indicate negative temperature effects on occurrence probability, whereas red tones indicate positive effects.</p>
+<p>Fig S6: Spatial patterns of the standard deviation of the water deficit effect on changes in species occurrence probability across species biogeographic affinities in the French Alps. Blue colors indicate low variability in estimated temperature effects among species, whereas yellow colors indicate higher variability.</p>
+<p>FigS7: Distribution of temperature effects on species occurrence probability along elevational gradients across species biogeographic affinities in the French Alps. Each tile represents the estimated temperature effect at a given grid cell.</p>
+<p>FigS8: Distribution of water deficit effects on species occurrence probability along elevational gradients across species biogeographic affinities in the French Alps. Each tile represents the estimated temperature effect at a given grid cell.</p>
+<p>Fig A3:Directed acyclic graph (DAG) illustrating how unit fixed effects account for time-invariant variation and clarifying the interpretation of the total causal treatment effect.</p>
+<p>Fig X:The expected effect of temperature shifts depends on the starting point. The red arrow illustrates an increase in temperature towards the mean of the species, while the blue arrow shows an increase in temperature towards the species extremum.</p>
+<p>Figure SX: Average temperature effect across growth form and biogeographic clusters.</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>

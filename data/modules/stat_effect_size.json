@@ -1,0 +1,25 @@
+{
+ "format": 2,
+ "module": "stat_effect_size",
+ "looked_at": [
+  "16491_v1"
+ ],
+ "papers": [
+  {
+   "id": "16491_v1",
+   "title": "Long-term plant redistribution in the Alps driven by temperature and climatic water deficit",
+   "url": "https://ecoevorxiv.org/repository/view/16491/",
+   "published": "2026-12-05T12:33:00-08:00",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 t-test and/or F-test where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "At the species level, a 1 °C increase in mean annual temperature was associated with a significant overall increase in plant species occurrence probabilities by 0.9% (t = 16.2, p < 0.001; Fig. S1).",
+     "mark": "t = 16.2",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  }
+ ]
+}
