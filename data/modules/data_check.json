@@ -3,6 +3,7 @@
  "module": "data_check",
  "looked_at": [
   "16420_v2",
+  "16464_v1",
   "16472_v1",
   "16480_v1",
   "16487_v1",
@@ -165,6 +166,185 @@
      "column": null,
      "label": "S1C Search terms",
      "detail": "4 cells use fill colour to encode information; colour is lost on CSV export."
+    }
+   ]
+  },
+  {
+   "id": "16464_v1",
+   "title": "Internet search volume data could fill gaps in national monitoring for some insect taxa",
+   "url": "https://ecoevorxiv.org/repository/view/16464/",
+   "published": "2026-12-04T15:58:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We classified 13 files: 12 data, 1 code.\n-  We found 12 tabular data files and extracted 48 columns from 11 of them.\n-  We grouped the files into 1 study group (ex1).\n-  1 file read as a table but is not a usable rectangular dataset (RIS to GT names.csv: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: RIS to GT names.csv. We ran automated data-quality checks on 48 columns; 28 columns have at least one potential issue (27 columns whose name contains file-illegal characters or is excessively long; 1 column with numeric values stored as text).",
+   "findings": [
+    {
+     "file": "Aphid_RIS data.csv",
+     "column": "Total",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"*\""
+    },
+    {
+     "file": "Popular moths.csv",
+     "column": "Elephant Hawk-moth: (United Kingdom)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Popular moths.csv",
+     "column": "Hummingbird hawk-moth: (United Kingdom)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Popular moths.csv",
+     "column": "Cinnabar moth: (United Kingdom)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Popular moths.csv",
+     "column": "Jersey tiger: (United Kingdom)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Popular moths.csv",
+     "column": "Lime hawk-moth: (United Kingdom)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Low popularity moths.csv",
+     "column": "Lime hawk-moth: (United Kingdom)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Low popularity moths.csv",
+     "column": "Morning-glory plume moth: (United Kingdom)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Low popularity moths.csv",
+     "column": "Feathered thorn: (United Kingdom)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Low popularity moths.csv",
+     "column": "Scalloped oak: (United Kingdom)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Low popularity moths.csv",
+     "column": "Lesser swallow prominent: (United Kingdom)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Semi-popular moths.csv",
+     "column": "Lime hawk-moth: (United Kingdom)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Semi-popular moths.csv",
+     "column": "Swallow-tailed moth: (United Kingdom)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Semi-popular moths.csv",
+     "column": "Pale tussock: (United Kingdom)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Semi-popular moths.csv",
+     "column": "Scarlet tiger: (United Kingdom)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Semi-popular moths.csv",
+     "column": "Mullein moth: (United Kingdom)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Metopolophium dirhodum GT.csv",
+     "column": "Metopolophium dirhodum: (United Kingdom)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Middling popularity moths.csv",
+     "column": "Lime hawk-moth: (United Kingdom)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Middling popularity moths.csv",
+     "column": "Privet hawk moth: (United Kingdom)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Middling popularity moths.csv",
+     "column": "Poplar hawk-moth: (United Kingdom)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Middling popularity moths.csv",
+     "column": "Puss moth: (United Kingdom)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Sitobion avenae GT.csv",
+     "column": "Sitobion avenae: (United Kingdom)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Lowish popularity moths.csv",
+     "column": "Lime hawk-moth: (United Kingdom)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Lowish popularity moths.csv",
+     "column": "Angle shades: (United Kingdom)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Lowish popularity moths.csv",
+     "column": "Eyed hawkmoth: (United Kingdom)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Lowish popularity moths.csv",
+     "column": "Convolvulus hawk-moth: (United Kingdom)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Rhopalosiphum padi GT.csv",
+     "column": "Rhopalosiphum padi: (United Kingdom)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Myzus persicae GT.csv",
+     "column": "Myzus persicae: (United Kingdom)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     }
    ]
   }
