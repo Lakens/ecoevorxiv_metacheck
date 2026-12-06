@@ -6,6 +6,7 @@
   "16411_v3",
   "16420_v2",
   "16430_v2",
+  "16441_v1",
   "16443_v1",
   "16444_v1",
   "16445_v1",
@@ -364,6 +365,119 @@
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://github.com/malcolm-connolly/gCJS (could not be listed: invalid or inaccessible GitHub repository).",
    "findings": []
+  },
+  {
+   "id": "16441_v1",
+   "title": "A review of model-based scenarios on biological invasions",
+   "url": "https://ecoevorxiv.org/repository/view/16441/",
+   "published": "2026-12-03T13:41:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We classified 3 files: 1 data, 2 documentation.\n-  We found 1 tabular data file and extracted 13 columns from 1 of them.\n-  We grouped the files into 1 study group (ex1). We ran automated data-quality checks on 13 columns; 9 columns have at least one potential issue (5 columns with inconsistent category casing; 4 columns whose name contains file-illegal characters or is excessively long; 3 columns with values in a legacy (non-UTF-8) encoding; 2 columns whose values look like personal information; 1 column of free text that may contain personal detail; 1 column with numeric values stored as text; 1 column with leading/trailing whitespace).",
+   "findings": [
+    {
+     "file": "Inclusion_exclusion_procedure.txt",
+     "column": "Authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Van Wilgen, NJ; Richardson, DM/van Wilgen, NJ; Richardson, DM; Macneil, C; Platvoet, D/MacNeil, C; Platvoet, D; De Faria, AP; Fernandes, GW; Franca, MGC/de Faria, AP; Fernandes, GW; Franca, MGC; Clements, DR; DiTommaso, A/Clements, DR; Ditommaso, A; Barney, JN; Di…"
+    },
+    {
+     "file": "Inclusion_exclusion_procedure.txt",
+     "column": "Authors",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"McDermott, Shana M; Finnoff, David C; \", \"Keller, Reuben P; Frang, Kristin; Lodge, David M; \""
+    },
+    {
+     "file": "Inclusion_exclusion_procedure.txt",
+     "column": "Authors",
+     "label": "Mixed encoding",
+     "detail": "28 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Inclusion_exclusion_procedure.txt",
+     "column": "Title",
+     "label": "Mixed encoding",
+     "detail": "849 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "Inclusion_exclusion_procedure.txt",
+     "column": "Keywords1 (ISI)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: hepatocyte growth factor; MET/Hepatocyte growth factor; Met; antifungals; Candida spp.; modelling/Antifungals; Candida spp.; Modelling; Nociceptor pathway; chronic pain; analgesia; bioimpedance; fractional order impedance models; non-invasive measurement; mathemat…"
+    },
+    {
+     "file": "Inclusion_exclusion_procedure.txt",
+     "column": "Abstract (ISI)",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (7 values, 0%); ip_address (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "Inclusion_exclusion_procedure.txt",
+     "column": "Abstract (ISI)",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1702 characters, 100% distinct, 74% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Inclusion_exclusion_procedure.txt",
+     "column": "DOI",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (3 values, 0%). Review before sharing."
+    },
+    {
+     "file": "Inclusion_exclusion_procedure.txt",
+     "column": "Biological Invasions addressed?",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: N/n; y/Y; y?/Y?; n?/N?"
+    },
+    {
+     "file": "Inclusion_exclusion_procedure.txt",
+     "column": "Biological Invasions addressed?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Inclusion_exclusion_procedure.txt",
+     "column": "Biological Invasions addressed?",
+     "label": "Mixed encoding",
+     "detail": "1 value is not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted it as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: in E…"
+    },
+    {
+     "file": "Inclusion_exclusion_procedure.txt",
+     "column": "Ecological Models included?",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: N/n; y/Y; y?/Y?; n?/N?; 1?SDMS/1?SDMs; sdm/SDM"
+    },
+    {
+     "file": "Inclusion_exclusion_procedure.txt",
+     "column": "Ecological Models included?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Inclusion_exclusion_procedure.txt",
+     "column": "Scenarios included?",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: N/n; y/Y; y?/Y?; n?/N?"
+    },
+    {
+     "file": "Inclusion_exclusion_procedure.txt",
+     "column": "Scenarios included?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Inclusion_exclusion_procedure.txt",
+     "column": "Include 1 / Exclude 0 (if not sure Include)",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 3 values cannot be parsed: \"1?\", \"?\", \"0?\""
+    },
+    {
+     "file": "Inclusion_exclusion_procedure.txt",
+     "column": "Include 1 / Exclude 0 (if not sure Include)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    }
+   ]
   }
  ]
 }
