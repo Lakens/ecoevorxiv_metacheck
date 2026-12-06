@@ -1,0 +1,2168 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Mating system structure and individual quality
+shape the evolution of sex-specific longevity</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style></head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Mating system structure and individual quality shape the evolution of
+sex-specific longevity
+</p>
+<p class="meta">
+2026-12-06 · Metacheck 0.5.2.3
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<a class="count fix" href="#fix"><b>1</b><span>to
+fix</span></a><a class="count improve" href="#improve"><b>1</b><span>to
+check</span></a><span class="count decide zero"><b>0</b><span>to decide
+by hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>14</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="fix">To fix <span class="n">(1)</span></h2>
+<div class="check fix">
+<div class="check-head">
+<p><span class="tag fix">To fix</span> <span class="check-title">Effect
+Sizes in t-tests and F-tests</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We found 8 t-tests and/or F-tests where effect sizes are not
+reported. Check these tests in the table below, and consider adding
+effect sizes.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>We recommend checking the sentences below, and add any missing effect
+sizes.</p>
+<div style="max-height:8em;overflow:auto;">
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+High damage rate 1 2 3 5 1 2 3 5 0.00 0.25 0.50 0.75 1.00 Mean
+allocation a Low damage rate High damage rate 1 2 3 5 1 2 3 5 3 4 5 6
+Mean life expectancy b Low damage rate High damage rate 1 2 3 5 1 2 3 5
+0.00 0.05 0.10 0.15 0.20 Females per male (h) Rel. female advantage c t
+= 14.0 t = 8.9 h = 5 t …
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+High damage rate 1 2 3 5 1 2 3 5 0.00 0.25 0.50 0.75 1.00 Mean
+allocation a Low damage rate High damage rate 1 2 3 5 1 2 3 5 3 4 5 6
+Mean life expectancy b Low damage rate High damage rate 1 2 3 5 1 2 3 5
+0.00 0.05 0.10 0.15 0.20 Females per male (h) Rel. female advantage c t
+= 14.0 t = 8.9 h = 5 t …
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+High damage rate 1 2 3 5 1 2 3 5 0.00 0.25 0.50 0.75 1.00 Mean
+allocation a Low damage rate High damage rate 1 2 3 5 1 2 3 5 3 4 5 6
+Mean life expectancy b Low damage rate High damage rate 1 2 3 5 1 2 3 5
+0.00 0.05 0.10 0.15 0.20 Females per male (h) Rel. female advantage c t
+= 14.0 t = 8.9 h = 5 t …
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+High damage rate 1 2 3 5 1 2 3 5 0.00 0.25 0.50 0.75 1.00 Mean
+allocation a Low damage rate High damage rate 1 2 3 5 1 2 3 5 3 4 5 6
+Mean life expectancy b Low damage rate High damage rate 1 2 3 5 1 2 3 5
+0.00 0.05 0.10 0.15 0.20 Females per male (h) Rel. female advantage c t
+= 14.0 t = 8.9 h = 5 t …
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+0.00 0.25 0.50 0.75 1.00 Low quality High quality Mean allocation Female
+Male a 4 5 6 7 8 Low quality High quality Mean life expectancy b 0.0 0.1
+0.2 Low quality High quality Rel. female advantage c t = 9.2 t = 6.3 t =
+26.5 t = 14.5 Low quality High quality 0.0 0.5 1.0 1.5 0.0 0.5 1.0 1.5
+0.00 0.25 …
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+0.00 0.25 0.50 0.75 1.00 Low quality High quality Mean allocation Female
+Male a 4 5 6 7 8 Low quality High quality Mean life expectancy b 0.0 0.1
+0.2 Low quality High quality Rel. female advantage c t = 9.2 t = 6.3 t =
+26.5 t = 14.5 Low quality High quality 0.0 0.5 1.0 1.5 0.0 0.5 1.0 1.5
+0.00 0.25 …
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+0.00 0.25 0.50 0.75 1.00 Low quality High quality Mean allocation Female
+Male a 4 5 6 7 8 Low quality High quality Mean life expectancy b 0.0 0.1
+0.2 Low quality High quality Rel. female advantage c t = 9.2 t = 6.3 t =
+26.5 t = 14.5 Low quality High quality 0.0 0.5 1.0 1.5 0.0 0.5 1.0 1.5
+0.00 0.25 …
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+0.00 0.25 0.50 0.75 1.00 Low quality High quality Mean allocation Female
+Male a 4 5 6 7 8 Low quality High quality Mean life expectancy b 0.0 0.1
+0.2 Low quality High quality Rel. female advantage c t = 9.2 t = 6.3 t =
+26.5 t = 14.5 Low quality High quality 0.0 0.5 1.0 1.5 0.0 0.5 1.0 1.5
+0.00 0.25 …
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><em>Cells longer than 300 characters are cut (…).</em></p>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>For metascientific articles demonstrating that effect sizes are often
+not reported:</p>
+<ul>
+<li>Peng, C.-Y. J., Chen, L.-T., Chiang, H.-M., &amp; Chiang, Y.-C.
+(2013). The Impact of APA and AERA Guidelines on Effect Size Reporting.
+Educational Psychology Review, 25(2), 157–209. <a href="doi:%5B10.1007/s10648-013-9218-2" class="uri">doi:[10.1007/s10648-013-9218-2</a>](<a href="https://doi.org/10.1007/s10648-013-9218-2" class="uri">https://doi.org/10.1007/s10648-013-9218-2</a>).</li>
+</ul>
+<p>For educational material on reporting effect sizes:</p>
+<ul>
+<li><a href="https://matthewbjane.quarto.pub/guide-to-effect-sizes-and-confidence-intervals/">Guide
+to Effect Sizes and Confidence Intervals</a></li>
+</ul>
+</div>
+<div class="callout-tip" title="All detected and assessed stats" collapse="true">
+<div style="max-height:15em;overflow:auto;">
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+Sentence
+</th>
+<th style="text-align:left;">
+Effect Size
+</th>
+<th style="text-align:left;">
+Reported Test
+</th>
+<th style="text-align:left;">
+Test Type
+</th>
+<th style="text-align:left;">
+d Coherence
+</th>
+<th style="text-align:left;">
+d Assumption
+</th>
+<th style="text-align:left;">
+d Coherence Note
+</th>
+<th style="text-align:left;">
+eta Coherence
+</th>
+<th style="text-align:left;">
+eta Assumption
+</th>
+<th style="text-align:left;">
+eta Coherence Note
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+High damage rate 1 2 3 5 1 2 3 5 0.00 0.25 0.50 0.75 1.00 Mean
+allocation a Low damage rate High damage rate 1 2 3 5 1 2 3 5 3 4 5 6
+Mean life expectancy b Low damage rate High damage rate 1 2 3 5 1 2 3 5
+0.00 0.05 0.10 0.15 0.20 Females per male (h) Rel. female advantage c t
+= 14.0 t = 8.9 h = 5 t …
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+t = 14.0
+</td>
+<td style="text-align:left;">
+t-test
+</td>
+<td style="text-align:left;">
+indeterminate
+</td>
+<td style="text-align:left;">
+none
+</td>
+<td style="text-align:left;">
+No parseable t(df)=value found.
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+High damage rate 1 2 3 5 1 2 3 5 0.00 0.25 0.50 0.75 1.00 Mean
+allocation a Low damage rate High damage rate 1 2 3 5 1 2 3 5 3 4 5 6
+Mean life expectancy b Low damage rate High damage rate 1 2 3 5 1 2 3 5
+0.00 0.05 0.10 0.15 0.20 Females per male (h) Rel. female advantage c t
+= 14.0 t = 8.9 h = 5 t …
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+t = 8.9
+</td>
+<td style="text-align:left;">
+t-test
+</td>
+<td style="text-align:left;">
+indeterminate
+</td>
+<td style="text-align:left;">
+none
+</td>
+<td style="text-align:left;">
+No parseable t(df)=value found.
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+High damage rate 1 2 3 5 1 2 3 5 0.00 0.25 0.50 0.75 1.00 Mean
+allocation a Low damage rate High damage rate 1 2 3 5 1 2 3 5 3 4 5 6
+Mean life expectancy b Low damage rate High damage rate 1 2 3 5 1 2 3 5
+0.00 0.05 0.10 0.15 0.20 Females per male (h) Rel. female advantage c t
+= 14.0 t = 8.9 h = 5 t …
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+t = 5.7
+</td>
+<td style="text-align:left;">
+t-test
+</td>
+<td style="text-align:left;">
+indeterminate
+</td>
+<td style="text-align:left;">
+none
+</td>
+<td style="text-align:left;">
+No parseable t(df)=value found.
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+High damage rate 1 2 3 5 1 2 3 5 0.00 0.25 0.50 0.75 1.00 Mean
+allocation a Low damage rate High damage rate 1 2 3 5 1 2 3 5 3 4 5 6
+Mean life expectancy b Low damage rate High damage rate 1 2 3 5 1 2 3 5
+0.00 0.05 0.10 0.15 0.20 Females per male (h) Rel. female advantage c t
+= 14.0 t = 8.9 h = 5 t …
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+t = 4.5
+</td>
+<td style="text-align:left;">
+t-test
+</td>
+<td style="text-align:left;">
+indeterminate
+</td>
+<td style="text-align:left;">
+none
+</td>
+<td style="text-align:left;">
+No parseable t(df)=value found.
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+0.00 0.25 0.50 0.75 1.00 Low quality High quality Mean allocation Female
+Male a 4 5 6 7 8 Low quality High quality Mean life expectancy b 0.0 0.1
+0.2 Low quality High quality Rel. female advantage c t = 9.2 t = 6.3 t =
+26.5 t = 14.5 Low quality High quality 0.0 0.5 1.0 1.5 0.0 0.5 1.0 1.5
+0.00 0.25 …
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+t = 9.2
+</td>
+<td style="text-align:left;">
+t-test
+</td>
+<td style="text-align:left;">
+indeterminate
+</td>
+<td style="text-align:left;">
+none
+</td>
+<td style="text-align:left;">
+No parseable t(df)=value found.
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+0.00 0.25 0.50 0.75 1.00 Low quality High quality Mean allocation Female
+Male a 4 5 6 7 8 Low quality High quality Mean life expectancy b 0.0 0.1
+0.2 Low quality High quality Rel. female advantage c t = 9.2 t = 6.3 t =
+26.5 t = 14.5 Low quality High quality 0.0 0.5 1.0 1.5 0.0 0.5 1.0 1.5
+0.00 0.25 …
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+t = 6.3
+</td>
+<td style="text-align:left;">
+t-test
+</td>
+<td style="text-align:left;">
+indeterminate
+</td>
+<td style="text-align:left;">
+none
+</td>
+<td style="text-align:left;">
+No parseable t(df)=value found.
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+0.00 0.25 0.50 0.75 1.00 Low quality High quality Mean allocation Female
+Male a 4 5 6 7 8 Low quality High quality Mean life expectancy b 0.0 0.1
+0.2 Low quality High quality Rel. female advantage c t = 9.2 t = 6.3 t =
+26.5 t = 14.5 Low quality High quality 0.0 0.5 1.0 1.5 0.0 0.5 1.0 1.5
+0.00 0.25 …
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+t = 26.5
+</td>
+<td style="text-align:left;">
+t-test
+</td>
+<td style="text-align:left;">
+indeterminate
+</td>
+<td style="text-align:left;">
+none
+</td>
+<td style="text-align:left;">
+No parseable t(df)=value found.
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+0.00 0.25 0.50 0.75 1.00 Low quality High quality Mean allocation Female
+Male a 4 5 6 7 8 Low quality High quality Mean life expectancy b 0.0 0.1
+0.2 Low quality High quality Rel. female advantage c t = 9.2 t = 6.3 t =
+26.5 t = 14.5 Low quality High quality 0.0 0.5 1.0 1.5 0.0 0.5 1.0 1.5
+0.00 0.25 …
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+t = 14.5
+</td>
+<td style="text-align:left;">
+t-test
+</td>
+<td style="text-align:left;">
+indeterminate
+</td>
+<td style="text-align:left;">
+none
+</td>
+<td style="text-align:left;">
+No parseable t(df)=value found.
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><em>Cells longer than 300 characters are cut (…).</em></p>
+</div>
+</div>
+</details>
+</div>
+<h2 id="improve">To check <span class="n">(1)</span></h2>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Ethics Approval Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>For 1 of 1 paper we could not tell whether it reports data about
+people or animals, and found no ethics statement.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>We could not tell whether this paper reports data about people or
+animals: the signs we look for were missing or pointed both ways. If it
+does, it needs an ethics statement, and we found none.</p>
+<p>We based this on: a sample description.</p>
+</div>
+</details>
+</div>
+<h2 id="na">Not applicable <span class="n">(14)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-14">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</div>
+</div>
+</details>
+<details id="detail-14">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 49 references with DOIs. No references with comments in
+PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 49 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 49 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (Stevens:
+nominal/ordinal/interval/ratio), <code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+studies in the FLoRA (FORRT Library of Replication Attempts) database
+based on the DOI. If a study in the database is found, a reminder is
+provided that a replication or reproduction of the original study
+exists, and should be cited. No reminder is given when the paper already
+cites that replication or reproduction (matched by its DOI).</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/FLoRA/" class="uri">https://forrt.org/FLoRA/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Sex differences in ageing and longevity vary widely across animals: females typically outlive males in mammals, whereas the reverse is common in birds. The &quot;sexual selection hypothesis&quot; proposes that stronger male competition for mates favours investment in mating effort over somatic maintenance, shortening male lives. Support comes largely from comparative studies, but these struggle to separate mating system from confounds such as parental care, or to account for variation among individuals in available resources, leaving unclear how mating systems shape selection on mating effort. We built an individual-based model combining the sexual selection hypothesis with disposable soma tradeoffs to isolate how mating system structure (degree of polygyny and sequential mating), damage accumulation and individual quality shape sex-specific allocation and life expectancy. Polygyny and male-only sequential mating generated female-biased life expectancy, as in many mammals.</p>
+<p>However, no sex differences evolved when both sexes mated sequentially, despite higher variance in male mating success: polygyny increases both male competition for mating groups and the offspring gained from each group, and these effects can offset one another. Sex differences in allocation and life expectancy also decoupled: factors shared by both sexes that slow net damage accumulation, such as a lower baseline damage rate or higher genetically determined quality, narrowed sex differences in allocation yet widened those in life expectancy. Predicting sex differences in longevity therefore requires looking beyond mating system categories and variance-based proxies of sexual selection, to how mating opportunities are structured and to the broader life-history context.</p>
+<h3>Introduction</h3>
+<p>Sex differences in ageing and longevity vary widely across the tree of life [1, 2]. For example, females outlive males in most mammals, whereas males typically outlive females in birds, although this pattern is less consistent [3] [4] [5]. Non-adaptive explanations based on sex chromosome asymmetries have been proposed, for example that the heterogametic sex (male mammals, female birds) suffers higher mortality because recessive deleterious alleles on its single X or Z chromosome are fully expressed [6, 7]. Genetic sex determination systems also correlate with sex bias in adult survival across several taxa [8] [9] [10]. However, empirical support is mixed [7, 11, 12], and such explanations cannot account for the variation observed within birds and mammals, pointing to additional drivers.</p>
+<p>A prominent evolutionary explanation, which we refer to as the &quot;sexual selection hypothesis&quot;, is that sex differences in the intensity of sexual selection can generate sex differences in ageing and longevity [13] [14] [15] [16]. Males are often, though not always, expected to experience more intense competition for mates [17] -an asymmetry that generally increases with the degree of polygyny. This hypothesis could help explain the mammal-bird contrast: mammals are predominantly polygynous, whereas birds are typically socially monogamous [4, 18]. Sexual selection could generate sex differences in ageing through at least two non-mutually exclusive mechanisms. First, males may experience higher environmentally driven adult mortality, for example through risky competitive behaviour, which weakens selection against late-acting deleterious mutations and can result in earlier or faster senescence [19, 20]. Second, sex differences in investment in mate competition, and the traits arising from it, could result in sex-specific optimisation of intrinsic life-history trade-offs between reproduction and somatic maintenance (survival) [13, 16], as predicted by the disposable soma theory of ageing [21, 22]. Support for the sexual selection hypothesis, particularly in vertebrates, comes largely from comparative studies (e.g., [3-5, 18, 23, 24]), which are invaluable for identifying widespread patterns and candidate drivers across species. Notably, in captive populations, where exposure to environmental hazards is likely diminished, sex differences in longevity persist (albeit in smaller magnitude) and still follow the direction predicted by the hypothesis, with shorter male lives where sexual selection on males is assumed to be stronger [4, 23, 25], suggesting that evolved intrinsic life-history trade-offs contribute to sex differences in survival. However, comparative studies are limited in their ability to establish causality or isolate the specific mechanisms underlying the associations they reveal, and some studies fail to find the predicted association (e.g., [26, 27]). One reason may be that environmentally driven mortality acting similarly on both sexes can obscure intrinsic differences in realised longevity [28]. Another is that mating system often co-varies with factors such as sex biases in parental care, which may independently affect sexspecific mortality [5, 29, 30], making it difficult to isolate the contribution of sexual selection to observed differences in longevity. Finally, substantial variation in sex differences in longevity remains within mating-system categories, suggesting that the degree of polygyny alone may be insufficient to predict the direction and magnitude of these differences.</p>
+<p>A further complication is that sexually selected traits and mating success are often condition-dependent: individuals of higher quality may be able to invest more in both mating effort and survival [31, 32]. Consequently, variation in resource acquisition among individuals can obscure, or even reverse, the expected relationship between mating effort and survival in phenotypic data [33]. Yet, broad-scale comparative studies rarely account for individual variation in quality or distinguish its genetic and environmental components. Quality variation may therefore also contribute to inconsistent empirical support for the sexual selection hypothesis.</p>
+<p>Theoretical models provide a valuable complementary approach for addressing these limitations [28]. By explicitly modelling mating structure and the evolution of mating effort, we can isolate how these factors shape sex differences in ageing without the confounding effects of other variables, such as sex biases in parental care or sex determination system, that complicate interpretation of comparative and wild data.</p>
+<p>While necessarily a simplification of reality, this approach allows us to establish clear null expectations for the effect of specific, isolated factors -expectations against which more complex empirical patterns can later be interpreted. It also allows us to examine how variation in individual quality, and whether that variation is genetic or environmental, affects the evolution of sex differences in longevity.</p>
+<p>Here, we construct an individual-based evolutionary model that integrates the sexual selection hypothesis with the disposable soma theory of ageing (Fig. 1a), which proposes that organisms must divide limited resources between reproduction and somatic maintenance [21]. In the model, each individual accumulates somatic damage with age, which increases its risk of mortality; investing in somatic maintenance slows this accumulation, while investing instead in mating effort increases an individual&#x27;s competitiveness for mating opportunities. Male and female resource allocation strategies evolve independently, allowing sex differences in this trade-off, and in the resulting life expectancy, to emerge. We use this framework to ask how two aspects of mating system structure shape the evolution of sex-specific allocation: the degree of polygyny (the number of females per male in a mating group, each producing one offspring per group), and sequential mating, i.e., whether no individuals, only males, or both sexes can join more than one mating group within a year, for instance through extra-pair copulations or mate switching [34]. We further extend this model to let individual quality -the total resources an individual has available for this trade-off -vary among individuals, and examine how the evolutionary consequences of this variation depend on whether quality is primarily genetically or environmentally determined (Fig. 1b).</p>
+<p>\(a_s\) evolves in each sex age \(x\) damage \(D_x\) h ig h \ (a _s \ ) lo w \(a_ s\) survivorship \(l _x\) age \(x\) lo w \ (a _s \ ) h ig h \ ( a_ s\ ) Somatic maintenance &amp; survival Mating effort &amp; reproduction \(N_m\) \(N_f\) \(G=\eta \min(N_m,N_f/h) \) high \(a_s\) \(h=1\) \(h=3\) low \(a_s\) \(N_m\) \(N_f\) no male two-sex sequential mating degree of polygyny a b homogeneous individual quality variable individual quality \(q=1\) \(q= \quad \phi_g q_g \quad + \quad (1-\phi_g) q_e\) heritable &amp; evolving random at birth \(a_m\) \(a_f\) number of groups formed per year mating pool mating pool mating groups \(\ti mes G\) \(\ti mes G\) ) and expresses the one matching its sex (a s ), which determines the proportion of resources allocated to mating effort (a s ) versus somatic maintenance (1 -a s ). Somatic damage accumulates linearly with age, more slowly when a s is lower (greater investment in maintenance), which increases survival at each age and thus life expectancy. However, a lower a s also reduces the probability of being selected from the mating pool to join a mating group and reproduce each year. We vary two axes of mating system: the degree of polygyny, i.e., the number of females per male in a mating group (h), and sequential mating, i.e., whether individuals of a given sex can join more than one mating group in a year. The number of mating groups formed per year is G = η min(N m , N f /h), where η is the mating efficiency (the maximum proportion of the limiting sex that can mate) and N m and N f are the number of males and females in the mating pool. Each group consists of one male and h females, and each female produces one offspring per group, so a male sires h offspring per group he joins but increasing h generally reduces the number of groups. Without sequential mating, each individual joins at most one group per year; under male sequential mating, males return to the mating pool after reproducing in a group and can be selected again; under two-sex sequential mating, both sexes can. (b) In the baseline model, individual quality, the total amount of resources an individual has to allocate in the trade-off, is fixed at q = 1 for all individuals. We then allow quality to vary among individuals, with genetic and environmental components: q = ϕ g q g + (1 -ϕ g )q e , where q g is a heritable, evolving genetic component, q e is an environmental component drawn independently at birth, and ϕ g sets the relative contribution of the genetic component (ϕ g = 0, entirely environmental; ϕ g = 1, entirely genetic). See Methods for further details.</p>
+<h3>Results</h3>
+<h3>85</h3>
+<p>Polygyny and male sequential mating generate a female advantage in life ex-86 pectancy 87</p>
+<p>In the baseline model (homogeneous individual quality), both the degree of polygyny (h) and the se-88 quential mating structure determine whether sex differences in life expectancy evolve (Fig. 2). Under 89 strict monogamy without sequential mating (h = 1), males and females evolve similarly low allocation 90 to mating, and no sex difference in life expectancy emerges. As polygyny increases (h &gt; 1), the sexes 91 diverge. Females evolve near-zero allocation to mating (retaining only minimal investment driven by mutation-selection balance) because, under high mating efficiency (η = 1), nearly all females join a mating group regardless of their allocation strategy. Males, in contrast, evolve progressively higher allocation to mating at the expense of survival, producing a female advantage in life expectancy that increases with polygyny. When mating efficiency is lower (e.g., η = 0.9), females compete slightly for mating groups and evolve somewhat higher mating allocation; this reduces the magnitude of the evolved sex differences in allocation and life expectancy, but does not change the qualitative results (Supplementary Fig. 1).</p>
+<p>Allowing males to join multiple mating groups within a year (male sequential mating) enables males with higher allocation to monopolise mating groups, so males evolve higher allocation to mating even at h = 1, producing a female advantage in life expectancy. At h = 1, the resulting reduction in male lifespan makes the adult sex ratio female-biased, so males become the limiting sex for group formation and some females are left without a group. Females therefore compete slightly for mating groups and evolve somewhat higher allocation than under strict monogamy, though still lower than males. Unlike without sequential mating, male allocation and the female advantage in life expectancy do not keep rising with polygyny: they are higher at h &gt; 1 than at h = 1, but similar across h &gt; 1. When both sexes can join multiple groups (two-sex sequential mating), no sex differences in allocation or life expectancy emerge at any value of h.</p>
+<p>Female Male No sequential mating Male sequential mating Two-sex sequential mating 0.00 0.25 0.50 0.75 1.00 Mean allocation a 3.75 4.00 4.25 4.50 4.75 5.00 Mean life expectancy b 1 2 3 5 1 2 3 5 1 2 3 5 -0.05 0.00 0.05 0.10 0.15 0.20</p>
+<p>Females per male (h) Relative female advantage c Figure 2. Degree of polygyny and sequential mating structure shape evolved sex differences in life expectancy in the baseline model. (a) Mean evolved male and female allocation to mating, (b) mean male and female life expectancy, and (c) relative female advantage in life expectancy [(e 0fe 0m )/ max(e 0f , e 0m ); positive values indicate longer-lived females] across the number of females per male (h; x axis) and the three sequential mating scenarios (columns: none, male, two-sex). Each circle is the equilibrium mean across individuals in one replicate (n = 10); black diamond represents mean across replicates.</p>
+<p>Higher variance in male mating success does not explain sex differences in 109 ageing 110 Why do sex differences in allocation and life expectancy disappear when both sexes can mate sequentially 111 (Fig. 2)? Intuitively, the female advantage in life expectancy under no or male sequential mating could 112 reflect stronger sexual selection on males than on females, favouring higher male investment in mating 113 at the expense of survival (the &quot;sexual selection hypothesis&quot;; e.g., [4, 5]). If so, the absence of a sex 114 difference under two-sex sequential mating should reflect similar sexual selection on both sexes, and the 115 plateau in male allocation with h under male sequential mating should reflect no further increase in sexual 116 selection on males. We tested this using the opportunity for sexual selection, a variance-based measure 117 commonly used as a proxy for the intensity of sexual selection [35, 36]. However, the opportunity for sexual selection is consistently higher in males than in females whenever h &gt; 1, and increases with h, across all three mating scenarios (Fig. 3a). It therefore explains neither the absence of a sex difference under two-sex sequential mating nor the plateau in male allocation under male sequential mating.</p>
+<p>The reason is that the degree of polygyny affects male reproductive success in two ways: (i) it reduces the number of mating groups relative to the number of males, intensifying competition to join one, and (ii) it increases the number of offspring a male gains from each group joined (h, one per female in the group). The opportunity for sexual selection and the sexual selection hypothesis are concerned with mate competition, and thus capture (i) but not (ii). But both matter for the evolution of allocation, which depends on how steeply relative reproductive success increases with it (Fig. 3b). Since survival works in the same way in both sexes in our model, differences in allocation and life expectancy arise only if the mating system makes this relationship differ between the sexes.</p>
+<p>Without female sequential mating, this relationship differs whenever h &gt; 1: every female joins a group and produces one offspring regardless of her allocation (when η = 1), so her reproductive success does not depend on it, whereas males compete for fewer groups than there are males, with competition intensifying as h increases (Fig. 3b). When males can join multiple groups (male sequential mating), (i) and (ii) offset each other among males: as h increases, there are fewer places for males to join but proportionally more offspring gained from each, so male allocation plateaus with h (Fig. 2) despite continually rising opportunity for sexual selection (Fig. 3a). Females remain unaffected, so the sex difference persists.</p>
+<p>When females can also join multiple groups (two-sex sequential mating), the sexes become equivalent: females have G • h places to join, each yielding one offspring, whereas males have G places, each yielding h offspring (G being the number of groups formed per year). Expected annual reproductive success is therefore similar in both sexes, and relative reproductive success increases similarly with allocation at all values of h (Fig. 3b, shown for h = 5; e.g.,assuming an equal sex ratio, at h = 2, a male joins on average half a group per year but gains two offspring from each, whereas a female joins about one group and gains one offspring).</p>
+<p>Thus, because the degree of polygyny shapes both competition for mating groups and the offspring gained from joining one, a greater opportunity for sexual selection in males, which reflects male success being concentrated among the few males that sire many offspring, does not by itself predict higher male allocation and a female advantage in life expectancy. What matters is how the mating system structures allocation-dependent access to mating groups together with the offspring gained from them, which depends on whether each sex can mate sequentially.</p>
+<h3>The demographic impact of sex differences in allocation depends on the overall rate of damage accumulation</h3>
+<p>To evaluate the robustness of these results, we varied the rate at which damage accumulates, through the baseline damage accumulation rate (µ) and the maximum repair rate (β). The qualitative conclusions were unchanged across the parameter range. However, higher net damage accumulation (increased µ or decreased β) increased the sex difference in evolved allocation but reduced the sex difference in life expectancy (Fig. 4a-c; shown for low µ = 0.11 vs. high µ = 0.2 at fixed β = 0.05; see Supplementary Fig. 2 &amp; 3 for a fuller range of µ and β). The allocation result arises because, when damage accumulates faster, the same allocation to repair yields a smaller survival benefit, reducing the fitness value of repair relative to mating; males therefore evolve slightly higher mating allocation, widening the sex gap in allocation (Fig. 4a). The smaller gap in life expectancy is more counter-intuitive, and follows from how damage translates into survival.</p>
+<p>All individuals, regardless of sex, µ or β, share the same relationship between cumulative damage and per-step survival probability (Eq. 5); the sexes differ only in how quickly their evolved allocation makes damage accumulate. Because damage accumulates approximately linearly with age, the time taken to reach any given level of damage is inversely proportional to the rate of accumulation. For example, the time for per-step survival probability to fall to 50% is 14 time steps for females and 8.9 for males under low µ, but only 5.7 and 4.5 under high µ (Fig. 4d, shown for h = 5). At low net damage accumulation, individuals of both sexes survive over many age classes, so a given difference in damage accumulation rate compounds over a long period into a large difference in survival, and hence life expectancy (Fig. 4d-e). At high net damage accumulation, survival falls within few age classes for both sexes, so even a similar or larger absolute difference in damage accumulation rate leaves little time to compound into a difference in survival (Fig. 4d-e).</p>
+<p>Thus, µ and β are not sex-specific parameters, yet they shape the sex difference in life expectancy in the opposite direction to their effect on the sex difference in allocation. How far an allocation difference translates into a survival difference therefore depends on the background relationship between damage and survival, so sex differences in a downstream, emergent trait need not scale with the sex-specific mechanism that produces them.</p>
+<h3>Female Male</h3>
+<h3>Low damage rate</h3>
+<p>High damage rate 1 2 3 5 1 2 3 5 0.00 0.25 0.50 0.75 1.00 Mean allocation a Low damage rate High damage rate 1 2 3 5 1 2 3 5 3 4 5 6 Mean life expectancy b Low damage rate High damage rate 1 2 3 5 1 2 3 5 0.00 0.05 0.10 0.15 0.20 Females per male (h) Rel. female advantage c t = 14.0 t = 8.9 h = 5 t = 5.7 t = 4.5 h = 5 Low damage rate High damage rate 0.0 0.5 1.0 1.5 0.0 0.5 1.0 1.5 0.00 0.25 0.50 0.75 1.00 Cumulative damage (D) Survival probability (s) d h = 5 h = 5 Low damage rate High damage rate 0.0 2.5 5.0 7.5 10.0 0.0 2.5 5.0 7.5 10.0 0.00 0.25 0.50 0.75 1.00 Age Survivorship (l x Individual quality shapes selection on allocation and the sex difference in life 178 expectancy 179</p>
+<p>The results thus far have assumed that all individuals have the same total amount of resources to al-180 locate between somatic maintenance (survival) and mating competitiveness (reproduction). However, 181 individuals may in reality differ in the resources available to them, which is particularly relevant because 182 among-individual variation in resource acquisition can obscure detection of phenotypic trade-offs [33], 183 while sexually selected traits are often condition-dependent, with condition determined in part by the 184 resources available to an individual [31, 32]. We therefore extend the model to allow individuals to differ 185 in the total resources available to allocate, which we term (non-sex-specific) &quot;individual quality&quot;, not-186 ing that this term has alternative meanings elsewhere in the literature [37]. We distinguish genetic and 187 environmental contributions to quality by defining phenotypic quality as where q g is an inherited, evolvable genetic quality component, q e is an environmentally determined [0, 1] determines the relative contribution of the two.</p>
+<p>Thus, ϕ g = 1 corresponds to entirely genetically determined quality, whereas ϕ g = 0 corresponds to entirely environmentally determined quality.</p>
+<p>The source of variation in individual quality affects its evolutionary consequences because genetic quality can evolve, whereas environmentally determined quality cannot. When phenotypic quality is entirely environmentally determined (ϕ g = 0), mean phenotypic quality remains close to the baseline value of 1, though slightly above it, because individuals with higher quality are more likely to survive, producing selective disappearance of lower-quality individuals (Fig. 5d&amp;f ). Evolved allocation and life expectancies are correspondingly similar to the baseline homogeneous quality model (Fig. 5a-c; Fig. 2), indicating that variation in quality itself has little effect on the evolved equilibria when mean quality does not change substantially.</p>
+<p>When phenotypic quality is entirely genetically determined (ϕ g = 1), mean genetic and thus phenotypic quality increase substantially above the baseline value (Fig. 5d-e). Higher quality provides both survival and mating benefits. In the absence of a direct cost, genetic quality therefore evolves upward until reaching an equilibrium maintained by selection-mutation balance, given the assumed negative mutational bias in genetic quality (Supplementary Fig. 4a).</p>
+<p>Higher evolved quality is associated with lower mating allocation (Fig. 5a): female allocation remains close to zero, as in the baseline model (Fig. 2), whereas male allocation falls below its value under homogeneous quality, narrowing the sex difference in allocation. The negative association arises from an asymmetry between the two channels through which quality acts. Because mating success depends on relative competitiveness within a weighted lottery, a similar increase in quality across competing individuals leaves their relative competitiveness, and thus their mating success, largely unchanged (Supplementary Fig. 5a). In contrast, higher quality directly reduces an individual&#x27;s own damage accumulation, regardless of other individuals&#x27; quality (Supplementary Fig. 5b). Consequently, higher mean quality increases the fitness benefit of investing in somatic maintenance relative to mating, favouring lower mating allocation. At the same time, higher mating allocation leaves less investment in somatic maintenance, reducing the extent to which high quality can improve survival and thereby weakening selection for maintaining or increasing quality. Together, these feedbacks produce a negative co-evolutionary association between genetic quality and mating allocation, as higher quality shifts the optimal trade-off towards somatic repair.</p>
+<p>Despite the smaller sex difference in allocation at higher quality, the absolute and relative sex differences in life expectancy are larger (Fig. 5b-c). This mirrors the result for the baseline damage accumulation (Fig. 4): higher quality reduces each sex&#x27;s absolute damage accumulation rate (via its effect on repair), which can increase the life expectancy difference between the sexes even as their difference in allocation shrinks (Fig. 4; Supplementary Fig. 6).</p>
+<p>At intermediate values of ϕ g , outcomes generally resembled one of the two extremes (Fig. 5). When the genetic component remained sufficiently exposed to selection (higher ϕ g values), genetic quality evolved to higher values, maintaining phenotypic quality similar to that reached under entirely genetic determination. As ϕ g decreased toward the lower end of this range, genetic quality evolved slightly higher to compensate for its shrinking contribution to phenotype, offsetting the negative mutational bias and maintaining similar phenotypic quality. Below a threshold, the genetic component became too weakly expressed for selection to counteract the mutational bias, and genetic quality collapsed toward zero. Near this threshold, replicate simulations produced contrasting outcomes: genetic quality evolved to high values in some replicates but collapsed in others (Fig. 5e; Supplementary Fig. 4). Below the threshold, phenotypic quality converged toward the entirely-environmental case as the (collapsed) genetic contribution became negligible.</p>
+<p>This threshold reflects a balance between selection on quality and the mutational bias opposing it. Consistent with this interpretation, reducing the negative mutational bias from -0.05 to -0.04 allowed genetic quality to persist and evolve to high values at lower values of ϕ g (Supplementary Fig. 7). Likewise, lower initial allocation values gave individuals greater early scope to benefit from investing in quality, shifting the threshold to lower ϕ g (Supplementary Fig. 8), while higher initial allocation had the opposite effect (Supplementary Fig. 9); neither changed the qualitative conclusions, only the range of ϕ g over which each outcome was reached.</p>
+<h3>Discussion</h3>
+<h3>243</h3>
+<p>We developed an individual-based model to ask how mating system structure and individual quality 244 shape the evolution of sex differences in longevity through sex-specific allocation to somatic maintenance 245 versus mating effort. Our results show that this trade-off can generate female-biased life expectancy 246 under polygyny, consistent with the sexual selection hypothesis [13] [14] [15] [16]. However, the evolution and 247 magnitude of sex differences in longevity depend not only on the degree of polygyny (i.e., h, the number 248 of females in a mating group), but also on how mating opportunities are structured, the rate of damage 249 accumulation, and the contributions of genes and the environment to individual quality. Together, these 250 results show that sex differences in investment in mating effort do not always translate straightforwardly 251 into sex differences in longevity.</p>
+<h3>252</h3>
+<p>In our model, polygyny (without sequential mating) and male-only sequential mating increased male 253 allocation to mating and the female advantage in life expectancy (Fig. 2), in line with comparative 254 evidence that female-biased longevity is associated with polygyny and with other indicators of stronger 255 sexual selection on males, such as sexual size dimorphism [3-5, 18, 23, 24]. However, the opportunity for sexual selection, a variance-based measure often used as a proxy for the intensity of sexual selection, did not predict the evolved sex differences. It was higher in males than in females under polygyny and increased with h across all three mating scenarios, yet neither allocation nor life expectancy differed between the sexes when both sexes mated sequentially, and male allocation did not increase further with h under male sequential mating (Figs. 2 &amp; 3). This is because polygyny affects male reproductive success in two ways: it reduces the number of mating groups relative to the number of males, intensifying competition to join one, but also increases the number of offspring a male gains from each group joined (given more female partners to sire offspring with). The sexual selection hypothesis and variance-based measures are concerned with mate competition, and so capture the first effect but not the second, yet selection on mating effort depends on how steeply reproductive success increases with allocation, which reflects both. Under two-sex sequential mating, the two effects offset one another in both sexes: males have fewer places to join but gain more offspring from each, whereas females have more places to join but gain a single offspring from each. Relative reproductive success therefore increases similarly with allocation in both sexes (Fig. 3b), and the higher variance in male mating success does not result in stronger selection on male mating effort. The same applies to increasing polygyny under male sequential mating: males compete for fewer groups but gain more offspring from each, so greater polygyny, and the higher opportunity for sexual selection that comes with it, does not further increase male allocation. This agrees with previous theoretical work showing that variance-based measures are an imperfect proxy for the strength of sexual selection on mating traits [35, 36].</p>
+<p>How sequential mating maps onto real mating systems matters for interpreting these results. Male sequential mating could represent polygyny through male monopolisation of multiple females or, in socially monogamous species, a simplified extreme of extra-pair paternity in which cuckolded social males lose all paternity [38]. Two-sex sequential mating instead represents systems in which females also increase their offspring production by mating with multiple males, such as serial re-pairing or multiple broods with different partners, rather than extra-pair copulations that simply redistribute paternity within a brood [39]. Our results therefore predict that the sexual selection hypothesis, in which male competition for mates drives female-biased longevity, should hold best where females cannot increase their reproductive success by mating with additional males, for example because of time invested in parental care or physiological limits on offspring production (although parental care itself is not modelled here); harem-based polygyny may be an example [17, 40]. In such systems, males face both intense competition for access to females and the prospect of siring several offspring if successful, whereas females face little competition and gain little from additional males. Where females can also gain from multiple mating, the larger number of offspring each male gains from a group is offset by his lower chance of obtaining one, and the female-biased longevity expected from male competition alone may be reduced.</p>
+<p>Emergent sex differences in longevity also depended on the overall rate at which damage accumulates.</p>
+<p>Higher net damage accumulation widened the sex difference in allocation but narrowed the sex difference in life expectancy (Fig. 4). The widening of the allocation gap, driven by increased male allocation to mating effort, is consistent with the prediction that lower prospects for future reproduction favour greater investment in current reproduction [30, 41]. The life expectancy gap narrows because, when damage accumulates rapidly, survival declines within fewer age classes. Consequently, a given difference between the sexes in damage accumulation compounds over fewer time steps and thus translates into a smaller sex difference in life expectancy. This suggests that, all else being equal, species with faster intrinsic damage accumulation may show relatively smaller sex differences in life expectancy, a prediction that remains to be investigated empirically.</p>
+<p>Individual quality, which determines the total resources available for allocation between mating effort and somatic maintenance, provides a further example of how factors affecting both sexes equally can alter sex differences in longevity. Because quality is not sex-specific in our model, its effects on sex differences in longevity arise indirectly, through the allocation strategies it favours in each sex. When quality was environmentally determined, variation among individuals had little effect on evolved outcomes because mean quality remained close to the baseline (Figs. 5 &amp; 2). When quality was more highly genetically determined, it evolved to high values, which reduced male allocation to mating effort and narrowed the sex difference in allocation, yet widened the sex difference in life expectancy (Fig. 5). Allocation to mating effort falls because higher quality improves survival directly, whereas an increase in mean quality shared among competitors does little to change their relative competitiveness, so quality brings a survival benefit without a substantial realised mating benefit. The wider life expectancy gap follows the same logic as for damage accumulation above: quality scales repair capacity, so higher quality lowers net damage accumulation, with equivalent effects. Our results connect acquisition-allocation theory with conditiondependent sexual selection [31] [32] [33], showing how variation in the amount and genetic basis of individual quality can influence the evolution of sex differences in longevity.</p>
+<p>Although lower intrinsic damage accumulation and a greater genetic contribution to quality had equivalent effects on sex differences in longevity in our model, these factors may vary at different biological scales.</p>
+<p>Intrinsic damage accumulation may be associated with physiological traits and pace of life that are conserved among related species, potentially contributing to differences in sex-biased longevity among species or clades [42, 43]. By contrast, the relative contributions of genetic and environmental factors to individual quality may vary among populations and with environmental conditions [44], potentially contributing to differences in sex-biased longevity between populations of the same species [3]. More generally, factors that are not themselves sex-specific can alter the magnitude of a sex difference in a downstream trait, through changing how sex differences in an upstream trait map onto it.</p>
+<p>In our model, that sex-specific upstream trait is allocation to somatic maintenance (repair), which de-termines each sex&#x27;s net rate of damage accumulation. There is some molecular evidence consistent with this mechanism: males and females may differ in DNA repair efficiency [1, 45]. However, whether these differences reflect evolved sex differences in resource allocation to repair remains unclear. Our model shows that a trade-off between reproduction and somatic maintenance can link sexual selection to sex differences in longevity, but this need not be the only mechanism, and the role of trade-offs in shaping ageing remains debated: some studies question their importance [46, 47], whereas others find support in wild populations [22].</p>
+<p>Mechanisms that do not require trade-offs could also link sexual selection and mating system to sex differences in ageing and longevity. For example, because sexual selection shapes sex differences in the timing and rate of reproduction, selection against late-acting deleterious mutations may decline differently with age in each sex, allowing mutation accumulation alone to generate sex differences in ageing [48]. Another possibility is the &quot;reproductive resilience hypothesis&quot;, which proposes that when reproductive success depends on prolonged survival or sustained offspring care, selection may favour coupling reproduction with enhanced somatic maintenance rather than a trade-off between them, which has been suggested to contribute to female-biased longevity in mammals, where females commonly provide more parental care [49]. However, empirical studies have also found higher mortality in the sex investing more in offspring production or care [5, 29, 50]. Our model considers a different component of reproduction, investment in mating effort, so together these findings suggest that the relationship between reproduction and survival may depend on which component of reproductive investment is considered. Importantly, these mechanisms are not mutually exclusive and may contribute in different ways to overall sex differences in ageing and longevity.</p>
+<p>Finally, mating system is not a single trait but a combination of components, and its classification can vary among studies. Here, we focused on the degree of polygyny (the number of females per male in a mating group) and whether individuals can join more than one mating group within a year (sequential mating). Both components shaped sex differences in longevity, and their effects interacted in non-trivial ways: without sequential mating, the female advantage increased with the degree of polygyny; with male sequential mating, it was larger under polygyny (h &gt; 1) than under monogamy (h = 1) but did not increase further with h; and with two-sex sequential mating, no sex differences evolved. These results suggest that the structure of mating opportunities can be as important as broad mating-system classifications, and that inconsistent classification may hinder the interpretation of comparative patterns. Other components, such as parental care and other reproductive costs, and sex differences in how reproduction and maintenance are coupled, are likely to interact with these in shaping sex differences in longevity. We deliberately excluded them here to isolate the effects of the two components above, and incorporating them systematically, with careful model design so that the contribution of each can be separated, is a natural next step.</p>
+<p>Beyond mating system, we assumed that allocation strategies remain fixed throughout life, and that quality is (genetically and/or environmentally) determined at birth without sex-specific effects. In reality, individuals may adjust their allocation with age and environmental conditions, while early-life conditions may affect adult survival and ageing differently in males and females [51] [52] [53]. Future extensions could therefore allow allocation or quality to change with age and environmental conditions, and allow these responses to differ between the sexes.</p>
+<p>Together, our results show that sex differences in longevity depend not simply on inequality in mating success or broad mating system classifications, but on how mating opportunities translate allocation to mating effort into reproductive success. The degree of polygyny shapes male reproductive success in two ways, by intensifying competition to join mating groups and by increasing the offspring gained from each group, and whether these effects offset each other among males or between the sexes depends on how each sex can gain from sequential mating. Mating system categories and variance-based proxies of sexual selection, which capture inequality in mating success but not how it depends on allocation, may therefore be unreliable predictors of sex differences in longevity. Sex differences in longevity also depend on the broader life-history context: rates of damage accumulation and individual quality, which affect both sexes equally, change how far sex differences in allocation manifest as sex differences in survival. Sex differences in allocation and in life expectancy can therefore decouple, and even move in opposite directions. By explicitly linking evolutionary mechanisms to demographic outcomes, models can help interpret empirical patterns and identify how mating system and sexual selection contribute to the evolution of sex differences in longevity.</p>
+<h3>Methods</h3>
+<h3>Model overview</h3>
+<p>We developed an individual-based, discrete-time evolutionary disposable soma model to investigate how different axes of mating system variation can shape the evolution of sex differences in ageing and longevity (Fig. 1a). Each individual is characterised by its sex, age x, accumulated somatic damage D x , and quality q. Following a disposable soma framework [21], individuals face a trade-off in how they allocate a limited pool of resources between mating effort, which increases the chance of mating and producing offspring in a given year, and somatic maintenance (repair), which slows damage accumulation and so allows reproduction over a potentially longer lifespan. We vary two axes of mating system, the degree of polygyny and whether individuals can mate in multiple groups per year (sequential mating), and examine how male and female allocation strategies evolve in response, and thus how sex differences in life expectancy emerge.</p>
+<p>Each time step (one year) consists of four sequential stages: (1) damage accumulation and survival, (2) mating and reproduction, (3) density regulation, and (4) ageing, described in detail below.</p>
+<h3>Individual traits</h3>
+<h3>Allocation strategy</h3>
+<p>The proportion of resources invested in mating effort versus somatic maintenance is determined by two evolving allocation loci, a m (males) and a f (females), each bounded within [0, 1], where 0 corresponds to complete investment in somatic maintenance and 1 to complete investment in mating effort. Each individual carries both loci but expresses the one corresponding to its own sex (denoted a s ), so male and female strategies can evolve independently.</p>
+<h3>Individual quality</h3>
+<p>Quality q determines the total resources an individual has available to allocate (note that individual quality has alternative meanings elsewhere in the literature [37]). Resources increase with quality in a saturating manner: so that r = 1 at q = 1 and additional quality yields diminishing returns (r &lt; 2 for any q).</p>
+<p>An individual then invests a s r(q) resources in mating effort and (1 -a s ) r(q) in somatic maintenance.</p>
+<p>In the baseline model, quality is fixed and identical among individuals (q = 1), so differences in investment arise only from the evolved allocation a s . We then extend the model to allow quality variation among individuals (Fig. 1b), distinguishing genetic and environmental contributions: where q g is an inherited, evolvable genetic component (initialised at 1), q e is an environmental component drawn independently at birth, and ϕ g ∈ [0, 1] sets their relative contribution.</p>
+<p>Thus, ϕ g = 1 corresponds to entirely genetically determined quality (heritable condition) and ϕ g = 0 to entirely environmentally determined quality (e.g., chance variation in resource access). q e is drawn from a Gamma distribution (to keep values always positive) with mean 1 (matching the baseline) and variance σ 2 e (shape 1/σ 2 e , scale σ 2 e ). Inheritance and mutation of q g are described under Offspring production &amp; inheritance.</p>
+<h3>(1) Damage accumulation &amp; survival</h3>
+<h3>Damage dynamics</h3>
+<p>Individuals are born damage-free (D0 = 0) and accumulate somatic damage approximately linearly with age (based on empirical evidence, e.g., [54]). Each time step, an individual&#x27;s damage updates according male can mate with multiple groups of females in a year, while each female joins at most one group. Under &quot;two-sex sequential mating&quot;, both males and females are sampled with replacement between groups, so both sexes can mate in multiple groups per year (within a group, the h females are still drawn without replacement). Across the three scenarios, h is always the number of females per male within a group, but the variance in realised mating success increases as sampling with replacement extends first to males and then to both sexes.</p>
+<p>Individuals are sampled into groups with probability proportional to C γ s , where C s is their competitiveness:</p>
+<p>Competitiveness is thus the resources invested in mating effort, so higher allocation (a s ) increases mating success within a year, but at the cost of survival (Eqs. 4 &amp; 5). The exponent γ controls the strength of sexual selection: γ = 0 gives random mating with respect to competitiveness, while γ &gt; 0 increasingly favours highly competitive individuals.</p>
+<h3>Offspring production &amp; inheritance</h3>
+<p>Each mating group produces k offspring per female per year. Individuals are haploid, and each offspring inherits the loci a m , a f , and q g from its parents via Mendelian segregation (each locus is inherited from either parent with equal probability). To allow for evolution, each locus mutates independently with probability p at each transmission event. Mutations of the allocation loci add a value drawn from a normal distribution with mean 0 and standard deviation σ a , with the resulting trait value bounded to [0, 1]. Mutations of the genetic quality locus q g are multiplicative: q g is multiplied by a value drawn from a log-normal distribution whose underlying normal distribution (i.e., on the log scale) has mean θ q &lt; 0 and standard deviation σ q (we assume a slightly negative mutational bias to counteract the positive directional selection on q). Offspring sex is assigned with equal probability, and all offspring are born with age x = 0 and damage D0 = 0.</p>
+<h3>(3) Density regulation</h3>
+<p>Following reproduction, all individuals (including newborns) are randomly culled until the population returns to carrying capacity K. Culling is random with respect to age, sex, and phenotype, so it does not itself generate sex differences in mortality.</p>
+<h3>(4) Ageing</h3>
+<p>All surviving individuals age by one year (x → x + 1), and the cycle repeats from stage (1). Newborns that survived culling thus enter the next time step aged 1, but with D1 = 0. Simulations were initialised with allocation loci a m = a f = 0.5 (main conclusions are unchanged under 478 alternative starting values; Supplementary Fig. 8 &amp; 9), and, where genetic quality evolves, q g = 1.0. We 479 ran each of the three sequential mating scenarios across the values of h in Table 1, first in the baseline 480 model (q = 1) and then in the quality extensions. For each parameter setting, we ran n = 10 replicate 481 simulations of 30,000 time steps each, which was sufficient for evolving traits to reach equilibrium.</p>
+<h3>482</h3>
+<h3>Life expectancy calculations 483</h3>
+<p>We calculated sex-specific life expectancy at birth from period life tables. At each time step, we recorded 484 the number of individuals of each sex and age class at the start of the time step and how many of 485 them died from damage-dependent mortality during that year (excluding random culling). This gives 486 age-specific survival probabilities from which we derived life expectancy for each sex. Equilibrium life 487 expectancies were calculated by averaging over the last 1,000 time steps of each replicate.</p>
+<p>done in R v4.4.0 [56] using the R-packages tidyverse [57] and patchwork [58]. All model code, model 491 outputs and plotting scripts are available on request.</p>
+<p>492</p>
+<h3>Acknowledgements</h3>
+<p>We are grateful to the IT Service Office at the University of Bern for providing access to the high performance computing cluster UBELIX, where simulations were run. We also acknowledge funding from the Swiss National Science Foundation (211549) to X-Y.L.R.</p>
+<h3>Data and code availability 489</h3>
+<p>The model was constructed in C++ and compiled with g++ v11.5.0. All data analysis and plotting was to: where µ is the baseline annual damage accumulation rate, and the final term is the damage repaired, which is proportional to the resources allocated to maintenance and to the maximum repair rate β.</p>
+<p>The net rate of damage accumulation, µ -β(1 -a s ) r(q), is therefore lower for individuals that invest more in maintenance (lower a s ) and for individuals of higher quality. Because r(q) &lt; 2, repair can never exceed 2β, and we always set µ ≥ 2β, so that damage always accumulates and individuals cannot become immortal.</p>
+<h3>Survival</h3>
+<p>The probability of surviving from age x to x + 1 is where α &gt; 0 scales how strongly accumulated damage reduces survival.</p>
+<p>Survival thus declines exponentially with cumulative damage, and since damage accumulates approximately linearly with age, this yields survivorship functions of Weibull form (with a shape parameter of approximately 2), a commonly used function for modelling animal senescence patterns [55].</p>
+<p>(2) Mating and reproduction</p>
+<h3>Mating group formation</h3>
+<p>The first axis of mating system variation is the number of females per male per mating group, h, which sets the mating system from monogamy (h = 1) to increasing polygyny (h &gt; 1; though the exact interpretation of h depends on the second axis, sequential mating, described below). The number of mating groups G formed per year is where η is the mating efficiency (the maximum proportion of the limiting sex that can mate), and N m and N f are the respective number of males and females in population.</p>
+<p>The second axis is whether individuals can mate in multiple groups per year (sequential mating), implemented through three scenarios that differ in whether individuals are sampled into mating groups with or without replacement. Under &quot;no sequential mating&quot;, each group consists of a single male and h females sampled without replacement, so each individual joins at most one group per year (h = 1 gives strict monogamy). Under &quot;male sequential mating&quot;, males are sampled with replacement between groups, so a Supplementary Information Supplementary Figure 5. Mean individual quality affects life expectancy but not relative extent of mate competition. (a) Opportunity for sexual selection (as defined in Fig. 3) against mean individual phenotypic quality for each sex and replicate (n = 10). (b) Mean life expectancy for each sex and replicate along the same quality axis. Data is for no sequential mating, h = 3, and with genetic contribution to quality ϕ g = 0.4; n = 6 replicates evolved higher genetic quality thus resulting in higher overall quality, and in n = 4 replicates quality collapses to low values.</p>
+<p>0.00 0.25 0.50 0.75 1.00 Low quality High quality Mean allocation Female Male a 4 5 6 7 8 Low quality High quality Mean life expectancy b 0.0 0.1 0.2 Low quality High quality Rel. female advantage c t = 9.2 t = 6.3 t = 26.5 t = 14.5 Low quality High quality 0.0 0.5 1.0 1.5 0.0 0.5 1.0 1.5 0.00 0.25 0.50 0.75 1.00 Cumulative damage (D) Survival probability (s) d Low quality High quality 0 5 10 15 0 5 10 15 0.00 0.25 0.50 0.75 1.00 Age Survivorship (l x ) e Supplementary Figure 6.</p>
+<p>Individual quality (via its effect on the net rate of damage accumulation) reshapes the demographic consequences of sex differences in allocation.</p>
+<h3>References</h3>
+<p>Bronikowski, A. M. et al. Sex-specific aging in animals: Perspective and future directions. Aging Cell 21, e13542 (2022).</p>
+<p>Marais, G. A. et al. Sex Gap in Aging and Longevity: Can Sex Chromosomes Play a Role? Biology of Sex Differences 9, 33 (2018).</p>
+<p>Lemaître, J.-F. et al. Sex differences in adult lifespan and aging rates of mortality across wild mammals. Proceedings of the National Academy of Sciences of the United States of America 117, 8546-8553 (2020).</p>
+<p>Staerk, J. et al. Sexual selection drives sex difference in adult life expectancy across mammals and birds. Science AdvAnceS (2025).</p>
+<p>Liker, A. &amp; Székely, T. Mortality costs of sexual selection and parental care in natural populations of birds. Evolution 59, 890-897 (2005).</p>
+<p>Trivers, R. L. Social Evolution (Benjamin Cummings, Menlo Park, California, 1985).</p>
+<p>Xirocostas, Z. A., Everingham, S. E. &amp; Moles, A. T. The sex with the reduced sex chromosome dies earlier: a comparison across the tree of life. Biology Letters 16, 20190867 (2020).</p>
+<p>Pipoly, I. et al. The genetic sex-determination system predicts adult sex ratios in tetrapods. Nature 527, 91-94 (2015).</p>
+<p>Cayuela, H. et al. Sex-related differences in aging rate are associated with sex chromosome system in amphibians. Evolution 76, 346-356 (2022).</p>
+<p>Sultanova, Z., Downing, P. A. &amp; Carazo, P. Genetic sex determination, sex chromosome size and sex-specific lifespans across tetrapods. Journal of Evolutionary Biology 36, 480-494 (2023).</p>
+<p>Brengdahl, M., Kimber, C. M., Maguire-Baxter, J. &amp; Friberg, U. Sex differences in life span: Females homozygous for the X chromosome do not suffer the shorter life span predicted by the unguarded X hypothesis. Evolution 72, 568-577 (2018).</p>
+<p>Connallon, T., Beasley, I. J., McDonough, Y. &amp; Ruzicka, F. How much does the unguarded X contribute to sex differences in life span? Evolution Letters 6, 319-329 (2022).</p>
+<p>Bonduriansky, R., Maklakov, A. A., Zajitschek, F. &amp; Brooks, R. C. Sexual selection, sexual conflict and the evolution of ageing and life span. Functional Ecology 22, 443-453 (2008).</p>
+<p>Maklakov, A. A. &amp; Lummaa, V. Evolution of sex differences in lifespan and aging: Causes and constraints. BioEssays 35, 717-724 (2013).</p>
+<p>Brooks, R. C. &amp; Garratt, M. Life history evolution, reproduction, and the origins of sex-dependent aging and longevity. Annals of the New York Academy of Sciences 1389, 92-107 (2017).</p>
+<p>Graves, B. M. Sexual selection effects on the evolution of senescence. Evolutionary Ecology 21, 663- 668 (2007).</p>
+<p>Janicke, T., Häderer, I. K., Lajeunesse, M. J. &amp; Anthes, N. Darwinian sex roles confirmed across the animal kingdom. Science Advances 2, e1500983 (2016).</p>
+<p>Clutton-Brock, T. &amp; Isvaran, K. Sex differences in ageing in natural populations of vertebrates. Proceedings of the Royal Society B: Biological Sciences 274, 3097-3104 (2007).</p>
+<p>Williams, G. C. Pleiotropy, Natural Selection, and the Evolution of Senescence. Evolution 11, 398- 411 (1957).</p>
+<p>Adler, M. I. &amp; Bonduriansky, R. Sexual Conflict, Life Span, and Aging. en. Cold Spring Harbor Perspectives in Biology 6, a017566-a017566 (2014).</p>
+<p>Kirkwood, T. B. L. &amp; Holliday, F. The Evolution of Ageing and Longevity. Proceedings of the Royal Society B: Biological Sciences 205, 531-546 (1979).</p>
+<p>Lemaître, J.-F. et al. Early-Late Life Trade-Offs and the Evolution of Ageing in the Wild. Proceedings of The Royal Society B: Biological Sciences 282, 20150209-20150209 (2015).</p>
+<p>Tidière, M. et al. Does sexual selection shape sex differences in longevity and senescence patterns across vertebrates? A review and new insights from captive ruminants. Evolution 69, 3123-3140 (2015).</p>
+<p>Promislow, D. E. L. Costs of Sexual Selection in Natural Populations of Mammals. Proceedings: Biological Sciences 247, 203-210 (1992).</p>
+<p>Tidière, M. et al. Comparative analyses of longevity and senescence reveal variable survival benefits of living in zoos across mammals. Scientific Reports 6, 36361 (2016).</p>
+<p>Lemaître, J.-F. &amp; Gaillard, J.-M. Male survival patterns do not depend on male allocation to sexual competition in large herbivores. Behavioral Ecology 24, 421-428 (2013).</p>
+<p>Toïgo, C. &amp; Gaillard, J.-M. Causes of sex-biased adult survival in ungulates: sexual size dimorphism, mating tactic or environment harshness? Oikos 101, 376-384 (2003).</p>
+<p>Rees-Baylis, E., Wang, D., Li Richter, X.-Y. &amp; de Vries, C. Asymmetric life-history trade-offs shape sex-biased longevity patterns. Nature Communications 17, 6841 (2026).</p>
+<p>Owens, I. P. F. &amp; Bennett, P. M. Mortality Costs of Parental Care and Sexual Dimorphism in Birds. Proceedings of the Royal Society of London. Series B: Biological Sciences 257, 1-8 (1997).</p>
+<p>Williams, G. C. Natural Selection, the Costs of Reproduction, and a Refinement of Lack&#x27;s Principle. The American Naturalist 100, 687-690 (1966).</p>
+<p>Rowe, L. &amp; Houle, D. The lek paradox and the capture of genetic variance by condition dependent traits. Proceedings of the Royal Society of London. Series B: Biological Sciences 263, 1415-1421 (1996).</p>
+<p>Jennions, M. D., Moller, A. P. &amp; Petrie, M. Sexually Selected Traits and Adult Survival: A Meta- Analysis. The Quarterly Review of Biology 76, 3-36 (2001).</p>
+<p>Van Noordwijk, A. J. &amp; de Jong, G. Acquisition and Allocation of Resources: Their Influence on Variation in Life History Tactics. The American Naturalist 128, 137-142 (1986).</p>
+<p>Choudhury, S. Divorce in birds: a review of the hypotheses. Animal Behaviour 50, 413-429 (1995).</p>
+<p>Henshaw, J. M., Kahn, A. T. &amp; Fritzsche, K. A rigorous comparison of sexual selection indexes via simulations of diverse mating systems. Proceedings of the National Academy of Sciences 113, E300-E308 (2016).</p>
+<p>Klug, H., Heuschele, J., Jennions, M. D. &amp; Kokko, H. The mismeasurement of sexual selection. Journal of Evolutionary Biology 23, 447-462 (2010).</p>
+<p>Wilson, A. J. &amp; Nussey, D. H. What is individual quality? An evolutionary perspective. Trends in Ecology &amp; Evolution 25, 207-214 (2010).</p>
+<p>Griffith, S. C., Owens, I. P. F. &amp; Thuman, K. A. Extra pair paternity in birds: a review of interspecific variation and adaptive function. Molecular Ecology 11, 2195-2212. (2026) (2002).</p>
+<p>Clutton-Brock, T. Sexual selection in females. Animal Behaviour 77, 3-11 (2009).</p>
+<p>Clutton-Brock, T. Mammalian Mating Systems. Proceedings of the Royal Society of London. Series B, Biological Sciences 236, 339-372 (1989).</p>
+<p>Stearns, S. C. The evolution of life histories. (Oxford University Press, Oxford, UK, 1992).</p>
+<p>Immonen, E., Hämäläinen, A., Schuett, W. &amp; Tarka, M. Evolution of sex-specific pace-of-life syn- dromes: genetic architecture and physiological mechanisms. en. Behavioral Ecology and Sociobiology 72, 60 (2018).</p>
+<p>Raz, N. et al. A damage accumulation model identifies distinct aging regimes across species. en. Nature Aging 6, 1330-1340 (2026).</p>
+<p>Charmantier, A. &amp; Garant, D. Environmental quality and evolutionary potential: lessons from wild populations. Proceedings of the Royal Society B: Biological Sciences 272, 1415-1425 (2005).</p>
+<p>Hahn, M. W., Peña-Garcia, Y. &amp; Wang, R. J. The &#x27;faulty male&#x27; hypothesis for sex-biased mutation and disease. Current Biology 33, R1166-R1172 (2023).</p>
+<p>Cohen, A. A., Coste, C. F. D., Li, X.-Y., Bourg, S. &amp; Pavard, S. Are trade-offs really the key drivers of ageing and life span? Functional Ecology 34, 153-166 (2020).</p>
+<p>Winder, L. A., Simons, M. J. &amp; Burke, T. No evidence for a trade-off between reproduction and survival in a meta-analysis across birds. eLife 12 (eds Valenzano, D. R. &amp; Weigel, D.) RP87018 (2025).</p>
+<p>Moorad, J. A., Chapman, T. &amp; Maklakov, A. A. Mutation Accumulation in Genes with Sex-Biased Fitness Effects: A Parsimonious Explanation for Sex Differeces in Lifespan and Ageing. EcoEvoRxiv (2025).</p>
+<p>Singh, P. et al. Why studying females reveals more about aging: The reproductive resilience hypoth- esis for the evolution of sex-specific aging. Cell 189, 4832-4856 (2026).</p>
+<p>Romano, A. et al. Annual egg productivity predicts female-biased mortality in avian species. Evo- lution 76, 2553-2565 (2022).</p>
+<p>Drake, E. D. et al. Sex-specific effects of early-life adversity on adult fitness in a wild mammal. Proceedings of the Royal Society B: Biological Sciences 292, 20250192 (2025).</p>
+<p>Garratt, M. et al. High juvenile mortality is associated with sex-specific adult survival and lifespan in wild roe deer. Current Biology 25, 759-763 (2015).</p>
+<p>Wilkin, T. A. &amp; Sheldon, B. C. Sex Differences in the Persistence of Natal Environmental Effects on Life Histories. Current Biology 19, 1998-2002 (2009).</p>
+<p>Cagan, A. et al. Somatic mutation rates scale with lifespan across mammals. Nature 604, 517-524 (2022).</p>
+<p>Ricklefs, R. E. &amp; Scheuerlein, A. Biological Implications of the Weibull and Gompertz Models of Aging. The Journals of Gerontology Series A: Biological Sciences and Medical Sciences 57, B69- B76 (2002).</p>
+<p>R Core Team. R: A Language and Environment for Statistical Computing https://www.R-project. org/ (R Foundation for Statistical Computing, Vienna, Austria, 2024).</p>
+<p>Wickham, H. et al. Welcome to the tidyverse. Journal of Open Source Software 4, 1686 (2019).</p>
+<p>Pedersen, T. L. patchwork: The Composer of Plots https : / / CRAN . R -project . org / package = patchwork (2024).</p>
+<p>Figure1. Schematic overview of model. (a) Each individual carries an evolving allocation trait for each sex (a m and a f ) and expresses the one matching its sex (a s ), which determines the proportion of resources allocated to mating effort (a s ) versus somatic maintenance (1 -a s ). Somatic damage accumulates linearly with age, more slowly when a s is lower (greater investment in maintenance), which increases survival at each age and thus life expectancy. However, a lower a s also reduces the probability of being selected from the mating pool to join a mating group and reproduce each year. We vary two axes of mating system: the degree of polygyny, i.e., the number of females per male in a mating group (h), and sequential mating, i.e., whether individuals of a given sex can join more than one mating group in a year. The number of mating groups formed per year is G = η min(N m , N f /h), where η is the mating efficiency (the maximum proportion of the limiting sex that can mate) and N m and N f are the number of males and females in the mating pool. Each group consists of one male and h females, and each female produces one offspring per group, so a male sires h offspring per group he joins but increasing h generally reduces the number of groups. Without sequential mating, each individual joins at most one group per year; under male sequential mating, males return to the mating pool after reproducing in a group and can be selected again; under two-sex sequential mating, both sexes can. (b) In the baseline model, individual quality, the total amount of resources an individual has to allocate in the trade-off, is fixed at q = 1 for all individuals. We then allow quality to vary among individuals, with genetic and environmental components: q = ϕ g q g + (1 -ϕ g )q e , where q g is a heritable, evolving genetic component, q e is an environmental component drawn independently at birth, and ϕ g sets the relative contribution of the genetic component (ϕ g = 0, entirely environmental; ϕ g = 1, entirely genetic). See Methods for further details.</p>
+<p>Figure 3. Sex-specific opportunity for sexual selection and selection on mating allocation. (a) Opportunity for sexual selection, measured as the variance in mating success divided by mean mating success squared, calculated for each sex and replicate (n = 10) from mating success in one year. (b) Relative reproductive success in one year, calculated as the number of offspring produced by an individual divided by the mean number produced by its sex in that replicate. For visualisation purposes, individuals are grouped into five bins containing approximately equal numbers of individuals based on mating allocation; circles show mean relative reproductive success within each bin and error bars show SE of the mean. Results are shown for h = 5 as an example. Note that these panels illustrate the reproductive component of selection on allocation using mating data from a single year; evolutionary outcomes in the full model also depend on survival, but because the allocation-survival relationship is identical between the sexes, it is not the source of allocation asymmetries.</p>
+<p>Figure 4. The net rate of damage accumulation reshapes the demographic consequences of sex differences in allocation. Columns show low (µ = 0.11) and high (µ = 0.2) baseline damage accumulation rates at fixed maximum repair rate (β = 0.05) without sequential mating. (a) Mean evolved male and female allocation to mating, (b) mean male and female life expectancy, and (c) relative female advantage in life expectancy across the number of females per male (h; x axis). Points show means from individual replicates (n = 10); black diamonds show the mean across replicates. (d) Per-step survival probability declines with cumulative damage in the same way for both sexes (grey curve; Eq. 5); points show each sex&#x27;s trajectory by age under its evolved mean allocation (for h = 5; see panel a). Dotted lines mark 50% survival probability, and t is the number of time steps each sex takes to reach it. (e) Resulting survivorship curves (l x ), with dashed vertical lines marking the life expectancy (e 0 ) for each sex, corresponding to the area under each curve.</p>
+<p>Figure 5. Genetic contribution to quality shapes evolved quality, allocation, and life expectancy. (a) Mean evolved male and female mating allocation, (b) mean male and female life expectancy, and (c) relative female advantage in life expectancy across the gradient of increasing genetic contribution to quality (ϕ g ). Points show individual replicate means and black diamonds show means across replicates (n = 10). (d) Phenotypic quality and its subcomponents, (e) evolved genetic quality and (f ) environmental quality, across the same gradient. Violin plots show the distribution of individual quality values, grey circles show mean quality within each replicate, and black diamonds show the mean across replicates. Results are shown for no sequential mating and h = 3.</p>
+<p>Table 1: Parameters used in the model and their default values (unless stated otherwise).Variance of environmental quality q e (mean = 1) 2</p>
+<p>1 . 2. Lower mating efficiency reduces sex difference in allocation and life expectancy via higher female evolved allocation. Figure conventions as in Fig.2(where η = 1), but data is for a reduced mating efficiency of η = 0.9.Increasing baseline damage accumulation rate (µ) reduces the magnitude of sex differences in life expectancy.</p>
+<p>3. Figure conventions as in Fig.2, but data is only for no sequential mating with maximum somatic repair rate β = 0.05.Increasing maximum somatic repair rate (β) increases the magnitude of sex differences in life expectancy.</p>
+<p>Figure conventions as in Fig 2, but data is only for no sequential mating with baseline damage accumulation rate µ = 0.2. Supplementary Figure 4. Replicate simulations with the same parameter settings can result in genetic quality being maintained or collapsing. Time trajectories of the genetic quality component (a, b) and overall quality (c, d) for two replicate simulations: replicate A (a, c), in which genetic quality is maintained by mutation-selection balance, and replicate B (b, d), in which genetic quality collapses. Grey points are values from 200 randomly sampled individuals each 500 time steps, and black lines are the mean across all individuals at that time point. The inset in (b) magnifies the period over which genetic quality declines. Data is for no sequential mating, h = 3, and ϕ g = 0.5.</p>
+<p>Figure conventions as in Fig 4 ,Supplementary Figure 7 .Supplementary Figure 8 .Supplementary Figure 9. but columns compare replicate simulations that evolved low vs high mean quality (n = 4 and n = 6 replicates, respectively; see Supplementary Fig.5), for h = 3 and ϕ g = 0.4 without sequential mating. Higher quality increases repair and so lowers the net rate of damage accumulation, as a lower µ does in Fig.4. Panels d-e are calculated from the mean allocation and mean quality of each class; in panel d, t is the number of time steps each sex takes to reach 50% per-step survival probability.Reduced negative mutational bias in genetic quality allows genetic quality to persist and evolve to high values at lower values of genetic contribution to quality ϕ g . Figure conventions as in Fig.5(where mutational bias θ q = -0.05), but data is for a reduced negative bias of θ q = -0.04.Reduced initial allocation trait values allows genetic quality to persist and evolve to high values at lower values of genetic contribution to quality ϕ g . Figure conventions as in Fig 5 (where initial allocation trait values are a m = a f = 0.5), but data is for lower initial allocation values of a m = a f = 0.1.Increased initial allocation trait values allows genetic quality to persist and evolve to high values at higher values of genetic contribution to quality ϕ g . Figureconventionsas in Fig.5(where initial allocation trait values are a m = a f = 0.5), but data is for higher initial allocation values of a m = a f = 0.9.</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
