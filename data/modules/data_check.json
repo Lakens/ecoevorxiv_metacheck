@@ -3,6 +3,7 @@
  "module": "data_check",
  "looked_at": [
   "15075_v1",
+  "16356_v4",
   "16394_v2",
   "16407_v1",
   "16411_v3",
@@ -483,6 +484,311 @@
      "column": "Include 1 / Exclude 0 (if not sure Include)",
      "label": "Problematic column name",
      "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    }
+   ]
+  },
+  {
+   "id": "16356_v4",
+   "title": "Identifiability and observational equivalence in soft-closure multinomial $N$-mixture models",
+   "url": "https://ecoevorxiv.org/repository/view/16356/",
+   "published": "2026-12-01T13:16:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 63 files: 37 data, 8 code, 12 documentation, 6 materials.\n-  We found 18 tabular data files and extracted 285 columns from 17 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata).\n-  1 R workspace file (`.RData`/`.rda`) contains no reusable tabular data — only fitted models or saved session objects. Such files need R (and the exact packages used) to open and are not machine-readable. Share the underlying data as CSV (or a documented `.sav`/`.dta`) with a codebook so it can be reused without R: cswa.rda. We ran automated data-quality checks on 285 columns; 9 columns have at least one potential issue (8 columns whose names become identical when special characters are removed; 8 columns with numeric values stored as text; 1 column with no observed values (entirely empty)).",
+   "findings": [
+    {
+     "file": "model_results.csv",
+     "column": "boundary",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "k3_empirical",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"mean\""
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "k3_empirical",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"k3_empirical\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "k3_empirical",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"std\""
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "k3_empirical",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"k3_empirical\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "k3_empirical",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"count\""
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "k3_empirical",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"k3_empirical\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "k3_true",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"mean\""
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "k3_true",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"k3_true\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "k3_true",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"std\""
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "k3_true",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"k3_true\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "k3_true",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"count\""
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "k3_true",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"k3_true\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "r3_empirical",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"mean\""
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "r3_empirical",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"r3_empirical\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "r3_empirical",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"std\""
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "r3_empirical",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"r3_empirical\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "r3_empirical",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"count\""
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "r3_empirical",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"r3_empirical\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "r3_true_reference",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"mean\""
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "r3_true_reference",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"r3_true_reference\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "r3_true_reference",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"std\""
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "r3_true_reference",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"r3_true_reference\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "r3_true_reference",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"count\""
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "r3_true_reference",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"r3_true_reference\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "k3_predicted_MPNc",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"mean\""
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "k3_predicted_MPNc",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"k3_predicted_MPNc\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "k3_predicted_MPNc",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"std\""
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "k3_predicted_MPNc",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"k3_predicted_MPNc\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "k3_predicted_MPNc",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"count\""
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "k3_predicted_MPNc",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"k3_predicted_MPNc\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "r3_predicted_MPNc",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"mean\""
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "r3_predicted_MPNc",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"r3_predicted_MPNc\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "r3_predicted_MPNc",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"std\""
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "r3_predicted_MPNc",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"r3_predicted_MPNc\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "r3_predicted_MPNc",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"count\""
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "r3_predicted_MPNc",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"r3_predicted_MPNc\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "k3_predicted_CRTE",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"mean\""
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "k3_predicted_CRTE",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"k3_predicted_CRTE\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "k3_predicted_CRTE",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"std\""
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "k3_predicted_CRTE",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"k3_predicted_CRTE\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "k3_predicted_CRTE",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"count\""
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "k3_predicted_CRTE",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"k3_predicted_CRTE\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "r3_predicted_CRTE",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"mean\""
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "r3_predicted_CRTE",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"r3_predicted_CRTE\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "r3_predicted_CRTE",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"std\""
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "r3_predicted_CRTE",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"r3_predicted_CRTE\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "r3_predicted_CRTE",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"count\""
+    },
+    {
+     "file": "third_order_summary.csv",
+     "column": "r3_predicted_CRTE",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"r3_predicted_CRTE\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
     }
    ]
   }

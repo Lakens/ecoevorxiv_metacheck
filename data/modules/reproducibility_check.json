@@ -3,6 +3,7 @@
  "module": "reproducibility_check",
  "looked_at": [
   "15075_v1",
+  "16356_v4",
   "16394_v2",
   "16407_v1",
   "16411_v3",
@@ -41,6 +42,30 @@
     }
    ],
    "scripts": 1
+  },
+  {
+   "id": "16356_v4",
+   "title": "Identifiability and observational equivalence in soft-closure multinomial $N$-mixture models",
+   "url": "https://ecoevorxiv.org/repository/view/16356/",
+   "published": "2026-12-01T13:16:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "paper_simulation_outputs.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "paper_simulation_outputs.py: error: the following arguments are required: --out",
+     "missing_files": null
+    },
+    {
+     "file": "softclosure.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "softclosure.py: error: the following arguments are required: command",
+     "missing_files": null
+    }
+   ],
+   "scripts": 6
   }
  ]
 }
