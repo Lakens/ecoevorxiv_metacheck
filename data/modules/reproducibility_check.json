@@ -4,6 +4,7 @@
  "looked_at": [
   "15075_v1",
   "16272_v1",
+  "16286_v1",
   "16330_v3",
   "16345_v1",
   "16346_v1",
@@ -261,6 +262,72 @@
     }
    ],
    "scripts": 5
+  },
+  {
+   "id": "16286_v1",
+   "title": "A cross-species correction for spatial confounding in joint species distribution models",
+   "url": "https://ecoevorxiv.org/repository/view/16286/",
+   "published": "2026-11-27T13:37:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "application_butterflies.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: Data files not found: ../data/Butterfly_PA.csv, ../data/Butterfly_LatLon_scaled.csv, ../data/Butterfly_Cov.csv Current working directory: /sandbox/application Download them from https://zenodo.org/records/1452066 (folder Datasets/Butterflies) and put them in /sandbox/data, or set DATA_DIR to…",
+     "missing_files": "butterfly_pa.csv, butterfly_cov.csv, butterfly_latlon_scaled.csv"
+    },
+    {
+     "file": "sensitivity_C3.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "woodland_species.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "check_results.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "make_figure.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "run_simulations.R",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "Error in dyn.load(lib) : unable to load shared object '/sandbox/simulations/tmb/TMBINLA_SFA_binary.so': /sandbox/simulations/tmb/TMBINLA_SFA_binary.so: failed to map segment from shared object",
+     "missing_files": null
+    },
+    {
+     "file": "summarise.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in eval(e, envir = env) : No results found in results/",
+     "missing_files": null
+    },
+    {
+     "file": "test_one.R",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "Error in dyn.load(lib) : unable to load shared object '/sandbox/simulations/tmb/TMBINLA_SFA_binary.so': /sandbox/simulations/tmb/TMBINLA_SFA_binary.so: failed to map segment from shared object",
+     "missing_files": null
+    }
+   ],
+   "scripts": 15
   }
  ]
 }
