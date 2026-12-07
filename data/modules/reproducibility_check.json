@@ -5,6 +5,7 @@
   "15075_v1",
   "16272_v1",
   "16286_v1",
+  "16303_v2",
   "16311_v1",
   "16321_v1",
   "16323_v3",
@@ -577,6 +578,107 @@
     }
    ],
    "scripts": 63
+  },
+  {
+   "id": "16303_v2",
+   "title": "EcoCAT Assessment tool: supporting transparent, repeatable and accessible assessments for the Red List of Ecosystems",
+   "url": "https://ecoevorxiv.org/repository/view/16303/",
+   "published": "2026-11-26T16:06:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "app.R",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": null,
+     "missing_files": null
+    },
+    {
+     "file": "b1_eoo.Rmd",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'params' not found",
+     "missing_files": null
+    },
+    {
+     "file": "criterion_a.Rmd",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'params' not found",
+     "missing_files": null
+    },
+    {
+     "file": "distribution.Rmd",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'params' not found",
+     "missing_files": null
+    },
+    {
+     "file": "elevation.Rmd",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'params' not found",
+     "missing_files": null
+    },
+    {
+     "file": "get_classification.Rmd",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'params' not found",
+     "missing_files": null
+    },
+    {
+     "file": "headline_status.Rmd",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'params' not found",
+     "missing_files": null
+    },
+    {
+     "file": "protected_areas.Rmd",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'params' not found",
+     "missing_files": null
+    },
+    {
+     "file": "rainfall.Rmd",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'params' not found",
+     "missing_files": null
+    },
+    {
+     "file": "report_main.Rmd",
+     "outcome": "not_read",
+     "reason": "other",
+     "message": "metacheck could not read the file: cannot open the connection.",
+     "missing_files": null
+    },
+    {
+     "file": "temperature.Rmd",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'params' not found",
+     "missing_files": null
+    },
+    {
+     "file": "typology.Rmd",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'params' not found",
+     "missing_files": null
+    },
+    {
+     "file": "01-ecocat-case-studies-data.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in download.file(file.path(base, basename(f)), f, mode = \"wb\") : cannot open URL 'https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/Hansen_GFC-2025-v1.13_treecover2000_10S_040E.tif'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 50
   }
  ]
 }
