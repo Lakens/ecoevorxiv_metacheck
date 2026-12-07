@@ -3,6 +3,7 @@
  "module": "data_check",
  "looked_at": [
   "15075_v1",
+  "16263_v1",
   "16265_v1",
   "16272_v1",
   "16275_v1",
@@ -1623,6 +1624,425 @@
      "column": null,
      "label": "binary",
      "detail": "1 column is empty or has a blank header."
+    }
+   ]
+  },
+  {
+   "id": "16263_v1",
+   "title": "Microalgae and cyanobacteria on exposed mangrove surfaces",
+   "url": "https://ecoevorxiv.org/repository/view/16263/",
+   "published": "2026-11-25T13:55:00Z",
+   "report_page": false,
+   "light": "yellow",
+   "summary": "-  1 file could not be downloaded, so the checks did not see it.\n-  We classified 6 files: 2 data, 1 code, 2 documentation, 1 unknown.\n-  We found 2 tabular data files and extracted 383 columns from 2 of them.\n-  We grouped the files into 2 study groups (ex1, ex2), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 383 columns; 18 columns have at least one potential issue (8 columns with inconsistent category casing; 7 columns with no observed values (entirely empty); 2 columns with numeric values stored as text; 1 column of free text that may contain personal detail). 3 of 3 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx [Included_reports_index]",
+     "column": "journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: PloS one/PLOS ONE; Scientific reports/Scientific Reports"
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx [Legacy_adjustment]",
+     "column": "year",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx [Legacy_adjustment]",
+     "column": "doi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx [Legacy_adjustment]",
+     "column": "source_url",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx [Legacy_adjustment]",
+     "column": "source_access_state",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx [Published_taxon_tables]",
+     "column": "name_as_reported",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Achnanthes brevipes var. Intermedia/Achnanthes brevipes var. intermedia; Cocconeis scutellum var. Parva/Cocconeis scutellum var. parva"
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx [Report_version_links]",
+     "column": "matched_existing_baseline_canonical_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx [Scientific_extraction]",
+     "column": "journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: PloS one/PLOS ONE; Scientific reports/Scientific Reports"
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx [Sequence_annotations]",
+     "column": "strain",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx [Species_index]",
+     "column": "organism_group",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Cyanobacteria/cyanobacteria"
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx [Species_index]",
+     "column": "references",
+     "label": "Numeric as text",
+     "detail": "Column is 80% numeric but 16 values cannot be parsed: \"13;42\", \"30;31\", \"11;41\", \"13;30\", \"14;42\", \"13;31\", \"13;14\", \"49;57\", \"15;30;41\", \"30;42\""
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx [Taxon_evidence_records]",
+     "column": "name_as_reported",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Achnanthes brevipes var. Intermedia/Achnanthes brevipes var. intermedia"
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx [Taxon_evidence_records]",
+     "column": "unvalidated_backbone_status",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: accepted/ACCEPTED"
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx [Taxon_evidence_records]",
+     "column": "organism_group",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: cyanobacteria/Cyanobacteria"
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx [Taxon_evidence_records]",
+     "column": "gbif_note",
+     "label": "Empty column",
+     "detail": "Column is empty: all 738 values are missing."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx [Citation_crosswalk]",
+     "column": "year_label",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 2 values cannot be parsed: \"2024b\", \"2024a\""
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx [References]",
+     "column": "apa_reference",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 286 characters, 100% distinct, 15% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "EVIDENCE_RECHECK_20261102.xlsx [Nomenclature]",
+     "column": "registry_status_as_archived",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: accepted/ACCEPTED"
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "INDEX",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Consistency_corrections",
+     "detail": "11 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Application_appraisal",
+     "detail": "19 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Application_links",
+     "detail": "5 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Catalogue_completeness",
+     "detail": "5 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "CPC_comparison",
+     "detail": "17 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Excluded_reports",
+     "detail": "14 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Habitat_count_flags",
+     "detail": "10 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Included_reports_index",
+     "detail": "9 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Legacy_adjustment",
+     "detail": "12 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Legacy_adjustment",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "New_application_evidence",
+     "detail": "13 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Nomenclature_sources",
+     "detail": "4 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Preprints_separate",
+     "detail": "14 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "PRISMA_counts_reconciled",
+     "detail": "2 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Publication_cutoff",
+     "detail": "9 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Published_taxon_tables",
+     "detail": "7 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Application_quantitative",
+     "detail": "10 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Report_group_decisions",
+     "detail": "14 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Report_source_roles",
+     "detail": "8 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Report_version_links",
+     "detail": "13 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Report_version_links",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Reports_not_retrieved",
+     "detail": "14 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Resolution_of_183_reports",
+     "detail": "11 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Review_process",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Scientific_extraction",
+     "detail": "24 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Search_strategies_executed",
+     "detail": "9 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Sequence_annotations",
+     "detail": "20 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Sequence_annotations",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Source_status_verification",
+     "detail": "8 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Species_index",
+     "detail": "13 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Study_appraisal",
+     "detail": "20 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Application_searches",
+     "detail": "9 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Web_searches",
+     "detail": "6 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Habitat_physiology_application",
+     "detail": "10 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Taxon_evidence_records",
+     "detail": "59 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Taxon_evidence_records",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "PRISMA_checklist",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Citation_crosswalk",
+     "detail": "4 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "References",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Image_credits",
+     "detail": "9 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Habitat_summary",
+     "detail": "2 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "SUPPLEMENTARY_DATA.xlsx",
+     "column": null,
+     "label": "Data_notes",
+     "detail": "1 cell uses fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "EVIDENCE_RECHECK_20261102.xlsx",
+     "column": null,
+     "label": "Claims",
+     "detail": "12 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "EVIDENCE_RECHECK_20261102.xlsx",
+     "column": null,
+     "label": "Targeted_sources",
+     "detail": "13 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "EVIDENCE_RECHECK_20261102.xlsx",
+     "column": null,
+     "label": "Nomenclature",
+     "detail": "14 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "EVIDENCE_RECHECK_20261102.xlsx",
+     "column": null,
+     "label": "Material_links",
+     "detail": "7 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "EVIDENCE_RECHECK_20261102.xlsx",
+     "column": null,
+     "label": "Presentation_map",
+     "detail": "10 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "EVIDENCE_RECHECK_20261102.xlsx",
+     "column": null,
+     "label": "Endpoint_data",
+     "detail": "8 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "DATA_DICTIONARY.xlsx",
+     "column": null,
+     "label": "Data dictionary",
+     "detail": "192 cells use fill colour to encode information; colour is lost on CSV export."
     }
    ]
   }

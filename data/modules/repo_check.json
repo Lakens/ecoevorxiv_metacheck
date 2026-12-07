@@ -3,6 +3,7 @@
  "module": "repo_check",
  "looked_at": [
   "15075_v1",
+  "16263_v1",
   "16265_v1",
   "16272_v1",
   "16275_v1",
@@ -135,6 +136,16 @@
    "report_page": true,
    "light": "red",
    "summary": "-  We found 89 files in 1 repository.\n-  We found 2 README files and 0 repositories without READMEs.\n-  We found 38 file naming problems to fix.\n-  We left out 1528 files that do not belong in a repository: operating system (1067), R history (1), RStudio session files (460). Remove them from the repository.",
+   "findings": []
+  },
+  {
+   "id": "16263_v1",
+   "title": "Microalgae and cyanobacteria on exposed mangrove surfaces",
+   "url": "https://ecoevorxiv.org/repository/view/16263/",
+   "published": "2026-11-25T13:55:00Z",
+   "report_page": false,
+   "light": "yellow",
+   "summary": "-  We found 6 files in 2 repositories. The paper cites https://doi.org/10.17632/hd3hkw9yv4.1 only in its reference list; we checked it as the authors' deposit for this paper. Linking it in the data availability statement as well makes it easier to find.\n-  We found 1 README file and 1 repository without READMEs.\n-  We found 1 archive file.",
    "findings": []
   }
  ]
