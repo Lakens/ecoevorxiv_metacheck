@@ -4,6 +4,7 @@
  "looked_at": [
   "15075_v1",
   "16330_v3",
+  "16345_v1",
   "16346_v1",
   "16356_v4",
   "16384_v2",
@@ -819,6 +820,569 @@
      "column": "longitude",
      "label": "Geographic coordinates",
      "detail": "Column name suggests geographic coordinates. Review before sharing."
+    }
+   ]
+  },
+  {
+   "id": "16345_v1",
+   "title": "First use of internal heart rate bio-loggers in the European eel (Anguilla anguilla)",
+   "url": "https://ecoevorxiv.org/repository/view/16345/",
+   "published": "2026-11-27T14:10:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 72 files: 38 data, 10 code, 3 documentation, 13 materials, 8 output.\n-  We found 38 tabular data files and extracted 466 columns from 30 of them.\n-  We grouped the files into 4 study groups (ex1, ex2, ex3, pilot1).\n-  8 files read as a table but are not a usable rectangular dataset (Biologger_MM: output/MHL1024 - run 1/0-5MHL1024.DAT: 100% of columns are free text, not variables; Biologger_MM: output/MHL1024 - run 2/0-6MHL1024.DAT: 100% of columns are free text, not variables; Biologger_MM: output/MHL1060 - run 1/0-3MHL1060.DAT: 100% of columns are free text, not variables; Biologger_MM: output/MHL1060 - run 2/0-4MHL1060.DAT: 100% of columns are free text, not variables; m9.figshare.35142109: output/MHL1024 - run 1/0-5MHL1024.DAT: 100% of columns are free text, not variables; m9.figshare.35142109: output/MHL1024 - run 2/0-6MHL1024.DAT: 100% of columns are free text, not variables; m9.figshare.35142109: output/MHL1060 - run 1/0-3MHL1060.DAT: 100% of columns are free text, not variables; m9.figshare.35142109: output/MHL1060 - run 2/0-4MHL1060.DAT: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: Biologger_MM: output/MHL1024 - run 1/0-5MHL1024.DAT, Biologger_MM: output/MHL1024 - run 2/0-6MHL1024.DAT, Biologger_MM: output/MHL1060 - run 1/0-3MHL1060.DAT, Biologger_MM: output/MHL1060 - run 2/0-4MHL1060.DAT, m9.figshare.35142109: output/MHL1024 - run 1/0-5MHL1024.DAT, m9.figshare.35142109: output/MHL1024 - run 2/0-6MHL1024.DAT, m9.figshare.35142109: output/MHL1060 - run 1/0-3MHL1060.DAT, m9.figshare.35142109: output/MHL1060 - run 2/0-4MHL1060.DAT. We ran automated data-quality checks on 466 columns; 88 columns have at least one potential issue (60 columns with no observed values (entirely empty); 22 columns with values in a legacy (non-UTF-8) encoding; 10 columns with inconsistent category casing).",
+   "findings": [
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "InsamlingID",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "VattenNamn",
+     "label": "Mixed encoding",
+     "detail": "75 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "Plats",
+     "label": "Mixed encoding",
+     "detail": "75 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "S99TM_N_Plats",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "S99TM_E_Plats",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "WgS84_N_Plats",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "WgS84_E_Plats",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "Årtal2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "InsamlMetod",
+     "label": "Mixed encoding",
+     "detail": "189 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "Ansvarig",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "AnmInsamling",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "IndividID",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "Art",
+     "label": "Mixed encoding",
+     "detail": "184 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "FångstDatumOsäkerhet",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "Åldersprov",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "Provkod",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "KvalitetMätn1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "Behandling",
+     "label": "Mixed encoding",
+     "detail": "189 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "Skada",
+     "label": "Mixed encoding",
+     "detail": "30 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "Mage",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Tom/tom"
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "Mage",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "Stadium",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: halvblank/Halvblank; Blankål/blankål"
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "Stadium",
+     "label": "Mixed encoding",
+     "detail": "133 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "genprov",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "FångstPlats",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "UtsattDatum",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "MärkeNr",
+     "label": "Mixed encoding",
+     "detail": "3 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "Märkning2",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Biologger/BioloGGer"
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "OtoKemi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "PlattaNr",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "AlizMärkn",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "SrBaMärkn",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "SrMärkn",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "ÖvrigProvtagning",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "Neuromaster",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Nej/nej; Ja/ja"
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "HöBr",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "FörekomstAnguillicola",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Ja/ja; Nej/nej"
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "AnmIndivid",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "Instrument",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "Preparering",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "Läsare",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "Analysdatum",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "ÅlderDagar",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "Pluszon",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "ÅlderAlt",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
+     "column": "AnmÅlder",
+     "label": "Mixed encoding",
+     "detail": "118 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "InsamlingID",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "VattenNamn",
+     "label": "Mixed encoding",
+     "detail": "75 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "Plats",
+     "label": "Mixed encoding",
+     "detail": "75 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "S99TM_N_Plats",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "S99TM_E_Plats",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "WgS84_N_Plats",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "WgS84_E_Plats",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "Årtal2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "InsamlMetod",
+     "label": "Mixed encoding",
+     "detail": "189 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "Ansvarig",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "AnmInsamling",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "IndividID",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "Art",
+     "label": "Mixed encoding",
+     "detail": "184 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "FångstDatumOsäkerhet",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "Åldersprov",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "Provkod",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "KvalitetMätn1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "Behandling",
+     "label": "Mixed encoding",
+     "detail": "189 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "Skada",
+     "label": "Mixed encoding",
+     "detail": "30 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "Mage",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Tom/tom"
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "Mage",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "Stadium",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: halvblank/Halvblank; Blankål/blankål"
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "Stadium",
+     "label": "Mixed encoding",
+     "detail": "133 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "genprov",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "FångstPlats",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "UtsattDatum",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "MärkeNr",
+     "label": "Mixed encoding",
+     "detail": "3 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "Märkning2",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Biologger/BioloGGer"
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "OtoKemi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "PlattaNr",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "AlizMärkn",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "SrBaMärkn",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "SrMärkn",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "ÖvrigProvtagning",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "Neuromaster",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Nej/nej; Ja/ja"
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "HöBr",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "FörekomstAnguillicola",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Ja/ja; Nej/nej"
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "AnmIndivid",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "Instrument",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "Preparering",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "Läsare",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "Analysdatum",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "ÅlderDagar",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "Pluszon",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "ÅlderAlt",
+     "label": "Empty column",
+     "detail": "Column is empty: all 189 values are missing."
+    },
+    {
+     "file": "m9.figshare.35142109: output/dissektion-excell-Biologger.csv",
+     "column": "AnmÅlder",
+     "label": "Mixed encoding",
+     "detail": "118 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
     }
    ]
   }

@@ -4,6 +4,7 @@
  "looked_at": [
   "15075_v1",
   "16330_v3",
+  "16345_v1",
   "16346_v1",
   "16356_v4",
   "16384_v2",
@@ -235,6 +236,30 @@
     }
    ],
    "scripts": 25
+  },
+  {
+   "id": "16345_v1",
+   "title": "First use of internal heart rate bio-loggers in the European eel (Anguilla anguilla)",
+   "url": "https://ecoevorxiv.org/repository/view/16345/",
+   "published": "2026-11-27T14:10:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "4_Battery_and_memory_usage.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'outputdir' not found",
+     "missing_files": null
+    },
+    {
+     "file": "5_Descriptive_results_and_Figures_Biologger_methods_manus.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in simulateResiduals(m_final) : could not find function \"simulateResiduals\"",
+     "missing_files": null
+    }
+   ],
+   "scripts": 5
   }
  ]
 }
