@@ -3,6 +3,7 @@
  "module": "repo_check",
  "looked_at": [
   "15075_v1",
+  "16272_v1",
   "16330_v3",
   "16345_v1",
   "16346_v1",
@@ -90,6 +91,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 72 files in 3 repositories.\n-  We found 0 README files and 3 repositories without READMEs.\n-  We found 1 file with a naming suggestion.",
+   "findings": []
+  },
+  {
+   "id": "16272_v1",
+   "title": "Lack of consistent relaxation of selection in avian mitochondrial protein-coding genes following repeated independent losses of flight",
+   "url": "https://ecoevorxiv.org/repository/view/16272/",
+   "published": "2026-11-27T13:39:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 367 files in 1 repository.\n-  The paper links to or names a repository registered at re3data.org (GenBank), which we list but cannot read.\n-  We found 2 README files and 0 repositories without READMEs.\n-  We could not classify 40 files.\n-  We found 15 file naming problems to fix.",
    "findings": []
   }
  ]

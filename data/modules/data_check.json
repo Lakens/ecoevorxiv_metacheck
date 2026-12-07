@@ -3,6 +3,7 @@
  "module": "data_check",
  "looked_at": [
   "15075_v1",
+  "16272_v1",
   "16330_v3",
   "16345_v1",
   "16346_v1",
@@ -1383,6 +1384,53 @@
      "column": "AnmÅlder",
      "label": "Mixed encoding",
      "detail": "118 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    }
+   ]
+  },
+  {
+   "id": "16272_v1",
+   "title": "Lack of consistent relaxation of selection in avian mitochondrial protein-coding genes following repeated independent losses of flight",
+   "url": "https://ecoevorxiv.org/repository/view/16272/",
+   "published": "2026-11-27T13:39:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 367 files: 112 data, 3 code, 29 documentation, 26 materials, 157 output, 40 unknown.\n-  We found 19 tabular data files and extracted 90 columns from 19 of them.\n-  We grouped the files into 1 study group (ex1), plus 2 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 90 columns; 5 columns have at least one potential issue (4 columns whose name contains file-illegal characters or is excessively long; 1 column with numeric values stored as text). 1 of 2 spreadsheet files has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "FEL_WITH_FDR_CORRECTION_TABLE.xlsx",
+     "column": "Positive selection (p<0.1)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"<\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "FEL_WITH_FDR_CORRECTION_TABLE.xlsx",
+     "column": "Positive selection (q<0.1, FDR)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"<\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "FEL_WITH_FDR_CORRECTION_TABLE.xlsx",
+     "column": "Purifying selection (p<0.1)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"<\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "FEL_WITH_FDR_CORRECTION_TABLE.xlsx",
+     "column": "Purifying selection (q<0.1, FDR)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"<\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "length_gap_summary.csv",
+     "column": "gap_missing_welch_pvalue",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"NA (identical values)\""
+    },
+    {
+     "file": "RELAX_WITH_FDR_CORRECTION_TABLE.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "6 fully empty rows inside the data range."
     }
    ]
   }

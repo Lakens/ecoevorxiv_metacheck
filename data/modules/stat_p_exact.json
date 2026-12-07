@@ -3,6 +3,7 @@
  "module": "stat_p_exact",
  "looked_at": [
   "15075_v1",
+  "16272_v1",
   "16330_v3",
   "16345_v1",
   "16346_v1",
@@ -91,6 +92,22 @@
     {
      "sentence": "In the selected generalized linear model, both tagging event (X 24= 19.343, p < 0.001) and surgeon (X 24 = 16.135, p < 0.01) were significant predictors of variation in the proportion of QI = 0 heart rate recordings.",
      "mark": "p < 0.01",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "16272_v1",
+   "title": "Lack of consistent relaxation of selection in avian mitochondrial protein-coding genes following repeated independent losses of flight",
+   "url": "https://ecoevorxiv.org/repository/view/16272/",
+   "published": "2026-11-27T13:39:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 4 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Codon sites with a p-value < 0.1 were considered to be under significant positive or negative selection.",
+     "mark": "p-value < 0.1",
      "note": "imprecise"
     }
    ]
