@@ -5,6 +5,7 @@
   "15075_v1",
   "16272_v1",
   "16286_v1",
+  "16291_v2",
   "16297_v1",
   "16303_v2",
   "16311_v1",
@@ -680,6 +681,79 @@
     }
    ],
    "scripts": 50
+  },
+  {
+   "id": "16291_v2",
+   "title": "Plasticity in toxin acquisition modes shapes herbivore defence chemistry in the wild",
+   "url": "https://ecoevorxiv.org/repository/view/16291/",
+   "published": "2026-11-26T15:55:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "Toxin dispersion and hostplant use.Rmd",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in vegdist(comm_toxmat) : could not find function \"vegdist\"",
+     "missing_files": null
+    },
+    {
+     "file": "Panama_Brazil_3_Butterflies_Hsara_analysis.Rmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(pairwiseAdonis) : there is no package called ‘pairwiseAdonis’",
+     "missing_files": null
+    },
+    {
+     "file": "PB_Passiflora_5_Brazil plant analysis.Rmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(pairwiseAdonis) : there is no package called ‘pairwiseAdonis’",
+     "missing_files": null
+    },
+    {
+     "file": "PB_Passiflora_2_Analysing Passiflora CG composition differences.Rmd",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in geom_text_repel(data = allp_score_plot, aes(x = NMDS1 * 0.9, : could not find function \"geom_text_repel\"",
+     "missing_files": null
+    },
+    {
+     "file": "Panama_Brazil_4_Butterflies_Diulia analysis.Rmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(pairwiseAdonis) : there is no package called ‘pairwiseAdonis’",
+     "missing_files": null
+    },
+    {
+     "file": "PB_Passiflora_4_Panama plant analysis.Rmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(pairwiseAdonis) : there is no package called ‘pairwiseAdonis’",
+     "missing_files": null
+    },
+    {
+     "file": "ATL_Passiflora_1_2020_21.Rmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(pairwiseAdonis) : there is no package called ‘pairwiseAdonis’",
+     "missing_files": null
+    },
+    {
+     "file": "Panama_Brazil_2_Butterflies_Herato_analysis.Rmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(pairwiseAdonis) : there is no package called ‘pairwiseAdonis’",
+     "missing_files": null
+    },
+    {
+     "file": "ATL_butterflies_1_Herato_analysis.Rmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(pairwiseAdonis) : there is no package called ‘pairwiseAdonis’",
+     "missing_files": null
+    }
+   ],
+   "scripts": 14
   }
  ]
 }

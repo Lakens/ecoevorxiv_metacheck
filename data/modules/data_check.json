@@ -5,6 +5,7 @@
   "15075_v1",
   "16272_v1",
   "16286_v1",
+  "16291_v2",
   "16297_v1",
   "16303_v2",
   "16311_v1",
@@ -1465,6 +1466,161 @@
      "column": "latitude",
      "label": "Geographic coordinates",
      "detail": "Column name suggests geographic coordinates. Review before sharing."
+    }
+   ]
+  },
+  {
+   "id": "16291_v2",
+   "title": "Plasticity in toxin acquisition modes shapes herbivore defence chemistry in the wild",
+   "url": "https://ecoevorxiv.org/repository/view/16291/",
+   "published": "2026-11-26T15:55:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 89 files: 36 data, 15 code, 34 documentation, 4 materials.\n-  We found 35 tabular data files and extracted 487 columns from 35 of them.\n-  We grouped the files into 1 study group (ex1), plus 2 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 487 columns; 16 columns have at least one potential issue (12 columns whose name contains file-illegal characters or is excessively long; 2 columns that look like geographic coordinates; 2 columns with numeric values stored as text; 1 column with no observed values (entirely empty)). We detected demographic column for Gender. 2 of 35 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "PB_raw_Passiflora.xlsx",
+     "column": "pbif_rt",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"na\""
+    },
+    {
+     "file": "Kozak_2015_hostno.xlsx [list]",
+     "column": "###The list contains only Passiflora species represented in the phylogeny and Heliconius species with at least one Passiflora host in the tree (for calculation of Conservatism Ratios).",
+     "label": "Empty column",
+     "detail": "Column is empty: all 502 values are missing."
+    },
+    {
+     "file": "Kozak_2015_hostno.xlsx [list]",
+     "column": "###The list contains only Passiflora species represented in the phylogeny and Heliconius species with at least one Passiflora host in the tree (for calculation of Conservatism Ratios).",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 184 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Raw_ATL_Butterflies.xlsx",
+     "column": "latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Raw_ATL_Butterflies.xlsx",
+     "column": "longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "PB_passiflora_toxins2.xlsx",
+     "column": "pbif_rt",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"na\""
+    },
+    {
+     "file": "ATL_Herato_PERMNAOVA.xlsx",
+     "column": "Pr(>F)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "ATL_Passiflora_PERMANOVA.xlsx",
+     "column": "Pr(>F)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "PB_Brazil_PERMANOVA.xlsx",
+     "column": "Pr(>F)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "PB_Passiflora_PERMANOVA_location_species.xlsx",
+     "column": "Pr(>F)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "PB_Passiflora_PERMANOVA_location_season.xlsx",
+     "column": "Pr(>F)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "PB_Panama_PERMANOVA_species_season.xlsx",
+     "column": "Pr(>F)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "PB_Diulia_Panama_PERMANOVA.xlsx",
+     "column": "Pr(>F)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "PB_Diulia_PERMANOVA.xlsx",
+     "column": "Pr(>F)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "PB_Diulia_Brazil_PERMANOVA.xlsx",
+     "column": "Pr(>F)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "PB_Hsara_PERMANOVA.xlsx",
+     "column": "Pr(>F)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "PB_Herato_PERMANOVA.xlsx",
+     "column": "Pr(>F)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Raw_ATL_Passiflora.xlsx",
+     "column": null,
+     "label": "Sheet2",
+     "detail": "30 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Kozak_2015_hostno.xlsx",
+     "column": null,
+     "label": "table",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "Kozak_2015_hostno.xlsx",
+     "column": null,
+     "label": "table",
+     "detail": "79 columns are empty or have a blank header."
+    },
+    {
+     "file": "Kozak_2015_hostno.xlsx",
+     "column": null,
+     "label": "references",
+     "detail": "10 fully empty rows inside the data range."
+    },
+    {
+     "file": "Kozak_2015_hostno.xlsx",
+     "column": null,
+     "label": "table_recoded",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "Kozak_2015_hostno.xlsx",
+     "column": null,
+     "label": "list",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Kozak_2015_hostno.xlsx",
+     "column": null,
+     "label": "binary",
+     "detail": "1 column is empty or has a blank header."
     }
    ]
   }
