@@ -5,6 +5,7 @@
   "15075_v1",
   "16272_v1",
   "16286_v1",
+  "16321_v1",
   "16330_v3",
   "16345_v1",
   "16346_v1",
@@ -328,6 +329,247 @@
     }
    ],
    "scripts": 15
+  },
+  {
+   "id": "16321_v1",
+   "title": "Branching times and dispersal, not tree imbalance, govern the performance of phylogenetic community–environment methods",
+   "url": "https://ecoevorxiv.org/repository/view/16321/",
+   "published": "2026-11-27T13:35:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "29_clade_baseline.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in data.table::fread(file.path(\"data\", \"derived\", \"clade\", \"results.csv\"), : File 'data/derived/clade/results.csv' does not exist or is non-readable. getwd()=='/sandbox/pcps-sim'",
+     "missing_files": null
+    },
+    {
+     "file": "25_taxa_shuffle_imbalance.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in .checkTypos(e, names_x) : Object 'scenario' not found amongst [test, p_taxa]",
+     "missing_files": null
+    },
+    {
+     "file": "07_pilot_tree_shape.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in checkNumberOfLocalWorkers(workers) : Attempting to set up 16 localhost parallel workers with only 4 CPU cores available for this R process (per ‘system’), which could result in a 400% load. The hard limit is set to 300%. Overusing the CPUs has negative impact on the current R process, but …",
+     "missing_files": "tree_grid_k200.rds"
+    },
+    {
+     "file": "31_paired_contrasts.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in .checkTypos(e, names_x) : Object 'scenario' not found amongst [test, rep, p_max]",
+     "missing_files": null
+    },
+    {
+     "file": "17_run_clade.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": "tree_grid_k200.rds"
+    },
+    {
+     "file": "36_optima_uniform.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in .checkTypos(e, names_x) : Object 'scenario' not found amongst [test, p_max]",
+     "missing_files": null
+    },
+    {
+     "file": "18_formal_models.R",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error in args[[1]] : subscript out of bounds",
+     "missing_files": null
+    },
+    {
+     "file": "35_mean_structure.R",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error in args[[1]] : subscript out of bounds",
+     "missing_files": "brms_fit.rds"
+    },
+    {
+     "file": "19_shape_contrasts.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `purrr::map()`: ℹ In index: 1. Caused by error in `gzfile()`: ! cannot open the connection",
+     "missing_files": "brms_fit.rds"
+    },
+    {
+     "file": "38_raw_contrasts.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'data/derived/models/data/derived/models/paired_contrasts.csv' does not exist in current working directory: '/sandbox/pcps-sim'.",
+     "missing_files": "brms_fit.rds"
+    },
+    {
+     "file": "02_compare_published.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'data/derived/validation/duarte2016_reps1000.csv' does not exist in current working directory: '/sandbox/pcps-sim'.",
+     "missing_files": null
+    },
+    {
+     "file": "08_tree_stats.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in checkNumberOfLocalWorkers(workers) : Attempting to set up 16 localhost parallel workers with only 4 CPU cores available for this R process (per ‘system’), which could result in a 400% load. The hard limit is set to 300%. Overusing the CPUs has negative impact on the current R process, but …",
+     "missing_files": "tree_grid_k200.rds, portik2023_timetree.tre"
+    },
+    {
+     "file": "34_pilot_spatial_null.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in checkNumberOfLocalWorkers(workers) : Attempting to set up 16 localhost parallel workers with only 4 CPU cores available for this R process (per ‘system’), which could result in a 400% load. The hard limit is set to 300%. Overusing the CPUs has negative impact on the current R process, but …",
+     "missing_files": null
+    },
+    {
+     "file": "20_formal_models_layerB.R",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error in args[[1]] : subscript out of bounds",
+     "missing_files": null
+    },
+    {
+     "file": "30_h1_equivalence.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": "brms_fit.rds"
+    },
+    {
+     "file": "27_procrustes_variant.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(bysub, x, parent.frame()) : object 'scenario' not found",
+     "missing_files": null
+    },
+    {
+     "file": "32_prior_predictive.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `purrr::map()`: ℹ In index: 1. Caused by error in `gzfile()`: ! cannot open the connection",
+     "missing_files": "brms_fit.rds"
+    },
+    {
+     "file": "33_clade_age.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in data.table::fread(file.path(\"data\", \"derived\", \"clade\", \"results.csv\"), : File 'data/derived/clade/results.csv' does not exist or is non-readable. getwd()=='/sandbox/pcps-sim'",
+     "missing_files": null
+    },
+    {
+     "file": "10_calibrate_layerB.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "09_diag_s2sigma.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": "tree_grid_k200.rds"
+    },
+    {
+     "file": "26_prior_sensitivity.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": "brms_fit.rds"
+    },
+    {
+     "file": "14_gam_layerB.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in `res[keys]`: ! Can't subset columns that don't exist. ✖ Columns `scenario` and `n_spp` don't exist.",
+     "missing_files": null
+    },
+    {
+     "file": "11_pilot_layerB.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "39_clade_sensitivity.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": "tree_grid_k200.rds"
+    },
+    {
+     "file": "28_layerB_tree_shape.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(bysub, x, parent.frame()) : object 'cell' not found",
+     "missing_files": null
+    },
+    {
+     "file": "37_layerB_spatial.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in .checkTypos(e, names_x) : Object 'n_spp' not found amongst [archetype, test, p_max, n_dropped_sites]",
+     "missing_files": null
+    },
+    {
+     "file": "run_pipeline.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
+     "missing_files": null
+    },
+    {
+     "file": "05_tree_shape_empirical.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"r\") : cannot open the connection",
+     "missing_files": "portik2023_timetree.tre"
+    },
+    {
+     "file": "01_validate_layerA.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in checkNumberOfLocalWorkers(workers) : Attempting to set up 16 localhost parallel workers with only 4 CPU cores available for this R process (per ‘system’), which could result in a 400% load. The hard limit is set to 300%. Overusing the CPUs has negative impact on the current R process, but …",
+     "missing_files": null
+    },
+    {
+     "file": "16_pilot_clade.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": "tree_grid_k200.rds"
+    },
+    {
+     "file": "15_fig_layerB_cells.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in `dplyr::group_by()`: ! Must group by variables found in `.data`. Column `scenario` is not found. Column `n_spp` is not found. Column `cell` is not found.",
+     "missing_files": null
+    },
+    {
+     "file": "03_pnk_tree_spread.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in checkNumberOfLocalWorkers(workers) : Attempting to set up 16 localhost parallel workers with only 4 CPU cores available for this R process (per ‘system’), which could result in a 400% load. The hard limit is set to 300%. Overusing the CPUs has negative impact on the current R process, but …",
+     "missing_files": null
+    },
+    {
+     "file": "04_pnk_tree_shape.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'data/derived/validation/pnk2015_trees20_reps200.csv' does not exist in current working directory: '/sandbox/pcps-sim'.",
+     "missing_files": "pnk2015_trees20_reps200.csv"
+    }
+   ],
+   "scripts": 63
   }
  ]
 }

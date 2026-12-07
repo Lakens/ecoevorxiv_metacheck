@@ -5,6 +5,7 @@
   "15075_v1",
   "16272_v1",
   "16286_v1",
+  "16321_v1",
   "16330_v3",
   "16345_v1",
   "16346_v1",
@@ -54,6 +55,65 @@
     {
      "sentence": "Deaths were observed in all three groups including the control group; this suggests that MP was not the only stressor present in the system. Other external factors influenced the mortality of the nymphs during the experiment. Therefore, any deaths that occurred in any group could not solely be attributed to MP. One control nymph died before day 0, so the analysis covers the 11 nymphs alive at day 0: 3 in the control group, 4 in E1, and 4 in E2. Deaths after day 0 were 2/3 (67%) in the control group, 2/4 (50%) in E1, and 3/4 (75%) in E2. Survival did not differ significantly among groups (log-…",
      "note": "Not found: the alpha level, the power, the effect size, the effect size metric, the software."
+    }
+   ]
+  },
+  {
+   "id": "16321_v1",
+   "title": "Branching times and dispersal, not tree imbalance, govern the performance of phylogenetic community–environment methods",
+   "url": "https://ecoevorxiv.org/repository/view/16321/",
+   "published": "2026-11-27T13:35:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 12 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "The performance measures were the rejection rate of each test and the proportion of hits of each clade-recovery method across the 𝐾 = 1,000 replicates of a condition. The Monte Carlo standard error of a rate 𝑝 is √𝑝(1 -𝑝)/𝐾, which is 0.007 at 𝑝 = 0.05, so a 95% Monte Carlo interval around the nominal level falls within Bradley's liberal criterion (Bradley, 1978) for acceptable Type I error, [0.025, 0.075] (Table S2). We then modelled the rates aggregated by condition with beta-binomial models fitted in the R package brms v. 2.23.0 (Bürkner, 2017) with CmdStan v. 2.39.0 through cmdstanr v. 0.9…",
+     "note": "Not found: the sample size, the alpha level, the power, the effect size, the effect size metric."
+    },
+    {
+     "sentence": "the same design (without the PCC) and in the process-based simulations (file procrustes_rates.csv). At N = 100 and 200 with incidence data, and averaged over the Colless levels, the variant removed the increase of GLM PCPS2 in S2σ (raw rates 0.002-0.009 in the static simulations and 0.008-0.014 in the process-based simulations under species sorting, against 0.096-0.294 and 0.055-0.127 without Procrustes). However, it was conservative even without signal in σ (0.001-0.004 for GLM PCPS2 and 0.016-0.028 for GLM PCPS1 in S2 in the static simulations, against nominal 0.05), and it reduced the powe…",
+     "note": "Not found: the alpha level, the effect size, the effect size metric."
+    },
+    {
+     "sentence": "the same design (without the PCC) and in the process-based simulations (file procrustes_rates.csv). At N = 100 and 200 with incidence data, and averaged over the Colless levels, the variant removed the increase of GLM PCPS2 in S2σ (raw rates 0.002-0.009 in the static simulations and 0.008-0.014 in the process-based simulations under species sorting, against 0.096-0.294 and 0.055-0.127 without Procrustes). However, it was conservative even without signal in σ (0.001-0.004 for GLM PCPS2 and 0.016-0.028 for GLM PCPS1 in S2 in the static simulations, against nominal 0.05), and it reduced the powe…",
+     "note": "Not found: the alpha level, the effect size, the effect size metric."
+    },
+    {
+     "sentence": "the same design (without the PCC) and in the process-based simulations (file procrustes_rates.csv). At N = 100 and 200 with incidence data, and averaged over the Colless levels, the variant removed the increase of GLM PCPS2 in S2σ (raw rates 0.002-0.009 in the static simulations and 0.008-0.014 in the process-based simulations under species sorting, against 0.096-0.294 and 0.055-0.127 without Procrustes). However, it was conservative even without signal in σ (0.001-0.004 for GLM PCPS2 and 0.016-0.028 for GLM PCPS1 in S2 in the static simulations, against nominal 0.05), and it reduced the powe…",
+     "note": "Not found: the alpha level, the effect size, the effect size metric."
+    },
+    {
+     "sentence": "We assessed the sensitivity of each formal model to its priors by power-scaling (R package priorsense; Kallioinen et al., 2024), which estimates, without refitting, how much the posterior changes when the prior or the likelihood is raised to a power. The predicted rates were insensitive to the priors in almost every condition (Fig. S1a): the median sensitivity was 0.005-0.015 across models, and 0.2-5.2% of the conditions exceeded the 0.05 threshold of priorsense. Of these 140 conditions, 130 had raw rates below 0.1 or above 0.9 (Fig. S1b), where the likelihood is least informative on the logi…",
+     "note": "Not found: the sample size, the power, the effect size, the effect size metric."
+    },
+    {
+     "sentence": "Phylogenetic signal in niche breadth increased the rejection rate of only two tests (Fig. 2), even though the optima had no phylogenetic signal. Compared with the same scenario without signal (S2), and paired by tree, signal in σ (S2σ) increased the rejection Interestingly, the distribution of branching times, but not imbalance, changed the power of most tests (Fig. 3). At N = 100 in S3b, low γ reduced the power of GLM PCPS1 from 0.79 to 0.37 (raw contrast -0.42, 95% Monte Carlo interval -0.46 to -0.38) and that of the PCC from 0.99 to 0.72 (-0.27, -0.30 to -0.24), whereas the power of PERMAN…",
+     "note": "Not found: the sample size, the alpha level, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "Phylogenetic signal in niche breadth increased the rejection rate of only two tests (Fig. 2), even though the optima had no phylogenetic signal. Compared with the same scenario without signal (S2), and paired by tree, signal in σ (S2σ) increased the rejection Interestingly, the distribution of branching times, but not imbalance, changed the power of most tests (Fig. 3). At N = 100 in S3b, low γ reduced the power of GLM PCPS1 from 0.79 to 0.37 (raw contrast -0.42, 95% Monte Carlo interval -0.46 to -0.38) and that of the PCC from 0.99 to 0.72 (-0.27, -0.30 to -0.24), whereas the power of PERMAN…",
+     "note": "Not found: the sample size, the alpha level, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "Phylogenetic signal in niche breadth increased the rejection rate of only two tests (Fig. 2), even though the optima had no phylogenetic signal. Compared with the same scenario without signal (S2), and paired by tree, signal in σ (S2σ) increased the rejection Interestingly, the distribution of branching times, but not imbalance, changed the power of most tests (Fig. 3). At N = 100 in S3b, low γ reduced the power of GLM PCPS1 from 0.79 to 0.37 (raw contrast -0.42, 95% Monte Carlo interval -0.46 to -0.38) and that of the PCC from 0.99 to 0.72 (-0.27, -0.30 to -0.24), whereas the power of PERMAN…",
+     "note": "Not found: the sample size, the alpha level, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "most powerful test with low γ. The effect of γ also changed with N in opposite directions among tests, since the loss of GLM PCPS1 increased with N (-0.40 at N = 50 and -0.48 at N = 200 in S3b), whereas that of the PCC decreased (-0.46 at N = 50 and -0.07 at N = 200).Power in the process-based simulations (raw rates and 95% Monte Carlo intervals)Under species sorting without competition, power at N = 100 in S3b in Yule pool trees was 0.82 for GLM PCPS1, 0.85 for RDA PCPS, 0.87 for PERMANOVA, 0.92 for the Mantel test and 0.99 for the PCC, whereas GLM PCPS2 had almost no power (0.03), as in the…",
+     "note": "Not found: the alpha level, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "most powerful test with low γ. The effect of γ also changed with N in opposite directions among tests, since the loss of GLM PCPS1 increased with N (-0.40 at N = 50 and -0.48 at N = 200 in S3b), whereas that of the PCC decreased (-0.46 at N = 50 and -0.07 at N = 200).Power in the process-based simulations (raw rates and 95% Monte Carlo intervals)Under species sorting without competition, power at N = 100 in S3b in Yule pool trees was 0.82 for GLM PCPS1, 0.85 for RDA PCPS, 0.87 for PERMANOVA, 0.92 for the Mantel test and 0.99 for the PCC, whereas GLM PCPS2 had almost no power (0.03), as in the…",
+     "note": "Not found: the alpha level, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "most powerful test with low γ. The effect of γ also changed with N in opposite directions among tests, since the loss of GLM PCPS1 increased with N (-0.40 at N = 50 and -0.48 at N = 200 in S3b), whereas that of the PCC decreased (-0.46 at N = 50 and -0.07 at N = 200).Power in the process-based simulations (raw rates and 95% Monte Carlo intervals)Under species sorting without competition, power at N = 100 in S3b in Yule pool trees was 0.82 for GLM PCPS1, 0.85 for RDA PCPS, 0.87 for PERMANOVA, 0.92 for the Mantel test and 0.99 for the PCC, whereas GLM PCPS2 had almost no power (0.03), as in the…",
+     "note": "Not found: the alpha level, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "most powerful test with low γ. The effect of γ also changed with N in opposite directions among tests, since the loss of GLM PCPS1 increased with N (-0.40 at N = 50 and -0.48 at N = 200 in S3b), whereas that of the PCC decreased (-0.46 at N = 50 and -0.07 at N = 200).Power in the process-based simulations (raw rates and 95% Monte Carlo intervals)Under species sorting without competition, power at N = 100 in S3b in Yule pool trees was 0.82 for GLM PCPS1, 0.85 for RDA PCPS, 0.87 for PERMANOVA, 0.92 for the Mantel test and 0.99 for the PCC, whereas GLM PCPS2 had almost no power (0.03), as in the…",
+     "note": "Not found: the alpha level, the effect size, the effect size metric, the software."
     }
    ]
   }
