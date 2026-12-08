@@ -3,6 +3,7 @@
  "module": "codebook_check",
  "looked_at": [
   "15075_v1",
+  "16253_v1",
   "16263_v1",
   "16265_v1",
   "16272_v1",
@@ -186,6 +187,16 @@
    "report_page": false,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 383 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "16253_v1",
+   "title": "Terrestrial vertebrate environmental DNA in air, soil and water: a meta-analysis of detection and persistence",
+   "url": "https://ecoevorxiv.org/repository/view/16253/",
+   "published": "2026-11-25T13:24:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We parsed 30 variable definitions from codebook/README files.\n-  1 of 26 data columns (4%) is documented in a codebook; 25 are not.\n-  A codebook was found and parsed (30 variable definitions), but its variable names do not match the data columns, so the documentation could not be linked automatically (only 4% of columns matched). For example, the codebook documents ``es\\\\\\\\\\\\\\_id``, ``set``, ``comparison`` while the data has `es_id`, `set`, `comparison`. This often means the data holds computed scores or subscales while the codebook lists the underlying items. To make the codebook usable automatically, document variables under the exact names used in the data file (one row per data column), with a label and, for rating items, the response scale.",
    "findings": []
   }
  ]
