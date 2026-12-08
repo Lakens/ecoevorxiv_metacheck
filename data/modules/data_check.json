@@ -3,6 +3,7 @@
  "module": "data_check",
  "looked_at": [
   "15075_v1",
+  "16206_v1",
   "16211_v1",
   "16213_v1",
   "16220_v1",
@@ -4936,6 +4937,65 @@
      "column": "log_score",
      "label": "Empty column",
      "detail": "Column is empty: all 9 values are missing."
+    }
+   ]
+  },
+  {
+   "id": "16206_v1",
+   "title": "Measuring the Parity Continuum: Developing an Index of Temporal Reproductive Concentration",
+   "url": "https://ecoevorxiv.org/repository/view/16206/",
+   "published": "2026-11-19T12:01:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 23 files: 20 data, 1 code, 2 documentation.\n-  We found 11 tabular data files and extracted 153 columns from 11 of them.\n-  We grouped the files into 2 study groups (ex1, ex2), plus 2 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 153 columns; 4 columns have at least one potential issue (3 columns whose name contains file-illegal characters or is excessively long; 1 column with numeric values stored as text). 2 of 2 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "final_dataset_sheet1.csv",
+     "column": "fe",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 8 values cannot be parsed: \"a\", \"b\", \"c\", \"d\", \"f\", \"h\", \"i\", \"r\""
+    },
+    {
+     "file": "final_dataset_sheet1.csv",
+     "column": "weight on 25/4",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "final_dataset_sheet1.csv",
+     "column": "weight on 15/6",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "final_dataset_sheet1.csv",
+     "column": "weight on 20/7",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Supplement_1-cricket_size.xlsx",
+     "column": null,
+     "label": "read_me",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "Supplement_1-cricket_size.xlsx",
+     "column": null,
+     "label": "read_me",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Supplement_2-_the_first_three_egg_sacs_and_lifetime_reproductive_success.xlsx",
+     "column": null,
+     "label": "read_me",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "Supplement_2-_the_first_three_egg_sacs_and_lifetime_reproductive_success.xlsx",
+     "column": null,
+     "label": "read_me",
+     "detail": "1 column is empty or has a blank header."
     }
    ]
   }
