@@ -5,6 +5,7 @@
   "15075_v1",
   "16164_v1",
   "16176_v1",
+  "16204_v1",
   "16206_v1",
   "16209_v1",
   "16211_v1",
@@ -2016,6 +2017,23 @@
     }
    ],
    "scripts": 7
+  },
+  {
+   "id": "16204_v1",
+   "title": "Quantifying recorder effort, climate baselines, and urban infrastructure as drivers of the rosemary beetle invasion in the UK.",
+   "url": "https://ecoevorxiv.org/repository/view/16204/",
+   "published": "2026-11-19T08:50:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "Camericana_Code.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in `purrr::map2()`: ℹ In index: 1. ℹ With name: Camericana_Abundance_Model. Caused by error in `EvalDoubleFunObject()`: ! Error when reading the variable: 'combinom_disp_Link'. Please check data and parameters.",
+     "missing_files": null
+    }
+   ],
+   "scripts": 1
   }
  ]
 }
