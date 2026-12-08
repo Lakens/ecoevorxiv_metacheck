@@ -4,6 +4,7 @@
  "looked_at": [
   "15075_v1",
   "16220_v1",
+  "16229_v1",
   "16243_v2",
   "16245_v1",
   "16250_v1",
@@ -1494,6 +1495,30 @@
     }
    ],
    "scripts": 224
+  },
+  {
+   "id": "16229_v1",
+   "title": "From global evidence to local action: biodiversity impacts and mitigation for wind and solar farms in understudied regions",
+   "url": "https://ecoevorxiv.org/repository/view/16229/",
+   "published": "2026-11-20T07:05:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "main.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: Cannot open \"data_cache/Ecoregions2017/Ecoregions2017.shp\"; The file doesn't seem to exist.",
+     "missing_files": null
+    },
+    {
+     "file": "compare_gpkg_gipt.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: Cannot open \"data_cache/solar_all_2024q2_v1.gpkg\"; The file doesn't seem to exist.",
+     "missing_files": null
+    }
+   ],
+   "scripts": 13
   }
  ]
 }

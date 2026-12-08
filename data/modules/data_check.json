@@ -4,6 +4,7 @@
  "looked_at": [
   "15075_v1",
   "16220_v1",
+  "16229_v1",
   "16243_v2",
   "16245_v1",
   "16250_v1",
@@ -2186,6 +2187,2657 @@
      "column": "n_detections_occasion",
      "label": "Empty column",
      "detail": "Column is empty: all 320 values are missing."
+    }
+   ]
+  },
+  {
+   "id": "16229_v1",
+   "title": "From global evidence to local action: biodiversity impacts and mitigation for wind and solar farms in understudied regions",
+   "url": "https://ecoevorxiv.org/repository/view/16229/",
+   "published": "2026-11-20T07:05:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We classified 167 files: 44 data, 28 code, 87 documentation, 8 materials.\n-  We found 32 tabular data files and extracted 1026 columns from 32 of them.\n-  We grouped the files into 2 study groups (ex1, ex2), plus 6 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 1026 columns; 358 columns have at least one potential issue (166 columns with inconsistent category casing; 96 columns whose name contains file-illegal characters or is excessively long; 64 columns that look like geographic coordinates; 24 columns with no observed values (entirely empty); 24 columns of free text that may contain personal detail; 18 columns with numeric values stored as text; 12 columns with leading/trailing whitespace; 2 columns whose values look like personal information). 8 of 8 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Country/Area",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Project Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hubei Jianli Huanghu Fishing And Light Complementary solar farm/Hubei Jianli Huanghu Fishing and Light Complementary solar farm; Ruta Del Sol solar farm/Ruta del Sol solar farm"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Phase Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: future phases/Future phases/Future Phases; 2A/2a; a/A; extension/Extension; 1a/1A; 2b/2B; B/b; Main Project/Main project; Solar Thermal/solar thermal; Solar Thermal 1/Solar thermal 1; 1b/1B; multiple/Multiple; 3B/3b; floating/Floating; Solar/SOLAR; 3a/3A; 4a/4A; 4…"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Planta Solar Fotovoltaica San Marcos/Planta solar fotovoltaica San Marcos"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Operator",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: China Aviation Industry Renewable ENERGY/China Aviation Industry Renewable Energy; China Energy Conservation Solar Energy Technology/China Energy conservation Solar Energy Technology; Xi'an Longi Clean Energy/Xi'an LONGi Clean Energy; Shandong Electric POWER Engin…"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Operator Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Owner",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: CECEP Solar Energy Technology Co Ltd/Cecep Solar Energy Technology Co Ltd; Shanghai Zoesolar Energy Technology Co Ltd/Shanghai ZOESOLAR Energy Technology Co Ltd; China Energy Engineering Corp Ltd/China ENERGY Engineering Corp Ltd; Ningxia Power Investment Corp/Nin…"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Owner Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "City",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Sishili Gobi Area/Sishili Gobi area; Dongdatan area/Dongdatan Area; Yong'An/Yong'an; Wutumeiren/WutuMeiren; Hanyuan Sub-district/Hanyuan Sub-District; Montalto Di Castro/Montalto di Castro; Osa de la Vega/Osa De La Vega; North Las Vegas/North las Vegas"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Local area (taluk, county)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Yi'an District/Yi'An District; Qingxin District/Qingxin district; Qinnan District/Qinnan district; Rong'An/Rong'an; Youjiang District/Youjiang district; Luchuan/luchuan; Xin'an/Xin'An; Xian'An/Xian'an; Sihong/SIhong; Fengxian/fengxian; Tyne And Wear/Tyne and Wear;…"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Major area (prefecture, district)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Nilphamari district/Nilphamari District; Ma'anshan/Ma'Anshan; Lu'an/Lu'An; Koppal District/Koppal district; AFŞİN/Afşin"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "State/Province",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Valle Del Cauca/Valle del Cauca; Norte De Santander/Norte de Santander; Eastern province/Eastern Province; Comunidad Autónoma de Madrid/Comunidad autónoma de Madrid; KAHRAMANMARAŞ/Kahramanmaraş; Andijan region/Andijan Region; Namangan Region/Namangan region; Long …"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "State/Province",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Other IDs (unit/phase)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Wiki URL",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: https://www.gem.wiki/Hubei_Jianli_Huanghu_Fishing_And_Light_Complementary_solar_farm/https://www.gem.wiki/Hubei_Jianli_Huanghu_Fishing_and_Light_Complementary_solar_farm; https://www.gem.wiki/Ruta_Del_Sol_solar_farm/https://www.gem.wiki/Ruta_del_Sol_solar_farm"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Country/Area",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Project Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Gansu Suzhou Jiuquan Economic and Technological Development Zone Industrial Investment Rooftop solar project/Gansu Suzhou Jiuquan Economic and Technological Development Zone Industrial Investment rooftop solar project; Guangdong SPIC Xinhui District Rixing Stainle…"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Phase Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 1b/1B; Extension/extension; 1A/1a; 3a/3A; 3b/3B; North/NORTH; South/SOUTH; Gen 1/GEN 1; WEST/West"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 宁波恒威数控机床有限公司998kw分布式光伏发电项目/宁波恒威数控机床有限公司998kW分布式光伏发电项目; 浙江浙能长兴发电有限公司4.87Mwp光伏发电项目/浙江浙能长兴发电有限公司4.87MWP光伏发电项目"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Other Name(s)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Garredo Solar Complex/Garredo solar complex"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Operator",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Parque Solar Colombia Ii/Parque Solar Colombia II"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Operator Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Owner",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: QAir Group/Qair Group"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Owner Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "City",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Brzeziny/brzeziny; DeKalb/Dekalb; Warsaw/WARSAW"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Local area (taluk, county)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Tyne And Wear/Tyne and Wear; Dekalb County/DeKalb County; Fond Du Lac County/Fond du Lac County"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Major area (prefecture, district)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hausen/hausen"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "State/Province",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Valle Del Cauca/Valle del Cauca; Norte De Santander/Norte de Santander; Kherson Oblast/Kherson oblast"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "State/Province",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Other IDs (unit/phase)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Wiki URL",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: https://www.gem.wiki/Gansu_Suzhou_Jiuquan_Economic_and_Technological_Development_Zone_Industrial_Investment_Rooftop_solar_project/https://www.gem.wiki/Gansu_Suzhou_Jiuquan_Economic_and_Technological_Development_Zone_Industrial_Investment_rooftop_solar_project; htt…"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Project Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Ruta Del Sol solar farm/Ruta del Sol solar farm; Hubei Province Jingzhou Jianli Huanghu Fishing And Light Complementary solar farm/Hubei Province Jingzhou Jianli Huanghu Fishing and Light Complementary solar farm"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Phase Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 1A/1a; future phases/Future Phases/Future phases; 3A/3a; 1B/1b; 3b/3B; 4A/4a; 4B/4b; Extension/extension; 2A/2a; 2B/2b"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Planta Solar Fotovoltaica San Marcos/Planta solar fotovoltaica San Marcos"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Operator",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Besamandla PTY LTD/Besamandla Pty Ltd; Colombia Solar Corporación Internacional SAS/COLOMBIA SOLAR CORPORACIÓN INTERNACIONAL SAS; Lightsource BP/Lightsource bp; China Aviation Industry Renewable ENERGY CORP/China Aviation Industry Renewable Energy CORP; Xi'an Long…"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Operator Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Owner",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: QAir Group/Qair Group; Afrinergia Power Ltd/Afrinergia Power LTD; Ar Energía Chile SPA/Ar Energía Chile Spa; Putnam bridge/Putnam Bridge; Lightsource bp/LightSource BP/Lightsource BP; CECEP Solar Energy Technology CO LTD/Cecep Solar Energy Technology CO LTD; China…"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Owner Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "City",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: North Las Vegas/North las Vegas; Sishili Gobi Area/Sishili Gobi area; Dongdatan area/Dongdatan Area; Montalto Di Castro/Montalto di Castro; Osa de la Vega/Osa De La Vega"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Local area (taluk, county)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Yi'an District/Yi'An District; Xian'An/Xian'an; Sihong/SIhong; East Riding of Yorkshire/East Riding Of Yorkshire; Tyne And Wear/Tyne and Wear"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Major area (prefecture, district)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Yan'an/Yan'An; Nilphamari district/Nilphamari District; Koppal District/Koppal district"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "State/Province",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Valle del Cauca/Valle Del Cauca; Norte De Santander/Norte de Santander; Long An Province/Long An province; Eastern Province/Eastern province; Comunidad Autónoma de Madrid/Comunidad autónoma de Madrid"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "State/Province",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Other IDs (unit/phase)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Wiki URL",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: https://www.gem.wiki/Ruta_Del_Sol_solar_farm/https://www.gem.wiki/Ruta_del_Sol_solar_farm; https://www.gem.wiki/Hubei_Province_Jingzhou_Jianli_Huanghu_Fishing_And_Light_Complementary_solar_farm/https://www.gem.wiki/Hubei_Province_Jingzhou_Jianli_Huanghu_Fishing_an…"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "Project Name",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "Phase Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: North/NORTH; Gen 1/GEN 1; South/SOUTH; Extension/extension; 1A/1a; 1B/1b; 3A/3a; 3B/3b"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 浙江浙能长兴发电有限公司4.87Mwp光伏发电项目/浙江浙能长兴发电有限公司4.87MWP光伏发电项目"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "Other Name(s)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Garredo Solar Complex/Garredo solar complex"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "Operator",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Green Energy DS&E SAS/Green Energy Ds&E SAS; ABO Wind Renovables Colombia SAS/Abo Wind Renovables Colombia SAS; Electryon Power Colombia SAS/Electryon Power Colombia Sas; Due Capital And Services SAS/Due Capital and Services SAS; Parque Solar Colombia I SAS ESP/Pa…"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "Operator Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "Owner",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Qair Group/QAir Group"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "Owner Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "City",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: San Juan Del Cesar/San Juan del Cesar; DeKalb/Dekalb; Warsaw/WARSAW; Brzeziny/brzeziny"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "Local area (taluk, county)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Dekalb/DeKalb; Tyne And Wear/Tyne and Wear"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "State/Province",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Valle Del Cauca/Valle del Cauca; Santafe De Bogota D.C./Santafe De Bogota D.c.; Norte De Santander/Norte de Santander; Kherson Oblast/Kherson oblast"
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "State/Province",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "Other IDs (unit/phase)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Country/Area",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Project Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Ventos De Santa Eugenia wind farm/Ventos de Santa Eugenia wind farm; Ventos de São Januário wind farm/Ventos De São Januário wind farm; Fujian Zhangpu Liu'ao Offshore wind farm/Fujian Zhangpu Liu'Ao Offshore wind farm; Guangxi Xing'An Jieshou wind farm/Guangxi Xin…"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Phase Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Future phases/future phases/Future Phases; Expansion/expansion; A area/A Area; B area/B Area; Extension/extension; Repowering/repowering; 2A/2a; 2b/2B; 1A/1a; 2D/2d; Original/original"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Parque Eólico Mistral/Parque eólico Mistral; Parque Eólico Santa Cruz/Parque eólico Santa Cruz; Parque Eólico Sirius/Parque eólico Sirius; Parque Eólico Siroco/Parque eólico Siroco"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Other Name(s)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Repowering/repowering; Bankend Wind Farm (extension)/Bankend wind farm (extension)"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Operator",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: TBEA Xinjiang Sunoasis/Tbea Xinjiang Sunoasis; Hebei Fengning Construction Investment New Energy/Hebei Fengning Construction Investment New energy; Beijing Tianrun New Energy Investment/Beijing TIANRUN New ENERGY Investment; WPD/wpd; Steag New Energies/STEAG NEW E…"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Operator Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Owner",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Xinjiang Goldwind Science and Technology Co Ltd/Xinjiang Goldwind Science And Technology Co Ltd; Hebei Construction Investment New Energy Co Ltd/Hebei Construction Investment New energy Co Ltd; Beijing Tianrun New Energy Investment Co Ltd/Beijing TIANRUN New ENERG…"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Owner Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "City",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Huhe Horse farm/Huhe Horse Farm; Biketi gacha in Shadege Sumu/Biketi Gacha in Shadege Sumu; Sailimu lake/Sailimu Lake; Shisanjianfang area/Shisanjianfang Area; San Juan del Cesar/San Juan Del Cesar; Cirey-lès-Mareilles/CIREY-LÈS-MAREILLES; Castel Di Lucio/Castel d…"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Local area (taluk, county)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Xin'an/Xin'An; Wan'an/Wan'An; Sa'gya/Sa'Gya; Seine-Maritime/seine-maritime; Vaslui County/Vaslui county; Constanta County/Constanta county; Mannar island/Mannar Island; Argyll and Bute/Argyll And Bute; Stark County/STARK County; GARRETT County/Garrett County; Fond…"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Major area (prefecture, district)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Zhangjiakou/zhangjiakou; Cote-d'Or/Cote-D'or; Lviv Region/Lviv region"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "State/Province",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hauts-de-France/Hauts-De-France; Pays de la Loire/Pays De La Loire; Centre-Val de Loire/Centre-Val De Loire; Cote-d'Or/Cote-D'Or; Aqmola oblysy/Aqmola Oblysy; Mazowieckie Voivodeship/Mazowieckie voivodeship; Pomeranian Voivodeship/Pomeranian voivodeship; Leningrad…"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "State/Province",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Other IDs (unit/phase)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Wiki URL",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: https://www.gem.wiki/Ventos_De_Santa_Eugenia_wind_farm/https://www.gem.wiki/Ventos_de_Santa_Eugenia_wind_farm; https://www.gem.wiki/Ventos_de_São_Januário_wind_farm/https://www.gem.wiki/Ventos_De_São_Januário_wind_farm; https://www.gem.wiki/Fujian_Zhangpu_Liu'ao_O…"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Below Threshold]",
+     "column": "Country/Area",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Below Threshold]",
+     "column": "Project Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: BARLOCKHART MOOR wind farm/Barlockhart Moor wind farm; Hill Of Tillymorgan wind farm/Hill of Tillymorgan wind farm; Land at Flimby Hall Farm wind farm/Land At Flimby Hall Farm wind farm"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Below Threshold]",
+     "column": "Phase Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Expansion/expansion; extension/Extension"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Below Threshold]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Below Threshold]",
+     "column": "Operator Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Below Threshold]",
+     "column": "Owner Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Below Threshold]",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Below Threshold]",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Below Threshold]",
+     "column": "State/Province",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hauts-De-France/Hauts-de-France; Aqmola oblysy/Aqmola Oblysy"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Below Threshold]",
+     "column": "State/Province",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Below Threshold]",
+     "column": "Other IDs (unit/phase)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Below Threshold]",
+     "column": "Wiki URL",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: https://www.gem.wiki/Hill_Of_Tillymorgan_wind_farm/https://www.gem.wiki/Hill_of_Tillymorgan_wind_farm; https://www.gem.wiki/Land_at_Flimby_Hall_Farm_wind_farm/https://www.gem.wiki/Land_At_Flimby_Hall_Farm_wind_farm"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Country/Area",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Project Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Ventos De Santa Eugenia wind farm/Ventos de Santa Eugenia wind farm; Ventos De São Januário wind farm/Ventos de São Januário wind farm; Fujian Zhangpu Liu'Ao Offshore wind farm/Fujian Zhangpu Liu'ao Offshore wind farm; Guangdong Yangjiang Qingzhou III Offshore win…"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Phase Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Expansion/expansion; A area/A Area; B area/B Area; future phases/Future phases; 3A/3a; 3B/3b; 2A/2a; 1A/1a; 1B/1b; Original/original; 2B/2b; Extension/extension; Repowering/repowering; 2d/2D"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Parque Eólico La Estrella/Parque eólico La Estrella; Parque Eólico Mistral/Parque eólico Mistral; Parque Eólico Santa Cruz/Parque eólico Santa Cruz; Parque Eólico Sirius/Parque eólico Sirius; Parque Eólico Siroco/Parque eólico Siroco"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Other Name(s)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Song Cau Green Wind Power Plant Project - Phase 1/Song Cau Green Wind Power Plant Project - phase 1; Bankend Wind Farm (extension)/Bankend wind farm (extension); Repowering/repowering"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Operator",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: TBEA Xinjiang Sunoasis CO LTD/Tbea Xinjiang Sunoasis CO LTD; Hebei Fengning Construction Investment New Energy CO LTD/Hebei Fengning Construction Investment New energy CO LTD; Beijing Tianrun New Energy Investment CO LTD/Beijing TIANRUN New ENERGY Investment CO LT…"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Operator Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Owner",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: China Guangdong Nuclear Wind Energy LTD/China Guangdong Nuclear Wind Energy Ltd; Gansu Highway Aviation Tourism Investment Group Co Ltd/Gansu Highway Aviation Tourism Investment Group CO LTD; Guangdong Wind Power Generation CO LTD/Guangdong Wind Power Generation C…"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Owner Name in Local Language / Script",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: ΔΕΗ Ανανεωσιμες Αε/ΔΕΗ Ανανεωσιμες ΑΕ"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Owner Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "City",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Huhe Horse farm/Huhe Horse Farm; Sailimu lake/Sailimu Lake; Shisanjianfang area/Shisanjianfang Area; TIbrinu/Tibrinu; Castel Di Lucio/Castel di Lucio; Mazara del Vallo/Mazara Del Vallo; la Pobla de Cérvoles/La Pobla de Cérvoles; ALmargen/Almargen; Vélez Rubio/VÉle…"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Local area (taluk, county)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Xin'an/Xin'An; Wan'An/Wan'an; Mannar island/Mannar Island; Vaslui County/Vaslui county; Constanta County/Constanta county; Argyll and Bute/Argyll And Bute; Seine-Maritime/seine-maritime"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Major area (prefecture, district)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Zhangjiakou/zhangjiakou; Lviv Region/Lviv region; Cote-d'Or/Cote-D'or"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "State/Province",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Bizerte governorate/Bizerte Governorate; Tra Vinh Province/Tra Vinh province; Quang Tri Province/Quang Tri province; Aydin/aydin; Mazowieckie Voivodeship/Mazowieckie voivodeship; Pomeranian Voivodeship/Pomeranian voivodeship; Leningrad Oblast/Leningrad oblast; Myk…"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "State/Province",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Other IDs (unit/phase)",
+     "label": "Empty column",
+     "detail": "Column is empty: all 28717 values are missing."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Other IDs (unit/phase)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Wiki URL",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: https://www.gem.wiki/Ventos_De_Santa_Eugenia_wind_farm/https://www.gem.wiki/Ventos_de_Santa_Eugenia_wind_farm; https://www.gem.wiki/Ventos_De_São_Januário_wind_farm/https://www.gem.wiki/Ventos_de_São_Januário_wind_farm; https://www.gem.wiki/Fujian_Zhangpu_Liu'Ao_O…"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "Country/Area",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "Project Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Land At Flimby Hall Farm wind farm/Land at Flimby Hall Farm wind farm"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "Phase Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: extension/Extension; Expansion/expansion"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "Retired year",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1213 values are missing."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "Operator Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "Owner Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "Hydrogen",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1213 values are missing."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "State/Province",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hauts-De-France/Hauts-de-France"
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "State/Province",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "Other IDs (unit/phase)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "Wiki URL",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: https://www.gem.wiki/Land_At_Flimby_Hall_Farm_wind_farm/https://www.gem.wiki/Land_at_Flimby_Hall_Farm_wind_farm"
+    },
+    {
+     "file": "data_input/Rayyan_take3_export_articles.csv",
+     "column": "title",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 99 characters, 100% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "data_input/Rayyan_take3_export_articles.csv",
+     "column": "day",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 4 values cannot be parsed: \"JUN\", \"NOV\", \"MAR\", \"JUL\""
+    },
+    {
+     "file": "data_input/Rayyan_take3_export_articles.csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: De Lucas, M and Janss, GFE and Ferrer, M and De Lucas, M and Janss, GFE and Ferrer, M/de Lucas, M and Janss, GFE and Ferrer, M and de Lucas, M and Janss, GFE and Ferrer, M"
+    },
+    {
+     "file": "data_input/Rayyan_take3_export_articles.csv",
+     "column": "authors",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 152 characters, 98% distinct, 15% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "data_input/Rayyan_take3_export_articles.csv",
+     "column": "url",
+     "label": "Empty column",
+     "detail": "Column is empty: all 351 values are missing."
+    },
+    {
+     "file": "data_input/Rayyan_take3_export_articles.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1652 characters, 100% distinct, 91% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "data_input/Rayyan_take3_export_articles.csv",
+     "column": "pubmed_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 351 values are missing."
+    },
+    {
+     "file": "data_input/Rayyan_take3_export_articles.csv",
+     "column": "pmc_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 351 values are missing."
+    },
+    {
+     "file": "data_input/mvg_codes_names.csv",
+     "column": "mvg_name",
+     "label": "Whitespace",
+     "detail": "4 values with leading/trailing whitespace: \"Other Grasslands, Herblands, Sedgelands and Rushlands \", \"Chenopod Shrublands, Samphire Shrublands and Forblands \", \"Cleared, non-native vegetation, buildings \", \"Regrowth, modified native vegetation \""
+    },
+    {
+     "file": "data_input/mvg_codes_names.csv",
+     "column": "mvg_simplified",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Cleared, non-native vegetation, buildings \""
+    },
+    {
+     "file": "data_input/solar_nationalmap_20241203.csv",
+     "column": "Max ROC/Min",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 3 values cannot be parsed: \"46, -\", \"-\", \"0, -, -\""
+    },
+    {
+     "file": "data_input/solar_nationalmap_20241203.csv",
+     "column": "Max ROC/Min",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/solar_nationalmap_20241203.csv",
+     "column": "Unit Size (MW)",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"0.013, 0.011, 0.168\""
+    },
+    {
+     "file": "data_input/solar_nationalmap_20241203.csv",
+     "column": "Dispatch Type",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Generator/GENERATOR"
+    },
+    {
+     "file": "data_input/solar_nationalmap_20241203.csv",
+     "column": "Classification",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Semi-Scheduled/SEMI-SCHEDULED"
+    },
+    {
+     "file": "data_input/solar_nationalmap_20241203.csv",
+     "column": "Fuel Source - Descriptor",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Solar/solar"
+    },
+    {
+     "file": "data_input/solar_nationalmap_20241203.csv",
+     "column": "Technology Type - Descriptor",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Photovoltaic Tracking Flat panel/Photovoltaic Tracking Flat Panel; Photovoltaic Flat panel/Photovoltaic Flat Panel"
+    },
+    {
+     "file": "data_input/solar_nationalmap_20241203.csv",
+     "column": "Lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_input/solar_nationalmap_20241203.csv",
+     "column": "Lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_input/wind_nationalmap_20241203.csv",
+     "column": "Max Cap (MW)",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"-\""
+    },
+    {
+     "file": "data_input/wind_nationalmap_20241203.csv",
+     "column": "Reg Cap (MW)",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"-\""
+    },
+    {
+     "file": "data_input/wind_nationalmap_20241203.csv",
+     "column": "Max ROC/Min",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 7 values cannot be parsed: \"-\", \"55, -\", \"27, -\", \"201, -\", \"180, -, -\", \"50, -, -\", \"400/200, -, 400/200, -, -, -\""
+    },
+    {
+     "file": "data_input/wind_nationalmap_20241203.csv",
+     "column": "Max ROC/Min",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_input/wind_nationalmap_20241203.csv",
+     "column": "Unit Size (MW)",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 9 values cannot be parsed: \"1.75, 3\", \"1.461, 2.435\", \"3, 3.3\", \"1.7, 1.62\", \"1.8, 2, 3\", \"3.23, 2.57, 3.23\", \"3.83, 3.43\", \"3.45, 3.3\", \"3.52, 3.71, 3.53, 3.72\""
+    },
+    {
+     "file": "data_input/wind_nationalmap_20241203.csv",
+     "column": "Category",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Market/market"
+    },
+    {
+     "file": "data_input/wind_nationalmap_20241203.csv",
+     "column": "Lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_input/wind_nationalmap_20241203.csv",
+     "column": "Lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "title",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 99 characters, 86% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "day",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 4 values cannot be parsed: \"NOV\", \"MAR\", \"JUL\", \"JUN\""
+    },
+    {
+     "file": "data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: De Lucas, M and Janss, GFE and Ferrer, M and De Lucas, M and Janss, GFE and Ferrer, M/de Lucas, M and Janss, GFE and Ferrer, M and de Lucas, M and Janss, GFE and Ferrer, M"
+    },
+    {
+     "file": "data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "authors",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 165 characters, 84% distinct, 14% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "url",
+     "label": "Empty column",
+     "detail": "Column is empty: all 408 values are missing."
+    },
+    {
+     "file": "data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1652 characters, 86% distinct, 91% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "pubmed_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 408 values are missing."
+    },
+    {
+     "file": "data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "pmc_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 408 values are missing."
+    },
+    {
+     "file": "data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "location_text",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \" in Brandenburg (Germany)...Our study site was dominated by forests (43 % of local land cover) and farmland (28 %), where wind turbines were placed both either in pine silvicultures ( 30 % of wind turbines) or farmland ( 50 %). The study area included thr…"
+    },
+    {
+     "file": "data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "location_text",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 387 characters, 91% distinct, 47% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "habitat",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: heather moorlands/Heather moorlands"
+    },
+    {
+     "file": "data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "aus_counterpart_taxa",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: wedge-tailed Eagle/Wedge-tailed Eagle"
+    },
+    {
+     "file": "data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "mitigation_text",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"minimizing fatalities may be possible by building wind facilities in areas with relatively low migratory activity...However, our results demonstrate that it is not only bat activity levels that influence fatality rates at wind energy facilities, but also …"
+    },
+    {
+     "file": "data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "mitigation_text",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 429 characters, 87% distinct, 46% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "mitigation_summary",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"site turbines away from hedgerows or other edges, curtail at low wind speed in \""
+    },
+    {
+     "file": "data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "notes...57",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \" Bats used the forest gaps created for wind turbines, with open-space and edge-space foraging bats being more active above turbine clearings and at forest edges than above nearby closed forests. The activity of narrow- space foraging bats tended to be high…"
+    },
+    {
+     "file": "data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "notes...57",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 158 characters, 86% distinct, 22% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "data_input/windsolar_gipt_aus_checked.csv",
+     "column": "phase_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 1A/1a"
+    },
+    {
+     "file": "data_input/windsolar_gipt_aus_checked.csv",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_input/windsolar_gipt_aus_checked.csv",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_input/windsolar_gipt_aus_checked.csv",
+     "column": "lat_old",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_input/windsolar_gipt_aus_checked.csv",
+     "column": "lon_old",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_output/footprint_outliers_to_check.csv",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_output/footprint_outliers_to_check.csv",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_output/rayyan_export_processed.csv",
+     "column": "title",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 99 characters, 100% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "data_output/rayyan_export_processed.csv",
+     "column": "day",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 4 values cannot be parsed: \"JUN\", \"NOV\", \"MAR\", \"JUL\""
+    },
+    {
+     "file": "data_output/rayyan_export_processed.csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: De Lucas, M and Janss, GFE and Ferrer, M and De Lucas, M and Janss, GFE and Ferrer, M/de Lucas, M and Janss, GFE and Ferrer, M and de Lucas, M and Janss, GFE and Ferrer, M"
+    },
+    {
+     "file": "data_output/rayyan_export_processed.csv",
+     "column": "authors",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 152 characters, 98% distinct, 15% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "data_output/rayyan_export_processed.csv",
+     "column": "url",
+     "label": "Empty column",
+     "detail": "Column is empty: all 351 values are missing."
+    },
+    {
+     "file": "data_output/rayyan_export_processed.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1652 characters, 100% distinct, 91% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "data_output/rayyan_export_processed.csv",
+     "column": "pubmed_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 351 values are missing."
+    },
+    {
+     "file": "data_output/rayyan_export_processed.csv",
+     "column": "pmc_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 351 values are missing."
+    },
+    {
+     "file": "data_output/windsolar_environments.csv",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_output/windsolar_environments.csv",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_output/windsolar_environments.csv",
+     "column": "phase_names",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 1A/1a"
+    },
+    {
+     "file": "data_output/windsolar_gipt_aus.csv",
+     "column": "phase_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 1A/1a; 1B/1b"
+    },
+    {
+     "file": "data_output/windsolar_gipt_aus.csv",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_output/windsolar_gipt_aus.csv",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Country/Area",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Project Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hubei Jianli Huanghu Fishing And Light Complementary solar farm/Hubei Jianli Huanghu Fishing and Light Complementary solar farm; Ruta Del Sol solar farm/Ruta del Sol solar farm"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Phase Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: future phases/Future phases/Future Phases; 2A/2a; a/A; extension/Extension; 1a/1A; 2b/2B; B/b; Main Project/Main project; Solar Thermal/solar thermal; Solar Thermal 1/Solar thermal 1; 1b/1B; multiple/Multiple; 3B/3b; floating/Floating; Solar/SOLAR; 3a/3A; 4a/4A; 4…"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Planta Solar Fotovoltaica San Marcos/Planta solar fotovoltaica San Marcos"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Operator",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: China Aviation Industry Renewable ENERGY/China Aviation Industry Renewable Energy; China Energy Conservation Solar Energy Technology/China Energy conservation Solar Energy Technology; Xi'an Longi Clean Energy/Xi'an LONGi Clean Energy; Shandong Electric POWER Engin…"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Operator Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Owner",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: CECEP Solar Energy Technology Co Ltd/Cecep Solar Energy Technology Co Ltd; Shanghai Zoesolar Energy Technology Co Ltd/Shanghai ZOESOLAR Energy Technology Co Ltd; China Energy Engineering Corp Ltd/China ENERGY Engineering Corp Ltd; Ningxia Power Investment Corp/Nin…"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Owner Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "City",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Sishili Gobi Area/Sishili Gobi area; Dongdatan area/Dongdatan Area; Yong'An/Yong'an; Wutumeiren/WutuMeiren; Hanyuan Sub-district/Hanyuan Sub-District; Montalto Di Castro/Montalto di Castro; Osa de la Vega/Osa De La Vega; North Las Vegas/North las Vegas"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Local area (taluk, county)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Yi'an District/Yi'An District; Qingxin District/Qingxin district; Qinnan District/Qinnan district; Rong'An/Rong'an; Youjiang District/Youjiang district; Luchuan/luchuan; Xin'an/Xin'An; Xian'An/Xian'an; Sihong/SIhong; Fengxian/fengxian; Tyne And Wear/Tyne and Wear;…"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Major area (prefecture, district)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Nilphamari district/Nilphamari District; Ma'anshan/Ma'Anshan; Lu'an/Lu'An; Koppal District/Koppal district; AFŞİN/Afşin"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "State/Province",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Valle Del Cauca/Valle del Cauca; Norte De Santander/Norte de Santander; Eastern province/Eastern Province; Comunidad Autónoma de Madrid/Comunidad autónoma de Madrid; KAHRAMANMARAŞ/Kahramanmaraş; Andijan region/Andijan Region; Namangan Region/Namangan region; Long …"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "State/Province",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Other IDs (unit/phase)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [20 MW+]",
+     "column": "Wiki URL",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: https://www.gem.wiki/Hubei_Jianli_Huanghu_Fishing_And_Light_Complementary_solar_farm/https://www.gem.wiki/Hubei_Jianli_Huanghu_Fishing_and_Light_Complementary_solar_farm; https://www.gem.wiki/Ruta_Del_Sol_solar_farm/https://www.gem.wiki/Ruta_del_Sol_solar_farm"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Country/Area",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Project Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Gansu Suzhou Jiuquan Economic and Technological Development Zone Industrial Investment Rooftop solar project/Gansu Suzhou Jiuquan Economic and Technological Development Zone Industrial Investment rooftop solar project; Guangdong SPIC Xinhui District Rixing Stainle…"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Phase Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 1b/1B; Extension/extension; 1A/1a; 3a/3A; 3b/3B; North/NORTH; South/SOUTH; Gen 1/GEN 1; WEST/West"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 宁波恒威数控机床有限公司998kw分布式光伏发电项目/宁波恒威数控机床有限公司998kW分布式光伏发电项目; 浙江浙能长兴发电有限公司4.87Mwp光伏发电项目/浙江浙能长兴发电有限公司4.87MWP光伏发电项目"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Other Name(s)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Garredo Solar Complex/Garredo solar complex"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Operator",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Parque Solar Colombia Ii/Parque Solar Colombia II"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Operator Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Owner",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: QAir Group/Qair Group"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Owner Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "City",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Brzeziny/brzeziny; DeKalb/Dekalb; Warsaw/WARSAW"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Local area (taluk, county)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Tyne And Wear/Tyne and Wear; Dekalb County/DeKalb County; Fond Du Lac County/Fond du Lac County"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Major area (prefecture, district)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hausen/hausen"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "State/Province",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Valle Del Cauca/Valle del Cauca; Norte De Santander/Norte de Santander; Kherson Oblast/Kherson oblast"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "State/Province",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Other IDs (unit/phase)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx [1-20 MW]",
+     "column": "Wiki URL",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: https://www.gem.wiki/Gansu_Suzhou_Jiuquan_Economic_and_Technological_Development_Zone_Industrial_Investment_Rooftop_solar_project/https://www.gem.wiki/Gansu_Suzhou_Jiuquan_Economic_and_Technological_Development_Zone_Industrial_Investment_rooftop_solar_project; htt…"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Project Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Ruta Del Sol solar farm/Ruta del Sol solar farm; Hubei Province Jingzhou Jianli Huanghu Fishing And Light Complementary solar farm/Hubei Province Jingzhou Jianli Huanghu Fishing and Light Complementary solar farm"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Phase Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 1A/1a; future phases/Future Phases/Future phases; 3A/3a; 1B/1b; 3b/3B; 4A/4a; 4B/4b; Extension/extension; 2A/2a; 2B/2b"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Planta Solar Fotovoltaica San Marcos/Planta solar fotovoltaica San Marcos"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Operator",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Besamandla PTY LTD/Besamandla Pty Ltd; Colombia Solar Corporación Internacional SAS/COLOMBIA SOLAR CORPORACIÓN INTERNACIONAL SAS; Lightsource BP/Lightsource bp; China Aviation Industry Renewable ENERGY CORP/China Aviation Industry Renewable Energy CORP; Xi'an Long…"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Operator Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Owner",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: QAir Group/Qair Group; Afrinergia Power Ltd/Afrinergia Power LTD; Ar Energía Chile SPA/Ar Energía Chile Spa; Putnam bridge/Putnam Bridge; Lightsource bp/LightSource BP/Lightsource BP; CECEP Solar Energy Technology CO LTD/Cecep Solar Energy Technology CO LTD; China…"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Owner Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "City",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: North Las Vegas/North las Vegas; Sishili Gobi Area/Sishili Gobi area; Dongdatan area/Dongdatan Area; Montalto Di Castro/Montalto di Castro; Osa de la Vega/Osa De La Vega"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Local area (taluk, county)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Yi'an District/Yi'An District; Xian'An/Xian'an; Sihong/SIhong; East Riding of Yorkshire/East Riding Of Yorkshire; Tyne And Wear/Tyne and Wear"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Major area (prefecture, district)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Yan'an/Yan'An; Nilphamari district/Nilphamari District; Koppal District/Koppal district"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "State/Province",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Valle del Cauca/Valle Del Cauca; Norte De Santander/Norte de Santander; Long An Province/Long An province; Eastern Province/Eastern province; Comunidad Autónoma de Madrid/Comunidad autónoma de Madrid"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "State/Province",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Other IDs (unit/phase)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [20 MW+]",
+     "column": "Wiki URL",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: https://www.gem.wiki/Ruta_Del_Sol_solar_farm/https://www.gem.wiki/Ruta_del_Sol_solar_farm; https://www.gem.wiki/Hubei_Province_Jingzhou_Jianli_Huanghu_Fishing_And_Light_Complementary_solar_farm/https://www.gem.wiki/Hubei_Province_Jingzhou_Jianli_Huanghu_Fishing_an…"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "Project Name",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "Phase Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: North/NORTH; Gen 1/GEN 1; South/SOUTH; Extension/extension; 1A/1a; 1B/1b; 3A/3a; 3B/3b"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 浙江浙能长兴发电有限公司4.87Mwp光伏发电项目/浙江浙能长兴发电有限公司4.87MWP光伏发电项目"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "Other Name(s)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Garredo Solar Complex/Garredo solar complex"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "Operator",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Green Energy DS&E SAS/Green Energy Ds&E SAS; ABO Wind Renovables Colombia SAS/Abo Wind Renovables Colombia SAS; Electryon Power Colombia SAS/Electryon Power Colombia Sas; Due Capital And Services SAS/Due Capital and Services SAS; Parque Solar Colombia I SAS ESP/Pa…"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "Operator Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "Owner",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Qair Group/QAir Group"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "Owner Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "City",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: San Juan Del Cesar/San Juan del Cesar; DeKalb/Dekalb; Warsaw/WARSAW; Brzeziny/brzeziny"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "Local area (taluk, county)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Dekalb/DeKalb; Tyne And Wear/Tyne and Wear"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "State/Province",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Valle Del Cauca/Valle del Cauca; Santafe De Bogota D.C./Santafe De Bogota D.c.; Norte De Santander/Norte de Santander; Kherson Oblast/Kherson oblast"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "State/Province",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx [1-20 MW]",
+     "column": "Other IDs (unit/phase)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Country/Area",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Project Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Ventos De Santa Eugenia wind farm/Ventos de Santa Eugenia wind farm; Ventos de São Januário wind farm/Ventos De São Januário wind farm; Fujian Zhangpu Liu'ao Offshore wind farm/Fujian Zhangpu Liu'Ao Offshore wind farm; Guangxi Xing'An Jieshou wind farm/Guangxi Xin…"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Phase Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Future phases/future phases/Future Phases; Expansion/expansion; A area/A Area; B area/B Area; Extension/extension; Repowering/repowering; 2A/2a; 2b/2B; 1A/1a; 2D/2d; Original/original"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Parque Eólico Mistral/Parque eólico Mistral; Parque Eólico Santa Cruz/Parque eólico Santa Cruz; Parque Eólico Sirius/Parque eólico Sirius; Parque Eólico Siroco/Parque eólico Siroco"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Other Name(s)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Repowering/repowering; Bankend Wind Farm (extension)/Bankend wind farm (extension)"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Operator",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: TBEA Xinjiang Sunoasis/Tbea Xinjiang Sunoasis; Hebei Fengning Construction Investment New Energy/Hebei Fengning Construction Investment New energy; Beijing Tianrun New Energy Investment/Beijing TIANRUN New ENERGY Investment; WPD/wpd; Steag New Energies/STEAG NEW E…"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Operator Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Owner",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Xinjiang Goldwind Science and Technology Co Ltd/Xinjiang Goldwind Science And Technology Co Ltd; Hebei Construction Investment New Energy Co Ltd/Hebei Construction Investment New energy Co Ltd; Beijing Tianrun New Energy Investment Co Ltd/Beijing TIANRUN New ENERG…"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Owner Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "City",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Huhe Horse farm/Huhe Horse Farm; Biketi gacha in Shadege Sumu/Biketi Gacha in Shadege Sumu; Sailimu lake/Sailimu Lake; Shisanjianfang area/Shisanjianfang Area; San Juan del Cesar/San Juan Del Cesar; Cirey-lès-Mareilles/CIREY-LÈS-MAREILLES; Castel Di Lucio/Castel d…"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Local area (taluk, county)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Xin'an/Xin'An; Wan'an/Wan'An; Sa'gya/Sa'Gya; Seine-Maritime/seine-maritime; Vaslui County/Vaslui county; Constanta County/Constanta county; Mannar island/Mannar Island; Argyll and Bute/Argyll And Bute; Stark County/STARK County; GARRETT County/Garrett County; Fond…"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Major area (prefecture, district)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Zhangjiakou/zhangjiakou; Cote-d'Or/Cote-D'or; Lviv Region/Lviv region"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "State/Province",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hauts-de-France/Hauts-De-France; Pays de la Loire/Pays De La Loire; Centre-Val de Loire/Centre-Val De Loire; Cote-d'Or/Cote-D'Or; Aqmola oblysy/Aqmola Oblysy; Mazowieckie Voivodeship/Mazowieckie voivodeship; Pomeranian Voivodeship/Pomeranian voivodeship; Leningrad…"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "State/Province",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Other IDs (unit/phase)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Data]",
+     "column": "Wiki URL",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: https://www.gem.wiki/Ventos_De_Santa_Eugenia_wind_farm/https://www.gem.wiki/Ventos_de_Santa_Eugenia_wind_farm; https://www.gem.wiki/Ventos_de_São_Januário_wind_farm/https://www.gem.wiki/Ventos_De_São_Januário_wind_farm; https://www.gem.wiki/Fujian_Zhangpu_Liu'ao_O…"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Below Threshold]",
+     "column": "Country/Area",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Below Threshold]",
+     "column": "Project Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: BARLOCKHART MOOR wind farm/Barlockhart Moor wind farm; Hill Of Tillymorgan wind farm/Hill of Tillymorgan wind farm; Land at Flimby Hall Farm wind farm/Land At Flimby Hall Farm wind farm"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Below Threshold]",
+     "column": "Phase Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Expansion/expansion; extension/Extension"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Below Threshold]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Below Threshold]",
+     "column": "Operator Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Below Threshold]",
+     "column": "Owner Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Below Threshold]",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Below Threshold]",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Below Threshold]",
+     "column": "State/Province",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hauts-De-France/Hauts-de-France; Aqmola oblysy/Aqmola Oblysy"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Below Threshold]",
+     "column": "State/Province",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Below Threshold]",
+     "column": "Other IDs (unit/phase)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx [Below Threshold]",
+     "column": "Wiki URL",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: https://www.gem.wiki/Hill_Of_Tillymorgan_wind_farm/https://www.gem.wiki/Hill_of_Tillymorgan_wind_farm; https://www.gem.wiki/Land_at_Flimby_Hall_Farm_wind_farm/https://www.gem.wiki/Land_At_Flimby_Hall_Farm_wind_farm"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Country/Area",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Project Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Ventos De Santa Eugenia wind farm/Ventos de Santa Eugenia wind farm; Ventos De São Januário wind farm/Ventos de São Januário wind farm; Fujian Zhangpu Liu'Ao Offshore wind farm/Fujian Zhangpu Liu'ao Offshore wind farm; Guangdong Yangjiang Qingzhou III Offshore win…"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Phase Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Expansion/expansion; A area/A Area; B area/B Area; future phases/Future phases; 3A/3a; 3B/3b; 2A/2a; 1A/1a; 1B/1b; Original/original; 2B/2b; Extension/extension; Repowering/repowering; 2d/2D"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Parque Eólico La Estrella/Parque eólico La Estrella; Parque Eólico Mistral/Parque eólico Mistral; Parque Eólico Santa Cruz/Parque eólico Santa Cruz; Parque Eólico Sirius/Parque eólico Sirius; Parque Eólico Siroco/Parque eólico Siroco"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Other Name(s)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Song Cau Green Wind Power Plant Project - Phase 1/Song Cau Green Wind Power Plant Project - phase 1; Bankend Wind Farm (extension)/Bankend wind farm (extension); Repowering/repowering"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Operator",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: TBEA Xinjiang Sunoasis CO LTD/Tbea Xinjiang Sunoasis CO LTD; Hebei Fengning Construction Investment New Energy CO LTD/Hebei Fengning Construction Investment New energy CO LTD; Beijing Tianrun New Energy Investment CO LTD/Beijing TIANRUN New ENERGY Investment CO LT…"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Operator Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Owner",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: China Guangdong Nuclear Wind Energy LTD/China Guangdong Nuclear Wind Energy Ltd; Gansu Highway Aviation Tourism Investment Group Co Ltd/Gansu Highway Aviation Tourism Investment Group CO LTD; Guangdong Wind Power Generation CO LTD/Guangdong Wind Power Generation C…"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Owner Name in Local Language / Script",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: ΔΕΗ Ανανεωσιμες Αε/ΔΕΗ Ανανεωσιμες ΑΕ"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Owner Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "City",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Huhe Horse farm/Huhe Horse Farm; Sailimu lake/Sailimu Lake; Shisanjianfang area/Shisanjianfang Area; TIbrinu/Tibrinu; Castel Di Lucio/Castel di Lucio; Mazara del Vallo/Mazara Del Vallo; la Pobla de Cérvoles/La Pobla de Cérvoles; ALmargen/Almargen; Vélez Rubio/VÉle…"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Local area (taluk, county)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Xin'an/Xin'An; Wan'An/Wan'an; Mannar island/Mannar Island; Vaslui County/Vaslui county; Constanta County/Constanta county; Argyll and Bute/Argyll And Bute; Seine-Maritime/seine-maritime"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Major area (prefecture, district)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Zhangjiakou/zhangjiakou; Lviv Region/Lviv region; Cote-d'Or/Cote-D'or"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "State/Province",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Bizerte governorate/Bizerte Governorate; Tra Vinh Province/Tra Vinh province; Quang Tri Province/Quang Tri province; Aydin/aydin; Mazowieckie Voivodeship/Mazowieckie voivodeship; Pomeranian Voivodeship/Pomeranian voivodeship; Leningrad Oblast/Leningrad oblast; Myk…"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "State/Province",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Other IDs (unit/phase)",
+     "label": "Empty column",
+     "detail": "Column is empty: all 28717 values are missing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Other IDs (unit/phase)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Data]",
+     "column": "Wiki URL",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: https://www.gem.wiki/Ventos_De_Santa_Eugenia_wind_farm/https://www.gem.wiki/Ventos_de_Santa_Eugenia_wind_farm; https://www.gem.wiki/Ventos_De_São_Januário_wind_farm/https://www.gem.wiki/Ventos_de_São_Januário_wind_farm; https://www.gem.wiki/Fujian_Zhangpu_Liu'Ao_O…"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "Country/Area",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "Project Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Land At Flimby Hall Farm wind farm/Land at Flimby Hall Farm wind farm"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "Phase Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: extension/Extension; Expansion/expansion"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "Project Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "Retired year",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1213 values are missing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "Operator Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "Owner Name in Local Language / Script",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "Hydrogen",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1213 values are missing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "State/Province",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hauts-De-France/Hauts-de-France"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "State/Province",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "Other IDs (unit/phase)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx [Below Threshold]",
+     "column": "Wiki URL",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: https://www.gem.wiki/Land_At_Flimby_Hall_Farm_wind_farm/https://www.gem.wiki/Land_at_Flimby_Hall_Farm_wind_farm"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Rayyan_take3_export_articles.csv",
+     "column": "title",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 99 characters, 100% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Rayyan_take3_export_articles.csv",
+     "column": "day",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 4 values cannot be parsed: \"JUN\", \"NOV\", \"MAR\", \"JUL\""
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Rayyan_take3_export_articles.csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: De Lucas, M and Janss, GFE and Ferrer, M and De Lucas, M and Janss, GFE and Ferrer, M/de Lucas, M and Janss, GFE and Ferrer, M and de Lucas, M and Janss, GFE and Ferrer, M"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Rayyan_take3_export_articles.csv",
+     "column": "authors",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 152 characters, 98% distinct, 15% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Rayyan_take3_export_articles.csv",
+     "column": "url",
+     "label": "Empty column",
+     "detail": "Column is empty: all 351 values are missing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Rayyan_take3_export_articles.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1652 characters, 100% distinct, 91% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Rayyan_take3_export_articles.csv",
+     "column": "pubmed_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 351 values are missing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Rayyan_take3_export_articles.csv",
+     "column": "pmc_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 351 values are missing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/mvg_codes_names.csv",
+     "column": "mvg_name",
+     "label": "Whitespace",
+     "detail": "4 values with leading/trailing whitespace: \"Other Grasslands, Herblands, Sedgelands and Rushlands \", \"Chenopod Shrublands, Samphire Shrublands and Forblands \", \"Cleared, non-native vegetation, buildings \", \"Regrowth, modified native vegetation \""
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/mvg_codes_names.csv",
+     "column": "mvg_simplified",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Cleared, non-native vegetation, buildings \""
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/solar_nationalmap_20241203.csv",
+     "column": "Max ROC/Min",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 3 values cannot be parsed: \"46, -\", \"-\", \"0, -, -\""
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/solar_nationalmap_20241203.csv",
+     "column": "Max ROC/Min",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/solar_nationalmap_20241203.csv",
+     "column": "Unit Size (MW)",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"0.013, 0.011, 0.168\""
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/solar_nationalmap_20241203.csv",
+     "column": "Dispatch Type",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Generator/GENERATOR"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/solar_nationalmap_20241203.csv",
+     "column": "Classification",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Semi-Scheduled/SEMI-SCHEDULED"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/solar_nationalmap_20241203.csv",
+     "column": "Fuel Source - Descriptor",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Solar/solar"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/solar_nationalmap_20241203.csv",
+     "column": "Technology Type - Descriptor",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Photovoltaic Tracking Flat panel/Photovoltaic Tracking Flat Panel; Photovoltaic Flat panel/Photovoltaic Flat Panel"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/solar_nationalmap_20241203.csv",
+     "column": "Lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/solar_nationalmap_20241203.csv",
+     "column": "Lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/wind_nationalmap_20241203.csv",
+     "column": "Max Cap (MW)",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"-\""
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/wind_nationalmap_20241203.csv",
+     "column": "Reg Cap (MW)",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"-\""
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/wind_nationalmap_20241203.csv",
+     "column": "Max ROC/Min",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 7 values cannot be parsed: \"-\", \"55, -\", \"27, -\", \"201, -\", \"180, -, -\", \"50, -, -\", \"400/200, -, 400/200, -, -, -\""
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/wind_nationalmap_20241203.csv",
+     "column": "Max ROC/Min",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/wind_nationalmap_20241203.csv",
+     "column": "Unit Size (MW)",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 9 values cannot be parsed: \"1.75, 3\", \"1.461, 2.435\", \"3, 3.3\", \"1.7, 1.62\", \"1.8, 2, 3\", \"3.23, 2.57, 3.23\", \"3.83, 3.43\", \"3.45, 3.3\", \"3.52, 3.71, 3.53, 3.72\""
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/wind_nationalmap_20241203.csv",
+     "column": "Category",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Market/market"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/wind_nationalmap_20241203.csv",
+     "column": "Lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/wind_nationalmap_20241203.csv",
+     "column": "Lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "title",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 99 characters, 86% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "day",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 4 values cannot be parsed: \"NOV\", \"MAR\", \"JUL\", \"JUN\""
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: De Lucas, M and Janss, GFE and Ferrer, M and De Lucas, M and Janss, GFE and Ferrer, M/de Lucas, M and Janss, GFE and Ferrer, M and de Lucas, M and Janss, GFE and Ferrer, M"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "authors",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 165 characters, 84% distinct, 14% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "url",
+     "label": "Empty column",
+     "detail": "Column is empty: all 408 values are missing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1652 characters, 86% distinct, 91% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "pubmed_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 408 values are missing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "pmc_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 408 values are missing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "location_text",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \" in Brandenburg (Germany)...Our study site was dominated by forests (43 % of local land cover) and farmland (28 %), where wind turbines were placed both either in pine silvicultures ( 30 % of wind turbines) or farmland ( 50 %). The study area included thr…"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "location_text",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 387 characters, 91% distinct, 47% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "habitat",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: heather moorlands/Heather moorlands"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "aus_counterpart_taxa",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: wedge-tailed Eagle/Wedge-tailed Eagle"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "mitigation_text",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"minimizing fatalities may be possible by building wind facilities in areas with relatively low migratory activity...However, our results demonstrate that it is not only bat activity levels that influence fatality rates at wind energy facilities, but also …"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "mitigation_text",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 429 characters, 87% distinct, 46% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "mitigation_summary",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"site turbines away from hedgerows or other edges, curtail at low wind speed in \""
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "notes...57",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \" Bats used the forest gaps created for wind turbines, with open-space and edge-space foraging bats being more active above turbine clearings and at forest edges than above nearby closed forests. The activity of narrow- space foraging bats tended to be high…"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/wind_solar_biodiversity_sysreview_v8_20260602.csv",
+     "column": "notes...57",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 158 characters, 86% distinct, 22% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/windsolar_gipt_aus_checked.csv",
+     "column": "phase_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 1A/1a"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/windsolar_gipt_aus_checked.csv",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/windsolar_gipt_aus_checked.csv",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/windsolar_gipt_aus_checked.csv",
+     "column": "lat_old",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/windsolar_gipt_aus_checked.csv",
+     "column": "lon_old",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_output/footprint_outliers_to_check.csv",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_output/footprint_outliers_to_check.csv",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_output/rayyan_export_processed.csv",
+     "column": "title",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 99 characters, 100% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_output/rayyan_export_processed.csv",
+     "column": "day",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 4 values cannot be parsed: \"JUN\", \"NOV\", \"MAR\", \"JUL\""
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_output/rayyan_export_processed.csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: De Lucas, M and Janss, GFE and Ferrer, M and De Lucas, M and Janss, GFE and Ferrer, M/de Lucas, M and Janss, GFE and Ferrer, M and de Lucas, M and Janss, GFE and Ferrer, M"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_output/rayyan_export_processed.csv",
+     "column": "authors",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 152 characters, 98% distinct, 15% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_output/rayyan_export_processed.csv",
+     "column": "url",
+     "label": "Empty column",
+     "detail": "Column is empty: all 351 values are missing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_output/rayyan_export_processed.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1652 characters, 100% distinct, 91% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_output/rayyan_export_processed.csv",
+     "column": "pubmed_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 351 values are missing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_output/rayyan_export_processed.csv",
+     "column": "pmc_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 351 values are missing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_output/windsolar_environments.csv",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_output/windsolar_environments.csv",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_output/windsolar_environments.csv",
+     "column": "phase_names",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 1A/1a"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_output/windsolar_gipt_aus.csv",
+     "column": "phase_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 1A/1a; 1B/1b"
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_output/windsolar_gipt_aus.csv",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_output/windsolar_gipt_aus.csv",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "28 merged ranges (C25:D25, C26:D26, A27:D27, A28:D28, C19:D19) break the rectangular grid."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "4 fully empty rows inside the data range."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-February-2025.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "35 merged ranges (C31:D31, C32:D32, C33:D33, A34:D34, A35:D35) break the rectangular grid."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "5 fully empty rows inside the data range."
+    },
+    {
+     "file": "data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "19 merged ranges (A1:D1, A2:D2, A3:D3, A4:D4, A5:D5) break the rectangular grid."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "5 fully empty rows inside the data range."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-February-2025.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "25 columns are empty or have a blank header."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "8 merged ranges (A1:D1, A2:D2, A3:D3, A4:D4, A5:D5) break the rectangular grid."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "4 fully empty rows inside the data range."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "data_input/Global-Wind-Power-Tracker-June-2024.xlsx",
+     "column": null,
+     "label": "Below Threshold",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "28 merged ranges (C25:D25, C26:D26, A27:D27, A28:D28, C19:D19) break the rectangular grid."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "4 fully empty rows inside the data range."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-February-2025.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "35 merged ranges (C31:D31, C32:D32, C33:D33, A34:D34, A35:D35) break the rectangular grid."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "5 fully empty rows inside the data range."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Solar-Power-Tracker-June-2024-v2.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "19 merged ranges (A1:D1, A2:D2, A3:D3, A4:D4, A5:D5) break the rectangular grid."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "5 fully empty rows inside the data range."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-February-2025.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "25 columns are empty or have a blank header."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "8 merged ranges (A1:D1, A2:D2, A3:D3, A4:D4, A5:D5) break the rectangular grid."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "4 fully empty rows inside the data range."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx",
+     "column": null,
+     "label": "About",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "rubysaltbush/biodiversity-wind-solar-1.0.zip/rubysaltbush-biodiversity-wind-solar-33cf804/data_input/Global-Wind-Power-Tracker-June-2024.xlsx",
+     "column": null,
+     "label": "Below Threshold",
+     "detail": "2 columns are empty or have a blank header."
     }
    ]
   }
