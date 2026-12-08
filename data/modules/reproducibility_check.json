@@ -4,6 +4,7 @@
  "looked_at": [
   "15075_v1",
   "16243_v2",
+  "16245_v1",
   "16250_v1",
   "16253_v1",
   "16259_v1",
@@ -778,6 +779,121 @@
     }
    ],
    "scripts": 1
+  },
+  {
+   "id": "16245_v1",
+   "title": "Realised relatedness drives fine-scaled variation in prosocial  behaviour",
+   "url": "https://ecoevorxiv.org/repository/view/16245/",
+   "published": "2026-11-22T10:24:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "00_PriorPredictiveSimulations.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(rethinking) : there is no package called ‘rethinking’",
+     "missing_files": null
+    },
+    {
+     "file": "01B_GRO1_ModelCode.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(rethinking) : there is no package called ‘rethinking’",
+     "missing_files": null
+    },
+    {
+     "file": "01D_PRO1_ModelCode.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(rethinking) : there is no package called ‘rethinking’",
+     "missing_files": null
+    },
+    {
+     "file": "01E_GRO1-PRO1_PriorSensitivity-Contrasts.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(rethinking) : there is no package called ‘rethinking’",
+     "missing_files": null
+    },
+    {
+     "file": "01F_GRO1-PRO1_ResultsPlot.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(rethinking) : there is no package called ‘rethinking’",
+     "missing_files": "ibd_ped_all.csv, pedigree_all_3generations.txt"
+    },
+    {
+     "file": "01G_GRO1_CrossValidation.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(rethinking) : there is no package called ‘rethinking’",
+     "missing_files": null
+    },
+    {
+     "file": "01H_GRO1_ExtendedPedigree.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(rethinking) : there is no package called ‘rethinking’",
+     "missing_files": "01b_gro1_model.r, groomdir_allcertain.rdata"
+    },
+    {
+     "file": "01I_GRO1_CentredIBD.R",
+     "outcome": "not_parsed",
+     "reason": "syntax",
+     "message": null,
+     "missing_files": "01b_gro1_model.r, groomdir_allcertain.rdata"
+    },
+    {
+     "file": "01J_GRO1_InteractionIBD-PED.R",
+     "outcome": "not_parsed",
+     "reason": "syntax",
+     "message": null,
+     "missing_files": "groomdir_allcertain.rdata"
+    },
+    {
+     "file": "02B_GRO2_ModelCode.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(rethinking) : there is no package called ‘rethinking’",
+     "missing_files": null
+    },
+    {
+     "file": "02D_PRO2_ModelCode.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(rethinking) : there is no package called ‘rethinking’",
+     "missing_files": null
+    },
+    {
+     "file": "02E_GRO2-PRO2_PriorSensitivity-Contrasts.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(rethinking) : there is no package called ‘rethinking’",
+     "missing_files": null
+    },
+    {
+     "file": "03B_GRO3_ModelCode.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(rethinking) : there is no package called ‘rethinking’",
+     "missing_files": null
+    },
+    {
+     "file": "03D_PRO3_ModelCode.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(rethinking) : there is no package called ‘rethinking’",
+     "missing_files": null
+    },
+    {
+     "file": "03E_GRO3-PRO3_PriorSensitivity-Contrasts.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(rethinking) : there is no package called ‘rethinking’",
+     "missing_files": null
+    }
+   ],
+   "scripts": 21
   }
  ]
 }

@@ -4,6 +4,7 @@
  "looked_at": [
   "15075_v1",
   "16243_v2",
+  "16245_v1",
   "16250_v1",
   "16253_v1",
   "16259_v1",
@@ -210,6 +211,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 41 R, 1 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  1 code file (comm_computation.qmd) had no comments.\n-  Libraries/imports were loaded in multiple places in tutorial.qmd.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "16245_v1",
+   "title": "Realised relatedness drives fine-scaled variation in prosocial  behaviour",
+   "url": "https://ecoevorxiv.org/repository/view/16245/",
+   "published": "2026-11-22T10:24:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 21 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in 00_PriorPredictiveSimulations.R.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   }
  ]
