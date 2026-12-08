@@ -6,6 +6,7 @@
   "16164_v1",
   "16176_v1",
   "16206_v1",
+  "16209_v1",
   "16211_v1",
   "16212_v1",
   "16213_v1",
@@ -1977,6 +1978,44 @@
     }
    ],
    "scripts": 64
+  },
+  {
+   "id": "16209_v1",
+   "title": "Colonisation-driven convergence of frog assemblages after a wildfire in the Brazilian Pantanal",
+   "url": "https://ecoevorxiv.org/repository/view/16209/",
+   "published": "2026-11-19T08:56:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "Analise-BACI-Iara-zenodo.qmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in FUN(X[[i]], ...) : there is no package called ‘ecopart’",
+     "missing_files": "tetrapodtraits_v2.0.1.csv"
+    },
+    {
+     "file": "climate_ARA_BAI.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error: length(.expected) == 1L is not TRUE",
+     "missing_files": null
+    },
+    {
+     "file": "figure1_study_area.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in eval(e, envir = env) : MapBiomas Fogo GeoTIFF not found at data/mapbiomas/2024_fire_monthly_1-1-1_c519b149-e127-4f55-afd3-1d8a73147ebb.tif Adjust the `mb_tif` path in the script to match your downloaded file.",
+     "missing_files": null
+    },
+    {
+     "file": "run_etapa2.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/home/rcheck/GitHub/comdynamite/.claude/worktrees/hfc-disturbance'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    }
+   ],
+   "scripts": 7
   }
  ]
 }

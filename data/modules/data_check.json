@@ -6,6 +6,7 @@
   "16164_v1",
   "16176_v1",
   "16206_v1",
+  "16209_v1",
   "16211_v1",
   "16212_v1",
   "16213_v1",
@@ -5155,6 +5156,125 @@
      "column": "mean_k21_genomesize_MB",
      "label": "Numeric as text",
      "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    }
+   ]
+  },
+  {
+   "id": "16209_v1",
+   "title": "Colonisation-driven convergence of frog assemblages after a wildfire in the Brazilian Pantanal",
+   "url": "https://ecoevorxiv.org/repository/view/16209/",
+   "published": "2026-11-19T08:56:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 165 files: 131 data, 10 code, 2 documentation, 22 output.\n-  We found 129 tabular data files and extracted 4509 columns from 128 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 4509 columns; 16 columns have at least one potential issue (7 columns with values in a legacy (non-UTF-8) encoding; 6 columns with inconsistent category casing; 3 columns with no observed values (entirely empty); 2 columns that look like geographic coordinates). We detected demographic column for Gender.",
+   "findings": [
+    {
+     "file": "Amphitherm.csv",
+     "column": "title",
+     "label": "Mixed encoding",
+     "detail": "518 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "Amphitherm.csv",
+     "column": "chapter_title",
+     "label": "Mixed encoding",
+     "detail": "20 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Amphitherm.csv",
+     "column": "notes_ID",
+     "label": "Mixed encoding",
+     "detail": "100 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "Amphitherm.csv",
+     "column": "latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Amphitherm.csv",
+     "column": "longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Amphitherm.csv",
+     "column": "start_range_sampling_dates",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: May_1997/may_1997"
+    },
+    {
+     "file": "Amphitherm.csv",
+     "column": "notes_sampling",
+     "label": "Mixed encoding",
+     "detail": "207 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "Amphitherm.csv",
+     "column": "notes_env_temp",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Amphitherm.csv",
+     "column": "notes_acclimation",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: acclimation_time was taken as the mean of the range presented (2-3 weeks)/Acclimation_time was taken as the mean of the range presented (2-3 weeks); Acclimation_time was taken as the mean of the range presented (3-4 days)/acclimation_time was taken as the mean of …"
+    },
+    {
+     "file": "Amphitherm.csv",
+     "column": "notes_acclimation",
+     "label": "Mixed encoding",
+     "detail": "26 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Amphitherm.csv",
+     "column": "notes_test",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Complete light/complete light"
+    },
+    {
+     "file": "Amphitherm.csv",
+     "column": "notes_test",
+     "label": "Mixed encoding",
+     "detail": "3 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Amphitherm.csv",
+     "column": "unit_chemical_hormone",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: mg/L/mg/l"
+    },
+    {
+     "file": "Amphitherm.csv",
+     "column": "infected",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4401 values are missing."
+    },
+    {
+     "file": "Amphitherm.csv",
+     "column": "pathogen",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4401 values are missing."
+    },
+    {
+     "file": "Amphitherm.csv",
+     "column": "data_url",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: supplement/Supplement"
+    },
+    {
+     "file": "Amphitherm.csv",
+     "column": "flag",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4401 values are missing."
+    },
+    {
+     "file": "Amphitherm.csv",
+     "column": "notes_trait",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Error not reported/error not reported; Data was taken from table 2 because SD was not reported in Rohr et al. 2018./Data was taken from Table 2 because SD was not reported in Rohr et al. 2018.; Data was taken from table 1 because SD was not reported in Rohr et al.…"
     }
    ]
   }
