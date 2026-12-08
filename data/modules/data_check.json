@@ -3,6 +3,7 @@
  "module": "data_check",
  "looked_at": [
   "15075_v1",
+  "16243_v2",
   "16250_v1",
   "16253_v1",
   "16259_v1",
@@ -2046,6 +2047,95 @@
      "column": null,
      "label": "Data dictionary",
      "detail": "192 cells use fill colour to encode information; colour is lost on CSV export."
+    }
+   ]
+  },
+  {
+   "id": "16243_v2",
+   "title": "OBITools4: A toolkit for tailored analysis of large DNA metabarcoding datasets",
+   "url": "https://ecoevorxiv.org/repository/view/16243/",
+   "published": "2026-11-22T10:26:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 1535 files: 327 data, 599 code, 462 documentation, 66 materials, 25 output, 56 unknown.\n-  We found 35 tabular data files and extracted 140 columns from 29 of them.\n-  We grouped the files into 3 study groups (ex1, ex2, ex6), plus 3 collection-level files (README/ro-crate metadata).\n-  Repository https://github.com/metabarcoding/obitools4 exceeds the 500 MB per-repository budget: unpacked the smallest files from wolf_diet.tgz up to the cap, 1 file omitted. Raise `max_download_size` to include more.\n\nRepository https://github.com/metabarcoding/obitools4 exceeds the 500 MB per-repository budget: unpacked the smallest files from wolf_F.fastq.gz up to the cap, 1 file omitted. Raise `max_download_size` to include more.\n\nRepository https://github.com/metabarcoding/obitools4 exceeds the 500 MB per-repository budget: unpacked the smallest files from wolf_F.fastq.gz up to the cap, 1 file omitted. Raise `max_download_size` to include more.\n\nRepository https://github.com/metabarcoding/obitools4 exceeds the 500 MB per-repository budget: unpacked the smallest files from wolf_R.fastq.gz up to the cap, 1 file omitted. Raise `max_download_size` to include more.\n\nRepository https://github.com/metabarcoding/obitools4 exceeds the 500 MB per-repository budget: unpacked the smallest files from wolf_F.fastq.gz up to the cap, 1 file omitted. Raise `max_download_size` to include more.\n\nRepository https://github.com/metabarcoding/obitools4 exceeds the 500 MB per-repository budget: unpacked the smallest files from wolf_R.fastq.gz up to the cap, 1 file omitted. Raise `max_download_size` to include more.\n-  6 files read as a table but are not a usable rectangular dataset (doc/book/wolf_data/wolf_diet_ngsfilter.txt: 100% of columns are free text, not variables; taxonomy.csv: 75% of columns are free text, not variables; metadata.csv: 100% of columns are free text, not variables; primary.csv: 75% of columns are free text, not variables; well_metadata.csv: 100% of columns are free text, not variables; betula_subtaxo.csv: 75% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: doc/book/wolf_data/wolf_diet_ngsfilter.txt, taxonomy.csv, metadata.csv, primary.csv, well_metadata.csv, betula_subtaxo.csv. We ran automated data-quality checks on 140 columns; 10 columns have at least one potential issue (7 columns whose name suggests personal information; 3 columns whose names become identical when special characters are removed). We detected demographic column for Gender.",
+   "findings": [
+    {
+     "file": "ecoprimers_Cyprinidae_U.pairs.tsv",
+     "column": "0",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"0\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "ecoprimers_Cyprinidae_U.pairs.tsv",
+     "column": "0",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"0\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "c_reference.tsv",
+     "column": "GATTCAAATGACGGCAGC",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"GATTCAAATGACGGCAGC\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "c_reference.tsv",
+     "column": "GATTCAAATGACGGCAGC",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"GATTCAAATGACGGCAGC\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "c_reference.tsv",
+     "column": "328.590295502325",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"328_590295502325\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "c_reference.tsv",
+     "column": "328.590295502325",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"328_590295502325\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "out_auto.csv",
+     "column": "taxid",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: taxid). Review before sharing."
+    },
+    {
+     "file": "output4.csv",
+     "column": "taxid",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: taxid). Review before sharing."
+    },
+    {
+     "file": "output5.csv",
+     "column": "taxid",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: taxid). Review before sharing."
+    },
+    {
+     "file": "taxonomy_annotations.csv",
+     "column": "taxid",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: taxid). Review before sharing."
+    },
+    {
+     "file": "taxo_db_v05_r117.csv",
+     "column": "taxid",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: taxid). Review before sharing."
+    },
+    {
+     "file": "taxo_db_v05_r117_raw.csv",
+     "column": "taxid",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: taxid). Review before sharing."
+    },
+    {
+     "file": "wolf_final_motus.csv",
+     "column": "taxid",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: taxid). Review before sharing."
     }
    ]
   }

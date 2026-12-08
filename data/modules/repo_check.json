@@ -3,6 +3,7 @@
  "module": "repo_check",
  "looked_at": [
   "15075_v1",
+  "16243_v2",
   "16250_v1",
   "16253_v1",
   "16259_v1",
@@ -149,6 +150,16 @@
    "report_page": false,
    "light": "yellow",
    "summary": "-  We found 6 files in 2 repositories. The paper cites https://doi.org/10.17632/hd3hkw9yv4.1 only in its reference list; we checked it as the authors' deposit for this paper. Linking it in the data availability statement as well makes it easier to find.\n-  We found 1 README file and 1 repository without READMEs.\n-  We found 1 archive file.",
+   "findings": []
+  },
+  {
+   "id": "16243_v2",
+   "title": "OBITools4: A toolkit for tailored analysis of large DNA metabarcoding datasets",
+   "url": "https://ecoevorxiv.org/repository/view/16243/",
+   "published": "2026-11-22T10:26:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We found 1515 files in 2 repositories.\n-  We found 3 README files and 0 repositories without READMEs.\n-  We found 5 archive files.\n-  We could not classify 55 files.\n-  We found 47 file naming problems to fix.\n-  We left out 3 files that do not belong in a repository: Jupyter checkpoints (1), operating system (2). Remove them from the repository.\n-  We left out 3 files of editor settings (3). Keep them only if you mean to share them.",
    "findings": []
   }
  ]

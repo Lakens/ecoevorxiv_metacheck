@@ -3,6 +3,7 @@
  "module": "code_check",
  "looked_at": [
   "15075_v1",
+  "16243_v2",
   "16250_v1",
   "16253_v1",
   "16259_v1",
@@ -199,6 +200,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 2 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  1 code file (graphical_abstract.py) had no comments.\n-  Libraries/imports were loaded in multiple places in meta_analysis.py, graphical_abstract.py.\n-  A list of Python packages was found (requirements.txt).",
+   "findings": []
+  },
+  {
+   "id": "16243_v2",
+   "title": "OBITools4: A toolkit for tailored analysis of large DNA metabarcoding datasets",
+   "url": "https://ecoevorxiv.org/repository/view/16243/",
+   "published": "2026-11-22T10:26:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 41 R, 1 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  1 code file (comm_computation.qmd) had no comments.\n-  Libraries/imports were loaded in multiple places in tutorial.qmd.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   }
  ]
