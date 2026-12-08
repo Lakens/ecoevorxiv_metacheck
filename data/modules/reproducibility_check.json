@@ -7,6 +7,7 @@
   "16245_v1",
   "16250_v1",
   "16253_v1",
+  "16256_v1",
   "16259_v1",
   "16263_v1",
   "16265_v1",
@@ -894,6 +895,604 @@
     }
    ],
    "scripts": 21
+  },
+  {
+   "id": "16256_v1",
+   "title": "sheepdog: probability-based validation and Bayesian calibration of automated acoustic detections for occupancy models",
+   "url": "https://ecoevorxiv.org/repository/view/16256/",
+   "published": "2026-11-22T10:20:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "build.R",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "Error: status == 0 is not TRUE",
+     "missing_files": null
+    },
+    {
+     "file": "check_translations.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "translations.csv"
+    },
+    {
+     "file": "copy_figures.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in file.copy(file.path(origem, paste0(nomes, \".png\")), destino, : more 'from' files than 'to' files",
+     "missing_files": null
+    },
+    {
+     "file": "data-raw/hex/make_hex.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in curl::curl_download(url, dest, handle = handle) : Couldn't resolve host name [fonts.gstatic.com]: Could not resolve host: fonts.gstatic.com",
+     "missing_files": null
+    },
+    {
+     "file": "knit_bayesian_vignette.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in `package_file()`: ! Could not find package root. ℹ Is '.' inside a package?",
+     "missing_files": null
+    },
+    {
+     "file": "make_example_data.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "make_export_fixture.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": "recordings.csv"
+    },
+    {
+     "file": "make_export_fixture_ms.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": "recordings.csv"
+    },
+    {
+     "file": "make_extdata.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": "helper-simulate.r"
+    },
+    {
+     "file": "make_reference_v1.2.0.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "helper-simulate.r"
+    },
+    {
+     "file": "plot_occupancy.R",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "Error: status == 0 is not TRUE",
+     "missing_files": null
+    },
+    {
+     "file": "check-results.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/dev/benchmarks'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "curiango-export.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/dev/benchmarks'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": "curiango-source-manifest.json"
+    },
+    {
+     "file": "curiango-fig4-mc.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: give the path to Fig4_data_minutes.csv",
+     "missing_files": null
+    },
+    {
+     "file": "curiango-flow.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/dev/benchmarks'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": "curiango_calibration_fit.rds, curiango_calibration_data.csv"
+    },
+    {
+     "file": "curiango-mc-stability.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "curiango-native.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": "curiango-source-manifest.json, curiango-cv-comparisons.csv"
+    },
+    {
+     "file": "curiango-ppc.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/dev/benchmarks'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "dev/benchmarks/curiango.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": "source_manifest.json"
+    },
+    {
+     "file": "multispecies.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/dev/benchmarks'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "scaling.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/dev/benchmarks'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "check_curiango_emissions.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in loadNamespace(x) : there is no package called ‘crywolf’",
+     "missing_files": null
+    },
+    {
+     "file": "check_mix.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "check_v0.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "check_v1.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "curiango_conjuntos_teste.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(con, \"r\") : cannot open the connection",
+     "missing_files": "birdnet_selectiontable.list.txt"
+    },
+    {
+     "file": "curiango_pi1_exato.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "clima_diversons_noite.csv, amostra_teste_curiango.csv"
+    },
+    {
+     "file": "curiango_pi_ct03.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in loadNamespace(x) : there is no package called ‘crywolf’",
+     "missing_files": "birdnet_selectiontable.list.txt"
+    },
+    {
+     "file": "curiango_prevalencia_marginal.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in loadNamespace(x) : there is no package called ‘crywolf’",
+     "missing_files": null
+    },
+    {
+     "file": "curiango_rodada_clima.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in loadNamespace(x) : there is no package called ‘crywolf’",
+     "missing_files": "birdnet_selectiontable.list.txt"
+    },
+    {
+     "file": "curiango_teste_ct03.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in loadNamespace(x) : there is no package called ‘crywolf’",
+     "missing_files": null
+    },
+    {
+     "file": "curiango_teste_emissoes.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in loadNamespace(x) : there is no package called ‘crywolf’",
+     "missing_files": null
+    },
+    {
+     "file": "curiango_treino_sobreposicao.R",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error in file(con, \"r\") : invalid 'description' argument",
+     "missing_files": null
+    },
+    {
+     "file": "curiango_validacao_noite.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in loadNamespace(x) : there is no package called ‘crywolf’",
+     "missing_files": null
+    },
+    {
+     "file": "diagnose_val_v0.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in `mutate()`: ℹ In argument: `main = theta > 0.1 & frac > 0`. Caused by error: ! object 'theta' not found",
+     "missing_files": null
+    },
+    {
+     "file": "emissions_bins_boot.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in loadNamespace(x) : there is no package called ‘crywolf’",
+     "missing_files": null
+    },
+    {
+     "file": "emissions_boot_curiango.R",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error in gzfile(file, \"rb\") : invalid 'description' argument",
+     "missing_files": null
+    },
+    {
+     "file": "emissions_ct12_curiango.R",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error in file(file, \"rt\") : invalid 'description' argument",
+     "missing_files": null
+    },
+    {
+     "file": "emissions_curiango_v0.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in loadNamespace(x) : there is no package called ‘crywolf’",
+     "missing_files": null
+    },
+    {
+     "file": "emissions_family_curiango.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in loadNamespace(x) : there is no package called ‘crywolf’",
+     "missing_files": null
+    },
+    {
+     "file": "emissions_weighted_curiango.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in loadNamespace(x) : there is no package called ‘crywolf’",
+     "missing_files": null
+    },
+    {
+     "file": "pool_2stage_boot.R",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error in gzfile(file, \"rb\") : invalid 'description' argument",
+     "missing_files": null
+    },
+    {
+     "file": "pool_curiango_3state_boot.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in rowMeans(within) : 'x' must be an array of at least two dimensions",
+     "missing_files": null
+    },
+    {
+     "file": "ppc_curiango_2stage.R",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error in gzfile(file, \"rb\") : invalid 'description' argument",
+     "missing_files": null
+    },
+    {
+     "file": "ppc_curiango_v0.R",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error in gzfile(file, \"rb\") : invalid 'description' argument",
+     "missing_files": null
+    },
+    {
+     "file": "prev_marg_curiango.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in loadNamespace(x) : there is no package called ‘crywolf’",
+     "missing_files": null
+    },
+    {
+     "file": "probe_cell_v0.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "probe_mix.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "run_cell_v0.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "run_curiango_2stage.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "run_curiango_3state.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "run_curiango_v0.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "run_curiango_v1.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "run_curiango_v1prior.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "run_diag_v0.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "run_ignorab.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "run_mixid.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "run_simpsi_boot.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in if (a[1] == \"prep\") { : missing value where TRUE/FALSE needed",
+     "missing_files": "simpsi_inputs.rds"
+    },
+    {
+     "file": "run_v1val.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "run_val2_v0.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "run_val_v0.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "selection_curiango.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in loadNamespace(x) : there is no package called ‘crywolf’",
+     "missing_files": null
+    },
+    {
+     "file": "sim_psi_curiango.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in loadNamespace(x) : there is no package called ‘crywolf’",
+     "missing_files": null
+    },
+    {
+     "file": "sim_surtos_curiango.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in loadNamespace(x) : there is no package called ‘crywolf’",
+     "missing_files": null
+    },
+    {
+     "file": "summarise_cell_v0.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in `group_by()`: ! Must group by variables found in `.data`. Column `id` is not found. Column `rep` is not found.",
+     "missing_files": null
+    },
+    {
+     "file": "summarise_diag_v0.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in `semi_join()`: ! Join columns in `y` must be present in the data. ✖ Problem with `id` and `cut`.",
+     "missing_files": null
+    },
+    {
+     "file": "summarise_ignorab.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "summarise_mixid.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "summarise_probe_v0.R",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error in gzfile(file, \"rb\") : invalid 'description' argument",
+     "missing_files": null
+    },
+    {
+     "file": "summarise_simpsi_boot.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in split.default(s, s$type) : group length is 0 but data length > 0",
+     "missing_files": null
+    },
+    {
+     "file": "summarise_v1val.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "summarise_val_v0.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in `filter()`: ℹ In argument: `is.na(error)`. Caused by error: ! object 'error' not found",
+     "missing_files": null
+    },
+    {
+     "file": "appS2-subsampling.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "fig2-curiango.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "curiango-flow-ppc.csv, curiango-flow-summary.csv"
+    },
+    {
+     "file": "sim_oob.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/dev/oob-6b'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "sim_pamflow.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/dev/oob-6b'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "summarise_oob.R",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error in gzfile(file, \"rb\") : invalid 'description' argument",
+     "missing_files": null
+    },
+    {
+     "file": "summarise_pamflow.R",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error in gzfile(file, \"rb\") : invalid 'description' argument",
+     "missing_files": null
+    },
+    {
+     "file": "sustained-threshold-rule.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/dev'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "run.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "04_occupancy_modelling-model_comparasion.qmd",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "05_false_positive_occupancy_stan.qmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "diogoprov/diogoprov-crywolf-f4610c8/data-raw/curiango.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in utils::download.file(paste0(\"https://zenodo.org/records/21795898/files/\", : cannot open URL 'https://zenodo.org/records/21795898/files/df_night_clean.txt?download=1'",
+     "missing_files": null
+    },
+    {
+     "file": "run-comparison.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(crywolf) : there is no package called ‘crywolf’",
+     "missing_files": "curiango_covariates.csv"
+    }
+   ],
+   "scripts": 224
   }
  ]
 }

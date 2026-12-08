@@ -7,6 +7,7 @@
   "16245_v1",
   "16250_v1",
   "16253_v1",
+  "16256_v1",
   "16259_v1",
   "16263_v1",
   "16265_v1",
@@ -161,6 +162,16 @@
    "report_page": true,
    "light": "red",
    "summary": "-  We found 1515 files in 2 repositories.\n-  We found 3 README files and 0 repositories without READMEs.\n-  We found 5 archive files.\n-  We could not classify 55 files.\n-  We found 47 file naming problems to fix.\n-  We left out 3 files that do not belong in a repository: Jupyter checkpoints (1), operating system (2). Remove them from the repository.\n-  We left out 3 files of editor settings (3). Keep them only if you mean to share them.",
+   "findings": []
+  },
+  {
+   "id": "16256_v1",
+   "title": "sheepdog: probability-based validation and Bayesian calibration of automated acoustic detections for occupancy models",
+   "url": "https://ecoevorxiv.org/repository/view/16256/",
+   "published": "2026-11-22T10:20:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 465 files in 3 repositories. The paper cites https://doi.org/10.5281/ZENODO.23692218 only in its reference list; we checked it as the authors' deposit for this paper. Linking it in the data availability statement as well makes it easier to find.\n-  We found 6 README files and 1 repository without READMEs.\n-  We could not classify 13 files.\n-  We found 12 file naming problems to fix.",
    "findings": []
   }
  ]

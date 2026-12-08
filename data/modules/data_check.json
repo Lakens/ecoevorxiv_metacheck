@@ -7,6 +7,7 @@
   "16245_v1",
   "16250_v1",
   "16253_v1",
+  "16256_v1",
   "16259_v1",
   "16263_v1",
   "16265_v1",
@@ -2137,6 +2138,53 @@
      "column": "taxid",
      "label": "Personal info (column name)",
      "detail": "Column name suggests personal information (matched: taxid). Review before sharing."
+    }
+   ]
+  },
+  {
+   "id": "16256_v1",
+   "title": "sheepdog: probability-based validation and Bayesian calibration of automated acoustic detections for occupancy models",
+   "url": "https://ecoevorxiv.org/repository/view/16256/",
+   "published": "2026-11-22T10:20:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 465 files: 70 data, 285 code, 53 documentation, 41 materials, 3 output, 13 unknown.\n-  We found 63 tabular data files and extracted 348 columns from 32 of them.\n-  We grouped the files into 3 study groups (ex1, ex2, ex3), plus 6 collection-level files (README/ro-crate metadata).\n-  13 tabular data files could not be read because they were not downloaded. This can happen for private repositories or failed downloads; you can also pass `local_path` to point at a local copy.\n-  Repository https://doi.org/10.5281/zenodo.21795898 exceeds the 500 MB per-repository budget: fetched the smallest archive members up to the cap, 4 members omitted. Raise `max_download_size` to include more.\n\nRepository https://doi.org/10.5281/zenodo.21795898 exceeds the 500 MB per-repository budget: downloaded the smallest files up to the cap, 4 files omitted. Raise `max_download_size` to include more.\n-  1 R workspace file (`.RData`/`.rda`) contains no reusable tabular data — only fitted models or saved session objects. Such files need R (and the exact packages used) to open and are not machine-readable. Share the underlying data as CSV (or a documented `.sav`/`.dta`) with a codebook so it can be reused without R: curiango.rda.\n-  1 file read as a table but is not a usable rectangular dataset (sites.csv: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: sites.csv. We ran automated data-quality checks on 348 columns; 6 columns have at least one potential issue (6 columns with no observed values (entirely empty)).",
+   "findings": [
+    {
+     "file": "dev/fase2/results/val2_v0/task_all.rds",
+     "column": "error",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5760 values are missing."
+    },
+    {
+     "file": "dev/fase2/results/val3_v0/task_all.rds",
+     "column": "error",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5760 values are missing."
+    },
+    {
+     "file": "dev/fase2/results/val_v0/task_all.rds",
+     "column": "error",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8160 values are missing."
+    },
+    {
+     "file": "occasions.csv",
+     "column": "duration",
+     "label": "Empty column",
+     "detail": "Column is empty: all 354 values are missing."
+    },
+    {
+     "file": "validation.csv",
+     "column": "inclusion_prob",
+     "label": "Empty column",
+     "detail": "Column is empty: all 320 values are missing."
+    },
+    {
+     "file": "validation.csv",
+     "column": "n_detections_occasion",
+     "label": "Empty column",
+     "detail": "Column is empty: all 320 values are missing."
     }
    ]
   }
