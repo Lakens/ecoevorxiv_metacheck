@@ -3,6 +3,7 @@
  "module": "reproducibility_check",
  "looked_at": [
   "15075_v1",
+  "16164_v1",
   "16176_v1",
   "16206_v1",
   "16211_v1",
@@ -1565,6 +1566,415 @@
     }
    ],
    "scripts": 1
+  },
+  {
+   "id": "16164_v1",
+   "title": "Cypriniform fishes lost doublecortin repeatedly despite strong purifying selection on the gene",
+   "url": "https://ecoevorxiv.org/repository/view/16164/",
+   "published": "2026-11-19T10:38:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "analisis_filogenetico.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "tabla_dcx_arbol.tsv"
+    },
+    {
+     "file": "analisis_robustez.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "tabla_dcx_arbol.tsv, full_20arboles.tre, mf10.treefile"
+    },
+    {
+     "file": "fig3_census_tree_prep.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "tabla_dcx_arbol.tsv"
+    },
+    {
+     "file": "pgls_dcl.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in if (file == \"\") file <- stdin() else { : missing value where TRUE/FALSE needed",
+     "missing_files": null
+    },
+    {
+     "file": "arbol_controles.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "arbol_ext.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/usr/bin/iqtree2'",
+     "missing_files": null
+    },
+    {
+     "file": "arbol_paedocypris.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "bloque_dcx.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA}/syn2/bloque/bloque_genes.tsv'",
+     "missing_files": null
+    },
+    {
+     "file": "censo_rbh.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${PROJECT}/census/queries.faa'",
+     "missing_files": null
+    },
+    {
+     "file": "cidella_cuantificar.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "OSError: Cannot save file into a non-existent directory: '${DATA}/rnaseq/cid_expr'",
+     "missing_files": null
+    },
+    {
+     "file": "cola_dcl.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "StopIteration",
+     "missing_files": null
+    },
+    {
+     "file": "compactacion.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA}/syn2/gff/Gobio.gff'",
+     "missing_files": null
+    },
+    {
+     "file": "compactacion_estrat.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA}/syn2/gff/Gobio.gff'",
+     "missing_files": null
+    },
+    {
+     "file": "controles_ale.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "dce_desarrollo.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA}/rnaseq/dce_expr/dce_juvenil_resultados.json'",
+     "missing_files": null
+    },
+    {
+     "file": "desarrollo_dcl.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "dre_dcl_uniones.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA}/rnaseq/dre_expr/n_R1.txt'",
+     "missing_files": null
+    },
+    {
+     "file": "exon_dcl.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "extender_matriz.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA}/p5/random_queries.faa'",
+     "missing_files": null
+    },
+    {
+     "file": "fig1_phylogeny_census.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA}/censo2/censo2_table.tsv'",
+     "missing_files": null
+    },
+    {
+     "file": "fig3_census_tree.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA}/integracion/arbol_censo.tre'",
+     "missing_files": null
+    },
+    {
+     "file": "fig4_microsynteny.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA}/syn2/bloque/bloque_tabla.json'",
+     "missing_files": null
+    },
+    {
+     "file": "fig5_constraint.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "StopIteration",
+     "missing_files": null
+    },
+    {
+     "file": "fig6_dcl_isoform.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA}/rnaseq_dcl/isoseq_conteos.json'",
+     "missing_files": null
+    },
+    {
+     "file": "fig7_dcl_test.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA_ROOT}/DCX_gene/resultados_servidor_2026-11-11/rnaseq/dce_ext/resultados_desarrollo.json'",
+     "missing_files": null
+    },
+    {
+     "file": "figS1_relax_null.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "KeyError: 'dclk2b'",
+     "missing_files": null
+    },
+    {
+     "file": "figS2_topology_tests.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA}/arbol/test.iqtree'",
+     "missing_files": null
+    },
+    {
+     "file": "figS3_vertebrates.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA}/p1/vertebrate_dcx_presence_lineages.json'",
+     "missing_files": null
+    },
+    {
+     "file": "figS4_expression.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA}/rnaseq/cid_expr/expresion_tejidos.tsv'",
+     "missing_files": null
+    },
+    {
+     "file": "figS5_paralogs.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA_ROOT}/DCX_gene/resultados_servidor_2026-11-11/rnaseq/mag_par/resultados_desarrollo.json'",
+     "missing_files": null
+    },
+    {
+     "file": "todas.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA}/censo2/censo2_table.tsv'",
+     "missing_files": null
+    },
+    {
+     "file": "get_family.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "integrar_censo.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA}/sra_ext/sra_ext_results.tsv'",
+     "missing_files": null
+    },
+    {
+     "file": "isoformas_dclk.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "RuntimeError: esearch.fcgi",
+     "missing_files": null
+    },
+    {
+     "file": "isoseq_dcl.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA}/rnaseq_dcl/pmic_dclk1a.sam'",
+     "missing_files": null
+    },
+    {
+     "file": "isoseq_uniones.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA}/rnaseq_dcl/isoseq_conteos.json'",
+     "missing_files": null
+    },
+    {
+     "file": "loci_especies.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "neigh.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "p1_vertebrate_census.py",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "parse_dmnd.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "pseudo_remnants2.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${PROJECT}/relax/dcx_absent.txt'",
+     "missing_files": null
+    },
+    {
+     "file": "restriccion_dcx.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "hacer_par.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "step23_generic.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${PROJECT}/genomes/list.txt'",
+     "missing_files": null
+    },
+    {
+     "file": "step23_pipeline.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${PROJECT}/genomes/list.txt'",
+     "missing_files": null
+    },
+    {
+     "file": "syn_ortho.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${PROJECT}/syn/block_q.faa'",
+     "missing_files": null
+    },
+    {
+     "file": "armar_tablas.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "IndexError: At least one sheet must be visible",
+     "missing_files": null
+    },
+    {
+     "file": "tabla_S10_ale_events.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA_ROOT}/DCX_gene/resultados_servidor_2026-11-11/rnaseq/controles_ale/resultados_controles_lochas.json'",
+     "missing_files": null
+    },
+    {
+     "file": "tabla_S11_paralogs.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA_ROOT}/DCX_gene/resultados_servidor_2026-11-11/rnaseq/mag_par/resultados_desarrollo.json'",
+     "missing_files": null
+    },
+    {
+     "file": "tabla_S1_genomes.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA}/sudasinghe2026/tablaS5_miniaturizacion.tsv'",
+     "missing_files": null
+    },
+    {
+     "file": "tabla_S3_census.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA}/integracion/tabla_dcx_arbol.tsv'",
+     "missing_files": null
+    },
+    {
+     "file": "tabla_S4_genes_selection.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA}/restriccion/restriccion_results.json'",
+     "missing_files": null
+    },
+    {
+     "file": "tabla_S5_transcriptomic_runs.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${PROJECT}/datos/runinfo_rnaseq.tsv'",
+     "missing_files": null
+    },
+    {
+     "file": "tabla_S6_junction_counts.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA_ROOT}/DCX_gene/resultados_servidor_2026-11-11/rnaseq/dce_ext/resultados_desarrollo.json'",
+     "missing_files": null
+    },
+    {
+     "file": "tabla_S7_tissue_expression.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA}/rnaseq/cid_expr/expresion_tejidos.tsv'",
+     "missing_files": null
+    },
+    {
+     "file": "tabla_S8_pgls.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA_ROOT}/DCX_gene/resultados_servidor_2026-11-11/filogenetico/pgls_dcl.json'",
+     "missing_files": null
+    },
+    {
+     "file": "tabla_S9_comparison_summary.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '${DATA_ROOT}/DCX_gene/resultados_servidor_2026-11-11/rnaseq/controles_ale/resultados_controles_lochas.json'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 64
   }
  ]
 }

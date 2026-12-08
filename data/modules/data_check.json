@@ -3,6 +3,7 @@
  "module": "data_check",
  "looked_at": [
   "15075_v1",
+  "16164_v1",
   "16176_v1",
   "16206_v1",
   "16211_v1",
@@ -4997,6 +4998,161 @@
      "column": null,
      "label": "read_me",
      "detail": "1 column is empty or has a blank header."
+    }
+   ]
+  },
+  {
+   "id": "16164_v1",
+   "title": "Cypriniform fishes lost doublecortin repeatedly despite strong purifying selection on the gene",
+   "url": "https://ecoevorxiv.org/repository/view/16164/",
+   "published": "2026-11-19T10:38:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 393 files: 293 data, 90 code, 8 documentation, 2 output.\n-  We found 288 tabular data files and extracted 1664 columns from 288 of them.\n-  We grouped the files into 4 study groups (ex1, ex2, ex3, pilot1), plus 4 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 1664 columns; 24 columns have at least one potential issue (23 columns with numeric values stored as text; 1 column with no observed values (entirely empty)). We detected demographic column for Age.",
+   "findings": [
+    {
+     "file": "census_read_counts_per_run.tsv",
+     "column": "P_le_obs_if_present",
+     "label": "Empty column",
+     "detail": "Column is empty: all 222 values are missing."
+    },
+    {
+     "file": "Sudasinghe-etal.-Dataset_S1.xlsx",
+     "column": "k21_Homozyg_min",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Sudasinghe-etal.-Dataset_S1.xlsx",
+     "column": "k21_Homozyg_max",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Sudasinghe-etal.-Dataset_S1.xlsx",
+     "column": "k21_Heterozyg_min",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Sudasinghe-etal.-Dataset_S1.xlsx",
+     "column": "k21_Heterozyg_max",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Sudasinghe-etal.-Dataset_S1.xlsx",
+     "column": "k21_Haplo_genome_L_min",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Sudasinghe-etal.-Dataset_S1.xlsx",
+     "column": "k21_Haplo_genome_L_max",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Sudasinghe-etal.-Dataset_S1.xlsx",
+     "column": "k21_Genome_repeat_L_min",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Sudasinghe-etal.-Dataset_S1.xlsx",
+     "column": "k21_Genome_repeat_L_max",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Sudasinghe-etal.-Dataset_S1.xlsx",
+     "column": "k21_Genome_unique_L_min",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Sudasinghe-etal.-Dataset_S1.xlsx",
+     "column": "k21_Genome_unique_L_max",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Sudasinghe-etal.-Dataset_S1.xlsx",
+     "column": "k21_modelfit_min",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Sudasinghe-etal.-Dataset_S1.xlsx",
+     "column": "k21_modelfit_max",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Sudasinghe-etal.-Dataset_S1.xlsx",
+     "column": "k21_read_error_min",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Sudasinghe-etal.-Dataset_S1.xlsx",
+     "column": "k21_read_error_max",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Sudasinghe-etal.-Dataset_S1.xlsx",
+     "column": "k31_Homozyg_max",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Sudasinghe-etal.-Dataset_S1.xlsx",
+     "column": "k31_Heterozyg_max",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Sudasinghe-etal.-Dataset_S1.xlsx",
+     "column": "GC(%)_abyss",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Sudasinghe-etal.-Dataset_S1.xlsx",
+     "column": "GC(%)_spades",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Sudasinghe-etal.-Dataset_S1.xlsx",
+     "column": "k21_min_genomesize_MB",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Sudasinghe-etal.-Dataset_S1.xlsx",
+     "column": "k21_max_genomesize_MB",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Sudasinghe-etal.-Dataset_S1.xlsx",
+     "column": "k21_Genome_unique_L_max_PCT",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Sudasinghe-etal.-Dataset_S1.xlsx",
+     "column": "k21_Genome_repeat_L_max_PCT",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Sudasinghe-etal.-Dataset_S1.xlsx",
+     "column": "mean_k21_genomesize_MB",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
     }
    ]
   }
