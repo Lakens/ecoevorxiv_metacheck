@@ -584,9 +584,153 @@
    "published": "2026-11-27T14:10:00Z",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We classified 72 files: 38 data, 10 code, 3 documentation, 13 materials, 8 output.\n-  We found 38 tabular data files and extracted 466 columns from 30 of them.\n-  We grouped the files into 4 study groups (ex1, ex2, ex3, pilot1).\n-  8 files read as a table but are not a usable rectangular dataset (Biologger_MM: output/MHL1024 - run 1/0-5MHL1024.DAT: 100% of columns are free text, not variables; Biologger_MM: output/MHL1024 - run 2/0-6MHL1024.DAT: 100% of columns are free text, not variables; Biologger_MM: output/MHL1060 - run 1/0-3MHL1060.DAT: 100% of columns are free text, not variables; Biologger_MM: output/MHL1060 - run 2/0-4MHL1060.DAT: 100% of columns are free text, not variables; m9.figshare.35142109: output/MHL1024 - run 1/0-5MHL1024.DAT: 100% of columns are free text, not variables; m9.figshare.35142109: output/MHL1024 - run 2/0-6MHL1024.DAT: 100% of columns are free text, not variables; m9.figshare.35142109: output/MHL1060 - run 1/0-3MHL1060.DAT: 100% of columns are free text, not variables; m9.figshare.35142109: output/MHL1060 - run 2/0-4MHL1060.DAT: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: Biologger_MM: output/MHL1024 - run 1/0-5MHL1024.DAT, Biologger_MM: output/MHL1024 - run 2/0-6MHL1024.DAT, Biologger_MM: output/MHL1060 - run 1/0-3MHL1060.DAT, Biologger_MM: output/MHL1060 - run 2/0-4MHL1060.DAT, m9.figshare.35142109: output/MHL1024 - run 1/0-5MHL1024.DAT, m9.figshare.35142109: output/MHL1024 - run 2/0-6MHL1024.DAT, m9.figshare.35142109: output/MHL1060 - run 1/0-3MHL1060.DAT, m9.figshare.35142109: output/MHL1060 - run 2/0-4MHL1060.DAT. We ran automated data-quality checks on 466 columns; 88 columns have at least one potential issue (60 columns with no observed values (entirely empty); 22 columns with values in a legacy (non-UTF-8) encoding; 10 columns with inconsistent category casing).",
+   "summary": "-  We classified 72 files: 38 data, 10 code, 3 documentation, 13 materials, 8 output.\n-  We found 38 tabular data files and extracted 530 columns from 38 of them.\n-  We grouped the files into 4 study groups (ex1, ex2, ex3, pilot1). We ran automated data-quality checks on 530 columns; 132 columns have at least one potential issue (60 columns with no observed values (entirely empty); 38 columns with values in a legacy (non-UTF-8) encoding; 16 columns with numeric values stored as text; 16 columns whose name contains file-illegal characters or is excessively long; 10 columns with inconsistent category casing).",
    "findings": [
     {
+     "file": "Biologger_MM: output/MHL1024 - run 1/0-5MHL1024.DAT",
+     "column": "Created:",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Biologger_MM: output/MHL1024 - run 1/0-5MHL1024.DAT",
+     "column": "18.11.2022 13:56:24",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Biologger_MM: output/MHL1024 - run 1/0-5MHL1024.DAT",
+     "column": "V4",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Biologger_MM: output/MHL1024 - run 1/0-5MHL1024.DAT",
+     "column": "V6",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"FALSE\""
+    },
+    {
+     "file": "Biologger_MM: output/MHL1024 - run 1/0-5MHL1024.DAT",
+     "column": "V7",
+     "label": "Mixed encoding",
+     "detail": "1 value is not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted it as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: in E…"
+    },
+    {
+     "file": "Biologger_MM: output/MHL1024 - run 2/0-6MHL1024.DAT",
+     "column": "Created:",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Biologger_MM: output/MHL1024 - run 2/0-6MHL1024.DAT",
+     "column": "21.11.2022 14:24:19",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Biologger_MM: output/MHL1024 - run 2/0-6MHL1024.DAT",
+     "column": "V4",
+     "label": "Numeric as text",
+     "detail": "Column is 80% numeric but 7 values cannot be parsed: \".\", \"Temperature(°C)\", \"Heart rate(bpm)\", \"QI\", \"Temp(°C)\", \"DST milli-HRT\", \"18.11.2022 16:00:00\""
+    },
+    {
+     "file": "Biologger_MM: output/MHL1024 - run 2/0-6MHL1024.DAT",
+     "column": "V4",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Biologger_MM: output/MHL1024 - run 2/0-6MHL1024.DAT",
+     "column": "V5",
+     "label": "Numeric as text",
+     "detail": "Column is 84% numeric but 4 values cannot be parsed: \"clRed\", \"clBlue\", \"clGreen\", \"21.11.2022 14:00:00\""
+    },
+    {
+     "file": "Biologger_MM: output/MHL1024 - run 2/0-6MHL1024.DAT",
+     "column": "V6",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"FALSE\""
+    },
+    {
+     "file": "Biologger_MM: output/MHL1024 - run 2/0-6MHL1024.DAT",
+     "column": "V7",
+     "label": "Mixed encoding",
+     "detail": "1 value is not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted it as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: in E…"
+    },
+    {
+     "file": "Biologger_MM: output/MHL1060 - run 1/0-3MHL1060.DAT",
+     "column": "Created:",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Biologger_MM: output/MHL1060 - run 1/0-3MHL1060.DAT",
+     "column": "18.11.2022 14:04:50",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Biologger_MM: output/MHL1060 - run 1/0-3MHL1060.DAT",
+     "column": "V4",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Biologger_MM: output/MHL1060 - run 1/0-3MHL1060.DAT",
+     "column": "V6",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"FALSE\""
+    },
+    {
+     "file": "Biologger_MM: output/MHL1060 - run 1/0-3MHL1060.DAT",
+     "column": "V7",
+     "label": "Mixed encoding",
+     "detail": "1 value is not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted it as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: in E…"
+    },
+    {
+     "file": "Biologger_MM: output/MHL1060 - run 2/0-4MHL1060.DAT",
+     "column": "Created:",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Biologger_MM: output/MHL1060 - run 2/0-4MHL1060.DAT",
+     "column": "21.11.2022 14:15:09",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Biologger_MM: output/MHL1060 - run 2/0-4MHL1060.DAT",
+     "column": "V4",
+     "label": "Numeric as text",
+     "detail": "Column is 80% numeric but 7 values cannot be parsed: \".\", \"Temperature(°C)\", \"Heart rate(bpm)\", \"QI\", \"Temp(°C)\", \"DST milli-HRT\", \"18.11.2022 16:00:00\""
+    },
+    {
+     "file": "Biologger_MM: output/MHL1060 - run 2/0-4MHL1060.DAT",
+     "column": "V4",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Biologger_MM: output/MHL1060 - run 2/0-4MHL1060.DAT",
+     "column": "V5",
+     "label": "Numeric as text",
+     "detail": "Column is 84% numeric but 4 values cannot be parsed: \"clRed\", \"clBlue\", \"clGreen\", \"21.11.2022 14:00:00\""
+    },
+    {
+     "file": "Biologger_MM: output/MHL1060 - run 2/0-4MHL1060.DAT",
+     "column": "V6",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"FALSE\""
+    },
+    {
+     "file": "Biologger_MM: output/MHL1060 - run 2/0-4MHL1060.DAT",
+     "column": "V7",
+     "label": "Mixed encoding",
+     "detail": "1 value is not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted it as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: in E…"
+    },
+    {
      "file": "Biologger_MM: output/dissektion-excell-Biologger.csv",
      "column": "InsamlingID",
      "label": "Empty column",
@@ -1137,6 +1281,150 @@
      "column": "AnmÅlder",
      "label": "Mixed encoding",
      "detail": "118 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "m9.figshare.35142109: output/MHL1024 - run 1/0-5MHL1024.DAT",
+     "column": "Created:",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "m9.figshare.35142109: output/MHL1024 - run 1/0-5MHL1024.DAT",
+     "column": "18.11.2022 13:56:24",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "m9.figshare.35142109: output/MHL1024 - run 1/0-5MHL1024.DAT",
+     "column": "V4",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "m9.figshare.35142109: output/MHL1024 - run 1/0-5MHL1024.DAT",
+     "column": "V6",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"FALSE\""
+    },
+    {
+     "file": "m9.figshare.35142109: output/MHL1024 - run 1/0-5MHL1024.DAT",
+     "column": "V7",
+     "label": "Mixed encoding",
+     "detail": "1 value is not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted it as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: in E…"
+    },
+    {
+     "file": "m9.figshare.35142109: output/MHL1024 - run 2/0-6MHL1024.DAT",
+     "column": "Created:",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "m9.figshare.35142109: output/MHL1024 - run 2/0-6MHL1024.DAT",
+     "column": "21.11.2022 14:24:19",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "m9.figshare.35142109: output/MHL1024 - run 2/0-6MHL1024.DAT",
+     "column": "V4",
+     "label": "Numeric as text",
+     "detail": "Column is 80% numeric but 7 values cannot be parsed: \".\", \"Temperature(°C)\", \"Heart rate(bpm)\", \"QI\", \"Temp(°C)\", \"DST milli-HRT\", \"18.11.2022 16:00:00\""
+    },
+    {
+     "file": "m9.figshare.35142109: output/MHL1024 - run 2/0-6MHL1024.DAT",
+     "column": "V4",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "m9.figshare.35142109: output/MHL1024 - run 2/0-6MHL1024.DAT",
+     "column": "V5",
+     "label": "Numeric as text",
+     "detail": "Column is 84% numeric but 4 values cannot be parsed: \"clRed\", \"clBlue\", \"clGreen\", \"21.11.2022 14:00:00\""
+    },
+    {
+     "file": "m9.figshare.35142109: output/MHL1024 - run 2/0-6MHL1024.DAT",
+     "column": "V6",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"FALSE\""
+    },
+    {
+     "file": "m9.figshare.35142109: output/MHL1024 - run 2/0-6MHL1024.DAT",
+     "column": "V7",
+     "label": "Mixed encoding",
+     "detail": "1 value is not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted it as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: in E…"
+    },
+    {
+     "file": "m9.figshare.35142109: output/MHL1060 - run 1/0-3MHL1060.DAT",
+     "column": "Created:",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "m9.figshare.35142109: output/MHL1060 - run 1/0-3MHL1060.DAT",
+     "column": "18.11.2022 14:04:50",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "m9.figshare.35142109: output/MHL1060 - run 1/0-3MHL1060.DAT",
+     "column": "V4",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "m9.figshare.35142109: output/MHL1060 - run 1/0-3MHL1060.DAT",
+     "column": "V6",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"FALSE\""
+    },
+    {
+     "file": "m9.figshare.35142109: output/MHL1060 - run 1/0-3MHL1060.DAT",
+     "column": "V7",
+     "label": "Mixed encoding",
+     "detail": "1 value is not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted it as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: in E…"
+    },
+    {
+     "file": "m9.figshare.35142109: output/MHL1060 - run 2/0-4MHL1060.DAT",
+     "column": "Created:",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "m9.figshare.35142109: output/MHL1060 - run 2/0-4MHL1060.DAT",
+     "column": "21.11.2022 14:15:09",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "m9.figshare.35142109: output/MHL1060 - run 2/0-4MHL1060.DAT",
+     "column": "V4",
+     "label": "Numeric as text",
+     "detail": "Column is 80% numeric but 7 values cannot be parsed: \".\", \"Temperature(°C)\", \"Heart rate(bpm)\", \"QI\", \"Temp(°C)\", \"DST milli-HRT\", \"18.11.2022 16:00:00\""
+    },
+    {
+     "file": "m9.figshare.35142109: output/MHL1060 - run 2/0-4MHL1060.DAT",
+     "column": "V4",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "m9.figshare.35142109: output/MHL1060 - run 2/0-4MHL1060.DAT",
+     "column": "V5",
+     "label": "Numeric as text",
+     "detail": "Column is 84% numeric but 4 values cannot be parsed: \"clRed\", \"clBlue\", \"clGreen\", \"21.11.2022 14:00:00\""
+    },
+    {
+     "file": "m9.figshare.35142109: output/MHL1060 - run 2/0-4MHL1060.DAT",
+     "column": "V6",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"FALSE\""
+    },
+    {
+     "file": "m9.figshare.35142109: output/MHL1060 - run 2/0-4MHL1060.DAT",
+     "column": "V7",
+     "label": "Mixed encoding",
+     "detail": "1 value is not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted it as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: in E…"
     }
    ]
   },
