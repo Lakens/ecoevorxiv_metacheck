@@ -5,6 +5,7 @@
   "15075_v1",
   "16164_v1",
   "16176_v1",
+  "16193_v2",
   "16198_v1",
   "16204_v1",
   "16206_v1",
@@ -5324,6 +5325,89 @@
      "column": "Pc_Lon",
      "label": "Geographic coordinates",
      "detail": "Column name suggests geographic coordinates. Review before sharing."
+    }
+   ]
+  },
+  {
+   "id": "16193_v2",
+   "title": "Galaxy workflow for Ecoregionalization: A Dumont D'Urville sea use case",
+   "url": "https://ecoevorxiv.org/repository/view/16193/",
+   "published": "2026-11-19T08:20:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 22 files: 10 data, 4 code, 4 documentation, 4 materials.\n-  We found 10 tabular data files and extracted 55 columns from 6 of them.\n-  We grouped the files into 2 study groups (ex1, ex2).\n-  3 files read as a table but are not a usable rectangular dataset (test_file.txt: 100% of columns are free text, not variables; entities.txt: 100% of columns are free text, not variables; keywords.txt: 50% of columns are free text and 50% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: test_file.txt, entities.txt, keywords.txt. We ran automated data-quality checks on 55 columns; 11 columns have at least one potential issue (4 columns with no observed values (entirely empty); 4 columns that look like geographic coordinates; 3 columns whose name suggests personal information; 1 column whose values look like personal information).",
+   "findings": [
+    {
+     "file": "attributes_ceamarc_env.txt",
+     "column": "dateTimeFormatString",
+     "label": "Empty column",
+     "detail": "Column is empty: all 19 values are missing."
+    },
+    {
+     "file": "geographic_coverage.txt",
+     "column": "northBoundingCoordinate",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "geographic_coverage.txt",
+     "column": "southBoundingCoordinate",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "geographic_coverage.txt",
+     "column": "eastBoundingCoordinate",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "geographic_coverage.txt",
+     "column": "westBoundingCoordinate",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "personnel.txt",
+     "column": "surName",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: surname). Review before sharing."
+    },
+    {
+     "file": "personnel.txt",
+     "column": "electronicMailAddress",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (5 values, 100%). Review before sharing."
+    },
+    {
+     "file": "personnel.txt",
+     "column": "electronicMailAddress",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: address). Review before sharing."
+    },
+    {
+     "file": "personnel.txt",
+     "column": "userId",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: userid). Review before sharing."
+    },
+    {
+     "file": "personnel.txt",
+     "column": "projectTitle",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6 values are missing."
+    },
+    {
+     "file": "personnel.txt",
+     "column": "fundingAgency",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6 values are missing."
+    },
+    {
+     "file": "personnel.txt",
+     "column": "fundingNumber",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6 values are missing."
     }
    ]
   }
