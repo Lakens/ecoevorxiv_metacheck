@@ -9,6 +9,7 @@
   "16103_v2",
   "16129_v1",
   "16137_v1",
+  "16144_v1",
   "16150_v2",
   "16153_v1",
   "16155_v2",
@@ -359,6 +360,32 @@
     {
      "sentence": "When only 4 towers were active, the gain set to 25 and the threshold to 50, again the heatmap values of the towers significantly correlated with the heatmap generated form the GPS detections (ρ = 0.781, p > 0.001, Figure S9b).",
      "mark": "p > 0.001",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "16144_v1",
+   "title": "Climate vulnerability differs between amphibian life stages",
+   "url": "https://ecoevorxiv.org/repository/view/16144/",
+   "published": "2026-11-16T08:13:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 3 imprecise *p* values out of 17 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "While the phylogenetic signal for CTmin was weaker (Pagel's λ, Adult = 0.14, Larva < 0.001, P > 0.5, table S1, Fig. 1B), our sensitivity analyses confirmed that our imputation approach produced unbiased estimates of heat and cold tolerance (see Supplementary Methods and fig. S3).",
+     "mark": "P > 0.5",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "As such, ontogenetic differences in temperature tolerance breadth declined towards the poles, eventually vanishing at high latitudes (P > 0.09, Fig. 3, C and F).",
+     "mark": "P > 0.09",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The thermal tolerance range of a species (CTrange) was not significantly correlated with the risk of experiencing temperatures above thermal tolerance limits, primarily because overheating risk was driven by exposure to heat tolerance limits (GLM, P > 0.1, table S3).",
+     "mark": "P > 0.1",
      "note": "imprecise"
     }
    ]
