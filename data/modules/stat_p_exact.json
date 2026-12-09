@@ -259,7 +259,7 @@
    "published": "2026-11-19T10:38:00Z",
    "report_page": true,
    "light": "red",
-   "summary": "We found 6 imprecise *p* values out of 22 detected *p* values.",
+   "summary": "We found 4 imprecise *p* values out of 22 detected *p* values.",
    "findings": [
     {
      "sentence": "FEL (Kosakovsky Pond & Frost, 2005) in HyPhy 2.5.103 (Kosakovsky Pond et al., 2020) gave the global ω of the MG94×REV model and the proportion of codons under purifying selection (p < 0.1).",
@@ -272,11 +272,6 @@
      "note": "imprecise"
     },
     {
-     "sentence": "The only placement that would reduce the count to three, Paedocypris as sister to Danio, was rejected by approximately unbiased (AU) tests under four codings of the data (p ≤ 2.1 × 10⁻⁴; Supplementary Fig. S2) and under the site-heterogeneous",
-     "mark": "p ≤ 2.1",
-     "note": "imprecise"
-    },
-    {
      "sentence": "(A) Global dN/dS (ω, MG94×REV fitted by FEL) against the fraction of codons under purifying selection (FEL, p < 0.1) for dcx, other DCX/DCLK family members, five syntenic control genes and 46 randomly chosen single-copy genes.",
      "mark": "p < 0.1",
      "note": "imprecise"
@@ -284,11 +279,6 @@
     {
      "sentence": "The test is anticonservative in this design (39-66% of random genes reach p < 0.05), so only the empirical percentile is interpreted.",
      "mark": "p < 0.05",
-     "note": "imprecise"
-    },
-    {
-     "sentence": "The constrained topology is rejected in all four (p ≤ 2.1 × 10⁻⁴).",
-     "mark": "p ≤ 2.1",
      "note": "imprecise"
     }
    ]
