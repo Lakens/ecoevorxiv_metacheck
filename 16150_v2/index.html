@@ -1,0 +1,1783 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Shining a light on colour science: past,
+current and future directions for the light environment</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style></head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Shining a light on colour science: past, current and future directions
+for the light environment
+</p>
+<p class="meta">
+2026-12-09 · Metacheck 0.5.2.30
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to fix</span></span><span class="count improve zero"><b>0</b><span>to check</span></span><span class="count decide zero"><b>0</b><span>to decide by
+hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>15</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="info">For information <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag info">Info</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-14">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>You cited 1 reference with comments in PubPeer.</p>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(15)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found no method part, no sample description and no
+statistical results, and at most one sign that the authors collected
+data), so we do not expect an ethics statement.</p>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</div>
+</div>
+</details>
+<details id="detail-14">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 102 references with DOIs. You cited 1 reference with
+comments in PubPeer.</p>
+<p>Pubpeer is a platform for post-publication peer review. We have
+filtered out Pubpeer comments by ‘Statcheck’. You can check out the
+comments by visiting the URLs below:</p>
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+Reference
+</th>
+<th style="text-align:right;">
+Comments
+</th>
+<th style="text-align:left;">
+Commenters
+</th>
+<th style="text-align:left;">
+PubPeer Link
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+Soga, M., &amp; Gaston, K. J. (2025). Extinction of experience among
+ecologists. Trends in Ecology &amp; Evolution, 40(3), 212-215. <a href="https://doi.org/10.1016/j.tree.2024.12.010" class="uri">https://doi.org/10.1016/j.tree.2024.12.010</a>
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:left;">
+Dohrniphora spinulicava
+</td>
+<td style="text-align:left;">
+<a href="https://pubpeer.com/publications/82D2A7A6A13C3F25DFD33EF345BD9E" target="_blank">link</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 102 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 102 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>The light environment hypothesis predicts that environmental light shapes the evolution and use of animal colour signals, yet evidence for this relationship remains mixed and concentrated in certain clades, mostly fish and birds but increasingly more taxa. Recent behavioural and macroevolutionary studies provide new opportunities to evaluate the hypothesis, but progress is constrained by limited natural history observations, simplified characterization of light environments, and predominantly qualitative predictions. Here, we review current evidence and advocate for an iterative framework integrating natural history, behavioural experiments, macroevolutionary analyses, and improved environmental measurements, focussing on terrestrial systems. Furthermore, we demonstrate how quantitative predictions of signal conspicuousness can be generated for different signalling environments. This framework will also help predict how animal visual signals will respond to rapidly changing, human-modified light environments.</p>
+<h3>1. Introduction</h3>
+<p>Light reflected off an object is received by sensory organs and processed by the nervous system of a receiver. This interaction produces a psychophysical property: colour. When studying signalling, it is sometimes taken for granted that the signalling environment-the ambient light, transmission media and background-plays an important role in colour perception. However, the influence of the environment on visual signalling was evident to Wallace who noted that &quot;totally distinct groups are coloured alike in one district, while in another district the allied species all undergo the same change of colour&quot; (Wallace, 1889). Over a century later, drawing on his work on Trinidadian guppies (Poecilia reticulata), Endler described the sensory drive (Box 1) framework in which sensory systems and signals coevolve predictably based on habitat properties (Endler, 1992). In the intervening period, research focusing on the impact of the environment on signalling traits (and not sensory systems themselves) has been conducted in diverse taxa. A set of predictions about the properties of visual signals derived from the sensory drive framework (Endler, 1992 (Endler, , 1993) ) have since been coined under the framework that is often, but not exclusively, called the &#x27;Light Environment Hypothesis&#x27; (LEH) (see McNaught &amp; Owens, 2002 for the term). Endler&#x27;s key observations synthesised principles from physics and biology: optics and natural history. That is, the reflectance spectrum of an object (e.g., feathers, skin, scales) depends not just on its own physical properties but also on the illuminant. Put simply, an object can only reflect the light it receives (although bioluminescence and fluorescence represent distinct mechanisms of light emission (Nicolaï et al., 2024; Schramm &amp; Weiß, 2024). Ambient light (direct, diffuse, or reflected sunlight) can be highly variable, and is shaped by a complex interaction of light and the physical environment. Interactions between light source and environment are further shaped by factors such as time of day and cloud cover, creating multiple light environment types (Endler, 1992 (Endler, , 1993;; Théry, 2001). Given the lack of data, it is likely that even more factors contribute to varying LEs (Section 3.). By measuring a range of natural irradiance spectra, Endler (1993) (Endler, 1993) posited that light environments could be divided into six general types (Figure 1). While these categories provide a useful heuristic for analysis and capture major microhabitats used by terrestrial animals, ambient light conditions occur along gradients between them as well. How animals use these intermediate light environments, however, remains comparatively understudied. In its broadest form, the LEH states that the visual signals of species in the same microenvironment should be similar. More specifically, the LEH is a prediction about the outcome of selection on the design features of visual signals-both colour and behaviour-based on three premises (Endler, 1992 (Endler, 1992) pp. S130; termed &#x27;tactical design&#x27; in Guilford &amp; Dawkins, 1991 (Guilford &amp; Dawkins, 1991)). First, the signalling environment at any moment (background and ambient lighting) affects signal conspicuousness (chromatic contrast and brightness contrast). Second, signal conspicuousness is also dependent on the sensory systems of the relevant viewers (conspecifics, predators, prey).</p>
+<p>Finally, these sensory systems have evolved in response to the fundamental demands placed on them, such as navigation, finding food and minimising predator detection. Consequently, using known visual system properties (cone sensitivity, opponent mechanisms etc.) and signalling environment conditions (background, ambient light) to calculate conspicuousness, one can produce clear quantitative predictions about the structure of signalling traits (Section 4.). These predictions can be tested (i) in a phylogenetic comparative framework, i.e., for species with shared visual system properties, is signal structure correlated with light environments? or (ii) with behavioural validation, e.g., does the choice of signalling microenvironment maximise or minimise signal conspicuousness?</p>
+<p>For the LEH to achieve its full potential, we must embrace a modern natural history approach that combines new field observations, comparative and functional genomics, behavioural experimentation, and macroevolutionary studies premised upon quantitative predictions generated using richly characterized signalling environments. Looking to the future, we must also ask how changing signalling environments and evolving visual systems interact with the LEH. Here, we review the LEH, its original predictions, and outline recent advances, potential gaps, and novel questions.</p>
+<h3>2. Evidence for the Light Environment Hypothesis</h3>
+<p>The influence of variation in natural light environments on colour signalling was first extensively studied in guppies, small poeciliid fishes of north-eastern South America and Trinidad (Endler, 1987 (Endler, , 1992 (Endler, , 1995;; Magurran, 2005). The shallow forest streams which guppies inhabit have relatively predictable spatial light conditions despite temporal variation due to time of day and cloud cover, potentially favouring efficient selection related to light environments. Indeed, guppies have been shown to exploit variation in the light environment to balance the competing demands of conspicuousness and predator avoidance, maximizing signal conspicuousness during courtship while reducing it when predation risk is high (Cole &amp; Endler, 2015; Endler, 1991; Endler et al., 2022).</p>
+<p>While we incorporate examples from across the animal kingdom, most are from birds, reflecting their complex visual systems, exceptionally diverse plumage colours, and the good preservation of plumage in museum specimens, and therefore the current state of the literature (Armenta et al., 2008; Martin, 2017; Stoddard &amp; Prum, 2008 , 2011). Birds, like other terrestrial animals, are often highly mobile and regularly move between habitats, thus experiencing a far wider range of light environments than guppies (Şekercioğlu et al., 2025). In this context, variation in light environments can rapidly alter the relationship between signal visibility and fitness consequences, including mate attraction and predation risk, potentially resulting in different selection pressures across short spatial and temporal scales. However, selection may also favour behavioural tracking of particular light environments. Evidence that the light environment influences avian plumage colouration comes from two main approaches: behavioural field experiments and macroevolutionary comparative analyses.</p>
+<h3>2.a. Behavioural Experiments</h3>
+<p>The interaction between (1) signalling behaviour, (2) the integumentary colours displayed during that behaviour, and (3) the light environment in which the display occurs has been tested across a range of taxa (Douglas et al., 2007; Dunning et al., 2025 Dunning et al., , 2025;; Hausmann et al., 2021; Jaeger &amp; Hailman, 1981; Robertson et al., 2022; Schultz et al., 2008; Sondhi et al., 2021; Van Berkel et al., 2025) (Figure 2. A). In particular, several passerine clades have proven especially well suited for testing these interactions because male courtship displays (Pipridae, Cotingidae, and Paridae) and male-male aggressive interactions (Phylloscopidae and Regulidae,) in these groups often prominently feature both chromatic and achromatic components of plumage colouration (Anciães &amp; Prum, 2008; Endler &amp; Théry, 1996; Fialko &amp; Price, 2025; Heindl &amp; Winkler, 2003; Marchetti, 1993; Moyen et al., 2006; Vehrencamp, 1995). For instance, among the three manakin species examined by Anciães and Prum (2008) (Anciães &amp; Prum, 2008), males of two species (Corapipo altera and Ilicura militaris) showed no preference for displaying in light environments that enhanced the conspicuousness of their plumage. In contrast, male white-throated manakins (Corapipo gutturalis) preferentially displayed in a subset of available light environments that did enhance their conspicuousness, favoring shady and sunny gaps over cloudy conditions. This contrast suggests that selecting display sites based on ambient lighting is an evolutionarily labile behavioral trait that has arisen, or been lost, in only some lineages within this group. Furthermore, other research showed that the interaction among signalling behaviour, plumage colouration and LE evolved convergently in two distinct clades (Endler &amp; Théry, 1996). In total, studies investigating the influence of the light environment on colour signalling behaviour remain inconclusive as to the strength and direction of effects, suggesting further research is necessary across a wider range of (colourful) animals.</p>
+<h3>2.b. Macroevolutionary comparative analyses</h3>
+<p>The effect of variation in light environments on the evolution of integumentary colouration can also be examined comparatively across clades (Figure 2. B). Such studies examine whether differences in light environment (or a proxy for it; however, see Section 3 for necessary precautions) are associated with evolutionary divergence in plumage colouration among related species (Babarović et al., 2023; Delhey et al., 2023; Dunning et al., 2025; Fialko &amp; Price, 2025; He et al., 2022; Scott et al., 2024; Shultz &amp; Burns, 2013) or similarity/convergence among species occupying the same habitats (Gomez &amp; Théry, 2004 , 2007; McNaught &amp; Owens, 2002). Birds have been central to these efforts because of the availability of well-resolved phylogenies (Claramunt et al., 2025; Jetz et al., 2012; McTavish et al., 2025; Prum et al., 2015), extensive trait databases (Bird of the World, (Billerman et al., 2025)), understanding of their visual systems (Cuthill, 2006; Goldsmith, 2006; Hart &amp; Hunt, 2007) and wellpreserved specimens in museum collections suitable for quantitative colour measurements (Armenta et al., 2008; Daher et al., 2020; Doucet &amp; Hill, 2009).</p>
+<p>Comparative analyses have revealed several recurring patterns. For example, at broadest phylogenetic scales, analyses spanning nearly all bird species found that reds and blues are more common in closed habitats, whereas brighter colours (white) are associated with open habitats and long-distance signalling (Delhey et al., 2023). Although the prevalence of both red and blue colouration in closed habitats initially appears contradictory, this pattern is consistent with finescale variation in forest light environments: red signals are more common in the long-wavelength dominated understory while blue signals predominate in the shorter-wavelength enriched canopy, with both types of signals potentially enhancing conspicuousness under their respective light conditions (Figure 1. Endler 1993 (Endler, 1993); (Delhey et al., 2023)). At smaller phylogenetic scales, studies of tanagers, furnariids, and coraciiforms suggest that selection for signalling favours chromatic conspicuousness (hue/saturation) while maintaining achromatic crypsis (e.g., dark birds in dark habitats) (Babarović et al., 2023; Marcondes &amp; Brumfield, 2019; Shultz &amp; Burns, 2013). Despite this evidence, other work suggests that selection on courtship signalling or male-male aggressive interactions can increase signal brightness in darker environments (Fialko &amp; Price, 2025; Gomez &amp; Théry, 2004; Marchetti, 1993).</p>
+<p>Additionally, in clades dominated by iridescent structural colours, associations with the light environment are weak and primarily involve brightness rather than chromatic contrast (African starlings (Maia et al., 2016)). At the community level, canopy and understory habitats further function as distinct selective regimes that shape plumage colour by balancing conspicuousness and crypsis through differences in colour contrast, patch size, and colour placement (Gomez &amp; Théry, 2007).</p>
+<p>Overall, these studies demonstrate that interactions between the light environment and plumage colouration have repeatedly influenced the evolution of avian colour signals across multiple phylogenetic and ecological scales.</p>
+<h3>2.c. Embracing the modern naturalist</h3>
+<p>Recent critiques of behavioural ecology argue that the field has become increasingly dominated by the analysis and modeling of existing datasets, often at the expense of naturalistic observation and experimentation (Endler, 2025; Soga &amp; Gaston, 2025). Research on the LEH reflects this broader trend. Meanwhile, the logistical challenges and limited funding associated with fieldwork have constrained behavioral studies under natural conditions. Consequently, our understanding of whether animals exploit light environments during visually mediated behaviours remains taxonomically narrow and behaviorally restricted. Existing behavioral studies of birds have focused overwhelmingly on passerines and courtship displays, despite the fact that visual signals are used in many other ecological contexts and by other taxa (Figure 2. C i, ii). One of the few experimental studies to investigate a non-courtship behaviour found that more conspicuous male leaf warblers defended larger territories, suggesting that light-mediated signalling also influences male-male competition (Marchetti, 1993). Likewise, a macroevolutionary analysis of Coraciiformes identified associations between the light environment, plumage colouration, and hunting strategy, raising the possibility that light-dependent visual signalling has shaped behaviors beyond mate attraction that could be tested in the field (Babarović et al., 2023; Dunning et al., 2025). Whether these patterns are widespread, however, remains unknown.</p>
+<p>Addressing this knowledge gap will require reconnecting comparative inference with detailed natural history. Behavioural studies should test how plumage colour functions across a broader diversity of visually mediated behaviours under natural light environments, while comparative analyses should evaluate how frequently and under what ecological conditions associations among light environment, plumage colouration, and behaviour have evolved. Progress will depend on an iterative framework in which naturalistic observation generates hypotheses, behavioural experiments establish mechanisms, and macroevolutionary analyses evaluate their generality across taxa.</p>
+<h3>3. Characterization of the light environment</h3>
+<p>Beyond advancing the conceptual framework for this research field, further effort is needed to improve the quantification of light in the environment (Figure 2. C, iii). A major barrier to progress is the lack of ecologically relevant light environment data, not only in quantity, but in clarity over what should be measured. Indeed, many predicted patterns may remain undetected due to the absence or misuse of light environment data. First, light environment data are limited. Light conditions are influenced by multiple factors, including time of day, canopy cover, sun angle and cloud cover, among others (Endler, 1993; Théry, 2001). Endler classified habitats into five broad categories based on canopy geometry and coverage (Dunning et al., 2025; Van Berkel et al., 2025). The spectral properties of these few environments have been incorporated into pavo, a widely used tool for analysing animal colouration (Maia et al., 2019). While useful, these categories are idealized and do not account for temporal variation. Similarly, clouds act as diffusers, altering the spectral profile of ambient light (Endler, 1993). Light environment functions as a gradient rather than a set of discrete light types. For example, while the uppermost canopy layer may exhibit woodland light characteristics dominated by blue wavelengths, and the forest floor may exhibit green-dominated forest light, the space between these two extremes contains a continuous spectrum of intermediate light conditions, to say nothing of variable sun patches. Furthermore, evidence indicates that light conditions can be more diverse than expected even within a single traditionally defined light-environment category (Fialko &amp; Price, 2025; Helbach et al., 2022). Side-welling irradiance could potentially be important, as not all signals are illuminated by down-dwelling light only, something that is particularly true in chromatically diverse terrestrial habitats (Fleishman et al., 2006; Leal &amp; Fleishman, 2002) and in and above the canopy. For example, in open light environment, light reflecting/scattering from snow will impact side-welling light profiles compared with when an animal is viewed against less reflective rock. Detailed spectrophotometric measurements taken along environmental gradients, from dense forest to open woodland and across environment conditions would yield a far more nuanced understanding of how light varies and is distributed through habitats, provided the habitat geometry is accounted for, since geometry affects light environments (Endler, 1993). through colour (the depicted scenario represents fictional behaviour); and (B) macroevolutionary analyses of the evolution of measured aspects of plumage colouration (e.g., hue, brightness) in relation to proxies for the light environment (e.g., canopy coverage). (C) Recommendations for the field moving forward include: (i) moving beyond songbirds, (ii) moving beyond courtship, and (iii) moving beyond generalised light environments.</p>
+<p>Second, when direct measurements are unavailable, researchers often rely on proxies to estimate the light environment (Babarović et al., 2023; Dunning et al., 2025; Van Berkel et al., 2025). Continuous proxies such as NDVI (Normalized Difference Vegetation Index) capture vegetation density but not the macro-and micro-scale variation in light conditions, nor their temporal dynamics. These proxies fail to capture spectral nuance, while minor differences in assumptions about colour perception can lead to divergent outcomes (Cole &amp; Endler, 2015; Leal &amp; Fleishman, 2002; Sibeaux et al., 2019; Troscianko et al., 2017; Van Den Berg et al., 2020 , 2023). Similarly, categorical proxies such as habitat openness (tree canopy coverage) overlook substantial variation in ambient light and cannot be directly incorporated into spectral models. A caveat is that canopy cover may not accurately represent signalling light environments, as animals can actively position themselves to maximize conspicuousness (Endler &amp; Théry, 1996; Ligon et al., 2018; Miles &amp; Fuxjager, 2018). However, some species use broader light environments for signalling, for which such categories may be appropriate.</p>
+<p>Reflectance data are not available for all light environments, further highlighting the need for better proxies. Large-scale surveys of irradiance remain essential to capture variation both among and within habitats (Endler &amp; Mappes, 2017).</p>
+<p>An ideal solution to the technological challenges limiting progress on the LEH is the development of a cost-efficient, broadly usable, and publicly accessible method for measuring light environments. The high cost and limited availability of spectroradiometers, especially in biodiversity-rich, low-income regions, remain major constraints. Recent innovations, such as low-cost open-source spectroradiometers, e.g., OSpRad (Troscianko, 2023), HOSI (Troscianko, 2025) or commercial digital cameras (Nilsson et al., 2022; Nilsson &amp; Smolka, 2021), offer high-resolution spectral data at a fraction of the cost and could broaden access to ecologically relevant light measurements.</p>
+<p>Alternatively, machine learning can be used to create novel proxies that combine NDVI, forest height, habitat openness and other environmental variables to predict the spatial and spectral heterogeneity of light environments documented by Endler, 1993 (Endler, 1993).</p>
+<h3>4. Making quantitative predictions</h3>
+<p>A major challenge for future studies will be to move beyond qualitative expectations about how signalling environments (ambient light and background) shape colour signal evolution by developing testable quantitative predictions. For instance, Endler, 1993 (Endler, 1993), based qualitative predictions about the evolution of colouration in different signalling environments on both the chromatic and achromatic properties of a signal. According to Endler, signals in the forest: &quot;should be yellow or yellow-green to maximize brightness (total reflectance). … [but that would be] poorly visible against a green or yellow-green background … red or orange would be a better colour signal … to increase contrast, a small amount of blue or blue-green should also be present&quot;</p>
+<p>We present a simple calculation to generate a quantitative version of these predictions, for any combination of visual system (with known photoreceptor sensitivities), illuminant, and background (Figure 3). First, we use narrow-bandwidth &#x27;signals&#x27; (e.g., reflectance of 0 except for in a 10nm-wide window with reflectance of 1) to approximate monochromatic colours. We then quantify the relative intensity of reflectance of the signal and the background. We refer to this as &#x27;brilliance contrast&#x27; and calculate it as: where 𝑆 𝑐 (𝜆) is the reflectance of the signal, 𝑆 𝑏 (𝜆) is the reflectance of the background, 𝐼 𝑐 (𝜆) is the spectrum of the illuminant (downwelling light) and 𝐼 𝑏 (𝜆) is the spectrum of the side-welling light.</p>
+<p>Critically, this metric is visual-system agnostic as it is purely based on the physical properties (i.e., reflectance) of the signal and the background. We also calculate the chromatic contrast of the signal using a model based on photoreceptor noise (Vorobyev &amp; Osorio, 1998). We incorporate von Kries correction in the calculation of chromatic contrast to allow for chromatic constancy (i.e., the ability to keep &quot;colours&quot; constant) and photoreceptor adaptation to the visual field (i.e., the ability of photoreceptors to adapt to light intensities) (Renoult et al., 2017; von Kries, 1904). The product of the brilliance contrast and chromatic contrast produces a composite score of how conspicuous a narrowband colour will be to a viewer (in our case, a UV-sensitive avian viewer but this is equally applicable to other visual systems). Note that our composite score combines chromatic contrast with a physical (brilliance contrast calculated using percentage reflectance) rather than a perceptual (brightness) quantity. This is because (1) the quantitative predictions we present here, like that of Endler (1992) (Endler, 1992), are related to chromatic effects: certain colours are more likely to be favoured by selection for signalling because they have high chromatic contrast against the background as well as high total reflectance and ( 2) chromatic and brightness contrasts (both perceptual metrics) are processed separately in vertebrates, and it is unclear whether their effects interact as additive, subtractive or multiplicative e.g., additive vs subtractive vs multiplicative (reviewed in Endler 2018 (Endler et al., 2018)). Using our novel framework we recover, for example, under forest shade with a green background, the same predictions as Endler, 1993: red or blue signals are the most conspicuous (Endler, 1993). In an open environment (D65 sunlight and a white background), we find no large differences in conspicuousness among colours. This is in line with Endler (1993) statement that &quot;There is no prediction possible for open/cloudy because its ambient light is white.&quot; (Endler, 1993). We encourage others to adopt this simple framework for making predictions about the colours of signals expected to evolve under the LEH. Quantitative predictions such as this, which incorporate both ambient light and background, are likely to yield more robust results than expecting colours to be similar in similar environments. Continued development in the understanding of how chromatic and achromatic components of stimuli interact will allow us to extend quantitative predictions beyond the chromatic-only version we present here. Red and blue/UV are conspicuous in a forest but no predictions are possible in an open environment.</p>
+<p>Chromatic contrast values are for a UV-sensitive avian viewer, calculated using the R package pavo (Maia et al., 2019).</p>
+<h3>5. The human influence on light environment in nature</h3>
+<p>Light in the environment is strongly linked to the structure of the tree canopy, making it particularly vulnerable to vegetation changes resulting from human activities (Curtis et al., 2018; Endler, 1992; Valladares et al., 2016). Human activities have already modified natural light environments and colour perception through increased concentrations of airborne aerosols and particles (such as smog, which produces a brown shift in the light spectrum) (Bond et al., 2013; Retama et al., 2022), changes in the canopy structure (Endler, 1997), and the introduction of artificial illumination (Gaston et al., 2017) (Figure 4). Climate change-driven increases in wildfire activity can further alter natural light environments through the long-distance dispersal of smoke aerosols, which modify the intensity and spectral composition of ambient illumination (Abatzoglou &amp; Williams, 2016; Corwin et al., 2022; Kassianov et al., 2025). Together, these processes can alter the relationship between signalling strategies, signal perception, and behavioural responses in animals.</p>
+<p>Changes in forest composition will lead to tree canopy alteration and are inevitably changing the ambient light experienced by animals (Betts et al., 2022; Coetzee &amp; Van Zyl, 2024; Curtis et al., 2018; Endler, 1997; Koneru &amp; Caro, 2022; Seehausen et al., 1997). The effect of forested habitat loss has been linked to changes in other forms of animals&#x27; communication strategies, for example, in animals&#x27; soundscape, i.e., signalling landscape occupied by sounds (Rappaport et al., 2022). However, to what extent deforestation and subsequent change in the light in the environment would affect visually mediated signalling remains to be investigated. This study would especially be informative for conservation efforts, considering there are species, like manakins, that are specialists for signalling environment that loss of this specific habitat would affect for them establishing territory and finding mating opportunities (Endler &amp; Théry, 1996).</p>
+<p>Light pollution is artificial light introduced into the environment through human activities (e.g. architectural lighting, billboards, streetlights, vehicle lights) (Falchi et al., 2016; Kyba et al., 2017). It differs from natural illumination in intensity, spectral composition, and timing (Hölker et al., 2010; Longcore &amp; Rich, 2004). Furthermore, the type of artificial light used has been changing with technological innovations with a shift from narrow spectrum to broader spectrum artificial light (Davies et al., 2013; Elvidge et al., 2010; Kyba et al., 2017). This creates conditions that diverge from those under which many animals have evolved. Because natural light cycles regulate key biological processes (Kronfeld-Schor et al., 2017), species may lack the phenotypic or genetic variation to respond effectively to these novel conditions, as evidenced by strong changes in predator and prey dynamics (Dwyer et al., 2013; Jolkkonen et al., 2023; Santos et al., 2010), but also changes in migratory behaviour (Horton et al., 2023). While the effect of artificial light on biological processes regulated by light has been tackled, the effect on colour perception has been largely understudied. For instance, due to differences in the spectral composition of artificial light, there is a possibility that certain colours have been amplified in contrast to others under certain artificial light conditions.</p>
+<p>Furthermore, research has shown that adaptation of the visual system to local conditions will guide avoidance of artificial signals, as seen in seabirds choosing red artificial light in experimental conditions because it is less stimulating to their visual system than blue signals (Atchoi et al., 2024; Syposz et al., 2021). While we do know that there are behavioural responses to artificial light itself, we do not know how different artificial light will affect signal perception and whether the same rules of the light environment hypothesis apply to colour signals under artificial light.</p>
+<h3>6. Future research</h3>
+<p>Advancing our understanding of the light environment hypothesis in animals, beyond broad generalisation in fishes and birds, opens significant and largely unexplored opportunities. While both are among the most colourful animals, many of these concepts are transferrable to other taxa. To address current limitations and expand our understanding of how animals use light environments during signalling, future research must integrate behavioural mechanisms, macroevolutionary patterns, and precise environmental measurements within a reciprocal framework. We propose the following considerations when designing research related to the light environment: (i) determine whether the behaviour is visually mediated and what aspects of light can be sensed and perceived by the organisms (ii) assess deliberate use of light environments, identifying whether individuals actively choose specific conditions to enhance signal transmission; (iii) identify the manipulated signal property (hue, brightness, saturation or all three); (iv) incorporate receiver distance and visual system, measuring the signaller-receiver distance and modelling signal detectability given the receiver&#x27;s visual capabilities). Detected behaviours should both feed into the choice of variables for macroevolutionary analysis, while results from macroevolutionary analyses should be tested in the field. We advocate for this iterative approach to be supported by increasing measurements of non-standard light environments (Section 3.) and incorporating quantitative predictions of the environment shaping colour signals (Section 4.). By doing so, this framework will provide opportunities to generate and test novel hypotheses. Finally, this knowledge will help us predict the outcomes of light environments on signal evolution in human-induced changing environments (Section 5.).</p>
+<h3>For visual signals, signal transmission and reception depends on two kinds of signal properties: a)</h3>
+<p>spectral features such as chroma, hue, and brightness (Dunning et al., 2025) and b) spatiotemporal features such as spatial statistics, edges, and movement patterns (Fleishman, 1992; Renoult &amp; Mendelson, 2019; Stevens et al., 2008). Whereas sensory drive includes all forms of visual communication, the LEH is best categorised as a specific case of sensory drive that makes predictions about the interactions between the spectral features (colour/brightness) of signals and ambient light conditions in the signal microhabitat (Figure 1</p>
+<h3>. C).</h3>
+<p>Importantly, the spectral-spatiotemporal distinction is not a strict dichotomy. For example, whether a given colour pattern can be properly resolved depends on an interaction between the eye&#x27;s visual acuity, brightness of ambient light, the fineness of the focal pattern, and whether the colour patch is viewed with peripheral or foveal vision (Fleishman, 1992). This means that the LEH may be limited as an isolated explanation for visual signal design. Although limited, the LEH nonetheless makes important, testable predictions about the spectral properties of visual signals which can be practically investigated using museum specimens and simple ambient light recordings.</p>
+<h3>Box 2. Outstanding questions</h3>
+<p>Is the location of the patch on the bird body important for the interaction of colour with the light environment and its geometry? On a larger scale of the bird body plan, do the colours of adjacent patches on the body show synchronization in the predictions of the light environment hypothesis and do adjacent patches show higher or lower contrast than those further apart (Endler et al., 2018)?</p>
+<p>Is there variation between sexes in behavioural responses to the light environment? Furthermore, is there a difference in behaviour to utilize the light environment during signal transmission independent of sexual dichromatism (Ekanayake et al., 2015), and to signal perception and thus predation (see Dunning et al., 2025 (Dunning et al., 2025))? Does the light environment shape the colour of extended phenotypes (eggs, nests, bowers) (e.g., Endler et al., 2014 (Endler et al., 2014))? Does the light environment shape the colour of bare parts on the animal body (such as skin, beaks, feet)? Does modification in colour perception by the light environment influence honest signalling, and are there species that could cheat in honest signalling by utilizing a certain light environment and modulating perceived colour (Endler et al., 2014)? Do polymorphic species, which share much of their ecology, exhibit morph-specific utilization of light in the environment across habitats, and does it affect their fitness?</p>
+<p>With colour as a dynamic phenotype that sometimes reaches its signalling potential during an animal&#x27;s movement, does ambient light affect behavioural displays beyond static colour (Drerup et al., 2024)?</p>
+<p>In animals with iridescent colours, is there an angle-dependent use of the light environment to amplify certain colours and dull others (Endler, 1978 (Endler, , 1980))?</p>
+<p>How do signal receivers adapt to variation in the light environment? Either via opsin gene coding and expression (evolutionarily) or through adjustment of the viewing angle (behaviourally) (Price, 2017)? Do colours, depending on their colour-producing mechanism, respond to any other ecological variables related to light in the adjacent environment? For example, deep and dark forests will also contain higher levels of moisture that could affect colour production compared to open and dry environments.</p>
+<p>On a global scale, human-induced factors will lead to widespread disruption in light environments.</p>
+<p>How these changes will affect animal visual communication remains unclear. Will they persist with suboptimal colouration, or track suitable habitats and shift distribution alongside colouration?</p>
+<p>Is sexual selection, in some cases, temporally constrained to the short periods, sometimes mere minutes, spent within a specific light environment, thereby highlighting that environment&#x27;s importance? Do species signalling in early/late light environments converge on similar colour signals regardless of spatial habitat, and is this convergence disrupted by human-induced changes in ambient light? (what is colloquially known as colour, e.g. green, blue, red, orange, yellow, etc., which is determined by which wavelength primary contributes to the total radiation), saturation (a measure for how pure a colour looks, i.e. the radiance of a specific part of the spectrum relative to the whole visible spectrum) and brightness (a measure of the total amount of light, i.e. how light or dark a colour looks). Each of these multiple elements that can be measured and analysed separately and respond differently to variation in the light environment. Irradiance: The total amount of light energy (radiant power) hitting a surface per unit area. It tells how much light arrives onto something. Radiance: The amount of light energy that travels from a specific direction, per unit area and per unit solid angle. It describes how bright a surface appears from a particular direction.</p>
+<h3>References</h3>
+<p>Literature: Abatzoglou, J. T., &amp; Williams, A. P. (2016). Impact of anthropogenic climate change on wildfire across western US forests. Proceedings of the National Academy of Sciences, 113(42), 11770-11775. https://doi.org/10.1073/pnas.1607171113</p>
+<p>Anciães, M., &amp; Prum, R. O. (2008). Manakin display and visiting behaviour: A comparative test of sensory drive. Animal Behaviour, 75(3), 783-790. https://doi.org/10.1016/j.anbehav.2007.06.013</p>
+<p>Armenta, J. K., Dunn, P. O., &amp; Whittingham, L. A. (2008). EFFECTS OF SPECIMEN AGE ON PLUMAGE COLOR. The Auk, 125(4), 803-808. https://doi.org/10.1525/auk.2008.07006</p>
+<p>Atchoi, E., Mitkus, M., Machado, B., Medeiros, V., Garcia, S., Juliano, M., Bried, J., &amp; Rodríguez, A. (2024). Do seabirds dream of artificial lights? Understanding light preferences of Procellariiformes. Journal of Experimental Biology, 227(19), jeb247665. https://doi.org/10.1242/jeb.247665</p>
+<p>Babarović, F., Cooney, C. R., Varley, Z. K., Nouri, L. O., Nadeau, N. J., &amp; Thomas, G. H. (2023). The effects of ecology and behavior on the evolution of coloration in Coraciiformes. Behavioral Ecology, 34(3), 387-398. https://doi.org/10.1093/beheco/arad008</p>
+<p>Betts, M. G., Yang, Z., Hadley, A. S., Smith, A. C., Rousseau, J. S., Northrup, J. M., Nocera, J. J., Gorelick, N., &amp; Gerber, B. D. (2022). Forest degradation drives widespread avian habitat and population declines. Nature Ecology &amp; Evolution, 6(6), 709-719. https://doi.org/10.1038/s41559-022-01737-8</p>
+<p>Billerman, S. M., Keeney, B. K., Kirwan, G. M., Medrano, F., Sly, N. D., &amp; Smith, M. G. (2025). Birds of the World. Cornell Lab of Ornithology. https://birdsoftheworld.org/bow/home</p>
+<p>Bond, T. C., Doherty, S. J., Fahey, D. W., Forster, P. M., Berntsen, T., DeAngelo, B. J., Flanner, M. G., Ghan, S., Kärcher, B., Koch, D., Kinne, S., Kondo, Y., Quinn, P. K., Sarofim, M. C., Schultz, M. G., Schulz, M., Venkataraman, C., Zhang, H., Zhang, S., … Zender, C. S. (2013). Bounding the role of black carbon in the climate system: A scientific assessment. Journal of Geophysical Research: Atmospheres, 118(11), 5380-5552. https://doi.org/10.1002/jgrd.50171</p>
+<p>Claramunt, S., Sheard, C., Brown, J. W., Cortés-Ramírez, G., Cracraft, J., Su, M. M., Weeks, B. C., &amp; Tobias, J. A. (2025). A new time tree of birds reveals the interplay between dispersal, geographic range size, and diversification. Current Biology, 35(16), 3883-3895.e4. https://doi.org/10.1016/j.cub.2025.07.004</p>
+<p>Coetzee, B. W. T., &amp; Van Zyl, L. (2024). The Environmental Light Characteristics of Forest Under Different Logging Regimes. Ecology and Evolution, 14(12), e70623. https://doi.org/10.1002/ece3.70623</p>
+<p>Cole, G. L., &amp; Endler, J. A. (2015). Variable Environmental Effects on a Multicomponent Sexually Selected Trait. The American Naturalist, 185(4), 452-468. https://doi.org/10.1086/680022</p>
+<p>Corwin, K. A., Corr, C. A., Burkhardt, J., &amp; Fischer, E. V. (2022). Smoke-Driven Changes in Photosynthetically Active Radiation During the U.S. Agricultural Growing Season. Journal of Geophysical Research: Atmospheres, 127(23), e2022JD037446. https://doi.org/10.1029/2022JD037446</p>
+<p>Curtis, P. G., Slay, C. M., Harris, N. L., Tyukavina, A., &amp; Hansen, M. C. (2018). Classifying drivers of global forest loss. Science, 361(6407), 1108-1111. https://doi.org/10.1126/science.aau3445</p>
+<p>Cuthill, I. (2006). Color perception. In Bird Coloration, Volume 1: Mechanisms and Measurements (pp. 3-40). Harvard University Press.</p>
+<p>Daher, C., Tournié, A., Sauvagnargues, F., Andraud, C., Cuisin, J., Illes, V., &amp; Kissel, É. (2020). Colored feathers in museum collections: A spectroscopic study of 3 bio-pigments and their lightfastness. Journal of Cultural Heritage, 45, 59-70. https://doi.org/10.1016/j.culher.2020.05.007</p>
+<p>Davies, T. W., Bennie, J., Inger, R., &amp; Gaston, K. J. (2013). Artificial light alters natural regimes of night-time sky brightness. Scientific Reports, 3(1), 1722. https://doi.org/10.1038/srep01722</p>
+<p>Delhey, K., Valcu, M., Muck, C., Dale, J., &amp; Kempenaers, B. (2023). Evolutionary predictors of the specific colors of birds. Proceedings of the National Academy of Sciences, 120(34), e2217692120. https://doi.org/10.1073/pnas.2217692120</p>
+<p>Doucet, S. M., &amp; Hill, G. E. (2009). Do museum specimens accurately represent wild birds? A case study of carotenoid, melanin, and structural colours in long-tailed manakins Chiroxiphia linearis. Journal of Avian Biology, 40(2), 146-156. https://doi.org/10.1111/j.1600-048X.2009.03763.x</p>
+<p>Douglas, J. M., Cronin, T. W., Chiou, T.-H., &amp; Dominy, N. J. (2007). Light habitats and the role of polarized iridescence in the sensory ecology of neotropical nymphalid butterflies (Lepidoptera: Nymphalidae). Journal of Experimental Biology, 210(5), 788-799. https://doi.org/10.1242/jeb.02713</p>
+<p>Drerup, C., Dunkley, K., How, M. J., &amp; Herbert-Read, J. E. (2024). Cuttlefish adopt disruptive camouflage under dynamic lighting. Current Biology, 34(14), 3258-3264.e5. https://doi.org/10.1016/j.cub.2024.06.015</p>
+<p>Dunning, J., Sheard, C., &amp; Endler, J. A. (2025). Viewing conditions predict evolutionary diversity in avian plumage colour. Proceedings of the Royal Society B: Biological Sciences, 292(2044), 20241728. https://doi.org/10.1098/rspb.2024.1728</p>
+<p>Dwyer, R. G., Bearhop, S., Campbell, H. A., &amp; Bryant, D. M. (2013). Shedding light on light: Benefits of anthropogenic illumination to a nocturnally foraging shorebird. Journal of Animal Ecology, 82(2), 478-485. https://doi.org/10.1111/1365-2656.12012</p>
+<p>Ekanayake, K. B., Weston, M. A., Nimmo, D. G., Maguire, G. S., Endler, J. A., &amp; Küpper, C. (2015). The bright incubate at night: Sexual dichromatism and adaptive incubation division in an open-nesting shorebird. Proceedings of the Royal Society B: Biological Sciences, 282(1806), 20143026. https://doi.org/10.1098/rspb.2014.3026</p>
+<p>Elvidge, C. D., Keith, D. M., Tuttle, B. T., &amp; Baugh, K. E. (2010). Spectral Identification of Lighting Type and Character. Sensors, 10(4), 3961-3988. https://doi.org/10.3390/s100403961</p>
+<p>Endler, J. A. (1978). A predator&#x27;s view of animal color patterns. In Evolutionary biology (pp. 319- 364).</p>
+<p>Endler, J. A. (1980). NATURAL SELECTION ON COLOR PATTERNS IN POECILIA RETICULATA. Evolution, 34(1), 76-91. https://doi.org/10.1111/j.1558-5646.1980.tb04790.x</p>
+<p>Endler, J. A. (1987). Predation, light intensity and courtship behaviour in Poecilia reticulata (Pisces: Poeciliidae). Animal Behaviour, 35(5), 1376-1385. https://doi.org/10.1016/S0003-3472(87)80010-6</p>
+<p>Endler, J. A. (1991). Variation in the appearance of guppy color patterns to guppies and their predators under different visual conditions. Vision Research, 31(3), 587-608. https://doi.org/10.1016/0042-6989(91)90109-I Endler, J. A. (1992). Signals, Signal Conditions, and the Direction of Evolution. The American Naturalist, 139, S125-S153. https://doi.org/10.1086/285308</p>
+<p>Endler, J. A. (1993). The Color of Light in Forests and Its Implications. Ecological Monographs, 63(1), 1-27. https://doi.org/10.2307/2937121</p>
+<p>Endler, J. A. (1995). Multiple-trait coevolution and environmental gradients in guppies. Trends in Ecology &amp; Evolution, 10(1), 22-29. https://doi.org/10.1016/S0169-5347(00)88956-9</p>
+<p>Endler, J. A. (1997). Light, behaviour and conservation of forest-dwelling organisms. In Behavioral Approaches to Conservation in the Wild. Cambridge University Press.</p>
+<p>Endler, J. A. (2025). What should we be doing as Behavioural Ecologists? Behavioral Ecology, araf029. https://doi.org/10.1093/beheco/araf029</p>
+<p>Endler, J. A., Cole, G. L., &amp; Kranz, A. M. (2018). Boundary strength analysis: Combining colour pattern geometry and coloured patch visual properties for use in predicting behaviour and fitness. Methods in Ecology and Evolution, 9(12), 2334-2348. https://doi.org/10.1111/2041-210X.13073</p>
+<p>Endler, J. A., Gaburro, J., &amp; Kelley, L. A. (2014). Visual effects in great bowerbird sexual displays and their implications for signal design. Proceedings of the Royal Society B: Biological Sciences, 281(1783), 20140235. https://doi.org/10.1098/rspb.2014.0235</p>
+<p>Endler, J. A., &amp; Mappes, J. (2017). The current and future state of animal coloration research. Philosophical Transactions of the Royal Society B: Biological Sciences, 372(1724), 20160352. https://doi.org/10.1098/rstb.2016.0352</p>
+<p>Endler, J. A., Raggay, D.-M., Maerowitz-McMahan, S., Reznick, D. N., &amp; Fuller, R. C. (2022). Visual Background Choice and Light Environment Affect Male Guppy Visual Contrast. Vision, 6(3), 56. https://doi.org/10.3390/vision6030056</p>
+<p>Endler, J. A., &amp; Théry, M. (1996). Interacting Effects of Lek Placement, Display Behavior, Ambient Light, and Color Patterns in Three Neotropical Forest-Dwelling Birds. The American Naturalist, 148(3), 421-452. JSTOR.</p>
+<p>Falchi, F., Cinzano, P., Duriscoe, D., Kyba, C. C. M., Elvidge, C. D., Baugh, K., Portnov, B. A., Rybnikova, N. A., &amp; Furgoni, R. (2016). The new world atlas of artificial night sky brightness. Science Advances, 2(6), e1600377. https://doi.org/10.1126/sciadv.1600377</p>
+<p>Fialko, K., &amp; Price, T. D. (2025). Evaluating the light environment as a contributor to colour differences among related bird species. Biological Journal of the Linnean Society, 144(2), blae117. https://doi.org/10.1093/biolinnean/blae117</p>
+<p>Fleishman, L. J. (1992). The Influence of the Sensory System and the Environment on Motion Patterns in the Visual Displays of Anoline Lizards and Other Vertebrates. The American Naturalist, 139, S36-S61. https://doi.org/10.1086/285304</p>
+<p>Fleishman, L. J., Leal, M., &amp; Sheehan, J. (2006). Illumination geometry, detector position and the objective determination of animal signal colours in natural light. Animal Behaviour, 71(2), 463-474. https://doi.org/10.1016/j.anbehav.2005.06.005</p>
+<p>Gaston, K. J., Davies, T. W., Nedelec, S. L., &amp; Holt, L. A. (2017). Impacts of Artificial Light at Night on Biological Timings. Annual Review of Ecology, Evolution, and Systematics, 48(1), 49-68. https://doi.org/10.1146/annurev-ecolsys-110316-022745</p>
+<p>Goldsmith, T. H. (2006). What Birds See. Scientific American, 295(1), 68-75. https://doi.org/10.1038/scientificamerican0706-68</p>
+<p>Gomez, D., &amp; Théry, M. (2004). Influence of ambient light on the evolution of colour signals: Comparative analysis of a Neotropical rainforest bird community. Ecology Letters, 7(4), 279-284. https://doi.org/10.1111/j.1461-0248.2004.00584.x</p>
+<p>Gomez, D., &amp; Théry, M. (2007). Simultaneous Crypsis and Conspicuousness in Color Patterns: Comparative Analysis of a Neotropical Rainforest Bird Community. The American Naturalist, 169(S1), S42-S61. https://doi.org/10.1086/510138</p>
+<p>Guilford, T., &amp; Dawkins, M. S. (1991). Receiver psychology and the evolution of animal signals. Animal Behaviour, 42(1), 1-14. https://doi.org/10.1016/S0003-3472(05)80600-1</p>
+<p>Hart, N. S., &amp; Hunt, D. M. (2007). Avian Visual Pigments: Characteristics, Spectral Tuning, and Evolution. The American Naturalist, 169(S1), S7-S26. https://doi.org/10.1086/510141</p>
+<p>Hausmann, A. E., Kuo, C.-Y., Freire, M., Rueda-M, N., Linares, M., Pardo-Diaz, C., Salazar, C., &amp; Merrill, R. M. (2021). Light environment influences mating behaviours during the early stages of divergence in tropical butterflies. Proceedings of the Royal Society B: Biological Sciences, 288(1947), rspb.2021.0157, 20210157. https://doi.org/10.1098/rspb.2021.0157</p>
+<p>He, Y., Varley, Z. K., Nouri, L. O., Moody, C. J. A., Jardine, M. D., Maddock, S., Thomas, G. H., &amp; Cooney, C. R. (2022). Deep learning image segmentation reveals patterns of UV reflectance evolution in passerine birds. Nature Communications, 13(1), 5068. https://doi.org/10.1038/s41467-022-32586-5</p>
+<p>Heindl, M., &amp; Winkler, H. (2003). Vertical lek placement of forest-dwelling manakin species (Aves, Pipridae) is associated with vertical gradients of ambient light: AMBIENT LIGHT AND VERTICAL LEK PLACEMENT IN MANAKINS. Biological Journal of the Linnean Society, 80(4), 647-658. https://doi.org/10.1111/j.1095-8312.2003.00264.x</p>
+<p>Helbach, J., Frey, J., Messier, C., Mörsdorf, M., &amp; Scherer-Lorenzen, M. (2022). Light heterogeneity affects understory plant species richness in temperate forests supporting the heterogeneity-diversity hypothesis. Ecology and Evolution, 12(2), e8534. https://doi.org/10.1002/ece3.8534</p>
+<p>Hölker, F., Wolter, C., Perkin, E. K., &amp; Tockner, K. (2010). Light pollution as a biodiversity threat. Trends in Ecology &amp; Evolution, 25(12), 681-682. https://doi.org/10.1016/j.tree.2010.09.007</p>
+<p>Horton, K. G., Buler, J. J., Anderson, S. J., Burt, C. S., Collins, A. C., Dokter, A. M., Guo, F., Sheldon, D., Tomaszewska, M. A., &amp; Henebry, G. M. (2023). Artificial light at night is a top predictor of bird migration stopover density. Nature Communications, 14(1), 7446. https://doi.org/10.1038/s41467-023-43046-z</p>
+<p>Jaeger, R. G., &amp; Hailman, J. P. (1981). Activity of Neotropical Frogs in Relation to Ambient Light. Biotropica, 13(1), 59. https://doi.org/10.2307/2387871</p>
+<p>Jetz, W., Thomas, G. H., Joy, J. B., Hartmann, K., &amp; Mooers, A. O. (2012). The global diversity of birds in space and time. Nature, 491(7424), 444-448. https://doi.org/10.1038/nature11631</p>
+<p>Jolkkonen, J., Gaston, K. J., &amp; Troscianko, J. (2023). Artificial lighting affects the landscape of fear in a widely distributed shorebird. Communications Biology, 6(1), 131. https://doi.org/10.1038/s42003-023-04486-x Kassianov, E., Flynn, C. J., Barnard, J. C., Berg, L. K., Beus, S. J., Chen, X., China, S., Comstock, J. M., Ermold, B. D., Fakoya, A. A., Kulkarni, G., Lata, N. N., Mcdowell, N. G., Morris, V. R., Pekour, M. S., Rasmussen, H. J., Riihimaki, L. D., Shi, M., Shrivastava, M., … Zhang, D. (2025). Radiative impact of record-breaking wildfires from integrated ground-based data. Scientific Reports, 15(1), 8262. https://doi.org/10.1038/s41598-025-85103-1</p>
+<p>Koneru, M., &amp; Caro, T. (2022). Animal Coloration in the Anthropocene. Frontiers in Ecology and Evolution, 10, 857317. https://doi.org/10.3389/fevo.2022.857317</p>
+<p>Kronfeld-Schor, N., Visser, M. E., Salis, L., &amp; Van Gils, J. A. (2017). Chronobiology of interspecific interactions in a changing world. Philosophical Transactions of the Royal Society B: Biological Sciences, 372(1734), 20160248. https://doi.org/10.1098/rstb.2016.0248</p>
+<p>Kyba, C. C. M., Kuester, T., Sánchez De Miguel, A., Baugh, K., Jechow, A., Hölker, F., Bennie, J., Elvidge, C. D., Gaston, K. J., &amp; Guanter, L. (2017). Artificially lit surface of Earth at night increasing in radiance and extent. Science Advances, 3(11), e1701528. https://doi.org/10.1126/sciadv.1701528</p>
+<p>Leal, M., &amp; Fleishman, L. J. (2002). Evidence for habitat partitioning based on adaptation to environmental light in a pair of sympatric lizard species. Proceedings of the Royal Society of London.</p>
+<p>Series B: Biological Sciences, 269(1489), 351-359. https://doi.org/10.1098/rspb.2001.1904</p>
+<p>Ligon, R. A., Diaz, C. D., Morano, J. L., Troscianko, J., Stevens, M., Moskeland, A., Laman, T. G., &amp; Scholes, E. (2018). Evolution of correlated complexity in the radically different courtship signals of birds-of-paradise. PLOS Biology, 16(11), e2006962. https://doi.org/10.1371/journal.pbio.2006962</p>
+<p>Longcore, T., &amp; Rich, C. (2004). Ecological light pollution. Frontiers in Ecology and the Environment, 2(4), 191-198. https://doi.org/10.1890/1540-9295(2004)002%5B0191:ELP%5D2.0.CO;</p>
+<p>Magurran, A. (2005). Evolutionary ecology: The trinidadian guppy. Oxford University Press.</p>
+<p>Maia, R., Gruson, H., Endler, J. A., &amp; White, T. E. (2019). PAVO 2: New tools for the spectral and spatial analysis of colour in R. Methods in Ecology and Evolution, 10(7), 1097-1107. https://doi.org/10.1111/2041-210X.13174</p>
+<p>Maia, R., Rubenstein, D. R., &amp; Shawkey, M. D. (2016). Selection, constraint, and the evolution of coloration in African starlings: SELECTION, CONSTRAINTS AND COLOR EVOLUTION. Evolution, 70(5), 1064-1079. https://doi.org/10.1111/evo.12912</p>
+<p>Marchetti, K. (1993). Dark habitats and bright birds illustrate the role of the environment in species divergence. Nature, 362(6416), 149-152. https://doi.org/10.1038/362149a0</p>
+<p>Marcondes, R. S., &amp; Brumfield, R. T. (2019). Fifty shades of brown: Macroevolution of plumage brightness in the Furnariida, a large clade of drab Neotropical passerines. Evolution, 73(4), 704-719. https://doi.org/10.1111/evo.13707</p>
+<p>Martin, G. R. (2017). The Sensory Ecology of Birds (1st ed.). Oxford University PressOxford. https://doi.org/10.1093/oso/9780199694532.001.0001</p>
+<p>McNaught, M. K., &amp; Owens, I. P. F. (2002). Interspecific variation in plumage colour among birds: Species recognition or light environment? Journal of Evolutionary Biology, 15(4), 505-514. https://doi.org/10.1046/j.1420-9101.2002.00431.x</p>
+<p>McTavish, E. J., Gerbracht, J. A., Holder, M. T., Iliff, M. J., Lepage, D., Rasmussen, P. C., Redelings, B. D., Sánchez Reyes, L. L., &amp; Miller, E. T. (2025). A complete and dynamic tree of birds. Proceedings of the National Academy of Sciences, 122(18), e2409658122. https://doi.org/10.1073/pnas.2409658122</p>
+<p>Miles, M. C., &amp; Fuxjager, M. J. (2018). Synergistic selection regimens drive the evolution of display complexity in birds of paradise. Journal of Animal Ecology, 87(4), 1149-1159. https://doi.org/10.1111/1365-2656.12824</p>
+<p>Moyen, F., Gomez, D., Doutrelant, C., Pierson, J., &amp; Thery, M. (2006). Interacting effects of signalling behaviour, ambient light and plumage colour in a temperate bird, the Blue Tit Parus caeruleus. Revue d&#x27;Écologie, 61 (4), 367-382.</p>
+<p>Nicolaï, M. P. J., Debruyn, G., Soenens, M., Shawkey, M. D., &amp; D&#x27;Alba, L. (2024). Nanoscale millefeuilles produce iridescent bill ornaments in birds. PNAS Nexus, 3(4), pgae138. https://doi.org/10.1093/pnasnexus/pgae138</p>
+<p>Nilsson, D.-E., &amp; Smolka, J. (2021). Quantifying biologically essential aspects of environmental light. Journal of The Royal Society Interface, 18(177), rsif.2021.0184, 20210184. https://doi.org/10.1098/rsif.2021.0184</p>
+<p>Nilsson, D.-E., Smolka, J., &amp; Bok, M. (2022). The vertical light-gradient and its potential impact on animal distribution and behavior. Frontiers in Ecology and Evolution, 10, 951328. https://doi.org/10.3389/fevo.2022.951328</p>
+<p>Price, T. D. (2017). Sensory Drive, Color, and Color Vision. The American Naturalist, 190(2), 157- 170. https://doi.org/10.1086/692535</p>
+<p>Prum, R. O., Berv, J. S., Dornburg, A., Field, D. J., Townsend, J. P., Lemmon, E. M., &amp; Lemmon, A. R. (2015). A comprehensive phylogeny of birds (Aves) using targeted next-generation DNA sequencing. Nature, 526(7574), 569-573. https://doi.org/10.1038/nature15697</p>
+<p>Rappaport, D. I., Swain, A., Fagan, W. F., Dubayah, R., &amp; Morton, D. C. (2022). Animal soundscapes reveal key markers of Amazon forest degradation from fire and logging. Proceedings of the National Academy of Sciences, 119(18), e2102878119. https://doi.org/10.1073/pnas.2102878119</p>
+<p>Renoult, J. P., Kelber, A., &amp; Schaefer, H. M. (2017). Colour spaces in ecology and evolutionary biology: Colour spaces in ecology and evolutionary biology. Biological Reviews, 92(1), 292-315. https://doi.org/10.1111/brv.12230</p>
+<p>Renoult, J. P., &amp; Mendelson, T. C. (2019). Processing bias: Extending sensory drive to include efficacy and efficiency in information processing. Proceedings of the Royal Society B: Biological Sciences, 286(1900), 20190165. https://doi.org/10.1098/rspb.2019.0165</p>
+<p>Retama, A., Ramos-Cerón, M., Rivera-Hernández, O., Allen, G., &amp; Velasco, E. (2022). Aerosol optical properties and brown carbon in Mexico City. Environmental Science: Atmospheres, 2(3), 315- 334. https://doi.org/10.1039/D2EA00006G</p>
+<p>Robertson, J. M., Bell, R. C., &amp; Loew, E. R. (2022). Vision in dim light and the evolution of color pattern in a crepuscular/nocturnal frog. Evolutionary Ecology, 36(3), 355-371. https://doi.org/10.1007/s10682-022-10173-w</p>
+<p>Santos, C. D., Miranda, A. C., Granadeiro, J. P., Lourenço, P. M., Saraiva, S., &amp; Palmeirim, J. M. (2010). Effects of artificial illumination on the nocturnal foraging of waders. Acta Oecologica, 36(2), 166-172. https://doi.org/10.1016/j.actao.2009.11.008</p>
+<p>Schramm, S., &amp; Weiß, D. (2024). Bioluminescence -The Vibrant Glow of Nature and its Chemical Mechanisms. ChemBioChem, 25(9), e202400106. https://doi.org/10.1002/cbic.202400106</p>
+<p>Schultz, T. D., Anderson, C. N., &amp; Symes, L. B. (2008). The conspicuousness of colour cues in male pond damselflies depends on ambient light and visual system. Animal Behaviour, 76(4), 1357-1364. https://doi.org/10.1016/j.anbehav.2008.04.024</p>
+<p>Scott, B. F., Shultz, A. J., &amp; Burns, K. J. (2024). The impact of habitat and migration on plumage colour in Cardinalidae. Biological Journal of the Linnean Society, 141(2), 264-277. https://doi.org/10.1093/biolinnean/blad066</p>
+<p>Seehausen, O., Alphen, J. J. M. V., &amp; Witte, F. (1997). Cichlid Fish Diversity Threatened by Eutrophication That Curbs Sexual Selection. Science, 277(5333), 1808-1811. https://doi.org/10.1126/science.277.5333.1808</p>
+<p>Şekercioğlu, Ç. H., Kittelberger, K. D., Mota, F. M. M., Buxton, A. N., Orton, N., DeNiro, A., Buechley, E. R., Horns, J. J., Blount, J. D., Socci, J., &amp; Neate-Clegg, M. H. C. (2025). BIRDBASE: A Global Dataset of Avian Biogeography, Conservation, Ecology and Life History Traits. Scientific Data, 12(1), 1558. https://doi.org/10.1038/s41597-025-05615-3</p>
+<p>Shultz, A. J., &amp; Burns, K. J. (2013). Plumage evolution in relation to light environment in a novel clade of Neotropical tanagers. Molecular Phylogenetics and Evolution, 66(1), 112-125. https://doi.org/10.1016/j.ympev.2012.09.011</p>
+<p>Sibeaux, A., Cole, G. L., &amp; Endler, J. A. (2019). The relative importance of local and global visual contrast in mate choice. Animal Behaviour, 154, 143-159. https://doi.org/10.1016/j.anbehav.2019.06.020</p>
+<p>Soga, M., &amp; Gaston, K. J. (2025). Extinction of experience among ecologists. Trends in Ecology &amp; Evolution, 40(3), 212-215. https://doi.org/10.1016/j.tree.2024.12.010</p>
+<p>Sondhi, Y., Ellis, E. A., Bybee, S. M., Theobald, J. C., &amp; Kawahara, A. Y. (2021). Light environment drives evolution of color vision genes in butterflies and moths. Communications Biology, 4(1), 177. https://doi.org/10.1038/s42003-021-01688-z</p>
+<p>Stevens, M., Yule, D. H., &amp; Ruxton, G. D. (2008). Dazzle coloration and prey movement. Proceedings of the Royal Society B: Biological Sciences, 275(1651), 2639-2643. https://doi.org/10.1098/rspb.2008.0877</p>
+<p>Stoddard, M. C., &amp; Prum, R. O. (2008). Evolution of Avian Plumage Color in a Tetrahedral Color Space: A Phylogenetic Analysis of New World Buntings. The American Naturalist, 171(6), 755-776. https://doi.org/10.1086/587526</p>
+<p>Stoddard, M. C., &amp; Prum, R. O. (2011). How colorful are birds? Evolution of the avian plumage color gamut. Behavioral Ecology, 22(5), 1042-1052. https://doi.org/10.1093/beheco/arr088</p>
+<p>Syposz, M., Padget, O., Willis, J., Van Doren, B. M., Gillies, N., Fayet, A. L., Wood, M. J., Alejo, A., &amp; Guilford, T. (2021). Avoidance of different durations, colours and intensities of artificial light by adult seabirds. Scientific Reports, 11(1), 18941. https://doi.org/10.1038/s41598-021-97986-x Théry, M. (2001). Forest light and its influence on habitat selection. In K. E. Linsenmair, A. J. Davis, B. Fiala, &amp; M. R. Speight (Eds.), Tropical Forest Canopies: Ecology and Management (Vol. 69, pp. 251-261). Springer Netherlands. https://doi.org/10.1007/978-94-017-3606-0_20</p>
+<p>Troscianko, J. (2023). OSpRad: An open-source, low-cost, high-sensitivity spectroradiometer. Journal of Experimental Biology, 226(13), jeb245416. https://doi.org/10.1242/jeb.245416</p>
+<p>Troscianko, J. (2025). A hyperspectral open-source imager (HOSI). BMC Biology, 23(1), 5. https://doi.org/10.1186/s12915-024-02110-w Troscianko, J., Wilson-Aggarwal, J., Griffiths, D., Spottiswoode, C. N., &amp; Stevens, M. (2017). Relative advantages of dichromatic and trichromatic color vision in camouflage breaking. Behavioral Ecology, 28(2), 556-564. https://doi.org/10.1093/beheco/arw185</p>
+<p>Valladares, F., Laanisto, L., Niinemets, Ü., &amp; Zavala, M. A. (2016). Shedding light on shade: Ecological perspectives of understorey plant life. Plant Ecology &amp; Diversity, 9(3), 237-251. https://doi.org/10.1080/17550874.2016.1210262</p>
+<p>Van Berkel, M., Evans, C., Thornton, A., &amp; Kelley, L. A. (2025). Males maximise luminance and contrast of their display arenas irrespective of local light conditions in Great Bowerbirds Chlamydera nuchalis. Emu -Austral Ornithology, 125(4), 406-416. https://doi.org/10.1080/01584197.2025.2603523</p>
+<p>Van Den Berg, C. P., Endler, J. A., &amp; Cheney, K. L. (2023). Signal detectability and boldness are not the same: The function of defensive coloration in nudibranchs is distance-dependent. Proceedings of the Royal Society B: Biological Sciences, 290(2003), 20231160. https://doi.org/10.1098/rspb.2023.1160</p>
+<p>Van Den Berg, C. P., Troscianko, J., Endler, J. A., Marshall, N. J., &amp; Cheney, K. L. (2020). Quantitative Colour Pattern Analysis (QCPA): A comprehensive framework for the analysis of colour patterns in nature. Methods in Ecology and Evolution, 11(2), 316-332. https://doi.org/10.1111/2041-210X.13328</p>
+<p>Vehrencamp, S. L. (1995). Light Patterns as Cues for Mate Choice in the Lekking White-Throated Manakin (Corapipo gutturalis). The Auk, 112(1), 133-145. https://doi.org/10.2307/4088773</p>
+<p>von Kries, J. (1904). Die Gesichtsempfindungen. In Handbuch der Physiologie des Menschen (Vol. 3, pp. 109-282). (Original work published Friedrich Vieweg und Sohn)</p>
+<p>Vorobyev, M., &amp; Osorio, D. (1998). Receptor noise as a determinant of colour thresholds. Proceedings of the Royal Society of London. Series B: Biological Sciences, 265(1394), 351-358. https://doi.org/10.1098/rspb.1998.0302</p>
+<p>Wallace, A. R. (1889). Darwinism: An exposition of the theory of natural selection, with some of its applications. Macmillan and Co.</p>
+<p>Figure 1. Generalised groups of terrestrial light environments according to Endler (1993). Panels (a)-(d) represent spectral measurements of the light environment for the characteristic environments mapped in the central figure. The solid line represents the ambient light measured in each environment, the dashed line the idealised reflectance of an object, and the dotted line the realised reflectance that the same idealised object achieves under the adjacent light environment. The idealised reflectance of the object is the same across all panels and represents blue feathers. Each light environment in the central panel contains an image of a bird coloured in a colour that would theoretically achieve maximal conspicuousness in that light environment. Each panel shows the characteristic ambient light of that light environment: (a) forest shade, with higher irradiance at green and yellow wavelengths; (b) small gaps, enriched in longer, redder wavelengths; (c) woodland shade, enriched in shorter, blue wavelengths; and (d) large gaps, which closely resemble open light environments. Not mapped in the central figure is (e) the early/late light environment, because it represents a temporal rather than spatial feature of the light environment. The white line from the sun represents direct sunlight, while the dashed line represents light filtered through vegetation.</p>
+<p>Figure 2. Evidence for the Light Environment Hypothesis and further directions. Evidence for the Light Environment Hypothesis comes from (A) behavioural analyses of behaviours mediated</p>
+<p>Figure 3. Making quantitative predictions about colour evolution. Combining brilliance contrast and chromatic contrast allows quantitative prediction of which colours would be most conspicuous under different signalling environments (upper row: forest shade with a green background and green side-welling light, lower row: D65 sunlight with a white background and white side-welling light).</p>
+<p>Figure 4. Anthropogenic alterations of natural light environments. Human activities can alter the intensity, spectral composition, and temporal availability of environmental light, with potential consequences for animal visual ecology and signal evolution. (A) Aerosol pollution from industrial emissions and forest fires alters atmospheric light transmission and scattering. (B) Deforestation and selective logging modify forest structure, canopy cover, and the distribution of light within habitats. (C) Artificial nighttime illumination from streetlights and illuminated signage alters natural nocturnal light environments and can disrupt behavioral rhythms. Understanding how these anthropogenic changes affect visual signals and their evolution represents an important direction for future research.</p>
+<p>sensory drive framework and its relationship to the LEH Signals are only effective for social communication when they can aptly be detected by target receivers against noise in the typical environment in which the signal is produced. This basic idea represents the core idea behind sensory drive and applies, in theory, to any signal in any sensory modality (e.g., acoustic, visual, olfactory, haptic) (Figure I.).</p>
+<p>Figure I. Schematic showing the nested relationship between sensory drive (grey box), sensory drive applied to visual signals (red and blue), and the light environment hypothesis (red). Signal modalities falling under sensory drive are shown. There are two main features of visual signals about which sensory drive makes predictions (spectral and spatiotemporal). The light environment hypothesis is defined as sensory drive applied to the interaction between spectral properties of signals and the environment, and spectral processing in the visual system.</p>
+<p>The intensity and spectral composition of light available in an organism&#x27;s environment, determined by solar illumination and its modification by atmospheric conditions, habitat structure, and time of day. Transmission medium: The physical medium through which light propagates, principally air or water in natural environments, whose optical properties determine wavelength-specific absorption and scattering. Background: The visual surroundings against which an organism or its signals are viewed, influencing their detectability and contrast through their spectral and spatial properties. Optics: The branch of physics concerned with the properties, propagation, and interactions of light with matter. Natural history: The study of organisms in their natural environments, including their ecology, behaviour, life history, and interactions with other organisms and their environment. Microenvironment: The local environmental conditions experienced by an organism at a particular spatial and temporal scale, which may differ substantially from broader habitat-level conditions. Phylogenetic comparative framework: An analytical framework for testing evolutionary relationships among traits or environments across species while accounting for their shared evolutionary history. Colour: Simplified, a phenotype combining hue</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
