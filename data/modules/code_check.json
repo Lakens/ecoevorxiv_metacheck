@@ -36,6 +36,7 @@
   "16250_v1",
   "16253_v1",
   "16256_v1",
+  "16258_v1",
   "16259_v1",
   "16263_v1",
   "16265_v1",
@@ -220,6 +221,16 @@
    "report_page": false,
    "light": "yellow",
    "summary": "-  We found 0 R, 1 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code file.\n-  1 file could not be downloaded, so the checks did not see it.\n-  1 code file (verify_supplementary_data.py) had no comments.\n-  All libraries/imports were loaded in one block.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "16258_v1",
+   "title": "Do beaver ponds reduce wildfire effects on boreal riparian areas?",
+   "url": "https://ecoevorxiv.org/repository/view/16258/",
+   "published": "2026-11-25T13:34:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 5 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  setwd() calls were found.\n-  install.packages() calls were found.\n-  Libraries/imports were loaded in multiple places in Beaver pond wildfire time series analysis.R.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   },
   {

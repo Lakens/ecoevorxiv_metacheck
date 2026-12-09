@@ -36,6 +36,7 @@
   "16250_v1",
   "16253_v1",
   "16256_v1",
+  "16258_v1",
   "16259_v1",
   "16263_v1",
   "16265_v1",
@@ -829,6 +830,44 @@
     }
    ],
    "scripts": 1
+  },
+  {
+   "id": "16258_v1",
+   "title": "Do beaver ponds reduce wildfire effects on boreal riparian areas?",
+   "url": "https://ecoevorxiv.org/repository/view/16258/",
+   "published": "2026-11-25T13:34:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "Beaver pond wildfire time series analysis.R",
+     "outcome": "not_parsed",
+     "reason": "syntax",
+     "message": null,
+     "missing_files": null
+    },
+    {
+     "file": "OLDER Beaver Pond Fire Analysis.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `ggsave()`: ! Cannot find directory 'C:/Users/npwil/OneDrive/Desktop/School/Grad School/Coursework/NRM 641 Remote Sensing/Final Project/Figures'. ℹ Please supply an existing directory or use `create.dir = TRUE`.",
+     "missing_files": null
+    },
+    {
+     "file": "mkaing_graphs.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "formatted_data.csv"
+    },
+    {
+     "file": "one-off_lm_testing.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "formatted_data.csv"
+    }
+   ],
+   "scripts": 5
   },
   {
    "id": "16245_v1",

@@ -36,6 +36,7 @@
   "16250_v1",
   "16253_v1",
   "16256_v1",
+  "16258_v1",
   "16259_v1",
   "16263_v1",
   "16265_v1",
@@ -2077,6 +2078,6365 @@
      "column": null,
      "label": "Data dictionary",
      "detail": "192 cells use fill colour to encode information; colour is lost on CSV export."
+    }
+   ]
+  },
+  {
+   "id": "16258_v1",
+   "title": "Do beaver ponds reduce wildfire effects on boreal riparian areas?",
+   "url": "https://ecoevorxiv.org/repository/view/16258/",
+   "published": "2026-11-25T13:34:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We classified 80 files: 46 data, 10 code, 1 documentation, 23 materials.\n-  We found 45 tabular data files and extracted 2548 columns from 44 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata).\n-  1 file read as a table but is not a usable rectangular dataset (beaver_fire_annual_metadata.csv: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: beaver_fire_annual_metadata.csv. We ran automated data-quality checks on 2548 columns; 1053 columns have at least one potential issue (1024 columns with no observed values (entirely empty); 22 columns whose name contains file-illegal characters or is excessively long; 4 columns that look like geographic coordinates; 4 columns with numeric values stored as text). 4 of 4 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "Fire_perims_With_burn_Severity_ExportTable.csv",
+     "column": "BurnBndLat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Fire_perims_With_burn_Severity_ExportTable.csv",
+     "column": "BurnBndLon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Fire_perims_With_burn_Severity_ExportTable.csv",
+     "column": "Pre_ID",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"B06WVU20180714_30m\""
+    },
+    {
+     "file": "Fire_perims_With_burn_Severity_ExportTable.csv",
+     "column": "Post_ID",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"A06WVU20200817_30m\""
+    },
+    {
+     "file": "beaver_fire_annual_data.csv",
+     "column": "ID",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 11 values cannot be parsed: \"INIAKUK LAKE\", \"HOGATZA RIVER\", \"HOG\", \"CHALKYITSIK COMPLEX\", \"SUNSHINE MOUNTAINS\", \"MUNSON CREEK\", \"PAIGE MOUNTAIN\", \"HURST CREEK\", \"OLD GROUCH TOP\", \"VICTORIA MOUNTAIN\""
+    },
+    {
+     "file": "beavers0.csv",
+     "column": "system:index",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"0000000000000000002f\""
+    },
+    {
+     "file": "beavers0.csv",
+     "column": "system:index",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "beavers0.csv",
+     "column": "2016_06_18_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7 values are missing."
+    },
+    {
+     "file": "beavers0.csv",
+     "column": "2016_06_18_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7 values are missing."
+    },
+    {
+     "file": "beavers0.csv",
+     "column": "2016_07_28_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7 values are missing."
+    },
+    {
+     "file": "beavers0.csv",
+     "column": "2016_07_28_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7 values are missing."
+    },
+    {
+     "file": "beavers0.csv",
+     "column": "2016_08_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7 values are missing."
+    },
+    {
+     "file": "beavers0.csv",
+     "column": "2016_08_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7 values are missing."
+    },
+    {
+     "file": "beavers0.csv",
+     "column": "2016_08_17_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7 values are missing."
+    },
+    {
+     "file": "beavers0.csv",
+     "column": "2016_08_17_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7 values are missing."
+    },
+    {
+     "file": "beavers0.csv",
+     "column": "2016_08_23_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7 values are missing."
+    },
+    {
+     "file": "beavers0.csv",
+     "column": "2016_08_23_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7 values are missing."
+    },
+    {
+     "file": "beavers0.csv",
+     "column": "Beaver_P_6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7 values are missing."
+    },
+    {
+     "file": "beavers0.csv",
+     "column": "Beaver_P_7",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7 values are missing."
+    },
+    {
+     "file": "beavers1.csv",
+     "column": "system:index",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "beavers1.csv",
+     "column": "2016_06_18_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 25 values are missing."
+    },
+    {
+     "file": "beavers1.csv",
+     "column": "2016_06_18_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 25 values are missing."
+    },
+    {
+     "file": "beavers1.csv",
+     "column": "2016_07_21_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 25 values are missing."
+    },
+    {
+     "file": "beavers1.csv",
+     "column": "2016_07_21_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 25 values are missing."
+    },
+    {
+     "file": "beavers1.csv",
+     "column": "2016_07_28_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 25 values are missing."
+    },
+    {
+     "file": "beavers1.csv",
+     "column": "2016_07_28_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 25 values are missing."
+    },
+    {
+     "file": "beavers1.csv",
+     "column": "2016_08_23_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 25 values are missing."
+    },
+    {
+     "file": "beavers1.csv",
+     "column": "2016_08_23_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 25 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "system:index",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_06_01_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_06_01_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_06_06_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_06_06_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_06_08_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_06_08_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_06_10_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_06_10_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_06_16_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_06_16_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_06_23_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_06_23_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_06_30_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_06_30_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_07_01_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_07_01_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_07_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_07_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_07_08_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_07_08_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_07_13_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_07_13_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_07_18_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_07_18_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_07_20_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_07_20_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_07_23_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_07_23_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_07_26_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_07_26_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_07_28_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_07_28_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_07_30_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_07_30_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_07_31_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_07_31_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_08_02_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_08_02_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_08_05_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_08_05_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_08_09_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_08_09_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_08_12_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_08_12_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_08_14_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_08_14_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_08_15_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_08_15_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_08_27_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_08_27_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_08_29_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers10.csv",
+     "column": "2019_08_29_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "beavers2.csv",
+     "column": "system:index",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "beavers2.csv",
+     "column": "2016_06_18_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 14 values are missing."
+    },
+    {
+     "file": "beavers2.csv",
+     "column": "2016_06_18_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 14 values are missing."
+    },
+    {
+     "file": "beavers2.csv",
+     "column": "2016_07_21_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 14 values are missing."
+    },
+    {
+     "file": "beavers2.csv",
+     "column": "2016_07_21_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 14 values are missing."
+    },
+    {
+     "file": "beavers2.csv",
+     "column": "2016_07_28_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 14 values are missing."
+    },
+    {
+     "file": "beavers2.csv",
+     "column": "2016_07_28_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 14 values are missing."
+    },
+    {
+     "file": "beavers2.csv",
+     "column": "2016_08_10_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 14 values are missing."
+    },
+    {
+     "file": "beavers2.csv",
+     "column": "2016_08_10_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 14 values are missing."
+    },
+    {
+     "file": "beavers2.csv",
+     "column": "2016_08_23_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 14 values are missing."
+    },
+    {
+     "file": "beavers2.csv",
+     "column": "2016_08_23_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 14 values are missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "system:index",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_06_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_06_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_06_04_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_06_04_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_06_06_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_06_06_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_06_08_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_06_08_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_06_13_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_06_13_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_06_14_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_06_14_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_06_17_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_06_17_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_06_18_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_06_18_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_06_21_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_06_21_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_06_23_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_06_23_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_06_24_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_06_24_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_06_27_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_06_27_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_06_28_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_06_28_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_04_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_04_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_06_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_06_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_08_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_08_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_09_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_09_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_11_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_11_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_12_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_12_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_13_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_13_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_18_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_18_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_19_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_19_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_21_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_21_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_23_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_23_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_24_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_24_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_27_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_27_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_28_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_28_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_29_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_29_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_31_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_07_31_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_02_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_02_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_05_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_05_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_06_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_06_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_07_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_07_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_08_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_08_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_10_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_10_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_11_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_11_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_12_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_12_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_13_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_13_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_16_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_16_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_17_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_17_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_20_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_20_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_21_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_21_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_22_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_22_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_25_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_25_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_26_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_26_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_27_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_27_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_28_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_28_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_30_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "2019_08_30_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers3.csv",
+     "column": "Beaver_P_7",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "system:index",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_06_01_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_06_01_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_06_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_06_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_06_05_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_06_05_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_06_08_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_06_08_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_06_10_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_06_10_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_06_15_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_06_15_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_06_23_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_06_23_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_06_25_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_06_25_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_06_30_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_06_30_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_07_01_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_07_01_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_07_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_07_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_07_10_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_07_10_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_07_11_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_07_11_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_07_18_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_07_18_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_07_20_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_07_20_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_07_21_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_07_21_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_07_25_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_07_25_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_07_26_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_07_26_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_07_30_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_07_30_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_07_31_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_07_31_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_02_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_02_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_04_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_04_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_05_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_05_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_10_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_10_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_12_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_12_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_14_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_14_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_15_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_15_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_17_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_17_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_19_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_19_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_22_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_22_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_24_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_24_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_25_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_25_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_27_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_27_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_30_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "2019_08_30_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "Beaver_P_6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers4.csv",
+     "column": "Beaver_P_7",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "system:index",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_06_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_06_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_06_06_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_06_06_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_06_08_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_06_08_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_06_21_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_06_21_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_06_25_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_06_25_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_06_30_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_06_30_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_07_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_07_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_07_05_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_07_05_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_07_06_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_07_06_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_07_18_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_07_18_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_07_21_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_07_21_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_07_23_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_07_23_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_07_28_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_07_28_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_07_30_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_07_30_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_08_07_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_08_07_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_08_09_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_08_09_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_08_12_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_08_12_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_08_14_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_08_14_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_08_15_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_08_15_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_08_17_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_08_17_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_08_19_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_08_19_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_08_20_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_08_20_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_08_24_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_08_24_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_08_25_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_08_25_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_08_27_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_08_27_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_08_30_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "2021_08_30_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "Beaver_P_6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers5.csv",
+     "column": "Beaver_P_7",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "system:index",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_06_01_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_06_01_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_06_08_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_06_08_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_07_01_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_07_01_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_07_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_07_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_07_11_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_07_11_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_07_18_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_07_18_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_07_26_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_07_26_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_07_31_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_07_31_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_08_02_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_08_02_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_08_05_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_08_05_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_08_10_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_08_10_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_08_12_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_08_12_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_08_15_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_08_15_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_08_27_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers6.csv",
+     "column": "2019_08_27_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 67 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "system:index",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_06_01_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_06_01_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_06_09_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_06_09_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_07_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_07_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_07_13_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_07_13_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_07_18_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_07_18_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_07_19_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_07_19_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_07_24_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_07_24_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_07_26_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_07_26_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_07_31_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_07_31_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_08_02_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_08_02_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_08_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_08_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_08_05_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_08_05_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_08_07_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_08_07_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_08_08_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_08_08_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_08_12_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_08_12_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_08_13_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_08_13_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_08_15_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_08_15_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_08_18_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_08_18_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_08_22_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_08_22_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_08_27_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_08_27_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_08_28_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers7.csv",
+     "column": "2019_08_28_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "system:index",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_06_24_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_06_24_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_07_01_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_07_01_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_07_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_07_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_07_13_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_07_13_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_07_19_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_07_19_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_07_21_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_07_21_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_07_24_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_07_24_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_07_26_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_07_26_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_07_28_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_07_28_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_07_31_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_07_31_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_08_02_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_08_02_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_08_05_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_08_05_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_08_08_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_08_08_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_08_10_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_08_10_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_08_12_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_08_12_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_08_15_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_08_15_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_08_18_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_08_18_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_08_27_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_08_27_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_08_28_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "2019_08_28_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "Beaver_P_6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers8.csv",
+     "column": "Beaver_P_7",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "system:index",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_06_02_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_06_02_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_06_05_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_06_05_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_06_09_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_06_09_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_06_10_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_06_10_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_06_20_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_06_20_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_06_24_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_06_24_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_06_27_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_06_27_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_06_29_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_06_29_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_06_30_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_06_30_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_07_04_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_07_04_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_07_09_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_07_09_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_07_10_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_07_10_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_07_12_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_07_12_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_07_17_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_07_17_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_07_19_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_07_19_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_07_20_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_07_20_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_07_24_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_07_24_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_07_27_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_07_27_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_07_29_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_07_29_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_07_30_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_07_30_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_08_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_08_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_08_04_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_08_04_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_08_06_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_08_06_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_08_08_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_08_08_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_08_11_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_08_11_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_08_13_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_08_13_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_08_14_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_08_14_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_08_16_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_08_16_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_08_23_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_08_23_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_08_26_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_08_26_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_08_28_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_08_28_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_08_29_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_08_29_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_08_31_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "2019_08_31_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beavers9.csv",
+     "column": "Beaver_P_7",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls0.csv",
+     "column": "system:index",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "controls0.csv",
+     "column": "2016_06_18_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6 values are missing."
+    },
+    {
+     "file": "controls0.csv",
+     "column": "2016_06_18_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6 values are missing."
+    },
+    {
+     "file": "controls0.csv",
+     "column": "2016_07_28_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6 values are missing."
+    },
+    {
+     "file": "controls0.csv",
+     "column": "2016_07_28_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6 values are missing."
+    },
+    {
+     "file": "controls0.csv",
+     "column": "2016_08_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6 values are missing."
+    },
+    {
+     "file": "controls0.csv",
+     "column": "2016_08_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6 values are missing."
+    },
+    {
+     "file": "controls0.csv",
+     "column": "2016_08_17_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6 values are missing."
+    },
+    {
+     "file": "controls0.csv",
+     "column": "2016_08_17_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6 values are missing."
+    },
+    {
+     "file": "controls0.csv",
+     "column": "2016_08_23_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6 values are missing."
+    },
+    {
+     "file": "controls0.csv",
+     "column": "2016_08_23_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6 values are missing."
+    },
+    {
+     "file": "controls0.csv",
+     "column": "Beaver_P_5",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6 values are missing."
+    },
+    {
+     "file": "controls0.csv",
+     "column": "Beaver_P_6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6 values are missing."
+    },
+    {
+     "file": "controls1.csv",
+     "column": "system:index",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "controls1.csv",
+     "column": "2016_06_18_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 26 values are missing."
+    },
+    {
+     "file": "controls1.csv",
+     "column": "2016_06_18_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 26 values are missing."
+    },
+    {
+     "file": "controls1.csv",
+     "column": "2016_07_21_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 26 values are missing."
+    },
+    {
+     "file": "controls1.csv",
+     "column": "2016_07_21_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 26 values are missing."
+    },
+    {
+     "file": "controls1.csv",
+     "column": "2016_07_28_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 26 values are missing."
+    },
+    {
+     "file": "controls1.csv",
+     "column": "2016_07_28_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 26 values are missing."
+    },
+    {
+     "file": "controls1.csv",
+     "column": "2016_08_23_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 26 values are missing."
+    },
+    {
+     "file": "controls1.csv",
+     "column": "2016_08_23_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 26 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "system:index",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_06_01_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_06_01_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_06_06_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_06_06_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_06_08_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_06_08_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_06_10_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_06_10_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_06_16_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_06_16_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_06_23_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_06_23_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_06_30_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_06_30_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_07_01_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_07_01_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_07_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_07_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_07_08_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_07_08_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_07_13_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_07_13_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_07_18_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_07_18_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_07_20_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_07_20_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_07_23_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_07_23_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_07_26_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_07_26_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_07_28_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_07_28_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_07_30_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_07_30_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_07_31_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_07_31_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_08_02_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_08_02_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_08_05_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_08_05_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_08_09_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_08_09_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_08_12_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_08_12_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_08_14_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_08_14_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_08_15_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_08_15_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_08_27_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_08_27_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_08_29_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls10.csv",
+     "column": "2019_08_29_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "controls2.csv",
+     "column": "system:index",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "controls2.csv",
+     "column": "2016_06_18_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 14 values are missing."
+    },
+    {
+     "file": "controls2.csv",
+     "column": "2016_06_18_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 14 values are missing."
+    },
+    {
+     "file": "controls2.csv",
+     "column": "2016_07_21_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 14 values are missing."
+    },
+    {
+     "file": "controls2.csv",
+     "column": "2016_07_21_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 14 values are missing."
+    },
+    {
+     "file": "controls2.csv",
+     "column": "2016_07_28_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 14 values are missing."
+    },
+    {
+     "file": "controls2.csv",
+     "column": "2016_07_28_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 14 values are missing."
+    },
+    {
+     "file": "controls2.csv",
+     "column": "2016_08_10_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 14 values are missing."
+    },
+    {
+     "file": "controls2.csv",
+     "column": "2016_08_10_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 14 values are missing."
+    },
+    {
+     "file": "controls2.csv",
+     "column": "2016_08_23_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 14 values are missing."
+    },
+    {
+     "file": "controls2.csv",
+     "column": "2016_08_23_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 14 values are missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "system:index",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_06_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_06_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_06_04_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_06_04_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_06_06_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_06_06_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_06_08_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_06_08_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_06_13_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_06_13_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_06_14_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_06_14_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_06_18_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_06_18_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_06_21_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_06_21_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_06_23_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_06_23_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_06_24_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_06_24_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_06_27_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_06_27_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_06_28_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_06_28_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_04_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_04_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_06_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_06_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_08_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_08_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_09_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_09_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_11_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_11_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_12_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_12_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_13_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_13_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_18_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_18_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_19_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_19_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_21_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_21_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_23_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_23_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_24_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_24_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_27_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_27_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_28_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_28_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_29_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_29_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_31_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_07_31_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_02_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_02_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_05_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_05_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_06_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_06_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_07_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_07_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_08_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_08_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_10_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_10_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_11_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_11_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_12_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_12_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_13_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_13_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_16_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_16_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_17_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_17_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_20_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_20_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_21_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_21_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_22_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_22_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_25_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_25_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_26_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_26_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_27_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_27_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_28_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_28_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_30_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "2019_08_30_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls3.csv",
+     "column": "Beaver_P_6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "system:index",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_06_01_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_06_01_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_06_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_06_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_06_05_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_06_05_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_06_08_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_06_08_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_06_10_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_06_10_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_06_15_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_06_15_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_06_16_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_06_16_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_06_23_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_06_23_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_06_25_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_06_25_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_06_30_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_06_30_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_07_01_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_07_01_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_07_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_07_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_07_10_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_07_10_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_07_11_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_07_11_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_07_18_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_07_18_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_07_20_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_07_20_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_07_21_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_07_21_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_07_25_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_07_25_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_07_26_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_07_26_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_07_30_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_07_30_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_07_31_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_07_31_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_02_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_02_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_04_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_04_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_05_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_05_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_10_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_10_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_12_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_12_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_14_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_14_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_15_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_15_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_17_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_17_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_19_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_19_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_22_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_22_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_24_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_24_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_25_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_25_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_27_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_27_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_30_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "2019_08_30_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "Beaver_P_5",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls4.csv",
+     "column": "Beaver_P_6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "system:index",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_06_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_06_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_06_06_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_06_06_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_06_08_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_06_08_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_06_21_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_06_21_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_06_25_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_06_25_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_06_26_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_06_26_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_06_30_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_06_30_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_07_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_07_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_07_05_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_07_05_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_07_06_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_07_06_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_07_18_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_07_18_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_07_21_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_07_21_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_07_23_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_07_23_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_07_28_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_07_28_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_07_30_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_07_30_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_08_07_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_08_07_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_08_09_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_08_09_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_08_10_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_08_10_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_08_12_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_08_12_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_08_14_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_08_14_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_08_15_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_08_15_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_08_17_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_08_17_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_08_19_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_08_19_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_08_20_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_08_20_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_08_24_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_08_24_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_08_25_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_08_25_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_08_27_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_08_27_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_08_30_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "2021_08_30_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "Beaver_P_5",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls5.csv",
+     "column": "Beaver_P_6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "system:index",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_06_01_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_06_01_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_06_08_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_06_08_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_07_01_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_07_01_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_07_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_07_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_07_11_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_07_11_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_07_18_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_07_18_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_07_26_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_07_26_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_07_31_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_07_31_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_08_02_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_08_02_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_08_05_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_08_05_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_08_10_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_08_10_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_08_12_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_08_12_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_08_15_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_08_15_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_08_22_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_08_22_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_08_27_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls6.csv",
+     "column": "2019_08_27_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "system:index",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_06_01_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_06_01_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_06_09_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_06_09_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_07_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_07_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_07_13_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_07_13_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_07_18_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_07_18_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_07_19_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_07_19_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_07_24_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_07_24_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_07_26_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_07_26_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_07_31_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_07_31_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_08_02_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_08_02_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_08_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_08_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_08_05_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_08_05_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_08_08_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_08_08_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_08_12_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_08_12_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_08_13_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_08_13_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_08_15_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_08_15_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_08_18_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_08_18_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_08_22_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_08_22_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_08_27_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_08_27_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_08_28_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls7.csv",
+     "column": "2019_08_28_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "system:index",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_06_24_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_06_24_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_07_01_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_07_01_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_07_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_07_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_07_13_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_07_13_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_07_19_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_07_19_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_07_21_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_07_21_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_07_24_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_07_24_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_07_26_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_07_26_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_07_28_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_07_28_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_07_31_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_07_31_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_08_02_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_08_02_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_08_05_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_08_05_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_08_08_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_08_08_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_08_10_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_08_10_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_08_12_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_08_12_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_08_15_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_08_15_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_08_18_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_08_18_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_08_27_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_08_27_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_08_28_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "2019_08_28_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "Beaver_P_5",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls8.csv",
+     "column": "Beaver_P_6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "system:index",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_06_02_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_06_02_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_06_05_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_06_05_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_06_09_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_06_09_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_06_10_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_06_10_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_06_20_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_06_20_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_06_24_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_06_24_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_06_27_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_06_27_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_06_29_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_06_29_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_06_30_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_06_30_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_07_04_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_07_04_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_07_09_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_07_09_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_07_10_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_07_10_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_07_12_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_07_12_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_07_17_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_07_17_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_07_19_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_07_19_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_07_20_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_07_20_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_07_24_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_07_24_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_07_27_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_07_27_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_07_29_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_07_29_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_07_30_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_07_30_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_08_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_08_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_08_04_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_08_04_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_08_06_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_08_06_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_08_08_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_08_08_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_08_11_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_08_11_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_08_13_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_08_13_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_08_14_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_08_14_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_08_16_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_08_16_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_08_18_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_08_18_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_08_23_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_08_23_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_08_26_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_08_26_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_08_28_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_08_28_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_08_29_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "2019_08_29_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "controls9.csv",
+     "column": "Beaver_P_6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "beaver_and_peripheral_site_centroids.csv",
+     "column": "longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "beaver_and_peripheral_site_centroids.csv",
+     "column": "latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_06_01_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_06_01_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_06_06_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_06_06_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_06_08_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_06_08_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_06_10_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_06_10_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_06_16_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_06_16_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_06_23_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_06_23_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_06_30_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_06_30_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_07_01_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_07_01_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_07_03_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_07_03_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_07_08_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_07_08_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_07_13_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_07_13_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_07_18_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_07_18_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_07_20_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_07_20_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_07_23_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_07_23_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_07_26_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_07_26_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_07_28_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_07_28_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_07_30_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_07_30_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_07_31_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_07_31_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_08_02_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_08_02_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_08_05_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_08_05_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_08_09_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_08_09_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_08_12_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_08_12_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_08_14_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_08_14_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_08_15_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_08_15_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_08_27_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_08_27_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_08_29_ndvi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "_.csv",
+     "column": "X2019_08_29_ndwi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Beaver_Pond_Buffer_dNDVI.xls",
+     "column": null,
+     "label": "Un-inspectable (.xls)",
+     "detail": "Legacy .xls format: colour, merged cells and empty rows/columns cannot be inspected. Convert to .xlsx or .ods for a full check."
+    },
+    {
+     "file": "Beaver_Pond_Buffer_dNDWI.xls",
+     "column": null,
+     "label": "Un-inspectable (.xls)",
+     "detail": "Legacy .xls format: colour, merged cells and empty rows/columns cannot be inspected. Convert to .xlsx or .ods for a full check."
+    },
+    {
+     "file": "Valley_Bottom_dNDVI.xls",
+     "column": null,
+     "label": "Un-inspectable (.xls)",
+     "detail": "Legacy .xls format: colour, merged cells and empty rows/columns cannot be inspected. Convert to .xlsx or .ods for a full check."
+    },
+    {
+     "file": "Valley_Bottom_dNDWI.xls",
+     "column": null,
+     "label": "Un-inspectable (.xls)",
+     "detail": "Legacy .xls format: colour, merged cells and empty rows/columns cannot be inspected. Convert to .xlsx or .ods for a full check."
     }
    ]
   },
