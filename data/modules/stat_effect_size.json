@@ -3,6 +3,7 @@
  "module": "stat_effect_size",
  "looked_at": [
   "15075_v1",
+  "16073_v2",
   "16103_v2",
   "16137_v1",
   "16153_v1",
@@ -154,6 +155,92 @@
     {
      "sentence": "Fresh shoot numbers per species (a proxy for hostplant availability) also did not vary seasonally in either location, except in P. amethystina in Brazil (Welch's t-test, t = -2.2385, p = 0.03, Fig. S5, Table S9).",
      "mark": "t = -2.2385",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "16073_v2",
+   "title": "The coupling between caterpillar, leaf and air temperatures shifts with ontogeny and environmental conditions",
+   "url": "https://ecoevorxiv.org/repository/view/16073/",
+   "published": "2026-11-16T12:47:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 15 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "There was a main effect of temperature type (F = 35.452, p = <0.001; Table 1) with both Tbody (t = 3.229, p = 0.002) and Tleaf underside (t = 5.459, p = <0.001) being significantly warmer than Tair; Tleaf topside was warmer but not significantly different from Tair (t = 1.525, p = 0.130).",
+     "mark": "t = 3.229",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "There was a main effect of temperature type (F = 35.452, p = <0.001; Table 1) with both Tbody (t = 3.229, p = 0.002) and Tleaf underside (t = 5.459, p = <0.001) being significantly warmer than Tair; Tleaf topside was warmer but not significantly different from Tair (t = 1.525, p = 0.130).",
+     "mark": "t = 5.459",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "There was a main effect of temperature type (F = 35.452, p = <0.001; Table 1) with both Tbody (t = 3.229, p = 0.002) and Tleaf underside (t = 5.459, p = <0.001) being significantly warmer than Tair; Tleaf topside was warmer but not significantly different from Tair (t = 1.525, p = 0.130).",
+     "mark": "t = 1.525",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Indeed, post-hoc comparison of marginal means showed no significant difference between Tbody across instars (5 th instar was warmer by 1.182 °C, SE = 0.61, t = 1.937, p = 0.061), nor Tleaf underside (p = 0.442), or Tair (p = 0.250) (Table 2 marginal means), whereas Tleaf topside was 2.44°C warmer when measured with 5 th instar larvae (p = <0.001).",
+     "mark": "t = 1.937",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "This revealed significant main effects of larval instar (t = -2.325, p = 405 0.024) and chamber temperature setting (t = 3.385, p = 0.001), with 5 th instar being 406 cooler (-2.04 °C) than the 1 st instar under the mild 20 °C setting.",
+     "mark": "t = -2.325",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "This revealed significant main effects of larval instar (t = -2.325, p = 405 0.024) and chamber temperature setting (t = 3.385, p = 0.001), with 5 th instar being 406 cooler (-2.04 °C) than the 1 st instar under the mild 20 °C setting.",
+     "mark": "t = 3.385",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "When 1 st instars were measured, leaf surface thermal heterogeneity did not change between 20 o C and 30 o C (leaf temperature range: t = -1.655, df = 17, p = 0.116; leaf temperature SD: t = 0.786, df = 17, p = 0.443; coefficient of variation: t = 1.534, df = 17, p = 0.144).",
+     "mark": "t = -1.655",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "When 1 st instars were measured, leaf surface thermal heterogeneity did not change between 20 o C and 30 o C (leaf temperature range: t = -1.655, df = 17, p = 0.116; leaf temperature SD: t = 0.786, df = 17, p = 0.443; coefficient of variation: t = 1.534, df = 17, p = 0.144).",
+     "mark": "t = 0.786",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "When 1 st instars were measured, leaf surface thermal heterogeneity did not change between 20 o C and 30 o C (leaf temperature range: t = -1.655, df = 17, p = 0.116; leaf temperature SD: t = 0.786, df = 17, p = 0.443; coefficient of variation: t = 1.534, df = 17, p = 0.144).",
+     "mark": "t = 1.534",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "However, after accounting for leaf age and size, mixed model contrasts showed that mean leaf temperature increased significantly from 30.9 o C to 32.9 o C (t = -3.232, df = 17, p = 0.005) with an increase in chamber temperature setting, indicating that young plants warmed uniformly without changes to spatial thermal heterogeneity.",
+     "mark": "t = -3.232",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "In contrast, older plants which were used in the 5 th instar larvae measurements showed reduced thermal heterogeneity at higher temperatures (leaf temperature range: t = 2.284, df = 17, p = 0.036; leaf temperature SD: t = 5.059, df = 17, p = <0.001; coefficient of variation: t = 5.067, df = 17, p = <0.001; Table 5) and mean leaf temperature increased significantly at 30 °C (emmean = 36.1 °C vs 32.1 °C at 20 °C, t = -6.467, p = <0.001), indicating that older leaves both warmed and became more thermally uniform.",
+     "mark": "t = 2.284",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "In contrast, older plants which were used in the 5 th instar larvae measurements showed reduced thermal heterogeneity at higher temperatures (leaf temperature range: t = 2.284, df = 17, p = 0.036; leaf temperature SD: t = 5.059, df = 17, p = <0.001; coefficient of variation: t = 5.067, df = 17, p = <0.001; Table 5) and mean leaf temperature increased significantly at 30 °C (emmean = 36.1 °C vs 32.1 °C at 20 °C, t = -6.467, p = <0.001), indicating that older leaves both warmed and became more thermally uniform.",
+     "mark": "t = 5.059",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "In contrast, older plants which were used in the 5 th instar larvae measurements showed reduced thermal heterogeneity at higher temperatures (leaf temperature range: t = 2.284, df = 17, p = 0.036; leaf temperature SD: t = 5.059, df = 17, p = <0.001; coefficient of variation: t = 5.067, df = 17, p = <0.001; Table 5) and mean leaf temperature increased significantly at 30 °C (emmean = 36.1 °C vs 32.1 °C at 20 °C, t = -6.467, p = <0.001), indicating that older leaves both warmed and became more thermally uniform.",
+     "mark": "t = 5.067",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "In contrast, older plants which were used in the 5 th instar larvae measurements showed reduced thermal heterogeneity at higher temperatures (leaf temperature range: t = 2.284, df = 17, p = 0.036; leaf temperature SD: t = 5.059, df = 17, p = <0.001; coefficient of variation: t = 5.067, df = 17, p = <0.001; Table 5) and mean leaf temperature increased significantly at 30 °C (emmean = 36.1 °C vs 32.1 °C at 20 °C, t = -6.467, p = <0.001), indicating that older leaves both warmed and became more thermally uniform.",
+     "mark": "t = -6.467",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "The flat regression slope was non-significant (slope = 0.100, SE = 0.346, p = 0.774) indicating consistent and tight thermal coupling between the leaf surface and the insect body, although a significant interaction existed between larval instar × chamber temperature (t = 3.892, p = <0.001), which was largely driven by lower body temperatures of 5 th instar larvae at 20 °C. However, body temperature recoupled to leaf at 30 °C, reducing the leaf offset from -1.6 °C to +0.2 °C. There was more variability in thermal coupling between the leaf and the 5 th instar operative model compared to 1 st instar larvae.",
+     "mark": "t = 3.892",
      "note": "No effect size reported with this test."
     }
    ]
