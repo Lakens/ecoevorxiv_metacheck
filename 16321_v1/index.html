@@ -197,7 +197,7 @@ Branching times and dispersal, not tree imbalance, govern the
 performance of phylogenetic community-environment methods
 </p>
 <p class="meta">
-2026-12-07 · Metacheck 0.5.2.3
+2026-12-09 · Metacheck 0.5.2.29
 </p>
 </header>
 <div class="mc-main">
@@ -291,8 +291,8 @@ Psychological Association.</p>
 <ul>
 <li>We assessed 63 R code files for reproducibility and ran 40 of them
 (each in an isolated Docker container).</li>
-<li>7 of 40 scripts ran without error when executed.</li>
-<li>Of the others, 24 did not reproduce, 6 did not finish within the
+<li>4 of 40 scripts ran without error when executed.</li>
+<li>Of the others, 30 did not reproduce, 3 did not finish within the
 time limit, and 3 could not be checked automatically.</li>
 <li>29 installable dependencies detected.</li>
 <li>Metacheck detected version information that can be used to install
@@ -301,7 +301,7 @@ retrying the reproducibility check with
 <code>recorded_versions = TRUE</code>. This will install the required R
 packages, if still available. As this takes a long time, this setting is
 not implemented on this shared server.</li>
-<li>90 statistics stored from the extracted output; 0 of 2 reported
+<li>20 statistics stored from the extracted output; 0 of 2 reported
 tests matched (0%).</li>
 </ul>
 </div>
@@ -358,7 +358,9 @@ reproduced the main run exactly.</p>
 <p>What we found</p>
 </div>
 <div class="text">
-<p>We detected 12 potential power analyses.</p>
+<p>We detected 12 potential power analyses. 1 of 13 paragraphs could not
+be checked by the LLM, so power analyses in it are not counted. Re-run
+the check, or check it manually.</p>
 </div>
 </div>
 <details>
@@ -366,6 +368,8 @@ reproduced the main run exactly.</p>
 Show details
 </summary>
 <div class="fold">
+<p>1 of 13 paragraphs could not be checked by the LLM, so power analyses
+in it are not counted. Re-run the check, or check it manually.</p>
 <p>We used the LLM model ‘vllm/qwen3.5:4b’ to check the contents of 13
 paragraphs that contained words suggesting they might contain power
 analyses.</p>
@@ -3819,8 +3823,8 @@ retrying the reproducibility check with
 <code>recorded_versions = TRUE</code>. This will install the required R
 packages, if still available. As this takes a long time, this setting is
 not implemented on this shared server.</p>
-<p><strong>7 of 40 scripts ran to the end</strong>: 24 did not
-reproduce, 6 did not finish within our time limit, and 3 could not be
+<p><strong>4 of 40 scripts ran to the end</strong>: 30 did not
+reproduce, 3 did not finish within our time limit, and 3 could not be
 checked automatically (3 needed a person).</p>
 <table>
 <colgroup>
@@ -3876,8 +3880,9 @@ connection</code></td>
 </tr>
 <tr class="even">
 <td>06_tree_grid.R</td>
-<td>Ran to the end</td>
-<td></td>
+<td>Ran out of time</td>
+<td>It was still running after 300 seconds, our time limit per
+script.</td>
 </tr>
 <tr class="odd">
 <td>07_pilot_tree_shape.R</td>
@@ -3899,9 +3904,9 @@ current R process, but …</code></td>
 </tr>
 <tr class="odd">
 <td>09_diag_s2sigma.R</td>
-<td>Ran out of time</td>
-<td>It was still running after 300 seconds, our time limit per
-script.</td>
+<td>Stopped with an error</td>
+<td><code>Error in gzfile(file, “rb”) : cannot open the
+connection</code></td>
 </tr>
 <tr class="even">
 <td>10_calibrate_layerB.R</td>
@@ -3922,8 +3927,9 @@ script.</td>
 </tr>
 <tr class="odd">
 <td>13_fig1_schematic.R</td>
-<td>Ran to the end</td>
-<td></td>
+<td>Stopped with an error</td>
+<td><code>Error in gzfile(file, “rb”) : cannot open the
+connection</code></td>
 </tr>
 <tr class="even">
 <td>14_gam_layerB.R</td>
@@ -3934,15 +3940,15 @@ script.</td>
 <tr class="odd">
 <td>15_fig_layerB_cells.R</td>
 <td>Stopped with an error</td>
-<td><code>Error in `dplyr::group_by()`: ! Must group by variables found
-in `.data`. Column `scenario` is not found. Column `n_spp` is not found.
-Column `cell` is not found.</code></td>
+<td><code>Error in data.table::fread(in_file, select = c(“scenario”,
+“archetype”, : File ‘data/derived/layerB/results.csv’ does not exist or
+is non-readable. getwd()==‘/sandbox/pcps-sim’</code></td>
 </tr>
 <tr class="even">
 <td>16_pilot_clade.R</td>
-<td>Ran out of time</td>
-<td>It was still running after 300 seconds, our time limit per
-script.</td>
+<td>Stopped with an error</td>
+<td><code>Error in gzfile(file, “rb”) : cannot open the
+connection</code></td>
 </tr>
 <tr class="odd">
 <td>18_formal_models.R</td>
@@ -4184,14 +4190,15 @@ amongst [test, p_taxa]</code></td>
 <tr class="even">
 <td>31_paired_contrasts.R</td>
 <td>Stopped with an error</td>
-<td><code>Error in .checkTypos(e, names_x) : Object ‘scenario’ not found
-amongst [test, rep, p_max]</code></td>
+<td><code>Error in data.table::fread(file.path(“data”, “derived”,
+“full”, “results.csv”), : File ‘data/derived/full/results.csv’ does not
+exist or is non-readable. getwd()==‘/sandbox/pcps-sim’</code></td>
 </tr>
 <tr class="odd">
 <td>17_run_clade.R</td>
-<td>Ran out of time</td>
-<td>It was still running after 300 seconds, our time limit per
-script.</td>
+<td>Stopped with an error</td>
+<td><code>Error in gzfile(file, “rb”) : cannot open the
+connection</code></td>
 </tr>
 <tr class="even">
 <td>35_mean_structure.R</td>
@@ -4226,20 +4233,22 @@ not exist or is non-readable. getwd()==‘/sandbox/pcps-sim’</code></td>
 </tr>
 <tr class="odd">
 <td>39_clade_sensitivity.R</td>
-<td>Ran out of time</td>
-<td>It was still running after 300 seconds, our time limit per
-script.</td>
+<td>Stopped with an error</td>
+<td><code>Error in gzfile(file, “rb”) : cannot open the
+connection</code></td>
 </tr>
 <tr class="even">
 <td>28_layerB_tree_shape.R</td>
 <td>Stopped with an error</td>
-<td><code>Error in eval(bysub, x, parent.frame()) : object ‘cell’ not
-found</code></td>
+<td><code>Error in data.table::fread(file.path(“data”, “derived”,
+“layerB”, “results.csv”), : File ‘data/derived/layerB/results.csv’ does
+not exist or is non-readable. getwd()==‘/sandbox/pcps-sim’</code></td>
 </tr>
 <tr class="odd">
 <td>24_si_tables.R</td>
-<td>Ran to the end</td>
-<td></td>
+<td>Stopped with an error</td>
+<td><code>Error in gzfile(file, “rb”) : cannot open the
+connection</code></td>
 </tr>
 </tbody>
 </table>
@@ -4258,10 +4267,25 @@ made.</strong></p>
 <li><code>04_pnk_tree_shape.R</code> needs
 <code>pnk2015_trees20_reps200.csv</code>, which
 <code>03_pnk_tree_spread.R</code> makes.</li>
+<li><code>09_diag_s2sigma.R</code> needs
+<code>tree_grid_k200.rds</code>, which <code>06_tree_grid.R</code>
+makes.</li>
+<li><code>13_fig1_schematic.R</code> needs
+<code>tree_grid_k200.rds</code>, which <code>06_tree_grid.R</code>
+makes.</li>
+<li><code>15_fig_layerB_cells.R</code> needs <code>results.csv</code>,
+which <code>34_pilot_spatial_null.R</code> makes.</li>
+<li><code>16_pilot_clade.R</code> needs <code>tree_grid_k200.rds</code>,
+which <code>06_tree_grid.R</code> makes.</li>
 <li><code>29_clade_baseline.R</code> needs <code>results.csv</code>,
 which <code>34_pilot_spatial_null.R</code> makes.</li>
+<li><code>31_paired_contrasts.R</code> needs <code>results.csv</code>,
+which <code>34_pilot_spatial_null.R</code> makes.</li>
+<li><code>17_run_clade.R</code> needs <code>tree_grid_k200.rds</code>,
+which <code>06_tree_grid.R</code> makes.</li>
 <li><code>33_clade_age.R</code> needs <code>results.csv</code>, which
 <code>34_pilot_spatial_null.R</code> makes.</li>
+<li>and 3 more</li>
 </ul>
 <p>The other script stopped before it made the file, so fix that script
 first; this one may then run as well. To make the order clear to
@@ -4302,7 +4326,6 @@ project.</p>
 itself.</strong></p>
 <ul>
 <li><code>27_procrustes_variant.R</code>: <code>scenario</code></li>
-<li><code>28_layerB_tree_shape.R</code>: <code>cell</code></li>
 </ul>
 <p>Usually the object was still in your R session from earlier work, or
 another script made it.</p>
@@ -4316,12 +4339,9 @@ first script and read them in the second.</li>
 <p><strong>A script runs longer than our limit of 5
 minutes.</strong></p>
 <ul>
-<li><code>09_diag_s2sigma.R</code></li>
+<li><code>06_tree_grid.R</code></li>
 <li><code>10_calibrate_layerB.R</code></li>
 <li><code>11_pilot_layerB.R</code></li>
-<li><code>16_pilot_clade.R</code></li>
-<li><code>17_run_clade.R</code></li>
-<li><code>39_clade_sensitivity.R</code></li>
 </ul>
 <p>State in the README how long each script runs. If some steps take
 hours, save their results (such as fitted models) to files, add those to
@@ -4345,12 +4365,11 @@ error, or how it should be improved.</strong></p>
 <li><code>07_pilot_tree_shape.R</code></li>
 <li><code>08_tree_stats.R</code></li>
 <li><code>14_gam_layerB.R</code></li>
-<li><code>15_fig_layerB_cells.R</code></li>
 <li><code>34_pilot_spatial_null.R</code></li>
 <li><code>36_optima_uniform.R</code></li>
 <li><code>37_layerB_spatial.R</code></li>
 <li><code>run_pipeline.R</code></li>
-<li>and 2 more</li>
+<li><code>25_taxa_shuffle_imbalance.R</code></li>
 </ul>
 <p>The error message of each script is in the table above.</p>
 <h3 id="comparison-with-the-paper">Comparison with the paper</h3>
@@ -5400,26 +5419,17 @@ analysis.
 <h4 id="execution">Execution</h4>
 <p><strong>The code was run.</strong> Each script ran in an isolated
 Docker container against a throwaway copy of the repository, in the run
-order above, with a 300-second per-script timeout. Of 40 scripts: 7 ran
-without error, 24 errored, 6 timed out, 0 could not run because one of
+order above, with a 300-second per-script timeout. Of 40 scripts: 4 ran
+without error, 30 errored, 3 timed out, 0 could not run because one of
 its own dependencies is unavailable, 0 did not parse. Running against
 current package versions: a break can reflect version drift, which
 argues for pinning versions. <strong>3 scripts need a person</strong> to
 choose a file, answer a question or use an app, which cannot be
 reproduced without one: 18_formal_models.R, 35_mean_structure.R,
 20_formal_models_layerB.R. Naming the file in the script solves this.
-<strong>5 scripts stopped on a file another script writes</strong>, so
-they were run once more after the other scripts:
-<code>15_fig_layerB_cells.R</code> (results.csv);
-<code>29_clade_baseline.R</code> (results.csv);
-<code>31_paired_contrasts.R</code> (results.csv);
-<code>33_clade_age.R</code> (results.csv);
-<code>28_layerB_tree_shape.R</code> (results.csv). Which script must run
-first can be stated in a README, or shown by numbering the file names
-(01_, 02_). <strong>5 scripts looked for 5 files in another folder than
-the deposit has them</strong>, so before running them once more we
-copied them there:
-<code>pcps-sim/data/derived/pilot_spatial/results.csv</code> to
+<strong>5 scripts looked for 5 files in another folder than the deposit
+has them</strong>, so before running them once more we copied them
+there: <code>pcps-sim/data/derived/pilot_spatial/results.csv</code> to
 <code>pcps-sim/data/derived/layerB/results.csv</code> for
 <code>14_gam_layerB.R</code>;
 <code>pcps-sim/data/derived/pilot_spatial/results.csv</code> to
@@ -5466,7 +5476,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-1.4
+1.6
 </td>
 </tr>
 <tr>
@@ -5480,7 +5490,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-2.9
+2.3
 </td>
 </tr>
 <tr>
@@ -5494,7 +5504,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-1.4
+1.1
 </td>
 </tr>
 <tr>
@@ -5508,7 +5518,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-2.0
+1.8
 </td>
 </tr>
 <tr>
@@ -5522,7 +5532,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-1.3
+1.4
 </td>
 </tr>
 <tr>
@@ -5530,12 +5540,13 @@ runtime
 06_tree_grid.R
 </td>
 <td style="text-align:left;">
-ran_ok
+timed_out
 </td>
 <td style="text-align:left;">
+timeout
 </td>
 <td style="text-align:right;">
-283.7
+300.4
 </td>
 </tr>
 <tr>
@@ -5549,7 +5560,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-1.6
+2.3
 </td>
 </tr>
 <tr>
@@ -5563,7 +5574,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-1.3
+1.8
 </td>
 </tr>
 <tr>
@@ -5571,13 +5582,13 @@ runtime
 09_diag_s2sigma.R
 </td>
 <td style="text-align:left;">
-timed_out
+errored
 </td>
 <td style="text-align:left;">
-timeout
+runtime
 </td>
 <td style="text-align:right;">
-300.3
+4.1
 </td>
 </tr>
 <tr>
@@ -5605,7 +5616,7 @@ timed_out
 timeout
 </td>
 <td style="text-align:right;">
-300.4
+300.3
 </td>
 </tr>
 <tr>
@@ -5618,25 +5629,12 @@ ran_ok
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-76.5
+68.2
 </td>
 </tr>
 <tr>
 <td style="text-align:left;">
 13_fig1_schematic.R
-</td>
-<td style="text-align:left;">
-ran_ok
-</td>
-<td style="text-align:left;">
-</td>
-<td style="text-align:right;">
-4.1
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-14_gam_layerB.R
 </td>
 <td style="text-align:left;">
 errored
@@ -5650,6 +5648,20 @@ runtime
 </tr>
 <tr>
 <td style="text-align:left;">
+14_gam_layerB.R
+</td>
+<td style="text-align:left;">
+errored
+</td>
+<td style="text-align:left;">
+runtime
+</td>
+<td style="text-align:right;">
+2.3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
 15_fig_layerB_cells.R
 </td>
 <td style="text-align:left;">
@@ -5659,7 +5671,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-1.3
+1.5
 </td>
 </tr>
 <tr>
@@ -5667,13 +5679,13 @@ runtime
 16_pilot_clade.R
 </td>
 <td style="text-align:left;">
-timed_out
+errored
 </td>
 <td style="text-align:left;">
-timeout
+runtime
 </td>
 <td style="text-align:right;">
-300.4
+3.6
 </td>
 </tr>
 <tr>
@@ -5686,7 +5698,7 @@ needs_a_person
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-3.0
+1.3
 </td>
 </tr>
 <tr>
@@ -5700,7 +5712,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-2.7
+1.9
 </td>
 </tr>
 <tr>
@@ -5714,7 +5726,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-0.9
+1.2
 </td>
 </tr>
 <tr>
@@ -5728,7 +5740,7 @@ errored
 undefined_variable
 </td>
 <td style="text-align:right;">
-0.8
+1.6
 </td>
 </tr>
 <tr>
@@ -5742,7 +5754,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-0.7
+1.4
 </td>
 </tr>
 <tr>
@@ -5756,7 +5768,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-1.4
+1.9
 </td>
 </tr>
 <tr>
@@ -5770,7 +5782,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-1.8
+1.4
 </td>
 </tr>
 <tr>
@@ -5784,7 +5796,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-0.7
+1.6
 </td>
 </tr>
 <tr>
@@ -5798,7 +5810,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-0.7
+1.3
 </td>
 </tr>
 <tr>
@@ -5811,7 +5823,7 @@ ran_ok
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-3.2
+2.8
 </td>
 </tr>
 <tr>
@@ -5850,7 +5862,7 @@ ran_ok
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-2.0
+2.9
 </td>
 </tr>
 <tr>
@@ -5942,7 +5954,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-1.5
+1.9
 </td>
 </tr>
 <tr>
@@ -6151,7 +6163,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-0.7
+1.6
 </td>
 </tr>
 <tr>
@@ -6165,7 +6177,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-0.9
+1.5
 </td>
 </tr>
 <tr>
@@ -6179,7 +6191,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-0.7
+1.5
 </td>
 </tr>
 <tr>
@@ -6187,13 +6199,13 @@ runtime
 17_run_clade.R
 </td>
 <td style="text-align:left;">
-timed_out
+errored
 </td>
 <td style="text-align:left;">
-timeout
+runtime
 </td>
 <td style="text-align:right;">
-300.4
+4.3
 </td>
 </tr>
 <tr>
@@ -6206,7 +6218,7 @@ needs_a_person
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-1.2
+1.4
 </td>
 </tr>
 <tr>
@@ -6220,7 +6232,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-3.6
+2.7
 </td>
 </tr>
 <tr>
@@ -6233,7 +6245,7 @@ needs_a_person
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-1.2
+1.6
 </td>
 </tr>
 <tr>
@@ -6246,7 +6258,7 @@ ran_ok
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-14.8
+14.3
 </td>
 </tr>
 <tr>
@@ -6260,7 +6272,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-0.7
+1.4
 </td>
 </tr>
 <tr>
@@ -6268,13 +6280,13 @@ runtime
 39_clade_sensitivity.R
 </td>
 <td style="text-align:left;">
-timed_out
+errored
 </td>
 <td style="text-align:left;">
-timeout
+runtime
 </td>
 <td style="text-align:right;">
-300.4
+3.5
 </td>
 </tr>
 <tr>
@@ -6285,10 +6297,10 @@ timeout
 errored
 </td>
 <td style="text-align:left;">
-undefined_variable
+runtime
 </td>
 <td style="text-align:right;">
-0.8
+1.4
 </td>
 </tr>
 <tr>
@@ -6296,20 +6308,21 @@ undefined_variable
 24_si_tables.R
 </td>
 <td style="text-align:left;">
-ran_ok
+errored
 </td>
 <td style="text-align:left;">
+runtime
 </td>
 <td style="text-align:right;">
-1.8
+1.7
 </td>
 </tr>
 </tbody>
 </table>
 </div>
 <p><strong>Undefined-variable errors</strong></p>
-<p><strong>2 scripts failed on an undefined variable or
-function</strong> (<code>object &#39;...&#39; not found</code> /
+<p><strong>1 script failed on an undefined variable or function</strong>
+(<code>object &#39;...&#39; not found</code> /
 <code>could not find function &quot;...&quot;</code>). This typically means the
 script expects a variable or function that another script defines —
 i.e. it is meant to be sourced into a larger session, not run on its own
@@ -6337,17 +6350,6 @@ Defined in
 </td>
 <td style="text-align:left;">
 scenario
-</td>
-<td style="text-align:left;">
-(not defined anywhere in the paper’s code)
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-28_layerB_tree_shape.R
-</td>
-<td style="text-align:left;">
-cell
 </td>
 <td style="text-align:left;">
 (not defined anywhere in the paper’s code)
@@ -6475,7 +6477,7 @@ In file(file, &quot;r&quot;) :
   cannot open file &#39;data/raw/portik2023_timetree.tre&#39;: No such file or directory
 Execution halted</code></pre>
 </div>
-<div class="callout-tip" title="Output — 06_tree_grid.R (ran_ok)" collapse="true">
+<div class="callout-tip" title="Output — 06_tree_grid.R (timed_out)" collapse="true">
 <p><strong>Output (stdout):</strong></p>
 <pre><code>&gt; args &lt;- commandArgs(trailingOnly = TRUE)
 &gt; k &lt;- if (length(args) &gt;= 1) as.integer(args[[1]]) else 200L
@@ -6538,91 +6540,9 @@ Execution halted</code></pre>
 &gt;                         part = seq_len(ceiling(k / chunk)))
 &gt; t0 &lt;- Sys.time()
 &gt; drawn &lt;- furrr::future_pmap(jobs, \(n, cell, beta, c, gamma_target, colless_target, part)
-&gt;   sim_tree_cell(chunk, n, beta, c, gamma_target, colless_target), .options = opts)
-&gt; message(&quot;Trees: &quot;, format(Sys.time() - t0))
-&gt; jobs$trees &lt;- drawn
-&gt; grid &lt;- jobs |&gt;
-&gt;   dplyr::summarise(
-&gt;     trees = list(purrr::list_flatten(trees)),
-&gt;     acceptance = mean(purrr::map_dbl(drawn[dplyr::cur_group_rows()], attr, &quot;acceptance&quot;)),
-&gt;     shape = list(dplyr::bind_rows(purrr::map(drawn[dplyr::cur_group_rows()], attr, &quot;shape&quot;))),
-&gt;     .by = c(n, cell, beta, c, gamma_target, colless_target)
-&gt;   )
-&gt; saveRDS(grid, file.path(out_dir, sprintf(&quot;tree_grid_k%d.rds&quot;, k)))
-&gt; grid |&gt;
-&gt;   dplyr::mutate(
-&gt;     n_trees = lengths(trees),
-&gt;     gamma_mean = purrr::map_dbl(shape, \(s) mean(s$gamma)),
-&gt;     colless_mean = purrr::map_dbl(shape, \(s) mean(s$colless)),
-&gt;     r_gamma_colless = purrr::map_dbl(shape, \(s) stats::cor(s$gamma, s$colless))
-&gt;   ) |&gt;
-&gt;   dplyr::select(-trees, -shape) |&gt;
-&gt;   print(n = Inf, width = Inf)
-# A tibble: 27 × 11
-       n cell             beta      c gamma_target colless_target acceptance
-   &lt;dbl&gt; &lt;chr&gt;           &lt;dbl&gt;  &lt;dbl&gt;        &lt;dbl&gt;          &lt;dbl&gt;      &lt;dbl&gt;
- 1    50 g_low__c_high  -1.09  -1.81         -5.58          2.39      0.124 
- 2    50 g_low__c_mid   -0.640 -1.81         -5.58          0.936     0.184 
- 3    50 g_low__c_yule   0     -1.81         -5.58          0         0.263 
- 4    50 g_mid__c_high  -1.09  -0.987        -3.79          2.39      0.121 
- 5    50 g_mid__c_mid   -0.640 -0.987        -3.79          0.936     0.178 
- 6    50 g_mid__c_yule   0     -0.987        -3.79          0         0.239 
- 7    50 g_yule__c_high -1.09   0             0             2.39      0.0910
- 8    50 g_yule__c_mid  -0.640  0             0             0.936     0.172 
- 9    50 g_yule__c_yule  0      0             0             0         0.187 
-10   100 g_low__c_high  -0.956 -1.28         -6.54          2.74      0.122 
-11   100 g_low__c_mid   -0.640 -1.28         -6.54          1.31      0.142 
-12   100 g_low__c_yule   0     -1.28         -6.54          0         0.207 
-13   100 g_mid__c_high  -0.956 -0.854        -4.94          2.74      0.0972
-14   100 g_mid__c_mid   -0.640 -0.854        -4.94          1.31      0.144 
-15   100 g_mid__c_yule   0     -0.854        -4.94          0         0.230 
-16   100 g_yule__c_high -0.956  0             0             2.74      0.0947
-17   100 g_yule__c_mid  -0.640  0             0             1.31      0.122 
-18   100 g_yule__c_yule  0      0             0             0         0.203 
-19   200 g_low__c_high  -0.848 -1.15         -8.92          2.98      0.114 
-20   200 g_low__c_mid   -0.555 -1.15         -8.92          1.36      0.147 
-21   200 g_low__c_yule   0     -1.15         -8.92          0         0.230 
-22   200 g_mid__c_high  -0.848 -0.696        -6.20          2.98      0.118 
-23   200 g_mid__c_mid   -0.555 -0.696        -6.20          1.36      0.149 
-24   200 g_mid__c_yule   0     -0.696        -6.20          0         0.225 
-25   200 g_yule__c_high -0.848  0             0             2.98      0.0989
-26   200 g_yule__c_mid  -0.555  0             0             1.36      0.115 
-27   200 g_yule__c_yule  0      0             0             0         0.184 
-   n_trees gamma_mean colless_mean r_gamma_colless
-     &lt;int&gt;      &lt;dbl&gt;        &lt;dbl&gt;           &lt;dbl&gt;
- 1     200  -5.61          2.38            0.0294 
- 2     200  -5.59          0.898          -0.0138 
- 3     200  -5.58         -0.0602          0.0271 
- 4     200  -3.79          2.38            0.122  
- 5     200  -3.83          0.927           0.0902 
- 6     200  -3.79         -0.0246         -0.0762 
- 7     200   0.0159        2.34            0.0805 
- 8     200  -0.0122        0.910           0.0208 
- 9     200   0.0167       -0.0261          0.0803 
-10     200  -6.55          2.74            0.0621 
-11     200  -6.57          1.33            0.110  
-12     200  -6.55         -0.0387          0.105  
-13     200  -4.92          2.71            0.00816
-14     200  -4.92          1.30            0.0578 
-15     200  -4.96         -0.0526         -0.0524 
-16     200  -0.0278        2.74            0.0847 
-17     200   0.000539      1.25            0.0697 
-18     200   0.0178       -0.0196          0.134  
-19     200  -8.89          2.95            0.0364 
-20     200  -8.91          1.32            0.0359 
-21     200  -8.90         -0.0521          0.0574 
-22     200  -6.22          2.97            0.118  
-23     200  -6.20          1.34            0.0473 
-24     200  -6.22         -0.0164          0.0672 
-25     200   0.0347        2.96           -0.0454 
-26     200  -0.0288        1.32           -0.0320 
-27     200   0.00333      -0.00196         0.0186 </code></pre>
+&gt;   sim_tree_cell(chunk, n, beta, c, gamma_target, colless_target), .options = opts)</code></pre>
 <p><strong>Messages / errors (stderr):</strong></p>
-<pre><code>Calibration: 2.92462 mins
-Trees: 1.71098 mins
-Warning message:
-In checkNumberOfLocalWorkers(workers) :
-  Careful, you are setting up 12 localhost parallel workers with only 4 CPU cores available for this R process (per ‘system’), which could result in a 300% load. The soft limit is set to 100%. Overusing the CPUs has negative impact on the current R process, but also on all other processes of yours and others running on the same machine. See help(&quot;parallelly.maxWorkers.localhost&quot;, package = &quot;parallelly&quot;) for further explanations and how to override the soft limit that triggered this warning</code></pre>
+<pre><code>Calibration: 3.288458 mins</code></pre>
 </div>
 <div class="callout-tip" title="Output — 07_pilot_tree_shape.R (errored)" collapse="true">
 <p><strong>Output (stdout):</strong></p>
@@ -6650,7 +6570,7 @@ Execution halted</code></pre>
 Calls: .repro_docker_run ... do.call -&gt; &lt;Anonymous&gt; -&gt; checkNumberOfLocalWorkers
 Execution halted</code></pre>
 </div>
-<div class="callout-tip" title="Output — 09_diag_s2sigma.R (timed_out)" collapse="true">
+<div class="callout-tip" title="Output — 09_diag_s2sigma.R (errored)" collapse="true">
 <p><strong>Output (stdout):</strong></p>
 <pre><code>&gt; args &lt;- commandArgs(trailingOnly = TRUE)
 &gt; n_reps &lt;- if (length(args) &gt;= 1) as.integer(args[[1]]) else 100L
@@ -6662,77 +6582,16 @@ Execution halted</code></pre>
 &gt;                              packages = c(&quot;dplyr&quot;, &quot;tibble&quot;))
 &gt; out_dir &lt;- file.path(&quot;data&quot;, &quot;derived&quot;, &quot;diag_s2sigma&quot;)
 &gt; dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
-&gt; grid &lt;- readRDS(file.path(&quot;data&quot;, &quot;derived&quot;, &quot;trees&quot;, &quot;tree_grid_k200.rds&quot;))
-&gt; cells &lt;- c(&quot;g_yule__c_yule&quot;, &quot;g_low__c_yule&quot;)
-&gt; trees &lt;- dplyr::filter(grid, cell %in% cells)
-&gt; tree_of &lt;- \(cell, n_spp, rep)
-&gt;   trees$trees[[which(trees$cell == cell &amp; trees$n == n_spp)]][[rep]]
-&gt; axes_dp &lt;- function(comm, q) {
-&gt;   g &lt;- gower_centre(d_p(matrix_p(comm, q), sqrt = TRUE))
-&gt;   ev &lt;- eigen(g, symmetric = TRUE)
-&gt;   pos &lt;- pmax(ev$values, 0)
-&gt;   list(y = sweep(ev$vectors[, 1:2], 2, sqrt(pos[1:2]), &quot;*&quot;),
-&gt;        share = pos[1:2] / sum(pos))
-&gt; }
-&gt; f_rda &lt;- function(y, x) {
-&gt;   x &lt;- cbind(1, x)
-&gt;   fit &lt;- x %*% qr.solve(x, y)
-&gt;   yc &lt;- sweep(y, 2, colMeans(y))
-&gt;   ss_reg &lt;- sum(sweep(fit, 2, colMeans(y))^2)
-&gt;   ss_res &lt;- sum((y - fit)^2)
-&gt;   df1 &lt;- ncol(x) - 1
-&gt;   (ss_reg / df1) / (ss_res / (nrow(y) - df1 - 1))
-&gt; }
-&gt; procrustes_fit &lt;- function(obs, null)
-&gt;   stats::fitted(vegan::procrustes(obs, null, symmetric = TRUE))
-&gt; diag_rep &lt;- function(scenario, cell, n_spp, rep) {
-&gt;   sc &lt;- dplyr::filter(scenarios_layerA(), scenario == !!scenario)
-&gt;   tree &lt;- tree_of(cell, n_spp, rep)
-&gt;   mc &lt;- sim_metacommunity_A(tree, sc$lambda, sc$sigma_signal, sc$h_signal,
-&gt;                             sc$env_original, incidence = TRUE)
-&gt;   comm &lt;- mc$comm
-&gt;   env &lt;- mc$env
-&gt;   q &lt;- phylo_q(mc$tree)
-&gt;   sig &lt;- mc$traits[colnames(comm), &quot;sigma&quot;]
-&gt;   cwm_sigma &lt;- drop(comm %*% sig) / rowSums(comm)
-&gt;   env2 &lt;- (env - mean(env))^2
-&gt; 
-&gt;   obs &lt;- axes_dp(comm, q)
-&gt;   y &lt;- obs$y
-&gt;   stat_set &lt;- function(y_ax, y_adj) c(
-&gt;     f_axes(y_ax, env),                               # per axis, no Procrustes
-&gt;     f_axes(y_adj, env),                              # per axis, Procrustes on 1-2
-&gt;     f_rda(y_ax, env),                                # RDA on axes 1-2
-&gt;     f_rda(y_ax[, 2, drop = FALSE], cbind(env, env2)) # quadratic GLM on PCPS2
-&gt;   )
-&gt;   s_obs &lt;- stat_set(y, y)
-&gt;   k &lt;- ncol(comm)
-&gt;   null &lt;- replicate(nperm, {
-&gt;     j &lt;- sample.int(k)
-&gt;     nl &lt;- axes_dp(comm, q[j, j])
-&gt;     c(stat_set(nl$y, procrustes_fit(y, nl$y)), nl$share[2])
-&gt;   })
-&gt;   p &lt;- vapply(seq_along(s_obs), \(a) perm_p(s_obs[a], null[a, ]), 0)
-&gt;   tibble::tibble(
-&gt;     scenario = scenario, cell = cell, n_spp = n_spp, rep = rep,
-&gt;     p_pcps1 = p[1], p_pcps2 = p[2], p_pcps1_proc = p[3], p_pcps2_proc = p[4],
-&gt;     p_rda12 = p[5], p_pcps2_quad = p[6],
-&gt;     r_pcps1_env = stats::cor(y[, 1], env), r_pcps2_env = stats::cor(y[, 2], env),
-&gt;     r_pcps2_env2 = stats::cor(y[, 2], env2),
-&gt;     r_pcps1_cwm = stats::cor(y[, 1], cwm_sigma),
-&gt;     r_pcps2_cwm = stats::cor(y[, 2], cwm_sigma),
-&gt;     r_cwm_env = stats::cor(cwm_sigma, env), r_cwm_env2 = stats::cor(cwm_sigma, env2),
-&gt;     share2_obs = obs$share[2], share2_null = mean(null[7, ]),
-&gt;     r_sigma_tree = {
-&gt;       # phylogenetic signal of sigma among the species kept (Blomberg&#39;s K)
-&gt;       phytools::phylosig(mc$tree, setNames(sig, colnames(comm)), method = &quot;K&quot;)[1]
-&gt;     }
-&gt;   )
-&gt; }
-&gt; jobs &lt;- tidyr::crossing(scenario = c(&quot;S2&quot;, &quot;S2sigma&quot;), cell = cells,
-&gt;                         n_spp = c(100, 200), rep = seq_len(n_reps))
-&gt; t0 &lt;- Sys.time()
-&gt; res &lt;- furrr::future_pmap(jobs, diag_rep, .options = opts) |&gt; dplyr::bind_rows()</code></pre>
+&gt; grid &lt;- readRDS(file.path(&quot;data&quot;, &quot;derived&quot;, &quot;trees&quot;, &quot;tree_grid_k200.rds&quot;))</code></pre>
+<p><strong>Messages / errors (stderr):</strong></p>
+<pre><code>Error in gzfile(file, &quot;rb&quot;) : cannot open the connection
+Calls: .repro_docker_run -&gt; withVisible -&gt; eval -&gt; eval -&gt; readRDS -&gt; gzfile
+In addition: Warning messages:
+1: In checkNumberOfLocalWorkers(workers) :
+  Careful, you are setting up 6 localhost parallel workers with only 4 CPU cores available for this R process (per ‘system’), which could result in a 150% load. The soft limit is set to 100%. Overusing the CPUs has negative impact on the current R process, but also on all other processes of yours and others running on the same machine. See help(&quot;parallelly.maxWorkers.localhost&quot;, package = &quot;parallelly&quot;) for further explanations and how to override the soft limit that triggered this warning
+2: In gzfile(file, &quot;rb&quot;) :
+  cannot open compressed file &#39;data/derived/trees/tree_grid_k200.rds&#39;, probable reason &#39;No such file or directory&#39;
+Execution halted</code></pre>
 </div>
 <div class="callout-tip" title="Output — 10_calibrate_layerB.R (timed_out)" collapse="true">
 <p><strong>Output (stdout):</strong></p>
@@ -6840,12 +6699,12 @@ Kept although not converged (within 15% of target): 5 rows</code></pre>
 1  pcc 0.01598224022  0.001  0.001</code></pre>
 <p><strong>Messages / errors (stderr):</strong></p>
 <pre><code>BLAS: /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 | LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.26.so
-layer B dynamics (pool 180)     6.54 s per replicate
-test_dp_all extra (999)        13.83 s per replicate
-test_pcc (999)                  4.51 s per replicate
+layer B dynamics (pool 180)     4.51 s per replicate
+test_dp_all extra (999)        11.61 s per replicate
+test_pcc (999)                  5.73 s per replicate
 check: species left 101 97 86</code></pre>
 </div>
-<div class="callout-tip" title="Output — 13_fig1_schematic.R (ran_ok)" collapse="true">
+<div class="callout-tip" title="Output — 13_fig1_schematic.R (errored)" collapse="true">
 <p><strong>Output (stdout):</strong></p>
 <pre><code>&gt; for (f in list.files(&quot;R&quot;, full.names = TRUE)) source(f)
 &gt; out_dir &lt;- file.path(&quot;manuscript&quot;, &quot;figures&quot;)
@@ -6989,392 +6848,14 @@ check: species left 101 97 86</code></pre>
 &gt;   path(sprintf(&quot;M%s %s Q%s %s %s %s&quot;, num(x1), num(y1), num(mx), num(my), num(x2), num(y2)),
 &gt;        stroke = col, sw = sw, marker = marker)
 &gt; }
-&gt; grid &lt;- readRDS(file.path(&quot;data&quot;, &quot;derived&quot;, &quot;trees&quot;, &quot;tree_grid_k200.rds&quot;))
-&gt; grid50 &lt;- grid[grid$n == 50, ]
-&gt; pick_tree &lt;- function(i) {
-&gt;   s &lt;- grid50$shape[[i]]
-&gt;   sc &lt;- (s$gamma - grid50$gamma_target[i])^2 / stats::var(s$gamma) +
-&gt;     (s$colless - grid50$colless_target[i])^2 / stats::var(s$colless)
-&gt;   grid50$trees[[i]][[which.min(sc)]]
-&gt; }
-&gt; grid_trees &lt;- stats::setNames(lapply(seq_len(nrow(grid50)), pick_tree), grid50$cell)
-&gt; set.seed(20261018)
-&gt; mc &lt;- sim_metacommunity_A(sim_tree_shape(16), lambda = 1, sigma_signal = FALSE,
-&gt;                           h_signal = FALSE, env_original = TRUE, incidence = FALSE,
-&gt;                           n_sites = 20, mu_tol = 14)
-&gt; tr &lt;- mc$tree
-&gt; tip_order &lt;- order(tree_xy(tr)$pos[seq_len(ape::Ntip(tr))])
-&gt; u &lt;- stats::setNames(mc$traits$u, tr$tip.label)
-&gt; site_order &lt;- order(mc$env)
-&gt; comm &lt;- mc$comm[site_order, tr$tip.label[tip_order]]
-&gt; env &lt;- mc$env[site_order]
-&gt; q &lt;- phylo_q(tr)[tr$tip.label[tip_order], tr$tip.label[tip_order]]
-&gt; p &lt;- matrix_p(comm, q)
-&gt; dp &lt;- d_p(p)
-&gt; scores &lt;- pcps_axes(comm, q, 1:2)
-&gt; env01 &lt;- (env - min(env)) / diff(range(env))
-&gt; W &lt;- 1130
-&gt; H &lt;- 1620
-&gt; row2 &lt;- c(dx = -892, dy = 800)
-&gt; add(sprintf(&#39;&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;%smm&quot; height=&quot;225mm&quot; viewBox=&quot;0 0 %d %d&quot;&gt;&#39;,
-&gt;             formatC(225 * W / H, format = &quot;f&quot;, digits = 1), W, H))
-&gt; add(&#39;&lt;defs&gt;&#39;)
-&gt; add(&#39;&lt;linearGradient id=&quot;envh&quot; x1=&quot;0&quot; y1=&quot;0&quot; x2=&quot;1&quot; y2=&quot;0&quot;&gt;&#39;,
-&gt;     paste(sprintf(&#39;&lt;stop offset=&quot;%s&quot; stop-color=&quot;%s&quot;/&gt;&#39;, seq(0, 1, length.out = 6), pal_env), collapse = &quot;&quot;),
-&gt;     &#39;&lt;/linearGradient&gt;&#39;)
-&gt; add(&#39;&lt;linearGradient id=&quot;envv&quot; x1=&quot;0&quot; y1=&quot;0&quot; x2=&quot;0&quot; y2=&quot;1&quot;&gt;&#39;,
-&gt;     paste(sprintf(&#39;&lt;stop offset=&quot;%s&quot; stop-color=&quot;%s&quot;/&gt;&#39;, seq(0, 1, length.out = 6), pal_env), collapse = &quot;&quot;),
-&gt;     &#39;&lt;/linearGradient&gt;&#39;)
-&gt; for (m in list(c(&quot;arr&quot;, col_line), c(&quot;arrg&quot;, &quot;#9aa5b4&quot;), c(&quot;arrp&quot;, col_phylo), c(&quot;arrh&quot;, col_h1))) {
-&gt;   add(sprintf(&#39;&lt;marker id=&quot;%s&quot; viewBox=&quot;0 0 10 10&quot; refX=&quot;8&quot; refY=&quot;5&quot; markerWidth=&quot;5&quot; markerHeight=&quot;5&quot; orient=&quot;auto-start-reverse&quot;&gt;&lt;path d=&quot;M0 0 L10 5 L0 10 z&quot; fill=&quot;%s&quot;/&gt;&lt;/marker&gt;&#39;,
-&gt;               m[1], m[2]))
-&gt; }
-&gt; add(&#39;&lt;/defs&gt;&#39;)
-&gt; rect(0, 0, W, H, fill = &quot;#ffffff&quot;)
-&gt; cards &lt;- data.frame(x = c(20, 355, 740, 1135, 1570), w = c(310, 360, 370, 410, 210))
-&gt; titles &lt;- c(&quot;Tree shape&quot;, &quot;Traits&quot;, &quot;Assembly&quot;, &quot;Analysis&quot;, &quot;Inference&quot;)
-&gt; for (i in 1:3) card(cards$x[i], 20, cards$w[i], 780, i, titles[i])
-&gt; for (i in 1:2) chevron((cards$x[i] + cards$w[i] + cards$x[i + 1]) / 2, 410)
-&gt; cw &lt;- 78
-&gt; chh &lt;- 150
-&gt; gx &lt;- 74
-&gt; gy &lt;- 84
-&gt; rows &lt;- c(&quot;yule&quot;, &quot;mid&quot;, &quot;low&quot;)
-&gt; cols &lt;- c(&quot;yule&quot;, &quot;mid&quot;, &quot;high&quot;)
-&gt; for (i in 1:3) for (j in 1:3) {
-&gt;   x0 &lt;- gx + (j - 1) * (cw + 9)
-&gt;   y0 &lt;- gy + (i - 1) * (chh + 10)
-&gt;   is_yule &lt;- i == 1 &amp;&amp; j == 1
-&gt;   rect(x0, y0, cw, chh, fill = &quot;#ffffff&quot;, stroke = if (is_yule) col_phylo else &quot;#e1e5ea&quot;,
-&gt;        sw = if (is_yule) 2 else 1, rx = 8)
-&gt;   draw_tree(grid_trees[[paste0(&quot;g_&quot;, rows[i], &quot;__c_&quot;, cols[j])]], x0 + 6, y0 + 8,
-&gt;             cw - 12, chh - 14, sw = 0.6)
-&gt; }
-&gt; gx2 &lt;- gx + 3 * cw + 18
-&gt; gy2 &lt;- gy + 3 * chh + 20
-&gt; line(48, gy2, 48, gy + 4, sw = 2.2, marker = &quot;arr&quot;)
-&gt; text(36, (gy + gy2) / 2 + 8, &quot;γ&quot;, size = 26, style = &quot;italic&quot;)
-&gt; line(gx, gy2 + 22, gx2, gy2 + 22, sw = 2.2, marker = &quot;arr&quot;)
-&gt; text((gx + gx2) / 2, gy2 + 52, &#39;I&lt;tspan font-size=&quot;15&quot; dy=&quot;4&quot;&gt;C&lt;/tspan&gt;&#39;, size = 24,
-&gt;      style = &quot;italic&quot;)
-&gt; text(gx + cw / 2, gy - 8, &quot;Yule&quot;, size = 13, fill = col_phylo, weight = &quot;bold&quot;)
-&gt; ny &lt;- 715
-&gt; text(48, ny + 8, &quot;N&quot;, size = 24, style = &quot;italic&quot;, weight = &quot;bold&quot;)
-&gt; for (k in 1:3) {
-&gt;   cx &lt;- 110 + (k - 1) * 82
-&gt;   nt &lt;- c(5, 8, 12)[k]
-&gt;   set.seed(k)
-&gt;   draw_tree(ape::rcoal(nt), cx - 25, ny - 40, 50, 40,
-&gt;             sw = 1.4)
-&gt;   for (t in seq_len(nt)) circle(cx - 25 + (t - 1) * 50 / (nt - 1), ny - 40, 2.6,
-&gt;                                 fill = col_phylo)
-&gt;   text(cx, ny + 24, c(&quot;50&quot;, &quot;100&quot;, &quot;200&quot;)[k], size = 16, weight = &quot;bold&quot;)
-&gt; }
-&gt; tx &lt;- 395
-&gt; tw &lt;- 290
-&gt; tips &lt;- draw_tree(tr, tx, 92, tw, 96, sw = 1.4)
-&gt; ux &lt;- (u - min(u)) / diff(range(u))
-&gt; for (t in seq_along(tips$x)) circle(tips$x[t], tips$y[t] - 0.5, 6.5, fill = env_col(ux[t]),
-&gt;                                     stroke = &quot;#ffffff&quot;, sw = 1.5)
-&gt; icons &lt;- list(
-&gt;   list(lab = &quot;u&quot;, word = &quot;optimum&quot;,
-&gt;        curves = list(c(0.22, 0.10, 46, 0.1), c(0.5, 0.10, 46, 0.5), c(0.78, 0.10, 46, 0.9))),
-&gt;   list(lab = &quot;σ&quot;, word = &quot;breadth&quot;,
-&gt;        curves = list(c(0.5, 0.07, 46, 0.25), c(0.5, 0.2, 46, 0.75))),
-&gt;   list(lab = &quot;h&quot;, word = &quot;abundance&quot;,
-&gt;        curves = list(c(0.5, 0.11, 50, 0.85), c(0.5, 0.11, 22, 0.3)))
-&gt; )
-&gt; for (k in seq_along(icons)) {
-&gt;   x0 &lt;- 372 + (k - 1) * 112
-&gt;   rect(x0, 222, 100, 76, fill = &quot;#ffffff&quot;, stroke = &quot;#e1e5ea&quot;, rx = 8)
-&gt;   for (cv in icons[[k]]$curves) bell_icon(x0 + 8, 288, 84, cv[1], cv[2], cv[3], env_col(cv[4]))
-&gt;   line(x0 + 8, 288, x0 + 92, 288, stroke = &quot;#b8c0cc&quot;, sw = 1.2)
-&gt;   text(x0 + 16, 324, icons[[k]]$lab, size = 20, style = &quot;italic&quot;, weight = &quot;bold&quot;)
-&gt;   text(x0 + 28, 323, icons[[k]]$word, size = 12, fill = &quot;#5c6878&quot;, anchor = &quot;start&quot;)
-&gt; }
-&gt; sc &lt;- scenarios_layerA()
-&gt; lab &lt;- c(S0 = &quot;S0&quot;, S1 = &quot;S1&quot;, S2 = &quot;S2&quot;, S2sigma = &quot;S2σ&quot;, S2h = &quot;S2h&quot;,
-&gt;          S3a = &quot;S3a&quot;, S3b = &quot;S3b&quot;, S3sigma = &quot;S3σ&quot;)
-&gt; colx &lt;- c(470, 528, 586, 646)
-&gt; pillx &lt;- 690
-&gt; hy &lt;- 362
-&gt; for (k in 1:3) text(colx[k], hy, c(&quot;u&quot;, &quot;σ&quot;, &quot;h&quot;)[k], size = 18, style = &quot;italic&quot;, weight = &quot;bold&quot;)
-&gt; text(colx[4], hy, &quot;E&quot;, size = 18, style = &quot;italic&quot;, weight = &quot;bold&quot;)
-&gt; line(372, hy + 12, 700, hy + 12, stroke = &quot;#d5dbe3&quot;, sw = 1)
-&gt; for (i in seq_len(nrow(sc))) {
-&gt;   y &lt;- 396 + (i - 1) * 41
-&gt;   if (i %in% c(3, 6)) line(372, y - 22, 700, y - 22, stroke = &quot;#d5dbe3&quot;, sw = 1, dash = &quot;3 4&quot;)
-&gt;   text(372, y + 5, lab[[sc$scenario[i]]], size = 15, weight = &quot;bold&quot;, anchor = &quot;start&quot;)
-&gt;   signal_dot(colx[1], y, sc$lambda[i])
-&gt;   signal_dot(colx[2], y, as.numeric(sc$sigma_signal[i]))
-&gt;   signal_dot(colx[3], y, as.numeric(sc$h_signal[i]))
-&gt;   if (sc$env_original[i]) {
-&gt;     rect(colx[4] - 18, y - 7, 36, 14, fill = &quot;url(#envh)&quot;, rx = 4)
-&gt;   } else {
-&gt;     rect(colx[4] - 18, y - 7, 36, 14, fill = &quot;#e4e8ee&quot;, stroke = &quot;#b8c0cc&quot;, rx = 4)
-&gt;     path(sprintf(&quot;M%s %s L%s %s M%s %s L%s %s&quot;, num(colx[4] - 8), num(y - 4), num(colx[4] + 8),
-&gt;                  num(y + 4), num(colx[4] - 8), num(y + 4), num(colx[4] + 8), num(y - 4)),
-&gt;          stroke = &quot;#8d99ae&quot;, sw = 1.5)
-&gt;   }
-&gt;   h1 &lt;- sc$estimates[i] == &quot;power&quot;
-&gt;   rect(pillx - 15, y - 11, 30, 22, fill = if (h1) col_h1 else col_h0, rx = 11)
-&gt;   text(pillx, y + 5, if (h1) &quot;H₁&quot; else &quot;H₀&quot;, size = 13, weight = &quot;bold&quot;, fill = &quot;#ffffff&quot;)
-&gt; }
-&gt; ly &lt;- 752
-&gt; signal_dot(388, ly, 1, r = 8)
-&gt; text(400, ly + 4, &quot;phylogenetic signal&quot;, size = 12, anchor = &quot;start&quot;, fill = &quot;#5c6878&quot;)
-&gt; signal_dot(552, ly, 0.5, r = 8)
-&gt; text(564, ly + 4, &quot;λ = 0.5&quot;, size = 12, anchor = &quot;start&quot;, fill = &quot;#5c6878&quot;)
-&gt; signal_dot(638, ly, 0, r = 8)
-&gt; text(650, ly + 4, &quot;none&quot;, size = 12, anchor = &quot;start&quot;, fill = &quot;#5c6878&quot;)
-&gt; rect(380, ly + 20, 26, 12, fill = &quot;url(#envh)&quot;, rx = 3)
-&gt; text(412, ly + 30, &quot;generating E&quot;, size = 12, anchor = &quot;start&quot;, fill = &quot;#5c6878&quot;)
-&gt; rect(518, ly + 20, 26, 12, fill = &quot;#e4e8ee&quot;, stroke = &quot;#b8c0cc&quot;, rx = 3)
-&gt; text(550, ly + 30, &quot;independent E&quot;, size = 12, anchor = &quot;start&quot;, fill = &quot;#5c6878&quot;)
-&gt; ax &lt;- 760
-&gt; badge(ax + 14, 88, &quot;A&quot;, fill = col_line, r = 13, size = 15)
-&gt; text(ax + 34, 93, &quot;static&quot;, size = 13, anchor = &quot;start&quot;, fill = &quot;#5c6878&quot;)
-&gt; bx &lt;- 790
-&gt; bw &lt;- 292
-&gt; base &lt;- 270
-&gt; sp &lt;- list(c(0.12, 0.07, 70), c(0.33, 0.11, 110), c(0.55, 0.06, 92), c(0.74, 0.13, 60),
-&gt;            c(0.9, 0.08, 120))
-&gt; for (s in sp) bell_icon(bx, base, bw, s[1], s[2], s[3], env_col(s[1]), fill_op = 0.22)
-&gt; rect(bx, base + 10, bw, 16, fill = &quot;url(#envh)&quot;, rx = 8)
-&gt; text(bx - 14, base + 24, &quot;E&quot;, size = 18, style = &quot;italic&quot;, weight = &quot;bold&quot;)
-&gt; for (k in 0:7) circle(bx + 18 + k * (bw - 36) / 7, base + 18, 4.5, fill = &quot;#ffffff&quot;,
-&gt;                       stroke = col_text, sw = 1.4)
-&gt; dx &lt;- 1040
-&gt; dy &lt;- 92
-&gt; rect(dx, dy, 36, 36, fill = &quot;#ffffff&quot;, stroke = col_line, sw = 1.8, rx = 7)
-&gt; for (pp in list(c(10, 10), c(26, 10), c(18, 18), c(10, 26), c(26, 26)))
-&gt;   circle(dx + pp[1], dy + pp[2], 2.8, fill = col_line)
-&gt; line(760, 330, 1090, 330, stroke = &quot;#d5dbe3&quot;, sw = 1)
-&gt; badge(ax + 14, 360, &quot;B&quot;, fill = col_line, r = 13, size = 15)
-&gt; text(ax + 34, 365, &quot;process-based&quot;, size = 13, anchor = &quot;start&quot;, fill = &quot;#5c6878&quot;)
-&gt; patch &lt;- data.frame(x = c(790, 908, 790, 908), y = c(392, 392, 510, 510),
-&gt;                     e = c(0.1, 0.45, 0.65, 0.95))
-&gt; set.seed(3)
-&gt; for (k in seq_len(nrow(patch))) {
-&gt;   rect(patch$x[k], patch$y[k], 80, 80, fill = mix(env_col(patch$e[k]), w = 0.72),
-&gt;        stroke = env_col(patch$e[k]), sw = 1.5, rx = 12)
-&gt;   sps &lt;- c(rep(patch$e[k], 4), stats::runif(2))
-&gt;   for (d in seq_along(sps)) circle(patch$x[k] + stats::runif(1, 16, 64),
-&gt;                                    patch$y[k] + stats::runif(1, 16, 64), 5.5,
-&gt;                                    fill = env_col(sps[d]), stroke = &quot;#ffffff&quot;, sw = 1.2)
-&gt; }
-&gt; line(876, 432, 902, 432, sw = 2.2, marker = &quot;arr&quot;, both = TRUE)
-&gt; line(876, 550, 902, 550, sw = 2.2, marker = &quot;arr&quot;, both = TRUE)
-&gt; line(830, 478, 830, 504, sw = 2.2, marker = &quot;arr&quot;, both = TRUE)
-&gt; line(948, 478, 948, 504, sw = 2.2, marker = &quot;arr&quot;, both = TRUE)
-&gt; line(874, 476, 904, 506, sw = 2.2, marker = &quot;arr&quot;, both = TRUE)
-&gt; lx &lt;- 1046
-&gt; ly2 &lt;- 432
-&gt; path(sprintf(&quot;M%s %s A26 26 0 1 1 %s %s&quot;, num(lx + 18), num(ly2 + 19), num(lx + 26), num(ly2 - 2)),
-&gt;      stroke = col_line, sw = 2.4, marker = &quot;arr&quot;)
-&gt; text(lx, ly2 + 6, &quot;1000&quot;, size = 14, weight = &quot;bold&quot;)
-&gt; text(lx, ly2 + 48, &quot;time steps&quot;, size = 12, fill = &quot;#5c6878&quot;)
-&gt; cx3 &lt;- 1046
-&gt; cy3 &lt;- 548
-&gt; path(sprintf(&quot;M%s %s L%s %s L%s %s M%s %s L%s %s&quot;, num(cx3 - 18), num(cy3 - 14), num(cx3 - 18),
-&gt;              num(cy3 - 30), num(cx3 + 18), num(cy3 - 30), num(cx3 + 18), num(cy3 - 30),
-&gt;              num(cx3 + 18), num(cy3 - 14)), stroke = col_phylo, sw = 2)
-&gt; line(cx3, cy3 - 30, cx3, cy3 - 40, stroke = col_phylo, sw = 2)
-&gt; circle(cx3 - 18, cy3 - 4, 8, fill = env_col(0.3), stroke = &quot;#ffffff&quot;, sw = 1.2)
-&gt; circle(cx3 + 18, cy3 - 4, 8, fill = env_col(0.4), stroke = &quot;#ffffff&quot;, sw = 1.2)
-&gt; line(cx3 - 6, cy3 - 4, cx3 + 6, cy3 - 4, stroke = col_h1, sw = 2, marker = &quot;arr&quot;, both = TRUE)
-&gt; text(cx3, cy3 + 28, &quot;α&quot;, size = 20, style = &quot;italic&quot;, weight = &quot;bold&quot;)
-&gt; yy &lt;- 640
-&gt; line(760, yy - 22, 1090, yy - 22, stroke = &quot;#d5dbe3&quot;, sw = 1, dash = &quot;3 4&quot;)
-&gt; text(775, yy + 26, &quot;a&quot;, size = 18, style = &quot;italic&quot;, weight = &quot;bold&quot;)
-&gt; line(808, yy + 20, 858, yy + 20, sw = 1.4, marker = &quot;arr&quot;)
-&gt; text(833, yy + 50, &quot;sorting&quot;, size = 12, fill = &quot;#5c6878&quot;)
-&gt; for (o in c(-9, 0, 9)) line(908, yy + 20 + o, 958, yy + 20 + o, sw = 3.2, marker = &quot;arr&quot;)
-&gt; text(933, yy + 50, &quot;mass effects&quot;, size = 12, fill = &quot;#5c6878&quot;)
-&gt; text(775, yy + 108, &quot;α&quot;, size = 18, style = &quot;italic&quot;, weight = &quot;bold&quot;)
-&gt; circle(818, yy + 100, 7, fill = env_col(0.3), stroke = &quot;#ffffff&quot;)
-&gt; circle(848, yy + 100, 7, fill = env_col(0.7), stroke = &quot;#ffffff&quot;)
-&gt; text(833, yy + 132, &quot;none&quot;, size = 12, fill = &quot;#5c6878&quot;)
-&gt; path(sprintf(&quot;M%s %s L%s %s L%s %s L%s %s&quot;, 918, yy + 92, 918, yy + 80, 948, yy + 80, 948, yy + 92),
-&gt;      stroke = col_phylo, sw = 2)
-&gt; circle(918, yy + 100, 7, fill = env_col(0.3), stroke = &quot;#ffffff&quot;)
-&gt; circle(948, yy + 100, 7, fill = env_col(0.35), stroke = &quot;#ffffff&quot;)
-&gt; text(933, yy + 132, &quot;phylogenetic&quot;, size = 12, fill = &quot;#5c6878&quot;)
-&gt; text(1012, yy + 66, &quot;×&quot;, size = 30, fill = &quot;#9aa5b4&quot;)
-&gt; text(1050, yy + 60, &quot;4&quot;, size = 26, weight = &quot;bold&quot;)
-&gt; text(1050, yy + 80, &quot;archetypes&quot;, size = 11, fill = &quot;#5c6878&quot;)
-&gt; add(sprintf(&#39;&lt;g transform=&quot;translate(%s %s)&quot;&gt;&#39;, row2[[&quot;dx&quot;]], row2[[&quot;dy&quot;]]))
-&gt; chevron(cards$x[4] - 12, 410)
-&gt; for (i in 4:5) card(cards$x[i], 20, cards$w[i], 780, i, titles[i])
-&gt; chevron((cards$x[4] + cards$w[4] + cards$x[5]) / 2, 410)
-&gt; x4 &lt;- 1160
-&gt; hy4 &lt;- 118
-&gt; hw &lt;- 92
-&gt; hh &lt;- 118
-&gt; rect(x4 - 10, hy4, 6, hh, fill = &quot;url(#envv)&quot;, rx = 2)
-&gt; heat(log1p(comm) / max(log1p(comm)), x4, hy4, hw, hh, \(v) ramp(v, &quot;#1c7c9c&quot;))
-&gt; text(x4 + hw / 2, hy4 + hh + 28, &quot;W&quot;, size = 20, style = &quot;italic&quot;, weight = &quot;bold&quot;)
-&gt; text(x4 + hw + 20, hy4 + hh / 2 + 9, &quot;×&quot;, size = 26, fill = &quot;#5c6878&quot;)
-&gt; qx &lt;- x4 + hw + 40
-&gt; draw_tree(tr, qx, hy4 - 2, hw, 26, col = col_phylo, sw = 1)
-&gt; heat(q / max(q), qx, hy4 + 30, hw, hw, \(v) ramp(v^0.7, col_phylo))
-&gt; text(qx + hw / 2, hy4 + hh + 28, &quot;Q&quot;, size = 20, style = &quot;italic&quot;, weight = &quot;bold&quot;)
-&gt; text(qx + hw + 20, hy4 + hh / 2 + 9, &quot;=&quot;, size = 26, fill = &quot;#5c6878&quot;)
-&gt; px &lt;- qx + hw + 40
-&gt; heat(p / max(p), px, hy4, hw, hh, \(v) ramp(v^0.8, &quot;#26456e&quot;))
-&gt; text(px + hw / 2, hy4 + hh + 28, &quot;P&quot;, size = 20, style = &quot;italic&quot;, weight = &quot;bold&quot;)
-&gt; line(px + hw / 2, hy4 + hh + 40, px + hw / 2, 316, sw = 2, marker = &quot;arr&quot;)
-&gt; dy4 &lt;- 322
-&gt; ds &lt;- 92
-&gt; dlow &lt;- dp
-&gt; dlow[upper.tri(dlow, diag = TRUE)] &lt;- NA
-&gt; heat(dlow / max(dp), px, dy4, ds, ds, \(v) ramp(v, &quot;#e8833a&quot;))
-&gt; text(px - 14, dy4 + ds + 4, &#39;D&lt;tspan font-size=&quot;13&quot; dy=&quot;4&quot;&gt;P&lt;/tspan&gt;&#39;, size = 20,
-&gt;      style = &quot;italic&quot;, weight = &quot;bold&quot;, anchor = &quot;end&quot;)
-&gt; text(px - 40, dy4 + 56, &quot;~&quot;, size = 30, fill = &quot;#5c6878&quot;)
-&gt; rect(px - 80, dy4, 12, ds, fill = &quot;url(#envv)&quot;, rx = 3)
-&gt; text(px - 74, dy4 + ds + 22, &quot;E&quot;, size = 18, style = &quot;italic&quot;, weight = &quot;bold&quot;)
-&gt; ty &lt;- 470
-&gt; tsz &lt;- 62
-&gt; tests &lt;- c(&quot;PERMANOVA&quot;, &quot;Mantel&quot;, &quot;PCPS–GLM&quot;, &quot;RDA&quot;, &quot;PCC&quot;)
-&gt; tcx &lt;- x4 - 2 + (0:4) * 81 + tsz / 2
-&gt; line(1150, ty - 18, 1530, ty - 18, stroke = &quot;#d5dbe3&quot;, sw = 1)
-&gt; for (k in 1:5) {
-&gt;   rect(tcx[k] - tsz / 2, ty, tsz, tsz, fill = &quot;#ffffff&quot;, stroke = &quot;#e1e5ea&quot;, rx = 8)
-&gt;   text(tcx[k], ty + tsz + 20, tests[k], size = 11.5, weight = &quot;bold&quot;)
-&gt; }
-&gt; set.seed(5)
-&gt; for (g in 1:3) {
-&gt;   gc &lt;- list(c(-14, 10), c(12, 12), c(0, -13))[[g]]
-&gt;   circle(tcx[1] + gc[1], ty + 31 + gc[2], 12, fill = mix(env_col(c(0.1, 0.55, 0.95)[g]), w = 0.7))
-&gt;   for (k in 1:4) circle(tcx[1] + gc[1] + stats::rnorm(1, 0, 4), ty + 31 + gc[2] + stats::rnorm(1, 0, 4),
-&gt;                         2.4, fill = env_col(c(0.1, 0.55, 0.95)[g]))
-&gt; }
-&gt; mx &lt;- tcx[2] - 24
-&gt; my &lt;- ty + 52
-&gt; line(mx, my, mx + 48, my, stroke = &quot;#9aa5b4&quot;, sw = 1.2)
-&gt; line(mx, my, mx, my - 42, stroke = &quot;#9aa5b4&quot;, sw = 1.2)
-&gt; dd &lt;- as.vector(stats::dist(env))[1:40]
-&gt; dpv &lt;- as.matrix(dp)[lower.tri(dp)][1:40]
-&gt; for (k in seq_along(dd)) circle(mx + 3 + 42 * dd[k] / max(dd), my - 3 - 36 * dpv[k] / max(dpv), 1.8,
-&gt;                                 fill = &quot;#e8833a&quot;, opacity = 0.8)
-&gt; line(mx + 3, my - 6, mx + 46, my - 38, stroke = col_text, sw = 1.6)
-&gt; sx &lt;- scores[, 1]
-&gt; sy &lt;- scores[, 2]
-&gt; for (k in seq_along(sx)) circle(tcx[3] - 24 + 48 * (sx[k] - min(sx)) / diff(range(sx)),
-&gt;                                 ty + 54 - 46 * (sy[k] - min(sy)) / diff(range(sy)), 3.2,
-&gt;                                 fill = env_col(env01[k]), stroke = &quot;#ffffff&quot;, sw = 0.6)
-&gt; line(tcx[4] - 26, ty + 31, tcx[4] + 26, ty + 31, stroke = &quot;#e1e5ea&quot;, sw = 0.8)
-&gt; line(tcx[4], ty + 6, tcx[4], ty + 56, stroke = &quot;#e1e5ea&quot;, sw = 0.8)
-&gt; for (k in seq_along(sx)) circle(tcx[4] - 24 + 48 * (sx[k] - min(sx)) / diff(range(sx)),
-&gt;                                 ty + 54 - 46 * (sy[k] - min(sy)) / diff(range(sy)), 2,
-&gt;                                 fill = &quot;#b8c0cc&quot;)
-&gt; spx &lt;- c(-18, -10, -3, 6, 12, 19, -14, 9)
-&gt; spy &lt;- c(8, -12, 14, -6, 10, -14, -2, 3)
-&gt; for (k in seq_along(spx)) {
-&gt;   line(tcx[4] + spx[k] - 3, ty + 31 + spy[k], tcx[4] + spx[k] + 3, ty + 31 + spy[k],
-&gt;        stroke = col_phylo, sw = 1.3)
-&gt;   line(tcx[4] + spx[k], ty + 28 + spy[k], tcx[4] + spx[k], ty + 34 + spy[k],
-&gt;        stroke = col_phylo, sw = 1.3)
-&gt; }
-&gt; arx &lt;- c(20, 15, -14, 6)
-&gt; ary &lt;- c(-15, 9, -10, 16)
-&gt; for (k in seq_along(arx)) line(tcx[4], ty + 31, tcx[4] + arx[k], ty + 31 + ary[k],
-&gt;                                stroke = col_h1, sw = 1.1, marker = &quot;arrh&quot;)
-&gt; text(tcx[4] + 21, ty + 15, &quot;E&quot;, size = 10, style = &quot;italic&quot;, weight = &quot;bold&quot;, anchor = &quot;start&quot;,
-&gt;      fill = col_h1)
-&gt; draw_tree({set.seed(2); ape::rcoal(6)}, tcx[5] - 24, ty + 8, 48, 22,
-&gt;           col = col_phylo, sw = 1.2)
-&gt; bars &lt;- c(0.8, 0.6, 0.2, -0.3, -0.6, -0.8)
-&gt; for (k in 1:6) {
-&gt;   bxk &lt;- tcx[5] - 24 + (k - 1) * 48 / 5
-&gt;   rect(bxk - 3, ty + 44 - pmax(bars[k], 0) * 14, 6, abs(bars[k]) * 14,
-&gt;        fill = if (bars[k] &gt; 0) &quot;#1c7c9c&quot; else &quot;#e8833a&quot;)
-&gt; }
-&gt; line(tcx[5] - 28, ty + 44, tcx[5] + 28, ty + 44, stroke = &quot;#9aa5b4&quot;, sw = 1)
-&gt; ny4 &lt;- 610
-&gt; line(1150, ny4 - 14, 1530, ny4 - 14, stroke = &quot;#d5dbe3&quot;, sw = 1)
-&gt; nmx &lt;- c(1200, 1335, 1470)
-&gt; for (k in 1:3) rect(nmx[k] - 50, ny4, 100, 92, fill = &quot;#ffffff&quot;, stroke = &quot;#e1e5ea&quot;, rx = 8)
-&gt; for (r in 1:5) rect(nmx[1] - 14, ny4 + 12 + (r - 1) * 14, 44, 10,
-&gt;                     fill = env_col(c(0.1, 0.7, 0.3, 0.9, 0.5)[r]), rx = 2)
-&gt; path(sprintf(&quot;M%s %s C%s %s %s %s %s %s&quot;, nmx[1] - 22, ny4 + 16, nmx[1] - 42, ny4 + 30,
-&gt;              nmx[1] - 42, ny4 + 60, nmx[1] - 22, ny4 + 72), stroke = col_line, sw = 1.8,
-&gt;      marker = &quot;arr&quot;)
-&gt; text(nmx[1], ny4 + 118, &quot;site shuffle&quot;, size = 12, weight = &quot;bold&quot;)
-&gt; set.seed(4)
-&gt; st &lt;- ape::rcoal(5)
-&gt; tp &lt;- draw_tree(st, nmx[2] - 36, ny4 + 10, 72, 44, col = col_phylo, sw = 1.4)
-&gt; tipc &lt;- c(0.1, 0.3, 0.55, 0.75, 0.95)
-&gt; for (t in 1:5) circle(tp$x[t], tp$y[t] + 2, 5, fill = env_col(tipc[t]), stroke = &quot;#ffffff&quot;)
-&gt; arrow_curve(tp$x[1], ny4 + 66, tp$x[4], ny4 + 66, bend = 0.25, sw = 1.6)
-&gt; arrow_curve(tp$x[4], ny4 + 66, tp$x[1], ny4 + 66, bend = -0.25, sw = 1.6)
-&gt; text(nmx[2], ny4 + 118, &quot;taxa shuffle&quot;, size = 12, weight = &quot;bold&quot;)
-&gt; rect(nmx[3] - 26, ny4 + 54, 20, 18, fill = mix(col_h0, w = 0.4), rx = 2)
-&gt; rect(nmx[3] + 6, ny4 + 30, 20, 42, fill = col_h0, rx = 2)
-&gt; path(sprintf(&quot;M%s %s L%s %s&quot;, nmx[3] - 34, ny4 + 72, nmx[3] + 34, ny4 + 72), stroke = &quot;#9aa5b4&quot;, sw = 1)
-&gt; line(nmx[3] + 16, ny4 + 8, nmx[3] + 16, ny4 + 24, sw = 2, marker = &quot;arr&quot;)
-&gt; text(nmx[3] - 16, ny4 + 86, &#39;p&lt;tspan font-size=&quot;9&quot; dy=&quot;3&quot;&gt;site&lt;/tspan&gt;&#39;, size = 12, style = &quot;italic&quot;)
-&gt; text(nmx[3] + 16, ny4 + 86, &#39;p&lt;tspan font-size=&quot;9&quot; dy=&quot;3&quot;&gt;taxa&lt;/tspan&gt;&#39;, size = 12, style = &quot;italic&quot;)
-&gt; text(nmx[3], ny4 + 118, &quot;max(p)&quot;, size = 12, weight = &quot;bold&quot;, style = &quot;italic&quot;)
-&gt; text(1340, 792, &quot;999 permutations&quot;, size = 12, fill = &quot;#5c6878&quot;)
-&gt; x5 &lt;- 1595
-&gt; rect(x5, 86, 160, 160, fill = &quot;#ffffff&quot;, stroke = &quot;#e1e5ea&quot;, rx = 8)
-&gt; line(x5 + 18, 222, x5 + 146, 222, stroke = &quot;#9aa5b4&quot;, sw = 1.2)
-&gt; bh &lt;- c(46, 50, 44, 98, 49)
-&gt; for (k in 1:5) rect(x5 + 26 + (k - 1) * 24, 222 - bh[k], 16, bh[k],
-&gt;                     fill = if (bh[k] &gt; 70) col_h1 else col_h0, rx = 2)
-&gt; line(x5 + 18, 172, x5 + 146, 172, stroke = col_text, sw = 1.6, dash = &quot;5 4&quot;)
-&gt; text(x5 + 150, 168, &quot;α&quot;, size = 15, style = &quot;italic&quot;, weight = &quot;bold&quot;, anchor = &quot;end&quot;)
-&gt; text(x5 + 80, 274, &quot;type I error&quot;, size = 15, weight = &quot;bold&quot;)
-&gt; text(x5 + 80, 292, &#39;under H&lt;tspan font-size=&quot;10&quot; dy=&quot;3&quot;&gt;0&lt;/tspan&gt;&#39;, size = 12, fill = &quot;#5c6878&quot;)
-&gt; rect(x5, 316, 160, 160, fill = &quot;#ffffff&quot;, stroke = &quot;#e1e5ea&quot;, rx = 8)
-&gt; line(x5 + 18, 452, x5 + 146, 452, stroke = &quot;#9aa5b4&quot;, sw = 1.2, marker = &quot;arrg&quot;)
-&gt; line(x5 + 18, 452, x5 + 18, 330, stroke = &quot;#9aa5b4&quot;, sw = 1.2, marker = &quot;arrg&quot;)
-&gt; t &lt;- seq(0, 1, length.out = 60)
-&gt; for (k in 1:2) {
-&gt;   yv &lt;- 1 / (1 + exp(-(t - c(0.4, 0.62)[k]) * 10))
-&gt;   path(poly(x5 + 22 + t * 118, 446 - yv * 100), stroke = c(col_h1, &quot;#f0a0aa&quot;)[k], sw = 3)
-&gt; }
-&gt; text(x5 + 140, 468, &quot;signal&quot;, size = 11, fill = &quot;#5c6878&quot;, anchor = &quot;end&quot;)
-&gt; text(x5 + 80, 504, &quot;power&quot;, size = 15, weight = &quot;bold&quot;)
-&gt; text(x5 + 80, 522, &#39;under H&lt;tspan font-size=&quot;10&quot; dy=&quot;3&quot;&gt;1&lt;/tspan&gt;&#39;, size = 12, fill = &quot;#5c6878&quot;)
-&gt; rect(x5, 546, 160, 160, fill = &quot;#ffffff&quot;, stroke = &quot;#e1e5ea&quot;, rx = 8)
-&gt; vals &lt;- matrix(c(0.9, 0.6, 0.35, 0.75, 0.5, 0.25, 0.55, 0.3, 0.1), 3, byrow = TRUE)
-&gt; for (i in 1:3) for (j in 1:3) rect(x5 + 40 + (j - 1) * 34, 562 + (i - 1) * 34, 32, 32,
-&gt;                                     fill = ramp(vals[i, j], col_h1), rx = 4)
-&gt; line(x5 + 26, 662, x5 + 26, 566, sw = 1.6, marker = &quot;arr&quot;)
-&gt; text(x5 + 18, 620, &quot;γ&quot;, size = 16, style = &quot;italic&quot;, anchor = &quot;middle&quot;)
-&gt; line(x5 + 40, 680, x5 + 140, 680, sw = 1.6, marker = &quot;arr&quot;)
-&gt; text(x5 + 90, 700, &#39;I&lt;tspan font-size=&quot;10&quot; dy=&quot;3&quot;&gt;C&lt;/tspan&gt;&#39;, size = 15, style = &quot;italic&quot;)
-&gt; for (k in 2:0) rect(x5 + 8 + k * 6, 724 + k * 5, 64, 44, fill = &quot;#ffffff&quot;, stroke = &quot;#b8c0cc&quot;,
-&gt;                     sw = 1.2, rx = 6)
-&gt; text(x5 + 40, 752, &quot;×1000&quot;, size = 16, weight = &quot;bold&quot;)
-&gt; text(x5 + 92, 742, &quot;replicates&quot;, size = 11, fill = &quot;#5c6878&quot;, anchor = &quot;start&quot;)
-&gt; text(x5 + 92, 760, &quot;per cell&quot;, size = 11, fill = &quot;#5c6878&quot;, anchor = &quot;start&quot;)
-&gt; add(&quot;&lt;/g&gt;&quot;)
-&gt; add(&quot;&lt;/svg&gt;&quot;)
-&gt; svg_file &lt;- file.path(out_dir, &quot;fig1_schematic.svg&quot;)
-&gt; writeLines(svg, svg_file, useBytes = TRUE)
-&gt; rsvg &lt;- Sys.which(&quot;rsvg-convert&quot;)
-&gt; if (!nzchar(rsvg)) rsvg &lt;- &quot;/opt/homebrew/bin/rsvg-convert&quot;
-&gt; system2(rsvg, c(&quot;-f&quot;, &quot;pdf&quot;, &quot;-o&quot;, shQuote(file.path(out_dir, &quot;fig1_schematic.pdf&quot;)),
-&gt;                 shQuote(svg_file)))
-&gt; system2(rsvg, c(&quot;-w&quot;, &quot;2400&quot;, &quot;-o&quot;, shQuote(file.path(out_dir, &quot;fig1_schematic.png&quot;)),
-&gt;                 shQuote(svg_file)))
-&gt; sub_dir &lt;- file.path(out_dir, &quot;submission&quot;)
-&gt; dir.create(sub_dir, showWarnings = FALSE)
-&gt; system2(rsvg, c(&quot;-f&quot;, &quot;pdf&quot;, &quot;-o&quot;, shQuote(file.path(sub_dir, &quot;Figure_1.pdf&quot;)), shQuote(svg_file)))
-&gt; system2(rsvg, c(&quot;-d&quot;, &quot;600&quot;, &quot;-p&quot;, &quot;600&quot;, &quot;-o&quot;, shQuote(file.path(sub_dir, &quot;Figure_1.png&quot;)),
-&gt;                 shQuote(svg_file)))
-&gt; message(&quot;Written: &quot;, svg_file, &quot; (+ .pdf, .png)&quot;)</code></pre>
+&gt; grid &lt;- readRDS(file.path(&quot;data&quot;, &quot;derived&quot;, &quot;trees&quot;, &quot;tree_grid_k200.rds&quot;))</code></pre>
 <p><strong>Messages / errors (stderr):</strong></p>
-<pre><code>sh: 1: /opt/homebrew/bin/rsvg-convert: not found
-sh: 1: /opt/homebrew/bin/rsvg-convert: not found
-sh: 1: /opt/homebrew/bin/rsvg-convert: not found
-sh: 1: /opt/homebrew/bin/rsvg-convert: not found
-Written: manuscript/figures/fig1_schematic.svg (+ .pdf, .png)
-There were 50 or more warnings (use warnings() to see the first 50)</code></pre>
+<pre><code>Error in gzfile(file, &quot;rb&quot;) : cannot open the connection
+Calls: .repro_docker_run -&gt; withVisible -&gt; eval -&gt; eval -&gt; readRDS -&gt; gzfile
+In addition: Warning message:
+In gzfile(file, &quot;rb&quot;) :
+  cannot open compressed file &#39;data/derived/trees/tree_grid_k200.rds&#39;, probable reason &#39;No such file or directory&#39;
+Execution halted</code></pre>
 </div>
 <div class="callout-tip" title="Output — 14_gam_layerB.R (errored)" collapse="true">
 <p><strong>Output (stdout):</strong></p>
@@ -7439,53 +6920,14 @@ Execution halted</code></pre>
 &gt; res &lt;- data.table::fread(in_file, select = c(&quot;scenario&quot;, &quot;archetype&quot;, &quot;n_spp&quot;, &quot;cell&quot;,
 &gt;                                              &quot;test&quot;, &quot;p_max&quot;, &quot;gamma&quot;)) |&gt;
 &gt;   tibble::as_tibble() |&gt;
-&gt;   dplyr::filter(test %in% tests)
-&gt; cells &lt;- res |&gt;
-&gt;   dplyr::group_by(scenario, archetype, n_spp, cell, test) |&gt;
-&gt;   dplyr::summarise(k = sum(p_max &lt;= alpha), n = dplyr::n(),
-&gt;                    gamma_mid = stats::median(gamma),
-&gt;                    gamma_lo = stats::quantile(gamma, 0.025, names = FALSE),
-&gt;                    gamma_hi = stats::quantile(gamma, 0.975, names = FALSE),
-&gt;                    .groups = &quot;drop&quot;) |&gt;
-&gt;   dplyr::mutate(rate = k / n,
-&gt;                 ci = purrr::map2(k, n, \(k, n) stats::prop.test(k, n, correct = FALSE)$conf.int),
-&gt;                 lower = purrr::map_dbl(ci, 1), upper = purrr::map_dbl(ci, 2),
-&gt;                 colless = sub(&quot;.*__c_&quot;, &quot;&quot;, cell),
-&gt;                 test = factor(test, tests),
-&gt;                 # side by side within a cell, so the tests do not overlap
-&gt;                 x = gamma_mid + (as.integer(test) - (length(tests) + 1) / 2) * 0.12) |&gt;
-&gt;   dplyr::select(-ci)</code></pre>
+&gt;   dplyr::filter(test %in% tests)</code></pre>
 <p><strong>Messages / errors (stderr):</strong></p>
-<pre><code>Error in `dplyr::group_by()`:
-! Must group by variables found in `.data`.
-Column `scenario` is not found.
-Column `n_spp` is not found.
-Column `cell` is not found.
-Backtrace:
-     ▆
-  1. ├─global .repro_docker_run()
-  2. │ ├─base::withVisible(eval(e, envir = env))
-  3. │ └─base::eval(e, envir = env)
-  4. │   └─base::eval(e, envir = env)
-  5. ├─dplyr::select(...)
-  6. ├─dplyr::mutate(...)
-  7. ├─dplyr::summarise(...)
-  8. ├─dplyr::group_by(res, scenario, archetype, n_spp, cell, test)
-  9. └─dplyr:::group_by.data.frame(res, scenario, archetype, n_spp, cell, test)
- 10.   └─dplyr::group_by_prepare(.data, ..., .add = .add, error_call = current_env())
- 11.     └─rlang::abort(bullets, call = error_call)
-Warning messages:
-1: In data.table::fread(in_file, select = c(&quot;scenario&quot;, &quot;archetype&quot;,  :
-  Column name &#39;scenario&#39; not found in column name header (case sensitive), skipping.
-2: In data.table::fread(in_file, select = c(&quot;scenario&quot;, &quot;archetype&quot;,  :
-  Column name &#39;n_spp&#39; not found in column name header (case sensitive), skipping.
-3: In data.table::fread(in_file, select = c(&quot;scenario&quot;, &quot;archetype&quot;,  :
-  Column name &#39;cell&#39; not found in column name header (case sensitive), skipping.
-4: In data.table::fread(in_file, select = c(&quot;scenario&quot;, &quot;archetype&quot;,  :
-  Column name &#39;gamma&#39; not found in column name header (case sensitive), skipping.
+<pre><code>Error in data.table::fread(in_file, select = c(&quot;scenario&quot;, &quot;archetype&quot;,  : 
+  File &#39;data/derived/layerB/results.csv&#39; does not exist or is non-readable. getwd()==&#39;/sandbox/pcps-sim&#39;
+Calls: .repro_docker_run ... &lt;Anonymous&gt; -&gt; &lt;Anonymous&gt; -&gt; stopf -&gt; raise_condition -&gt; signal
 Execution halted</code></pre>
 </div>
-<div class="callout-tip" title="Output — 16_pilot_clade.R (timed_out)" collapse="true">
+<div class="callout-tip" title="Output — 16_pilot_clade.R (errored)" collapse="true">
 <p><strong>Output (stdout):</strong></p>
 <pre><code>&gt; args &lt;- commandArgs(trailingOnly = TRUE)
 &gt; n_reps &lt;- if (length(args) &gt;= 1) as.integer(args[[1]]) else 50L
@@ -7496,23 +6938,16 @@ Execution halted</code></pre>
 &gt;                              packages = c(&quot;dplyr&quot;, &quot;tibble&quot;))
 &gt; out_dir &lt;- file.path(&quot;data&quot;, &quot;derived&quot;, &quot;pilot_clade&quot;)
 &gt; dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
-&gt; grid &lt;- readRDS(file.path(&quot;data&quot;, &quot;derived&quot;, &quot;trees&quot;, &quot;tree_grid_k200.rds&quot;))
-&gt; cells &lt;- c(&quot;g_yule__c_yule&quot;, &quot;g_low__c_yule&quot;, &quot;g_yule__c_high&quot;)
-&gt; trees &lt;- dplyr::filter(grid, cell %in% cells)
-&gt; stopifnot(n_reps &lt;= min(lengths(trees$trees)))
-&gt; jobs &lt;- tidyr::crossing(cell = cells, n_spp = c(50, 100, 200), depth = c(&quot;old&quot;, &quot;young&quot;),
-&gt;                         shift = c(1, 2), rep = seq_len(n_reps))
-&gt; tree_of &lt;- \(cell, n_spp, rep)
-&gt;   trees$trees[[which(trees$cell == cell &amp; trees$n == n_spp)]][[rep]]
-&gt; t0 &lt;- Sys.time()
-&gt; res &lt;- furrr::future_pmap(
-&gt;   jobs,
-&gt;   \(cell, n_spp, depth, shift, rep) {
-&gt;     run_clade_rep(tree_of(cell, n_spp, rep), shift, depth) |&gt;
-&gt;       dplyr::mutate(cell = cell, n_spp = n_spp, depth = depth, shift = shift, rep = rep)
-&gt;   },
-&gt;   .options = opts
-&gt; ) |&gt; dplyr::bind_rows()</code></pre>
+&gt; grid &lt;- readRDS(file.path(&quot;data&quot;, &quot;derived&quot;, &quot;trees&quot;, &quot;tree_grid_k200.rds&quot;))</code></pre>
+<p><strong>Messages / errors (stderr):</strong></p>
+<pre><code>Error in gzfile(file, &quot;rb&quot;) : cannot open the connection
+Calls: .repro_docker_run -&gt; withVisible -&gt; eval -&gt; eval -&gt; readRDS -&gt; gzfile
+In addition: Warning messages:
+1: In checkNumberOfLocalWorkers(workers) :
+  Careful, you are setting up 12 localhost parallel workers with only 4 CPU cores available for this R process (per ‘system’), which could result in a 300% load. The soft limit is set to 100%. Overusing the CPUs has negative impact on the current R process, but also on all other processes of yours and others running on the same machine. See help(&quot;parallelly.maxWorkers.localhost&quot;, package = &quot;parallelly&quot;) for further explanations and how to override the soft limit that triggered this warning
+2: In gzfile(file, &quot;rb&quot;) :
+  cannot open compressed file &#39;data/derived/trees/tree_grid_k200.rds&#39;, probable reason &#39;No such file or directory&#39;
+Execution halted</code></pre>
 </div>
 <div class="callout-tip" title="Output — 18_formal_models.R (needs_a_person)" collapse="true">
 <p><strong>Output (stdout):</strong></p>
@@ -8258,24 +7693,14 @@ Execution halted</code></pre>
 <div class="callout-tip" title="Output — 31_paired_contrasts.R (errored)" collapse="true">
 <p><strong>Output (stdout):</strong></p>
 <pre><code>&gt; d &lt;- data.table::fread(file.path(&quot;data&quot;, &quot;derived&quot;, &quot;full&quot;, &quot;results.csv&quot;),
-&gt;                        select = c(&quot;scenario&quot;, &quot;cell&quot;, &quot;n_spp&quot;, &quot;data_type&quot;, &quot;test&quot;, &quot;rep&quot;, &quot;p_max&quot;))
-&gt; d &lt;- d[scenario %in% c(&quot;S2&quot;, &quot;S2sigma&quot;, &quot;S2h&quot;)]</code></pre>
+&gt;                        select = c(&quot;scenario&quot;, &quot;cell&quot;, &quot;n_spp&quot;, &quot;data_type&quot;, &quot;test&quot;, &quot;rep&quot;, &quot;p_max&quot;))</code></pre>
 <p><strong>Messages / errors (stderr):</strong></p>
-<pre><code>Error in .checkTypos(e, names_x) : 
-  Object &#39;scenario&#39; not found amongst [test, rep, p_max]
-Calls: .repro_docker_run ... &lt;Anonymous&gt; -&gt; .checkTypos -&gt; stopf -&gt; raise_condition -&gt; signal
-In addition: Warning messages:
-1: In data.table::fread(file.path(&quot;data&quot;, &quot;derived&quot;, &quot;full&quot;, &quot;results.csv&quot;),  :
-  Column name &#39;scenario&#39; not found in column name header (case sensitive), skipping.
-2: In data.table::fread(file.path(&quot;data&quot;, &quot;derived&quot;, &quot;full&quot;, &quot;results.csv&quot;),  :
-  Column name &#39;cell&#39; not found in column name header (case sensitive), skipping.
-3: In data.table::fread(file.path(&quot;data&quot;, &quot;derived&quot;, &quot;full&quot;, &quot;results.csv&quot;),  :
-  Column name &#39;n_spp&#39; not found in column name header (case sensitive), skipping.
-4: In data.table::fread(file.path(&quot;data&quot;, &quot;derived&quot;, &quot;full&quot;, &quot;results.csv&quot;),  :
-  Column name &#39;data_type&#39; not found in column name header (case sensitive), skipping.
+<pre><code>Error in data.table::fread(file.path(&quot;data&quot;, &quot;derived&quot;, &quot;full&quot;, &quot;results.csv&quot;),  : 
+  File &#39;data/derived/full/results.csv&#39; does not exist or is non-readable. getwd()==&#39;/sandbox/pcps-sim&#39;
+Calls: .repro_docker_run ... eval -&gt; &lt;Anonymous&gt; -&gt; stopf -&gt; raise_condition -&gt; signal
 Execution halted</code></pre>
 </div>
-<div class="callout-tip" title="Output — 17_run_clade.R (timed_out)" collapse="true">
+<div class="callout-tip" title="Output — 17_run_clade.R (errored)" collapse="true">
 <p><strong>Output (stdout):</strong></p>
 <pre><code>&gt; args &lt;- commandArgs(trailingOnly = TRUE)
 &gt; workers &lt;- if (length(args) &gt;= 1) as.integer(args[[1]]) else 12L
@@ -8300,17 +7725,16 @@ Execution halted</code></pre>
 &gt; grid &lt;- readRDS(file.path(&quot;data&quot;, &quot;derived&quot;, &quot;trees&quot;, &quot;tree_grid_k200.rds&quot;)) |&gt;
 &gt;   dplyr::select(n, cell, beta, c, gamma_target, colless_target) |&gt;
 &gt;   dplyr::mutate(tree_id = dplyr::row_number(),
-&gt;                 tree_file = file.path(tree_dir, sprintf(&quot;%s_n%d_k%d.rds&quot;, cell, n, n_reps)))
-&gt; t0 &lt;- Sys.time()
-&gt; todo &lt;- dplyr::filter(grid, !file.exists(tree_file))
-&gt; invisible(furrr::future_pmap(todo, \(n, cell, beta, c, gamma_target, colless_target,
-&gt;                                      tree_id, tree_file) {
-&gt;   set.seed(base_seed + tree_id)
-&gt;   tr &lt;- sim_tree_cell(n_reps, n, beta, c, gamma_target, colless_target)
-&gt;   stopifnot(length(tr) == n_reps)
-&gt;   write_atomic(saveRDS, tr, tree_file)
-&gt;   NULL
-&gt; }, .options = opts))</code></pre>
+&gt;                 tree_file = file.path(tree_dir, sprintf(&quot;%s_n%d_k%d.rds&quot;, cell, n, n_reps)))</code></pre>
+<p><strong>Messages / errors (stderr):</strong></p>
+<pre><code>Error in gzfile(file, &quot;rb&quot;) : cannot open the connection
+Calls: .repro_docker_run ... eval -&gt; &lt;Anonymous&gt; -&gt; &lt;Anonymous&gt; -&gt; readRDS -&gt; gzfile
+In addition: Warning messages:
+1: In checkNumberOfLocalWorkers(workers) :
+  Careful, you are setting up 12 localhost parallel workers with only 4 CPU cores available for this R process (per ‘system’), which could result in a 300% load. The soft limit is set to 100%. Overusing the CPUs has negative impact on the current R process, but also on all other processes of yours and others running on the same machine. See help(&quot;parallelly.maxWorkers.localhost&quot;, package = &quot;parallelly&quot;) for further explanations and how to override the soft limit that triggered this warning
+2: In gzfile(file, &quot;rb&quot;) :
+  cannot open compressed file &#39;data/derived/trees/tree_grid_k200.rds&#39;, probable reason &#39;No such file or directory&#39;
+Execution halted</code></pre>
 </div>
 <div class="callout-tip" title="Output — 35_mean_structure.R (needs_a_person)" collapse="true">
 <p><strong>Output (stdout):</strong></p>
@@ -8532,7 +7956,7 @@ Execution halted</code></pre>
 Calls: .repro_docker_run ... eval -&gt; &lt;Anonymous&gt; -&gt; stopf -&gt; raise_condition -&gt; signal
 Execution halted</code></pre>
 </div>
-<div class="callout-tip" title="Output — 39_clade_sensitivity.R (timed_out)" collapse="true">
+<div class="callout-tip" title="Output — 39_clade_sensitivity.R (errored)" collapse="true">
 <p><strong>Output (stdout):</strong></p>
 <pre><code>&gt; args &lt;- commandArgs(trailingOnly = TRUE)
 &gt; workers &lt;- if (length(args) &gt;= 1) as.integer(args[[1]]) else 4L
@@ -8558,135 +7982,40 @@ Execution halted</code></pre>
 &gt;   dplyr::mutate(tree_id = dplyr::row_number(),
 &gt;                 tree_file = file.path(&quot;data&quot;, &quot;derived&quot;, &quot;clade&quot;, &quot;trees&quot;,
 &gt;                                       sprintf(&quot;%s_n%d_k1000.rds&quot;, cell, n))) |&gt;
-&gt;   dplyr::filter(n == 100, cell %in% c(&quot;g_yule__c_yule&quot;, &quot;g_low__c_yule&quot;, &quot;g_yule__c_high&quot;))
-&gt; scenarios &lt;- tibble::tibble(scenario = c(&quot;shift0&quot;, &quot;shift1&quot;, &quot;shift2&quot;, &quot;prevalence&quot;),
-&gt;                             shift = c(0, 1, 2, 0), h_factor = c(1, 1, 1, 0.2))
-&gt; axes &lt;- c(2, 4, 8)
-&gt; variant_scores &lt;- function(mc) {
-&gt;   comm &lt;- mc$comm
-&gt;   tree &lt;- mc$tree
-&gt;   env &lt;- mc$env
-&gt;   ord &lt;- purrr::map(stats::setNames(axes, axes), \(a) list(
-&gt;     pcps = node_scores(tree, pcps_species_scores(comm, tree, env, a)),
-&gt;     pcc = node_scores(tree, pcc_species_scores(comm, tree, env, a)),
-&gt;     evopca = node_scores(tree, evopca_species_scores(comm, tree, env, a))
-&gt;   ))
-&gt;   ord &lt;- unlist(unname(purrr::imap(ord, \(s, a) stats::setNames(s, paste0(names(s), &quot;_&quot;, a)))),
-&gt;                 recursive = FALSE)
-&gt;   c(ord, list(
-&gt;     phylofactor_full = phylofactor_node_scores(comm, tree, env, &quot;full&quot;),
-&gt;     phylofactor_interaction = phylofactor_node_scores(comm, tree, env, &quot;interaction&quot;)
-&gt;   ))
-&gt; }
-&gt; jobs &lt;- tidyr::crossing(grid, depth = depths, scenarios) |&gt;
-&gt;   dplyr::mutate(chunk_file = file.path(chunk_dir, sprintf(&quot;%s_%s_%s_k%d.csv&quot;, cell, depth,
-&gt;                                                           scenario, n_reps)))
-&gt; todo &lt;- dplyr::filter(jobs, !file.exists(chunk_file))
-&gt; message(nrow(todo), &quot; of &quot;, nrow(jobs), &quot; chunks to run&quot;)
-&gt; t0 &lt;- Sys.time()
-&gt; invisible(furrr::future_pmap(
-&gt;   dplyr::select(todo, cell, tree_id, tree_file, depth, scenario, shift, h_factor, chunk_file),
-&gt;   \(cell, tree_id, tree_file, depth, scenario, shift, h_factor, chunk_file) {
-&gt;     trees &lt;- readRDS(tree_file)
-&gt;     res &lt;- purrr::map(seq_len(n_reps), \(r) {
-&gt;       set.seed(base_seed + 1000L * (2L * tree_id + match(depth, depths)) + r)
-&gt;       mc &lt;- sim_metacommunity_clade(trees[[r]], shift = shift, depth = depth, h_factor = h_factor)
-&gt;       in_clade &lt;- colnames(mc$comm) %in% mc$planted$tips
-&gt;       prev &lt;- colMeans(mc$comm &gt; 0)
-&gt;       dplyr::bind_rows(lapply(variant_scores(mc), recovery_metrics, tree = mc$tree,
-&gt;                               planted_tips = mc$planted$tips), .id = &quot;variant&quot;) |&gt;
-&gt;         dplyr::mutate(rep = r, prev_in = mean(prev[in_clade]), prev_out = mean(prev[!in_clade]))
-&gt;     }) |&gt;
-&gt;       dplyr::bind_rows() |&gt;
-&gt;       dplyr::mutate(cell = cell, depth = depth, scenario = scenario, .before = 1)
-&gt;     write_atomic(readr::write_csv, res, chunk_file)
-&gt;     NULL
-&gt;   },
-&gt;   .options = opts
-&gt; ))</code></pre>
+&gt;   dplyr::filter(n == 100, cell %in% c(&quot;g_yule__c_yule&quot;, &quot;g_low__c_yule&quot;, &quot;g_yule__c_high&quot;))</code></pre>
 <p><strong>Messages / errors (stderr):</strong></p>
-<pre><code>24 of 24 chunks to run</code></pre>
+<pre><code>Error in gzfile(file, &quot;rb&quot;) : cannot open the connection
+Calls: .repro_docker_run ... &lt;Anonymous&gt; -&gt; &lt;Anonymous&gt; -&gt; &lt;Anonymous&gt; -&gt; readRDS -&gt; gzfile
+In addition: Warning message:
+In gzfile(file, &quot;rb&quot;) :
+  cannot open compressed file &#39;data/derived/trees/tree_grid_k200.rds&#39;, probable reason &#39;No such file or directory&#39;
+Execution halted</code></pre>
 </div>
 <div class="callout-tip" title="Output — 28_layerB_tree_shape.R (errored)" collapse="true">
 <p><strong>Output (stdout):</strong></p>
 <pre><code>&gt; d &lt;- data.table::fread(file.path(&quot;data&quot;, &quot;derived&quot;, &quot;layerB&quot;, &quot;results.csv&quot;),
 &gt;                        select = c(&quot;scenario&quot;, &quot;archetype&quot;, &quot;cell&quot;, &quot;n_spp&quot;, &quot;test&quot;, &quot;n_realized&quot;,
-&gt;                                   &quot;gamma_pool&quot;, &quot;colless_pool&quot;, &quot;gamma&quot;, &quot;colless&quot;))
-&gt; d &lt;- d[test == &quot;adonis&quot;]
-&gt; s &lt;- d[, .(gamma_pool = stats::median(gamma_pool), gamma_analysed = stats::median(gamma),
-&gt;            colless_pool = stats::median(colless_pool), colless_analysed = stats::median(colless),
-&gt;            species_left = stats::median(n_realized)),
-&gt;        by = .(archetype, cell, n_spp)]</code></pre>
+&gt;                                   &quot;gamma_pool&quot;, &quot;colless_pool&quot;, &quot;gamma&quot;, &quot;colless&quot;))</code></pre>
 <p><strong>Messages / errors (stderr):</strong></p>
-<pre><code>Error in eval(bysub, x, parent.frame()) : object &#39;cell&#39; not found
-Calls: .repro_docker_run ... withVisible -&gt; eval -&gt; eval -&gt; [ -&gt; [.data.table -&gt; eval -&gt; eval
-In addition: Warning messages:
-1: In data.table::fread(file.path(&quot;data&quot;, &quot;derived&quot;, &quot;layerB&quot;, &quot;results.csv&quot;),  :
-  Column name &#39;scenario&#39; not found in column name header (case sensitive), skipping.
-2: In data.table::fread(file.path(&quot;data&quot;, &quot;derived&quot;, &quot;layerB&quot;, &quot;results.csv&quot;),  :
-  Column name &#39;cell&#39; not found in column name header (case sensitive), skipping.
-3: In data.table::fread(file.path(&quot;data&quot;, &quot;derived&quot;, &quot;layerB&quot;, &quot;results.csv&quot;),  :
-  Column name &#39;n_spp&#39; not found in column name header (case sensitive), skipping.
-4: In data.table::fread(file.path(&quot;data&quot;, &quot;derived&quot;, &quot;layerB&quot;, &quot;results.csv&quot;),  :
-  Column name &#39;n_realized&#39; not found in column name header (case sensitive), skipping.
-5: In data.table::fread(file.path(&quot;data&quot;, &quot;derived&quot;, &quot;layerB&quot;, &quot;results.csv&quot;),  :
-  Column name &#39;gamma_pool&#39; not found in column name header (case sensitive), skipping.
-6: In data.table::fread(file.path(&quot;data&quot;, &quot;derived&quot;, &quot;layerB&quot;, &quot;results.csv&quot;),  :
-  Column name &#39;colless_pool&#39; not found in column name header (case sensitive), skipping.
-7: In data.table::fread(file.path(&quot;data&quot;, &quot;derived&quot;, &quot;layerB&quot;, &quot;results.csv&quot;),  :
-  Column name &#39;gamma&#39; not found in column name header (case sensitive), skipping.
-8: In data.table::fread(file.path(&quot;data&quot;, &quot;derived&quot;, &quot;layerB&quot;, &quot;results.csv&quot;),  :
-  Column name &#39;colless&#39; not found in column name header (case sensitive), skipping.
+<pre><code>Error in data.table::fread(file.path(&quot;data&quot;, &quot;derived&quot;, &quot;layerB&quot;, &quot;results.csv&quot;),  : 
+  File &#39;data/derived/layerB/results.csv&#39; does not exist or is non-readable. getwd()==&#39;/sandbox/pcps-sim&#39;
+Calls: .repro_docker_run ... eval -&gt; &lt;Anonymous&gt; -&gt; stopf -&gt; raise_condition -&gt; signal
 Execution halted</code></pre>
 </div>
-<div class="callout-tip" title="Output — 24_si_tables.R (ran_ok)" collapse="true">
+<div class="callout-tip" title="Output — 24_si_tables.R (errored)" collapse="true">
 <p><strong>Output (stdout):</strong></p>
 <pre><code>&gt; models &lt;- file.path(&quot;data&quot;, &quot;derived&quot;, &quot;models&quot;)
 &gt; out_dir &lt;- file.path(&quot;manuscript&quot;, &quot;si&quot;)
 &gt; dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 &gt; level_labels &lt;- c(yule = &quot;Yule&quot;, mid = &quot;median&quot;, low = &quot;10% quantile&quot;, high = &quot;90% quantile&quot;)
-&gt; grid &lt;- readRDS(file.path(&quot;data&quot;, &quot;derived&quot;, &quot;trees&quot;, &quot;tree_grid_k200.rds&quot;))
-&gt; s1 &lt;- grid |&gt;
-&gt;   dplyr::transmute(N = n,
-&gt;                    gamma_level = level_labels[sub(&quot;g_(.*)__.*&quot;, &quot;\\1&quot;, cell)],
-&gt;                    colless_level = level_labels[sub(&quot;.*__c_&quot;, &quot;&quot;, cell)],
-&gt;                    gamma_target = round(unname(gamma_target), 2),
-&gt;                    colless_target = round(unname(colless_target), 2),
-&gt;                    c = round(c, 3), beta = round(beta, 3),
-&gt;                    acceptance = round(acceptance, 3))
-&gt; readr::write_csv(s1, file.path(out_dir, &quot;table_S1_grid.csv&quot;))
-&gt; with_mcse &lt;- function(d, model) {
-&gt;   d |&gt;
-&gt;     dplyr::mutate(model = model, rate = k / n, mcse = sqrt(rate * (1 - rate) / n),
-&gt;                   mc_lower = pmax(rate - 1.96 * mcse, 0), mc_upper = pmin(rate + 1.96 * mcse, 1),
-&gt;                   .before = 1)
-&gt; }
-&gt; s2 &lt;- dplyr::bind_rows(
-&gt;   with_mcse(readr::read_csv(file.path(models, &quot;type_I&quot;, &quot;aggregated.csv&quot;), show_col_types = FALSE),
-&gt;             &quot;Layer A, type I error&quot;),
-&gt;   with_mcse(readr::read_csv(file.path(models, &quot;power&quot;, &quot;aggregated.csv&quot;), show_col_types = FALSE),
-&gt;             &quot;Layer A, power&quot;),
-&gt;   with_mcse(readr::read_csv(file.path(models, &quot;B_type_I&quot;, &quot;aggregated.csv&quot;), show_col_types = FALSE),
-&gt;             &quot;Layer B, type I error&quot;),
-&gt;   with_mcse(readr::read_csv(file.path(models, &quot;B_power&quot;, &quot;aggregated.csv&quot;), show_col_types = FALSE),
-&gt;             &quot;Layer B, power&quot;),
-&gt;   with_mcse(readr::read_csv(file.path(models, &quot;clade&quot;, &quot;aggregated.csv&quot;), show_col_types = FALSE),
-&gt;             &quot;Clade recovery&quot;)
-&gt; ) |&gt;
-&gt;   dplyr::select(model, dplyr::any_of(c(&quot;test&quot;, &quot;method&quot;, &quot;scenario&quot;, &quot;archetype&quot;, &quot;cell&quot;,
-&gt;                                        &quot;n_spp&quot;, &quot;data_type&quot;, &quot;depth&quot;, &quot;shift&quot;)),
-&gt;                 k, n, rate, mcse, mc_lower, mc_upper)
-&gt; readr::write_csv(s2, file.path(out_dir, &quot;table_S2_rates_mcse.csv&quot;))
-&gt; s3 &lt;- purrr::map(c(&quot;type_I&quot;, &quot;power&quot;, &quot;B_type_I&quot;, &quot;B_power&quot;, &quot;clade&quot;, &quot;type_I_axes&quot;,
-&gt;                    &quot;power_axes&quot;), \(m) {
-&gt;   readr::read_csv(file.path(models, m, &quot;diagnostics.csv&quot;), show_col_types = FALSE) |&gt;
-&gt;     dplyr::mutate(model = m, .before = 1)
-&gt; }) |&gt;
-&gt;   dplyr::bind_rows()
-&gt; readr::write_csv(s3, file.path(out_dir, &quot;table_S3_diagnostics.csv&quot;))
-&gt; message(&quot;S1: &quot;, nrow(s1), &quot; rows; S2: &quot;, nrow(s2), &quot; rows; S3: &quot;, nrow(s3), &quot; rows&quot;)</code></pre>
+&gt; grid &lt;- readRDS(file.path(&quot;data&quot;, &quot;derived&quot;, &quot;trees&quot;, &quot;tree_grid_k200.rds&quot;))</code></pre>
 <p><strong>Messages / errors (stderr):</strong></p>
-<pre><code>S1: 27 rows; S2: 5664 rows; S3: 7 rows</code></pre>
+<pre><code>Error in gzfile(file, &quot;rb&quot;) : cannot open the connection
+Calls: .repro_docker_run -&gt; withVisible -&gt; eval -&gt; eval -&gt; readRDS -&gt; gzfile
+In addition: Warning message:
+In gzfile(file, &quot;rb&quot;) :
+  cannot open compressed file &#39;data/derived/trees/tree_grid_k200.rds&#39;, probable reason &#39;No such file or directory&#39;
+Execution halted</code></pre>
 </div>
 <p>Dependencies were installed into a throwaway library before running:
 25 succeeded, 1 failed. adiv, ape, BiocManager, brms, crew, data.table,
@@ -8696,7 +8025,8 @@ tidyr, treestats, vegan were installed.</p>
 <p><strong>Failed:</strong> AmphiNom [not available on CRAN for this R
 version] (package ‘AmphiNom’ is not available for this version of R</p>
 <p>A version of this package for your version of R might be available
-elsewhere, see the ideas at <a href="https://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages" class="uri">https://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages</a>)</p>
+elsewhere, see the ideas at <a href="https://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages" class="uri">https://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages</a>;
+not in the CRAN Archive either)</p>
 <p>Metacheck detected version information that can be used to install
 specific versions of software for the reproducibility run. We recommend
 retrying the reproducibility check with
@@ -52243,7 +51573,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -52282,7 +51612,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -52321,7 +51651,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -52472,7 +51802,7 @@ abs_gap
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -52589,7 +51919,7 @@ lower
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -52628,7 +51958,7 @@ median
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -52706,7 +52036,7 @@ n_f
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -52745,7 +52075,7 @@ raw
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -52784,7 +52114,7 @@ raw_lower
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -52823,7 +52153,7 @@ raw_upper
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -52862,7 +52192,7 @@ upper
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -52954,7 +52284,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -52993,7 +52323,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -53071,7 +52401,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -53183,7 +52513,7 @@ lower
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -53222,7 +52552,7 @@ median
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -53300,7 +52630,7 @@ n_f
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -53339,7 +52669,7 @@ upper
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -53431,7 +52761,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -53470,7 +52800,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -53504,12 +52834,12 @@ shift
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -53529,7 +52859,7 @@ measure
 0.624
 </td>
 <td style="text-align:right;">
-0.5
+5e-01
 </td>
 <td style="text-align:right;">
 2.0e+00
@@ -53626,7 +52956,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -53738,7 +53068,7 @@ k
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -53763,7 +53093,7 @@ measure
 259.670
 </td>
 <td style="text-align:right;">
-0.0
+0e+00
 </td>
 <td style="text-align:right;">
 1.0e+03
@@ -53777,7 +53107,7 @@ mc_lower
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -53802,7 +53132,7 @@ measure
 0.255
 </td>
 <td style="text-align:right;">
-0.0
+0e+00
 </td>
 <td style="text-align:right;">
 1.0e+00
@@ -53816,7 +53146,7 @@ mc_upper
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -53841,7 +53171,7 @@ measure
 0.265
 </td>
 <td style="text-align:right;">
-0.0
+0e+00
 </td>
 <td style="text-align:right;">
 1.0e+00
@@ -53855,7 +53185,7 @@ mcse
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -53880,7 +53210,7 @@ measure
 0.004
 </td>
 <td style="text-align:right;">
-0.0
+0e+00
 </td>
 <td style="text-align:right;">
 1.6e-02
@@ -53933,7 +53263,7 @@ n
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -53952,16 +53282,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+1000.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1e+03
 </td>
 <td style="text-align:right;">
-NA
+1.0e+03
 </td>
 </tr>
 <tr>
@@ -53972,7 +53302,7 @@ n_spp
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -53997,7 +53327,7 @@ measure
 60.041
 </td>
 <td style="text-align:right;">
-50.0
+5e+01
 </td>
 <td style="text-align:right;">
 2.0e+02
@@ -54011,7 +53341,7 @@ rate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -54036,7 +53366,7 @@ measure
 0.260
 </td>
 <td style="text-align:right;">
-0.0
+0e+00
 </td>
 <td style="text-align:right;">
 1.0e+00
@@ -54103,7 +53433,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -54142,7 +53472,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -54176,12 +53506,12 @@ shift_f
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -54201,7 +53531,7 @@ measure
 0.624
 </td>
 <td style="text-align:right;">
-0.500
+5.0e-01
 </td>
 <td style="text-align:right;">
 2.000
@@ -54259,7 +53589,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -54298,7 +53628,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -54376,7 +53706,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -54415,7 +53745,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -54527,7 +53857,7 @@ likelihood
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -54552,7 +53882,7 @@ measure
 0.036
 </td>
 <td style="text-align:right;">
-0.054
+5.4e-02
 </td>
 <td style="text-align:right;">
 0.346
@@ -54605,7 +53935,7 @@ n
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -54624,16 +53954,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+1000.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.0e+03
 </td>
 <td style="text-align:right;">
-NA
+1000.000
 </td>
 </tr>
 <tr>
@@ -54644,7 +53974,7 @@ n_f
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -54669,7 +53999,7 @@ measure
 60.041
 </td>
 <td style="text-align:right;">
-50.000
+5.0e+01
 </td>
 <td style="text-align:right;">
 200.000
@@ -54683,7 +54013,7 @@ prior
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -54708,7 +54038,7 @@ measure
 0.012
 </td>
 <td style="text-align:right;">
-0.001
+1.0e-03
 </td>
 <td style="text-align:right;">
 0.115
@@ -54887,7 +54217,7 @@ shift
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -54926,7 +54256,7 @@ shift_f
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -55238,7 +54568,7 @@ gap
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -55277,7 +54607,7 @@ k
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -55355,7 +54685,7 @@ n
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -55374,16 +54704,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+1000.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1000.000
 </td>
 <td style="text-align:right;">
-NA
+1000.000
 </td>
 </tr>
 <tr>
@@ -55394,7 +54724,7 @@ n_f
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -55433,7 +54763,7 @@ n_spp
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -55472,7 +54802,7 @@ p
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -55511,7 +54841,7 @@ p_bb
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -55550,7 +54880,7 @@ p_lower
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -55589,7 +54919,7 @@ p_re
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -55628,7 +54958,7 @@ p_upper
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -55715,7 +55045,7 @@ node
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -55754,7 +55084,7 @@ rep
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -55793,7 +55123,7 @@ colless
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -55832,7 +55162,7 @@ gamma
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -55871,7 +55201,7 @@ n
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -56153,7 +55483,7 @@ k
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -56231,7 +55561,7 @@ mcse
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -56270,7 +55600,7 @@ n
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -56289,16 +55619,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+1000.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1000
 </td>
 <td style="text-align:right;">
-NA
+1000.000
 </td>
 </tr>
 <tr>
@@ -56309,7 +55639,7 @@ n_spp
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -56348,7 +55678,7 @@ rate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -56392,7 +55722,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -56431,7 +55761,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -56513,12 +55843,12 @@ eig_share1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -56552,12 +55882,12 @@ eig_share2
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -56591,7 +55921,7 @@ stat
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -56635,7 +55965,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -56669,7 +55999,7 @@ n_dropped_sites
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -56688,16 +56018,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -56708,7 +56038,7 @@ n_dropped_spp
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -56752,7 +56082,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -56786,7 +56116,7 @@ p_max
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -56825,7 +56155,7 @@ p_site
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -56864,7 +56194,7 @@ p_taxa
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -56903,12 +56233,12 @@ rep
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -56947,7 +56277,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -57029,7 +56359,7 @@ eig_share1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -57068,7 +56398,7 @@ eig_share2
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -57107,7 +56437,7 @@ stat
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -57151,7 +56481,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -57185,7 +56515,7 @@ p_max
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -57224,7 +56554,7 @@ p_site
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -57263,7 +56593,7 @@ p_taxa
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -57307,7 +56637,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -57389,7 +56719,7 @@ Est.Error
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -57428,7 +56758,7 @@ Estimate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -57467,7 +56797,7 @@ Q2.5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -57506,7 +56836,7 @@ Q97.5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -57548,9 +56878,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -57632,7 +56963,7 @@ Est.Error
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -57671,7 +57002,7 @@ Estimate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -57710,7 +57041,7 @@ Q2.5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -57749,7 +57080,7 @@ Q97.5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -57791,9 +57122,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -57875,7 +57207,7 @@ Est.Error
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -57914,7 +57246,7 @@ Estimate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -57953,7 +57285,7 @@ Q2.5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -57992,7 +57324,7 @@ Q97.5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -58034,9 +57366,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -58118,7 +57451,7 @@ Est.Error
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -58157,7 +57490,7 @@ Estimate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -58196,7 +57529,7 @@ Q2.5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -58235,7 +57568,7 @@ Q97.5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -58277,9 +57610,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -58361,7 +57695,7 @@ Est.Error
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -58400,7 +57734,7 @@ Estimate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -58439,7 +57773,7 @@ Q2.5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -58478,7 +57812,7 @@ Q97.5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -58520,9 +57854,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -58604,7 +57939,7 @@ Est.Error
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -58643,7 +57978,7 @@ Estimate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -58682,7 +58017,7 @@ Q2.5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -58721,7 +58056,7 @@ Q97.5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -58763,9 +58098,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -58847,7 +58183,7 @@ Est.Error
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -58886,7 +58222,7 @@ Estimate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -58925,7 +58261,7 @@ Q2.5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -58964,7 +58300,7 @@ Q97.5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -59006,9 +58342,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -59090,7 +58427,7 @@ K
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -59109,16 +58446,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+1000.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1000.000
 </td>
 <td style="text-align:right;">
-NA
+1000.000
 </td>
 </tr>
 <tr>
@@ -59134,7 +58471,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -59173,7 +58510,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -59212,7 +58549,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -59246,7 +58583,7 @@ diff
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -59363,12 +58700,12 @@ n_spp
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -59402,7 +58739,7 @@ se_paired
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -59441,7 +58778,7 @@ se_unpaired
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -59485,7 +58822,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -59567,12 +58904,12 @@ N
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -59606,7 +58943,7 @@ acceptance
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -59645,7 +58982,7 @@ beta
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -59684,7 +59021,7 @@ c
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -59728,7 +59065,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -59762,7 +59099,7 @@ colless_target
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -59806,7 +59143,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -59840,7 +59177,7 @@ gamma_target
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -59927,7 +59264,7 @@ above_0.99
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -59966,7 +59303,7 @@ below_0.01
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -60005,7 +59342,7 @@ median
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -60083,7 +59420,7 @@ q05
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -60122,7 +59459,7 @@ q25
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -60161,7 +59498,7 @@ q75
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -60200,7 +59537,7 @@ q95
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -60292,7 +59629,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -60331,7 +59668,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -60370,7 +59707,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -60404,7 +59741,7 @@ hit
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -60448,7 +59785,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -60482,12 +59819,12 @@ n_spp
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -60527,7 +59864,7 @@ ratio
 age
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 years
@@ -60562,7 +59899,7 @@ reps
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -60581,16 +59918,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+1000.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1000.000
 </td>
 <td style="text-align:right;">
-NA
+1000.000
 </td>
 </tr>
 </tbody>
@@ -61342,8 +60679,9 @@ several sheets; a sheet of notes or a codebook is treated as
 documentation when the file has another table. Following DDI, a column
 is described by orthogonal facets rather than a single type:
 <code>representation</code> (numeric/text/datetime/code — how it is
-stored), <code>measurement_level</code> (Stevens:
-nominal/ordinal/interval/ratio), <code>concept</code> (what it measures:
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
 reaction_time/age/gender/likert/id/…), <code>role</code>
 (identifier/measure/condition/timestamp), <code>unit</code>, and a
 <code>quality</code> state (ok/empty/constant). Concepts are detected by
@@ -61675,21 +61013,30 @@ How Replication Check works
 studies for which replication or reproduction studies exist in the FLoRA
 database.</p>
 <p>The Replication Check module compares the reference list against
-studies in the FLoRA (FORRT Library of Replication Attempts) database
-based on the DOI. If a study in the database is found, a reminder is
-provided that a replication or reproduction of the original study
-exists, and should be cited. No reminder is given when the paper already
-cites that replication or reproduction (matched by its DOI).</p>
-<p>The module requires that the reference has a DOI: the DOI in the
-paper’s reference list, or one looked up with
-<code>add_bib_match()</code> before the module runs (see
-<code>ref_table()</code>). References without a DOI are not checked.</p>
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
 <p>It is possible the original study was cited for other reasons than
 the empirical claim tested, or that the replication/reproduction in the
 FLoRA database is for only one of the studies in the paper, and not the
 study the authors discuss.</p>
 <p>The database can be manually updated with the
-<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/FLoRA/" class="uri">https://forrt.org/FLoRA/</a>.</p>
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
 <p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
 Wallrich</p>
 <p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck

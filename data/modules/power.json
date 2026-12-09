@@ -104,7 +104,7 @@
    "published": "2026-11-27T13:35:00Z",
    "report_page": true,
    "light": "yellow",
-   "summary": "We detected 12 potential power analyses.",
+   "summary": "We detected 12 potential power analyses. 1 of 13 paragraphs could not be checked by the LLM, so power analyses in it are not counted. Re-run the check, or check it manually.",
    "findings": [
     {
      "sentence": "The performance measures were the rejection rate of each test and the proportion of hits of each clade-recovery method across the 𝐾 = 1,000 replicates of a condition. The Monte Carlo standard error of a rate 𝑝 is √𝑝(1 -𝑝)/𝐾, which is 0.007 at 𝑝 = 0.05, so a 95% Monte Carlo interval around the nominal level falls within Bradley's liberal criterion (Bradley, 1978) for acceptable Type I error, [0.025, 0.075] (Table S2). We then modelled the rates aggregated by condition with beta-binomial models fitted in the R package brms v. 2.23.0 (Bürkner, 2017) with CmdStan v. 2.39.0 through cmdstanr v. 0.9…",

@@ -400,15 +400,15 @@
     {
      "file": "31_paired_contrasts.R",
      "outcome": "errored",
-     "reason": "other",
-     "message": "Error in .checkTypos(e, names_x) : Object 'scenario' not found amongst [test, rep, p_max]",
+     "reason": "file",
+     "message": "Error in data.table::fread(file.path(\"data\", \"derived\", \"full\", \"results.csv\"), : File 'data/derived/full/results.csv' does not exist or is non-readable. getwd()=='/sandbox/pcps-sim'",
      "missing_files": null
     },
     {
      "file": "17_run_clade.R",
-     "outcome": "timed_out",
-     "reason": "time",
-     "message": "timed out after 300s",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
      "missing_files": "tree_grid_k200.rds"
     },
     {
@@ -438,6 +438,13 @@
      "reason": "file",
      "message": "Error in `purrr::map()`: ℹ In index: 1. Caused by error in `gzfile()`: ! cannot open the connection",
      "missing_files": "brms_fit.rds"
+    },
+    {
+     "file": "13_fig1_schematic.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": "tree_grid_k200.rds"
     },
     {
      "file": "38_raw_contrasts.R",
@@ -482,6 +489,13 @@
      "missing_files": "brms_fit.rds"
     },
     {
+     "file": "06_tree_grid.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
      "file": "27_procrustes_variant.R",
      "outcome": "errored",
      "reason": "undefined",
@@ -511,9 +525,9 @@
     },
     {
      "file": "09_diag_s2sigma.R",
-     "outcome": "timed_out",
-     "reason": "time",
-     "message": "timed out after 300s",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
      "missing_files": "tree_grid_k200.rds"
     },
     {
@@ -539,16 +553,16 @@
     },
     {
      "file": "39_clade_sensitivity.R",
-     "outcome": "timed_out",
-     "reason": "time",
-     "message": "timed out after 300s",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
      "missing_files": "tree_grid_k200.rds"
     },
     {
      "file": "28_layerB_tree_shape.R",
      "outcome": "errored",
-     "reason": "undefined",
-     "message": "Error in eval(bysub, x, parent.frame()) : object 'cell' not found",
+     "reason": "file",
+     "message": "Error in data.table::fread(file.path(\"data\", \"derived\", \"layerB\", \"results.csv\"), : File 'data/derived/layerB/results.csv' does not exist or is non-readable. getwd()=='/sandbox/pcps-sim'",
      "missing_files": null
     },
     {
@@ -573,6 +587,13 @@
      "missing_files": "portik2023_timetree.tre"
     },
     {
+     "file": "24_si_tables.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": "tree_grid_k200.rds"
+    },
+    {
      "file": "01_validate_layerA.R",
      "outcome": "errored",
      "reason": "other",
@@ -581,16 +602,16 @@
     },
     {
      "file": "16_pilot_clade.R",
-     "outcome": "timed_out",
-     "reason": "time",
-     "message": "timed out after 300s",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
      "missing_files": "tree_grid_k200.rds"
     },
     {
      "file": "15_fig_layerB_cells.R",
      "outcome": "errored",
-     "reason": "other",
-     "message": "Error in `dplyr::group_by()`: ! Must group by variables found in `.data`. Column `scenario` is not found. Column `n_spp` is not found. Column `cell` is not found.",
+     "reason": "file",
+     "message": "Error in data.table::fread(in_file, select = c(\"scenario\", \"archetype\", : File 'data/derived/layerB/results.csv' does not exist or is non-readable. getwd()=='/sandbox/pcps-sim'",
      "missing_files": null
     },
     {
