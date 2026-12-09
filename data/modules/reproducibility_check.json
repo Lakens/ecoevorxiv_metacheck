@@ -3,6 +3,7 @@
  "module": "reproducibility_check",
  "looked_at": [
   "15075_v1",
+  "16137_v1",
   "16164_v1",
   "16176_v1",
   "16191_v1",
@@ -2079,6 +2080,44 @@
     }
    ],
    "scripts": 1
+  },
+  {
+   "id": "16137_v1",
+   "title": "Visualizing the shared nature of human genetic variation",
+   "url": "https://ecoevorxiv.org/repository/view/16137/",
+   "published": "2026-11-19T08:00:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "create_euler_diagrams.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "supplemental.txt, pops_panel.txt, new_1kg_nyc_hg38_filt_total.biallelic_snps.pops.ncat_000_001_005_010_100.geodist.total.txt"
+    },
+    {
+     "file": "generate_geovar_codes.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'geovar'",
+     "missing_files": null
+    },
+    {
+     "file": "hbc_genome_vcftofreq.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'geovar'",
+     "missing_files": "hbc_samplesandpops.txt"
+    },
+    {
+     "file": "merge_ancestral_alleles.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '../data/great_apes/ancestral_alleles/raw/chr1.calls.txt.gz'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 5
   }
  ]
 }
