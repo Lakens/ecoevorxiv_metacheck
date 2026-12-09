@@ -107,7 +107,7 @@
    "published": "2026-12-04T16:15:00Z",
    "report_page": true,
    "light": "red",
-   "summary": "We found 2 imprecise *p* values out of 4 detected *p* values.",
+   "summary": "We found 6 imprecise *p* values out of 12 detected *p* values.",
    "findings": [
     {
      "sentence": "Across the study period, recorded bilberry cover tended to be relatively higher at lower light levels and earlier visit dates (P<0.05; Table 1).",
@@ -117,6 +117,26 @@
     {
      "sentence": "Similarly to the burning and mowing experiment, bilberry in the cattle trial showed a tendency to higher values where light levels were lower (P < 0.05; Table 2).",
      "mark": "P < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < 0.01",
+     "mark": "p < 0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < 0.01",
+     "mark": "p < 0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < 0.01",
+     "mark": "p < 0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < 0.01",
+     "mark": "p < 0.01",
      "note": "imprecise"
     }
    ]
