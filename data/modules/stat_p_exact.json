@@ -5,6 +5,7 @@
   "15075_v1",
   "15963_v1",
   "16036_v3",
+  "16046_v2",
   "16073_v2",
   "16103_v2",
   "16129_v1",
@@ -386,6 +387,27 @@
     {
      "sentence": "The thermal tolerance range of a species (CTrange) was not significantly correlated with the risk of experiencing temperatures above thermal tolerance limits, primarily because overheating risk was driven by exposure to heat tolerance limits (GLM, P > 0.1, table S3).",
      "mark": "P > 0.1",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "16046_v2",
+   "title": "Dynamics of Fish and Coral Fauna on a Charismatic Coral Reef in the Coral Triangle",
+   "url": "https://ecoevorxiv.org/repository/view/16046/",
+   "published": "2026-11-16T08:05:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 imprecise *p* values out of 6 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "However, this difference was not significant after adjustment (odds ratio = 0.80, adjusted p>0.05).",
+     "mark": "p>0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "At Jessie Beazley Reef, adjusted detection probability decreased from 0.198 to 0.176, which was also not statistically significant (odds ratio = 0.87, adjusted p>0.05).",
+     "mark": "p>0.05",
      "note": "imprecise"
     }
    ]
