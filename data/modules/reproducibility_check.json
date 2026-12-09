@@ -1567,13 +1567,6 @@
    "report_page": true,
    "findings": [
     {
-     "file": "load_all.R",
-     "outcome": "errored",
-     "reason": "file",
-     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
-     "missing_files": null
-    },
-    {
      "file": "prepare_literature_figures.R",
      "outcome": "errored",
      "reason": "other",

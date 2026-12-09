@@ -198,7 +198,7 @@ methodological synthesis and a simulation based evaluation of modelling
 frameworks
 </p>
 <p class="meta">
-2026-12-08 · Metacheck 0.5.2.3 · DOI 10.5281/zenodo.23681651
+2026-12-09 · Metacheck 0.5.2.29 · DOI 10.5281/zenodo.23681651
 </p>
 </header>
 <div class="mc-main">
@@ -223,8 +223,8 @@ applicable</span></a>
 <ul>
 <li>We assessed 23 R code files for reproducibility and ran 16 of them
 (each in an isolated Docker container).</li>
-<li>14 of 16 scripts ran without error when executed.</li>
-<li>Of the others, 2 did not reproduce.</li>
+<li>15 of 16 scripts ran without error when executed.</li>
+<li>Of the others, 1 did not reproduce.</li>
 <li>13 installable dependencies detected.</li>
 <li>Metacheck detected version information that can be used to install
 specific versions of software for the reproducibility run. We recommend
@@ -65803,6 +65803,7 @@ log_score
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -65841,7 +65842,7 @@ beta1_hi
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -65880,7 +65881,7 @@ beta1_lo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -65919,7 +65920,7 @@ beta1_hat
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -65958,7 +65959,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66036,7 +66037,7 @@ converged
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -66075,7 +66076,7 @@ exposure_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -66094,16 +66095,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+5.159
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+5.159
 </td>
 <td style="text-align:right;">
-NA
+5.159
 </td>
 </tr>
 <tr>
@@ -66114,7 +66115,7 @@ mean_y
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66153,7 +66154,7 @@ model_id
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 id
@@ -66193,7 +66194,7 @@ morans_I
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66232,7 +66233,7 @@ n_sites
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -66251,16 +66252,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 </tr>
 <tr>
@@ -66310,7 +66311,7 @@ panel_key
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -66349,7 +66350,7 @@ panel_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -66368,16 +66369,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+358.431
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+358.431
 </td>
 <td style="text-align:right;">
-NA
+358.431
 </td>
 </tr>
 <tr>
@@ -66388,7 +66389,7 @@ region
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -66427,7 +66428,7 @@ replicate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -66446,16 +66447,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -66466,7 +66467,7 @@ runtime_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66545,7 +66546,7 @@ spatial_range_km
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -66564,16 +66565,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -66584,7 +66585,7 @@ sq_err
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66623,7 +66624,7 @@ true_beta1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66662,7 +66663,7 @@ true_lag
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -66701,7 +66702,7 @@ zero_frac
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66788,6 +66789,7 @@ log_score
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -66826,7 +66828,7 @@ beta1_hat
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66865,7 +66867,7 @@ beta1_hi
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66904,7 +66906,7 @@ beta1_lo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66943,7 +66945,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66982,7 +66984,7 @@ morans_I
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67021,7 +67023,7 @@ sq_err
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67099,7 +67101,7 @@ converged
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -67138,7 +67140,7 @@ exposure_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -67157,16 +67159,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+5.121
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+5.121
 </td>
 <td style="text-align:right;">
-NA
+5.121
 </td>
 </tr>
 <tr>
@@ -67177,7 +67179,7 @@ mean_y
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67216,7 +67218,7 @@ model_id
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 id
@@ -67256,7 +67258,7 @@ n_sites
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -67275,16 +67277,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 </tr>
 <tr>
@@ -67334,7 +67336,7 @@ panel_key
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -67373,7 +67375,7 @@ panel_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -67392,16 +67394,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+417.574
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+417.574
 </td>
 <td style="text-align:right;">
-NA
+417.574
 </td>
 </tr>
 <tr>
@@ -67412,7 +67414,7 @@ region
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -67451,7 +67453,7 @@ replicate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -67470,16 +67472,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+2.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+2.000
 </td>
 <td style="text-align:right;">
-NA
+2.000
 </td>
 </tr>
 <tr>
@@ -67490,7 +67492,7 @@ runtime_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67569,7 +67571,7 @@ spatial_range_km
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -67588,16 +67590,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -67608,7 +67610,7 @@ true_beta1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67647,7 +67649,7 @@ true_lag
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -67686,7 +67688,7 @@ zero_frac
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67773,6 +67775,7 @@ log_score
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -67811,7 +67814,7 @@ beta1_hi
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67850,7 +67853,7 @@ beta1_lo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67889,7 +67892,7 @@ beta1_hat
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67928,7 +67931,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67967,7 +67970,7 @@ morans_I
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -68006,7 +68009,7 @@ sq_err
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -68084,7 +68087,7 @@ converged
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -68123,7 +68126,7 @@ exposure_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -68142,16 +68145,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+5.039
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+5.039
 </td>
 <td style="text-align:right;">
-NA
+5.039
 </td>
 </tr>
 <tr>
@@ -68162,7 +68165,7 @@ mean_y
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -68201,7 +68204,7 @@ model_id
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 id
@@ -68241,7 +68244,7 @@ n_sites
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -68260,16 +68263,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 </tr>
 <tr>
@@ -68319,7 +68322,7 @@ panel_key
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -68358,7 +68361,7 @@ panel_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -68377,16 +68380,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+495.477
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+495.477
 </td>
 <td style="text-align:right;">
-NA
+495.477
 </td>
 </tr>
 <tr>
@@ -68397,7 +68400,7 @@ region
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -68436,7 +68439,7 @@ replicate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -68455,16 +68458,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -68475,7 +68478,7 @@ runtime_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -68554,7 +68557,7 @@ spatial_range_km
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -68573,16 +68576,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+50.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+50.000
 </td>
 <td style="text-align:right;">
-NA
+50.000
 </td>
 </tr>
 <tr>
@@ -68593,7 +68596,7 @@ true_beta1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -68632,7 +68635,7 @@ true_lag
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -68671,7 +68674,7 @@ zero_frac
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -68758,6 +68761,7 @@ log_score
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -68835,7 +68839,7 @@ beta1_hat
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -68874,7 +68878,7 @@ beta1_hi
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -68913,7 +68917,7 @@ beta1_lo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -68952,7 +68956,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69069,7 +69073,7 @@ exposure_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -69088,16 +69092,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+13.286
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+13.286
 </td>
 <td style="text-align:right;">
-NA
+13.286
 </td>
 </tr>
 <tr>
@@ -69108,7 +69112,7 @@ mean_y
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69147,7 +69151,7 @@ model_id
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 id
@@ -69187,7 +69191,7 @@ morans_I
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69226,7 +69230,7 @@ n_sites
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -69245,16 +69249,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+25.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+25.000
 </td>
 <td style="text-align:right;">
-NA
+25.000
 </td>
 </tr>
 <tr>
@@ -69265,7 +69269,7 @@ panel_key
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -69304,7 +69308,7 @@ panel_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -69323,16 +69327,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+852.095
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+852.095
 </td>
 <td style="text-align:right;">
-NA
+852.095
 </td>
 </tr>
 <tr>
@@ -69343,7 +69347,7 @@ region
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -69382,7 +69386,7 @@ replicate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -69401,16 +69405,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -69421,7 +69425,7 @@ runtime_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69500,7 +69504,7 @@ spatial_range_km
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -69519,16 +69523,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -69539,7 +69543,7 @@ sq_err
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69578,7 +69582,7 @@ true_beta1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69617,7 +69621,7 @@ true_lag
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -69656,7 +69660,7 @@ zero_frac
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69743,6 +69747,7 @@ log_score
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -69781,7 +69786,7 @@ beta1_hi
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69820,7 +69825,7 @@ beta1_lo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69859,7 +69864,7 @@ beta1_hat
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69898,7 +69903,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69937,7 +69942,7 @@ ci_covers
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -69976,7 +69981,7 @@ converged
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -70015,7 +70020,7 @@ exposure_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -70034,16 +70039,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+6.450
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+6.450
 </td>
 <td style="text-align:right;">
-NA
+6.450
 </td>
 </tr>
 <tr>
@@ -70054,7 +70059,7 @@ mean_y
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70093,7 +70098,7 @@ model_id
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 id
@@ -70133,7 +70138,7 @@ morans_I
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70172,7 +70177,7 @@ n_sites
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -70191,16 +70196,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+25.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+25.000
 </td>
 <td style="text-align:right;">
-NA
+25.000
 </td>
 </tr>
 <tr>
@@ -70250,7 +70255,7 @@ panel_key
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -70289,7 +70294,7 @@ panel_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -70308,16 +70313,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+441.535
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+441.535
 </td>
 <td style="text-align:right;">
-NA
+441.535
 </td>
 </tr>
 <tr>
@@ -70328,7 +70333,7 @@ region
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -70367,7 +70372,7 @@ replicate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -70386,16 +70391,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+2.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+2.000
 </td>
 <td style="text-align:right;">
-NA
+2.000
 </td>
 </tr>
 <tr>
@@ -70406,7 +70411,7 @@ runtime_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70485,7 +70490,7 @@ spatial_range_km
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -70504,16 +70509,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -70524,7 +70529,7 @@ sq_err
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70563,7 +70568,7 @@ true_beta1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70602,7 +70607,7 @@ true_lag
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -70641,7 +70646,7 @@ zero_frac
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70728,6 +70733,7 @@ log_score
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -70766,7 +70772,7 @@ beta1_hat
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70805,7 +70811,7 @@ beta1_hi
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70844,7 +70850,7 @@ beta1_lo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70883,7 +70889,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70922,7 +70928,7 @@ morans_I
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70961,7 +70967,7 @@ sq_err
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71039,7 +71045,7 @@ converged
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -71078,7 +71084,7 @@ exposure_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -71097,16 +71103,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+20.509
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+20.509
 </td>
 <td style="text-align:right;">
-NA
+20.509
 </td>
 </tr>
 <tr>
@@ -71117,7 +71123,7 @@ mean_y
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71156,7 +71162,7 @@ model_id
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 id
@@ -71196,7 +71202,7 @@ n_sites
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -71215,16 +71221,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+25.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+25.000
 </td>
 <td style="text-align:right;">
-NA
+25.000
 </td>
 </tr>
 <tr>
@@ -71274,7 +71280,7 @@ panel_key
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -71313,7 +71319,7 @@ panel_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -71332,16 +71338,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+915.913
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+915.913
 </td>
 <td style="text-align:right;">
-NA
+915.913
 </td>
 </tr>
 <tr>
@@ -71352,7 +71358,7 @@ region
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -71391,7 +71397,7 @@ replicate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -71410,16 +71416,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -71430,7 +71436,7 @@ runtime_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71509,7 +71515,7 @@ spatial_range_km
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -71528,16 +71534,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+50.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+50.000
 </td>
 <td style="text-align:right;">
-NA
+50.000
 </td>
 </tr>
 <tr>
@@ -71548,7 +71554,7 @@ true_beta1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71587,7 +71593,7 @@ true_lag
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -71626,7 +71632,7 @@ zero_frac
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71713,6 +71719,7 @@ log_score
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -71751,7 +71758,7 @@ beta1_hi
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71790,7 +71797,7 @@ beta1_lo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71829,7 +71836,7 @@ beta1_hat
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71868,7 +71875,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71946,7 +71953,7 @@ converged
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -71985,7 +71992,7 @@ exposure_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -72004,16 +72011,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+5.120
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+5.120
 </td>
 <td style="text-align:right;">
-NA
+5.120
 </td>
 </tr>
 <tr>
@@ -72024,7 +72031,7 @@ mean_y
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72063,7 +72070,7 @@ model_id
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 id
@@ -72103,7 +72110,7 @@ morans_I
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72142,7 +72149,7 @@ n_sites
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -72161,16 +72168,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 </tr>
 <tr>
@@ -72220,7 +72227,7 @@ panel_key
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -72259,7 +72266,7 @@ panel_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -72278,16 +72285,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+338.513
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+338.513
 </td>
 <td style="text-align:right;">
-NA
+338.513
 </td>
 </tr>
 <tr>
@@ -72298,7 +72305,7 @@ region
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -72337,7 +72344,7 @@ replicate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -72356,16 +72363,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -72376,7 +72383,7 @@ runtime_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72455,7 +72462,7 @@ spatial_range_km
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -72474,16 +72481,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -72494,7 +72501,7 @@ sq_err
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72533,7 +72540,7 @@ true_beta1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72572,7 +72579,7 @@ true_lag
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -72611,7 +72618,7 @@ zero_frac
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72698,6 +72705,7 @@ log_score
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -72736,7 +72744,7 @@ beta1_hi
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72775,7 +72783,7 @@ beta1_lo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72814,7 +72822,7 @@ beta1_hat
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72853,7 +72861,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72931,7 +72939,7 @@ converged
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -72970,7 +72978,7 @@ exposure_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -72989,16 +72997,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+4.260
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+4.260
 </td>
 <td style="text-align:right;">
-NA
+4.260
 </td>
 </tr>
 <tr>
@@ -73009,7 +73017,7 @@ mean_y
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73048,7 +73056,7 @@ model_id
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 id
@@ -73088,7 +73096,7 @@ morans_I
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73127,7 +73135,7 @@ n_sites
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -73146,16 +73154,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 </tr>
 <tr>
@@ -73205,7 +73213,7 @@ panel_key
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -73244,7 +73252,7 @@ panel_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -73263,16 +73271,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+46.798
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+46.798
 </td>
 <td style="text-align:right;">
-NA
+46.798
 </td>
 </tr>
 <tr>
@@ -73283,7 +73291,7 @@ region
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -73322,7 +73330,7 @@ replicate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -73341,16 +73349,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -73361,7 +73369,7 @@ runtime_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73440,7 +73448,7 @@ spatial_range_km
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -73459,16 +73467,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+50.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+50.000
 </td>
 <td style="text-align:right;">
-NA
+50.000
 </td>
 </tr>
 <tr>
@@ -73479,7 +73487,7 @@ sq_err
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73518,7 +73526,7 @@ true_beta1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73557,7 +73565,7 @@ true_lag
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -73596,7 +73604,7 @@ zero_frac
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73683,6 +73691,7 @@ log_score
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -73721,7 +73730,7 @@ beta1_hi
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73760,7 +73769,7 @@ beta1_lo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73838,7 +73847,7 @@ beta1_hat
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73877,7 +73886,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73994,7 +74003,7 @@ exposure_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -74013,16 +74022,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+13.518
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+13.518
 </td>
 <td style="text-align:right;">
-NA
+13.518
 </td>
 </tr>
 <tr>
@@ -74033,7 +74042,7 @@ mean_y
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -74072,7 +74081,7 @@ model_id
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 id
@@ -74112,7 +74121,7 @@ morans_I
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -74151,7 +74160,7 @@ n_sites
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -74170,16 +74179,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+25.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+25.000
 </td>
 <td style="text-align:right;">
-NA
+25.000
 </td>
 </tr>
 <tr>
@@ -74190,7 +74199,7 @@ panel_key
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -74229,7 +74238,7 @@ panel_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -74248,16 +74257,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+531.768
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+531.768
 </td>
 <td style="text-align:right;">
-NA
+531.768
 </td>
 </tr>
 <tr>
@@ -74268,7 +74277,7 @@ region
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -74307,7 +74316,7 @@ replicate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -74326,16 +74335,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -74346,7 +74355,7 @@ runtime_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -74425,7 +74434,7 @@ spatial_range_km
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -74444,16 +74453,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -74464,7 +74473,7 @@ sq_err
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -74503,7 +74512,7 @@ true_beta1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -74542,7 +74551,7 @@ true_lag
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -74581,7 +74590,7 @@ zero_frac
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -74668,6 +74677,7 @@ log_score
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -74706,7 +74716,7 @@ beta1_hi
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -74745,7 +74755,7 @@ beta1_lo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -74784,7 +74794,7 @@ beta1_hat
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -74823,7 +74833,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -74862,7 +74872,7 @@ ci_covers
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -74901,7 +74911,7 @@ converged
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -74940,7 +74950,7 @@ exposure_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -74959,16 +74969,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+6.524
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+6.524
 </td>
 <td style="text-align:right;">
-NA
+6.524
 </td>
 </tr>
 <tr>
@@ -74979,7 +74989,7 @@ mean_y
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -75018,7 +75028,7 @@ model_id
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 id
@@ -75058,7 +75068,7 @@ morans_I
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -75097,7 +75107,7 @@ n_sites
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -75116,16 +75126,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+25.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+25.000
 </td>
 <td style="text-align:right;">
-NA
+25.000
 </td>
 </tr>
 <tr>
@@ -75136,7 +75146,7 @@ note
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -75175,7 +75185,7 @@ panel_key
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -75214,7 +75224,7 @@ panel_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -75233,16 +75243,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+540.166
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+540.166
 </td>
 <td style="text-align:right;">
-NA
+540.166
 </td>
 </tr>
 <tr>
@@ -75253,7 +75263,7 @@ region
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -75292,7 +75302,7 @@ replicate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -75311,16 +75321,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -75331,7 +75341,7 @@ runtime_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -75410,7 +75420,7 @@ spatial_range_km
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -75429,16 +75439,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+50.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+50.000
 </td>
 <td style="text-align:right;">
-NA
+50.000
 </td>
 </tr>
 <tr>
@@ -75449,7 +75459,7 @@ sq_err
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -75488,7 +75498,7 @@ true_beta1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -75527,7 +75537,7 @@ true_lag
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -75566,7 +75576,7 @@ zero_frac
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -75653,6 +75663,7 @@ log_score
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -75691,7 +75702,7 @@ beta1_hi
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -75730,7 +75741,7 @@ beta1_lo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -75808,7 +75819,7 @@ beta1_hat
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -75847,7 +75858,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -75964,7 +75975,7 @@ exposure_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -75983,16 +75994,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+1.768
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.768
 </td>
 <td style="text-align:right;">
-NA
+1.768
 </td>
 </tr>
 <tr>
@@ -76003,7 +76014,7 @@ mean_y
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76042,7 +76053,7 @@ model_id
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 id
@@ -76082,7 +76093,7 @@ morans_I
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76121,7 +76132,7 @@ n_sites
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -76140,16 +76151,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 </tr>
 <tr>
@@ -76160,7 +76171,7 @@ panel_key
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -76199,7 +76210,7 @@ panel_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -76218,16 +76229,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+156.445
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+156.445
 </td>
 <td style="text-align:right;">
-NA
+156.445
 </td>
 </tr>
 <tr>
@@ -76238,7 +76249,7 @@ region
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -76277,7 +76288,7 @@ replicate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -76296,16 +76307,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -76316,7 +76327,7 @@ runtime_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76395,7 +76406,7 @@ spatial_range_km
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -76414,16 +76425,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -76434,7 +76445,7 @@ sq_err
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76473,7 +76484,7 @@ true_beta1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76512,7 +76523,7 @@ true_lag
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -76551,7 +76562,7 @@ zero_frac
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76638,6 +76649,7 @@ log_score
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -76676,7 +76688,7 @@ beta1_hi
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76715,7 +76727,7 @@ beta1_lo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76793,7 +76805,7 @@ beta1_hat
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76832,7 +76844,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76871,7 +76883,7 @@ ci_covers
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -76949,7 +76961,7 @@ exposure_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -76968,16 +76980,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+2.153
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+2.153
 </td>
 <td style="text-align:right;">
-NA
+2.153
 </td>
 </tr>
 <tr>
@@ -76988,7 +77000,7 @@ mean_y
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -77027,7 +77039,7 @@ model_id
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 id
@@ -77067,7 +77079,7 @@ morans_I
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -77106,7 +77118,7 @@ n_sites
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -77125,16 +77137,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 </tr>
 <tr>
@@ -77145,7 +77157,7 @@ panel_key
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -77184,7 +77196,7 @@ panel_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -77203,16 +77215,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+125.377
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+125.377
 </td>
 <td style="text-align:right;">
-NA
+125.377
 </td>
 </tr>
 <tr>
@@ -77223,7 +77235,7 @@ region
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -77262,7 +77274,7 @@ replicate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -77281,16 +77293,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -77301,7 +77313,7 @@ runtime_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -77380,7 +77392,7 @@ spatial_range_km
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -77399,16 +77411,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+50.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+50.000
 </td>
 <td style="text-align:right;">
-NA
+50.000
 </td>
 </tr>
 <tr>
@@ -77419,7 +77431,7 @@ sq_err
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -77458,7 +77470,7 @@ true_beta1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -77497,7 +77509,7 @@ true_lag
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -77536,7 +77548,7 @@ zero_frac
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -77623,6 +77635,7 @@ log_score
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -77661,7 +77674,7 @@ beta1_hi
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -77700,7 +77713,7 @@ beta1_lo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -77739,7 +77752,7 @@ beta1_hat
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -77778,7 +77791,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -77856,7 +77869,7 @@ converged
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -77895,7 +77908,7 @@ exposure_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -77914,16 +77927,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+5.468
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+5.468
 </td>
 <td style="text-align:right;">
-NA
+5.468
 </td>
 </tr>
 <tr>
@@ -77934,7 +77947,7 @@ mean_y
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -77973,7 +77986,7 @@ model_id
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 id
@@ -78013,7 +78026,7 @@ morans_I
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -78052,7 +78065,7 @@ n_sites
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -78071,16 +78084,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+25.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+25.000
 </td>
 <td style="text-align:right;">
-NA
+25.000
 </td>
 </tr>
 <tr>
@@ -78130,7 +78143,7 @@ panel_key
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -78169,7 +78182,7 @@ panel_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -78188,16 +78201,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+159.121
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+159.121
 </td>
 <td style="text-align:right;">
-NA
+159.121
 </td>
 </tr>
 <tr>
@@ -78208,7 +78221,7 @@ region
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -78247,7 +78260,7 @@ replicate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -78266,16 +78279,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -78286,7 +78299,7 @@ runtime_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -78365,7 +78378,7 @@ spatial_range_km
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -78384,16 +78397,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -78404,7 +78417,7 @@ sq_err
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -78443,7 +78456,7 @@ true_beta1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -78482,7 +78495,7 @@ true_lag
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -78521,7 +78534,7 @@ zero_frac
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -78608,6 +78621,7 @@ log_score
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -78646,7 +78660,7 @@ beta1_hi
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -78685,7 +78699,7 @@ beta1_lo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -78724,7 +78738,7 @@ beta1_hat
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -78763,7 +78777,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -78802,7 +78816,7 @@ morans_I
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -78880,7 +78894,7 @@ sq_err
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -78919,7 +78933,7 @@ ci_covers
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -78997,7 +79011,7 @@ exposure_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -79016,16 +79030,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+5.481
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+5.481
 </td>
 <td style="text-align:right;">
-NA
+5.481
 </td>
 </tr>
 <tr>
@@ -79036,7 +79050,7 @@ mean_y
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -79075,7 +79089,7 @@ model_id
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 id
@@ -79115,7 +79129,7 @@ n_sites
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -79134,16 +79148,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+25.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+25.000
 </td>
 <td style="text-align:right;">
-NA
+25.000
 </td>
 </tr>
 <tr>
@@ -79154,7 +79168,7 @@ panel_key
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -79193,7 +79207,7 @@ panel_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -79212,16 +79226,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+345.731
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+345.731
 </td>
 <td style="text-align:right;">
-NA
+345.731
 </td>
 </tr>
 <tr>
@@ -79232,7 +79246,7 @@ region
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -79271,7 +79285,7 @@ replicate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -79290,16 +79304,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -79310,7 +79324,7 @@ runtime_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -79389,7 +79403,7 @@ spatial_range_km
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -79408,16 +79422,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+50.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+50.000
 </td>
 <td style="text-align:right;">
-NA
+50.000
 </td>
 </tr>
 <tr>
@@ -79428,7 +79442,7 @@ true_beta1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -79467,7 +79481,7 @@ true_lag
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -79506,7 +79520,7 @@ zero_frac
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -79598,7 +79612,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -79632,7 +79646,7 @@ beta1_hi
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -79671,7 +79685,7 @@ beta1_lo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -79710,7 +79724,7 @@ log_score
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -79749,7 +79763,7 @@ beta1_hat
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -79788,7 +79802,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -79866,7 +79880,7 @@ converged
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -79905,7 +79919,7 @@ exposure_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -79924,16 +79938,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+2.965
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+2.965
 </td>
 <td style="text-align:right;">
-NA
+2.965
 </td>
 </tr>
 <tr>
@@ -79944,12 +79958,12 @@ mean_y
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -80023,7 +80037,7 @@ morans_I
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -80062,7 +80076,7 @@ n_sites
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -80081,16 +80095,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 </tr>
 <tr>
@@ -80101,7 +80115,7 @@ panel_key
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -80140,7 +80154,7 @@ panel_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -80159,16 +80173,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+6.103
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+6.103
 </td>
 <td style="text-align:right;">
-NA
+6.103
 </td>
 </tr>
 <tr>
@@ -80179,7 +80193,7 @@ region
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -80218,7 +80232,7 @@ replicate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -80237,16 +80251,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -80257,7 +80271,7 @@ runtime_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -80336,7 +80350,7 @@ spatial_range_km
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -80355,16 +80369,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -80375,7 +80389,7 @@ sq_err
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -80414,12 +80428,12 @@ true_beta1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -80453,12 +80467,12 @@ true_lag
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -80492,7 +80506,7 @@ zero_frac
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -80584,7 +80598,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -80618,7 +80632,7 @@ beta1_hi
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -80657,7 +80671,7 @@ beta1_lo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -80696,7 +80710,7 @@ log_score
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -80735,7 +80749,7 @@ beta1_hat
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -80774,7 +80788,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -80852,7 +80866,7 @@ converged
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -80891,7 +80905,7 @@ exposure_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -80910,16 +80924,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+2.244
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+2.244
 </td>
 <td style="text-align:right;">
-NA
+2.244
 </td>
 </tr>
 <tr>
@@ -80930,12 +80944,12 @@ mean_y
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -81009,7 +81023,7 @@ morans_I
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -81048,7 +81062,7 @@ n_sites
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -81067,16 +81081,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 </tr>
 <tr>
@@ -81087,7 +81101,7 @@ panel_key
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -81126,7 +81140,7 @@ panel_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -81145,16 +81159,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+5.291
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+5.291
 </td>
 <td style="text-align:right;">
-NA
+5.291
 </td>
 </tr>
 <tr>
@@ -81165,7 +81179,7 @@ region
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -81204,7 +81218,7 @@ replicate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -81223,16 +81237,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+2.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+2.000
 </td>
 <td style="text-align:right;">
-NA
+2.000
 </td>
 </tr>
 <tr>
@@ -81243,7 +81257,7 @@ runtime_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -81322,7 +81336,7 @@ spatial_range_km
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -81341,16 +81355,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -81361,7 +81375,7 @@ sq_err
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -81400,12 +81414,12 @@ true_beta1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -81439,12 +81453,12 @@ true_lag
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -81478,12 +81492,12 @@ zero_frac
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -81570,7 +81584,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -81604,7 +81618,7 @@ beta1_hi
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -81643,7 +81657,7 @@ beta1_lo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -81682,7 +81696,7 @@ log_score
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -81721,7 +81735,7 @@ beta1_hat
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -81760,7 +81774,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -81838,7 +81852,7 @@ converged
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -81877,7 +81891,7 @@ exposure_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -81896,16 +81910,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+3.072
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+3.072
 </td>
 <td style="text-align:right;">
-NA
+3.072
 </td>
 </tr>
 <tr>
@@ -81916,12 +81930,12 @@ mean_y
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -81995,7 +82009,7 @@ morans_I
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -82034,7 +82048,7 @@ n_sites
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -82053,16 +82067,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 </tr>
 <tr>
@@ -82073,7 +82087,7 @@ panel_key
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -82112,7 +82126,7 @@ panel_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -82131,16 +82145,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+6.550
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+6.550
 </td>
 <td style="text-align:right;">
-NA
+6.550
 </td>
 </tr>
 <tr>
@@ -82151,7 +82165,7 @@ region
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -82190,7 +82204,7 @@ replicate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -82209,16 +82223,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+3.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+3.000
 </td>
 <td style="text-align:right;">
-NA
+3.000
 </td>
 </tr>
 <tr>
@@ -82229,7 +82243,7 @@ runtime_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -82308,7 +82322,7 @@ spatial_range_km
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -82327,16 +82341,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -82347,7 +82361,7 @@ sq_err
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -82386,12 +82400,12 @@ true_beta1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -82425,12 +82439,12 @@ true_lag
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -82464,12 +82478,12 @@ zero_frac
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -82556,7 +82570,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -82590,7 +82604,7 @@ beta1_hi
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -82629,7 +82643,7 @@ beta1_lo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -82668,7 +82682,7 @@ log_score
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -82707,7 +82721,7 @@ beta1_hat
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -82746,7 +82760,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -82824,7 +82838,7 @@ converged
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -82863,7 +82877,7 @@ exposure_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -82882,16 +82896,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+3.123
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+3.123
 </td>
 <td style="text-align:right;">
-NA
+3.123
 </td>
 </tr>
 <tr>
@@ -82902,12 +82916,12 @@ mean_y
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -82981,7 +82995,7 @@ morans_I
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -83020,7 +83034,7 @@ n_sites
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -83039,16 +83053,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 </tr>
 <tr>
@@ -83059,7 +83073,7 @@ panel_key
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -83098,7 +83112,7 @@ panel_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -83117,16 +83131,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+6.731
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+6.731
 </td>
 <td style="text-align:right;">
-NA
+6.731
 </td>
 </tr>
 <tr>
@@ -83137,7 +83151,7 @@ region
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -83176,7 +83190,7 @@ replicate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -83195,16 +83209,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+4.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+4.000
 </td>
 <td style="text-align:right;">
-NA
+4.000
 </td>
 </tr>
 <tr>
@@ -83215,7 +83229,7 @@ runtime_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -83294,7 +83308,7 @@ spatial_range_km
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -83313,16 +83327,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -83333,7 +83347,7 @@ sq_err
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -83372,12 +83386,12 @@ true_beta1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -83411,12 +83425,12 @@ true_lag
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -83450,12 +83464,12 @@ zero_frac
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -83542,7 +83556,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -83576,7 +83590,7 @@ beta1_hi
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -83615,7 +83629,7 @@ beta1_lo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -83654,7 +83668,7 @@ log_score
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -83693,7 +83707,7 @@ beta1_hat
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -83732,7 +83746,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -83810,7 +83824,7 @@ converged
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -83849,7 +83863,7 @@ exposure_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -83868,16 +83882,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+2.540
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+2.540
 </td>
 <td style="text-align:right;">
-NA
+2.540
 </td>
 </tr>
 <tr>
@@ -83888,7 +83902,7 @@ mean_y
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -83967,7 +83981,7 @@ morans_I
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -84006,7 +84020,7 @@ n_sites
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -84025,16 +84039,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 </tr>
 <tr>
@@ -84045,7 +84059,7 @@ panel_key
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -84084,7 +84098,7 @@ panel_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -84103,16 +84117,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+4.998
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+4.998
 </td>
 <td style="text-align:right;">
-NA
+4.998
 </td>
 </tr>
 <tr>
@@ -84123,7 +84137,7 @@ region
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -84162,7 +84176,7 @@ replicate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -84181,16 +84195,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+5.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+5.000
 </td>
 <td style="text-align:right;">
-NA
+5.000
 </td>
 </tr>
 <tr>
@@ -84201,7 +84215,7 @@ runtime_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -84280,7 +84294,7 @@ spatial_range_km
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -84299,16 +84313,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -84319,7 +84333,7 @@ sq_err
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -84358,12 +84372,12 @@ true_beta1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -84397,12 +84411,12 @@ true_lag
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -84436,12 +84450,12 @@ zero_frac
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -84528,7 +84542,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -84562,7 +84576,7 @@ beta1_hi
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -84601,7 +84615,7 @@ beta1_lo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -84640,7 +84654,7 @@ log_score
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -84679,7 +84693,7 @@ beta1_hat
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -84718,7 +84732,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -84796,7 +84810,7 @@ converged
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -84835,7 +84849,7 @@ exposure_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -84854,16 +84868,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+2.089
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+2.089
 </td>
 <td style="text-align:right;">
-NA
+2.089
 </td>
 </tr>
 <tr>
@@ -84874,12 +84888,12 @@ mean_y
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -84953,7 +84967,7 @@ morans_I
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -84992,7 +85006,7 @@ n_sites
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -85011,16 +85025,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 <td style="text-align:right;">
-NA
+9.000
 </td>
 </tr>
 <tr>
@@ -85031,7 +85045,7 @@ panel_key
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -85070,7 +85084,7 @@ panel_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -85089,16 +85103,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+4.402
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+4.402
 </td>
 <td style="text-align:right;">
-NA
+4.402
 </td>
 </tr>
 <tr>
@@ -85109,7 +85123,7 @@ region
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -85148,7 +85162,7 @@ replicate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -85167,16 +85181,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+6.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+6.000
 </td>
 <td style="text-align:right;">
-NA
+6.000
 </td>
 </tr>
 <tr>
@@ -85187,7 +85201,7 @@ runtime_sec
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -85266,7 +85280,7 @@ spatial_range_km
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -85285,16 +85299,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -85305,7 +85319,7 @@ sq_err
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -85344,12 +85358,12 @@ true_beta1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -85383,12 +85397,12 @@ true_lag
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -85422,7 +85436,7 @@ zero_frac
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -85818,7 +85832,7 @@ retrying the reproducibility check with
 <code>recorded_versions = TRUE</code>. This will install the required R
 packages, if still available. As this takes a long time, this setting is
 not implemented on this shared server.</p>
-<p><strong>14 of 16 scripts ran to the end</strong>: 2 did not
+<p><strong>15 of 16 scripts ran to the end</strong>: 1 did not
 reproduce.</p>
 <table>
 <colgroup>
@@ -85902,9 +85916,8 @@ make_supp_tables.R, run_chunk.R uses.</td>
 </tr>
 <tr class="odd">
 <td>load_all.R</td>
-<td>Stopped with an error</td>
-<td><code>Error in file(filename, “r”, encoding = encoding) : cannot
-open the connection</code></td>
+<td>Ran to the end</td>
+<td></td>
 </tr>
 <tr class="even">
 <td>make_figures.R</td>
@@ -85966,19 +85979,6 @@ code run on another computer</h3>
 would. Below is each problem we found, the scripts it affects, and how
 to fix it. Fix them in the order given: a problem near the top can cause
 the ones below it.</p>
-<p><strong>Files are missing from your deposit.</strong></p>
-<ul>
-<li><code>load_all.R</code> reads <code>05_models.R</code>.</li>
-</ul>
-<p>The script stops at the line that reads the file.</p>
-<ol style="list-style-type: decimal">
-<li>Find the file on your computer.</li>
-<li>Add it to the deposit, in the folder where the script looks for
-it.</li>
-<li>If you cannot share it, for example for privacy reasons, say so in
-the README, and explain where readers can get it and where to put
-it.</li>
-</ol>
 <p><strong>Metacheck can’t automatically establish what caused the
 error, or how it should be improved.</strong></p>
 <ul>
@@ -86475,32 +86475,20 @@ analysis.
 <h4 id="execution">Execution</h4>
 <p><strong>The code was run.</strong> Each script ran in an isolated
 Docker container against a throwaway copy of the repository, in the run
-order above, with a 300-second per-script timeout. Of 16 scripts: 14 ran
-without error, 2 errored, 0 timed out, 0 could not run because one of
+order above, with a 300-second per-script timeout. Of 16 scripts: 15 ran
+without error, 1 errored, 0 timed out, 0 could not run because one of
 its own dependencies is unavailable, 0 did not parse. Running against
 current package versions: a break can reflect version drift, which
-argues for pinning versions. <strong>A script looked for 5 files in
-another folder than the deposit has them</strong>, so before running it
-once more we copied them there:
+argues for pinning versions. <strong>A script looked for a file in
+another folder than the deposit has it</strong>, so before running it
+once more we copied it there:
 <code>PapaYaw-Kwaafo/PapaYaw-Kwaafo-marine-heatwave-review-68a04f4/R/00_config.R</code>
 to
 <code>PapaYaw-Kwaafo/PapaYaw-Kwaafo-marine-heatwave-review-68a04f4/R/R/00_config.R</code>
-for <code>load_all.R</code>;
-<code>PapaYaw-Kwaafo/PapaYaw-Kwaafo-marine-heatwave-review-68a04f4/R/01_detection.R</code>
+for <code>load_all.R</code>; the folder
+<code>PapaYaw-Kwaafo/PapaYaw-Kwaafo-marine-heatwave-review-68a04f4/R/</code>
 to
-<code>PapaYaw-Kwaafo/PapaYaw-Kwaafo-marine-heatwave-review-68a04f4/R/R/01_detection.R</code>
-for <code>load_all.R</code>;
-<code>PapaYaw-Kwaafo/PapaYaw-Kwaafo-marine-heatwave-review-68a04f4/R/02_exposure.R</code>
-to
-<code>PapaYaw-Kwaafo/PapaYaw-Kwaafo-marine-heatwave-review-68a04f4/R/R/02_exposure.R</code>
-for <code>load_all.R</code>;
-<code>PapaYaw-Kwaafo/PapaYaw-Kwaafo-marine-heatwave-review-68a04f4/R/03_panel.R</code>
-to
-<code>PapaYaw-Kwaafo/PapaYaw-Kwaafo-marine-heatwave-review-68a04f4/R/R/03_panel.R</code>
-for <code>load_all.R</code>;
-<code>PapaYaw-Kwaafo/PapaYaw-Kwaafo-marine-heatwave-review-68a04f4/R/04_dgp.R</code>
-to
-<code>PapaYaw-Kwaafo/PapaYaw-Kwaafo-marine-heatwave-review-68a04f4/R/R/04_dgp.R</code>
+<code>PapaYaw-Kwaafo/PapaYaw-Kwaafo-marine-heatwave-review-68a04f4/R/R/</code>
 for <code>load_all.R</code>. Building paths from the top of the project
 (as with <code>here::here()</code>), or keeping the folders the code
 expects, solves this.</p>
@@ -86533,7 +86521,7 @@ ran_ok
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-1.3
+1.7
 </td>
 </tr>
 <tr>
@@ -86598,7 +86586,7 @@ ran_ok
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-1.7
+1.9
 </td>
 </tr>
 <tr>
@@ -86637,7 +86625,7 @@ ran_ok
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-2.6
+3.1
 </td>
 </tr>
 <tr>
@@ -86650,7 +86638,7 @@ ran_ok
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-40.1
+39.4
 </td>
 </tr>
 <tr>
@@ -86663,7 +86651,7 @@ ran_ok
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-3.6
+3.8
 </td>
 </tr>
 <tr>
@@ -86676,7 +86664,7 @@ ran_ok
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-3.5
+4.2
 </td>
 </tr>
 <tr>
@@ -86684,10 +86672,9 @@ ran_ok
 load_all.R
 </td>
 <td style="text-align:left;">
-errored
+ran_ok
 </td>
 <td style="text-align:left;">
-runtime
 </td>
 <td style="text-align:right;">
 1.8
@@ -86716,7 +86703,7 @@ ran_ok
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-1.9
+1.3
 </td>
 </tr>
 <tr>
@@ -86729,7 +86716,7 @@ ran_ok
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-1.9
+2.2
 </td>
 </tr>
 <tr>
@@ -86742,7 +86729,7 @@ ran_ok
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-0.8
+1.1
 </td>
 </tr>
 <tr>
@@ -86756,7 +86743,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-1.9
+1.6
 </td>
 </tr>
 <tr>
@@ -86769,7 +86756,7 @@ ran_ok
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-2.9
+3.1
 </td>
 </tr>
 <tr>
@@ -86795,7 +86782,7 @@ ran_ok
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-4.8
+4.9
 </td>
 </tr>
 <tr>
@@ -86808,7 +86795,7 @@ ran_ok
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-3.0
+3.2
 </td>
 </tr>
 <tr>
@@ -86821,7 +86808,7 @@ ran_ok
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-2.0
+2.2
 </td>
 </tr>
 </tbody>
@@ -87130,7 +87117,7 @@ produced.</em></p>
 panels complete: 120 / 120 (100.0%)
 &gt; if (nrow(missing) &gt; 0) cat(&quot;\nWARNING: design incomplete; summaries cover available panels only.\n\n&quot;)
 &gt; raw &lt;- collect_panels()
-[2026-12-08 14:02:30] collected 5526 rows from 134 panel files in 2 directories
+[2026-12-09 12:35:15] collected 5526 rows from 134 panel files in 2 directories
 &gt; run_report(raw)
 ================ RUN REPORT ================
 rows 5526 | panels 120 | scenarios 108
@@ -87162,7 +87149,7 @@ sanity() flagged: The model may not have converged. Maximum final gradient: 0.
                                                                              1 
 ============================================
 &gt; scen &lt;- write_all_summaries(raw)
-[2026-12-08 14:02:30] wrote 9 summary tables to /sandbox/PapaYaw-Kwaafo/PapaYaw-Kwaafo-marine-heatwave-review-68a04f4/results/tables
+[2026-12-09 12:35:15] wrote 9 summary tables to /sandbox/PapaYaw-Kwaafo/PapaYaw-Kwaafo-marine-heatwave-review-68a04f4/results/tables
 &gt; cat(&quot;\n--- MODEL SUMMARY ---\n&quot;)
 
 --- MODEL SUMMARY ---
@@ -87427,20 +87414,13 @@ present: sdmTMB
   sdmTMB     1.2.0
   ggplot2    4.0.3</code></pre>
 </div>
-<div class="callout-tip" title="Output — load_all.R (errored)" collapse="true">
+<div class="callout-tip" title="Output — load_all.R (ran_ok)" collapse="true">
 <p><strong>Output (stdout):</strong></p>
 <pre><code>&gt; .mhw_here &lt;- function(...) file.path(Sys.getenv(&quot;MHW_ROOT&quot;, unset = &quot;.&quot;), ...)
 &gt; for (f in c(&quot;00_config.R&quot;, &quot;01_detection.R&quot;, &quot;02_exposure.R&quot;, &quot;03_panel.R&quot;,
 &gt;             &quot;04_dgp.R&quot;, &quot;05_models.R&quot;, &quot;06_runner.R&quot;, &quot;07_aggregate.R&quot;))
-&gt;   source(.mhw_here(&quot;R&quot;, f))</code></pre>
-<p><strong>Messages / errors (stderr):</strong></p>
-<pre><code>Error in file(filename, &quot;r&quot;, encoding = encoding) : 
-  cannot open the connection
-Calls: .repro_docker_run -&gt; withVisible -&gt; eval -&gt; eval -&gt; source -&gt; file
-In addition: Warning message:
-In file(filename, &quot;r&quot;, encoding = encoding) :
-  cannot open file &#39;./R/05_models.R&#39;: No such file or directory
-Execution halted</code></pre>
+&gt;   source(.mhw_here(&quot;R&quot;, f))
+&gt; invisible(TRUE)</code></pre>
 </div>
 <div class="callout-tip" title="Output — make_figures.R (ran_ok)" collapse="true">
 <p><strong>Output (stdout):</strong></p>
@@ -87479,7 +87459,7 @@ Execution halted</code></pre>
 &gt;   labs(x = NULL, y = expression(hat(beta)[1] - beta[1])) +
 &gt;   theme_ms + theme(axis.text.x = element_blank(), axis.ticks.x = element_blank())
 &gt; save_fig(p1, &quot;fig_bias_by_lag&quot;, 8, 3.6)
-[2026-12-08 14:03:22] wrote fig_bias_by_lag
+[2026-12-09 12:36:08] wrote fig_bias_by_lag
 &gt; d2 &lt;- scen %&gt;% filter(is.finite(bias_mean)) %&gt;%
 &gt;   group_by(model, true_beta1, true_lag) %&gt;%
 &gt;   summarise(rel = 100 * mean(bias_mean) / first(true_beta1), .groups = &quot;drop&quot;) %&gt;%
@@ -87490,7 +87470,7 @@ Execution halted</code></pre>
 &gt;   facet_wrap(~ lag_lab, nrow = 1) + scale_colour_manual(values = pal) +
 &gt;   labs(x = expression(paste(&quot;True &quot;, beta[1])), y = &quot;Relative bias (%)&quot;) + theme_ms
 &gt; save_fig(p2, &quot;fig_relative_bias&quot;, 8, 3.6)
-[2026-12-08 14:03:23] wrote fig_relative_bias
+[2026-12-09 12:36:09] wrote fig_relative_bias
 &gt; d3 &lt;- scen %&gt;% filter(is.finite(ci_coverage)) %&gt;%
 &gt;   mutate(lag_lab = factor(true_lag, labels = c(&quot;Lag 0&quot;, &quot;Lag 1&quot;, &quot;Lag 2&quot;)))
 &gt; p3a &lt;- ggplot(d3, aes(x = model, y = ci_coverage, fill = model)) +
@@ -87501,7 +87481,7 @@ Execution halted</code></pre>
 &gt;   labs(x = NULL, y = &quot;Empirical 95% CI coverage&quot;) +
 &gt;   theme_ms + theme(axis.text.x = element_blank(), axis.ticks.x = element_blank())
 &gt; save_fig(p3a, &quot;fig_coverage&quot;, 8, 3.4)
-[2026-12-08 14:03:24] wrote fig_coverage
+[2026-12-09 12:36:10] wrote fig_coverage
 &gt; d3b &lt;- scen %&gt;% filter(is.finite(rmse)) %&gt;%
 &gt;   mutate(lag_lab = factor(true_lag, labels = c(&quot;Lag 0&quot;, &quot;Lag 1&quot;, &quot;Lag 2&quot;)))
 &gt; p3b &lt;- ggplot(d3b, aes(x = model, y = rmse, fill = model)) +
@@ -87510,7 +87490,7 @@ Execution halted</code></pre>
 &gt;   labs(x = NULL, y = expression(paste(&quot;RMSE of &quot;, hat(beta)[1]))) +
 &gt;   theme_ms + theme(axis.text.x = element_blank(), axis.ticks.x = element_blank())
 &gt; save_fig(p3b, &quot;fig_rmse&quot;, 8, 3.4)
-[2026-12-08 14:03:25] wrote fig_rmse
+[2026-12-09 12:36:11] wrote fig_rmse
 &gt; d4 &lt;- scen %&gt;% filter(is.finite(bias_mean)) %&gt;%
 &gt;   mutate(lag_lab = factor(true_lag, labels = c(&quot;True lag 0&quot;, &quot;True lag 1&quot;, &quot;True lag 2&quot;)))
 &gt; p4 &lt;- ggplot(d4, aes(x = model, y = bias_mean, fill = model)) +
@@ -87520,7 +87500,7 @@ Execution halted</code></pre>
 &gt;   labs(x = NULL, y = expression(hat(beta)[1] - beta[1])) +
 &gt;   theme_ms + theme(axis.text.x = element_blank(), axis.ticks.x = element_blank())
 &gt; save_fig(p4, &quot;fig_region&quot;, 8.5, 7.2)
-[2026-12-08 14:03:27] wrote fig_region
+[2026-12-09 12:36:13] wrote fig_region
 &gt; d5 &lt;- scen %&gt;% filter(is.finite(rmse), is.finite(log_score_mean)) %&gt;%
 &gt;   group_by(model) %&gt;% summarise(rmse = median(rmse), ls = mean(log_score_mean), .groups = &quot;drop&quot;)
 &gt; if (nrow(d5) &gt; 1) {
@@ -87530,7 +87510,7 @@ Execution halted</code></pre>
 &gt;          y = &quot;Mean out-of-sample log score (prediction)&quot;) + theme_ms
 &gt;   save_fig(p5, &quot;fig_inference_prediction&quot;, 5.2, 4.2)
 &gt; }
-[2026-12-08 14:03:27] wrote fig_inference_prediction
+[2026-12-09 12:36:14] wrote fig_inference_prediction
 &gt; d6 &lt;- scen %&gt;% filter(is.finite(morans_I_mean)) %&gt;%
 &gt;   mutate(range_lab = factor(spatial_range_km, labels = c(&quot;Independent sites&quot;, &quot;Range 50 km&quot;)))
 &gt; p6 &lt;- ggplot(d6, aes(x = model, y = morans_I_mean, fill = model)) +
@@ -87540,7 +87520,7 @@ Execution halted</code></pre>
 &gt;   labs(x = NULL, y = &quot;Residual Moran&#39;s I&quot;) +
 &gt;   theme_ms + theme(axis.text.x = element_blank(), axis.ticks.x = element_blank())
 &gt; save_fig(p6, &quot;fig_morans&quot;, 7, 3.4)
-[2026-12-08 14:03:28] wrote fig_morans
+[2026-12-09 12:36:14] wrote fig_morans
 &gt; EXC &lt;- &quot;#CC3311&quot;
 &gt; ev_panel &lt;- function(region, label) {
 &gt;   sst &lt;- load_real_sst(region); res &lt;- detect_mhw(sst)
@@ -87571,7 +87551,7 @@ Execution halted</code></pre>
 &gt;   facet_wrap(~ region, ncol = 1, scales = &quot;free&quot;) +
 &gt;   labs(x = NULL, y = expression(paste(&quot;Sea surface temperature (&quot;, degree, &quot;C)&quot;))) + theme_ms
 &gt; save_fig(p7, &quot;fig_detection_events&quot;, 7, 7.5)
-[2026-12-08 14:03:30] wrote fig_detection_events
+[2026-12-09 12:36:16] wrote fig_detection_events
 &gt; sst &lt;- load_real_sst(&quot;WA&quot;)
 &gt; res &lt;- detect_mhw(sst)
 &gt; p8 &lt;- ggplot(res$daily, aes(t)) +
@@ -87580,9 +87560,9 @@ Execution halted</code></pre>
 &gt;   geom_line(aes(y = temp), colour = &quot;black&quot;, linewidth = 0.2) +
 &gt;   labs(x = NULL, y = expression(paste(&quot;SST (&quot;, degree, &quot;C)&quot;))) + theme_ms
 &gt; save_fig(p8, &quot;fig_detection_wa_series&quot;, 8, 2.6)
-[2026-12-08 14:03:31] wrote fig_detection_wa_series
+[2026-12-09 12:36:17] wrote fig_detection_wa_series
 &gt; mhw_log(&quot;all figures written to %s&quot;, figs)
-[2026-12-08 14:03:31] all figures written to /sandbox/PapaYaw-Kwaafo/PapaYaw-Kwaafo-marine-heatwave-review-68a04f4/results/figures</code></pre>
+[2026-12-09 12:36:17] all figures written to /sandbox/PapaYaw-Kwaafo/PapaYaw-Kwaafo-marine-heatwave-review-68a04f4/results/figures</code></pre>
 </div>
 <div class="callout-tip" title="Output — make_literature_tables.R (ran_ok)" collapse="true">
 <p><strong>Output (stdout):</strong></p>
@@ -87718,7 +87698,7 @@ wrote /sandbox/PapaYaw-Kwaafo/PapaYaw-Kwaafo-marine-heatwave-review-68a04f4/manu
 &gt;   &quot;\\bottomrule\\end{tabular}\\end{table}}&quot;)
 &gt; writeLines(c(&quot;% main_tables.tex -- GENERATED by scripts/make_main_tables.R&quot;, perf_tab, expo_tab), out)
 &gt; mhw_log(&quot;wrote %s&quot;, out)
-[2026-12-08 14:03:35] wrote /sandbox/PapaYaw-Kwaafo/PapaYaw-Kwaafo-marine-heatwave-review-68a04f4/manuscript/main_tables.tex</code></pre>
+[2026-12-09 12:36:21] wrote /sandbox/PapaYaw-Kwaafo/PapaYaw-Kwaafo-marine-heatwave-review-68a04f4/manuscript/main_tables.tex</code></pre>
 </div>
 <div class="callout-tip" title="Output — package_release.R (ran_ok)" collapse="true">
 <p><strong>Output (stdout):</strong></p>
@@ -87757,7 +87737,7 @@ Execution halted</code></pre>
 &gt; models &lt;- strsplit(getarg(&quot;--models&quot;, paste(CFG$default_models, collapse = &quot;,&quot;)), &quot;,&quot;)[[1]]
 &gt; mins   &lt;- as.numeric(getarg(&quot;--minutes&quot;, &quot;Inf&quot;))
 &gt; mhw_log(&quot;run_chunk.R | task %d/%d | reps %d | %s | %s&quot;, task, ntasks, reps, R.version.string, Sys.info()[[&quot;nodename&quot;]])
-[2026-12-08 14:03:40] run_chunk.R | task 1/1 | reps 10 | R version 4.6.1 (2026-06-24) | sandbox
+[2026-12-09 12:36:26] run_chunk.R | task 1/1 | reps 10 | R version 4.6.1 (2026-06-24) | sandbox
 &gt; print(available_models(models))
       model package available
 1 naive_glm    MASS      TRUE
@@ -87768,8 +87748,8 @@ Execution halted</code></pre>
 6        rf  ranger      TRUE
 &gt; run_task(task = task, n_tasks = ntasks, models = models, n_replicates = reps,
 &gt;          overwrite = &quot;--overwrite&quot; %in% args, max_minutes = mins)
-[2026-12-08 14:03:41] task 1/1 owns 120 panels; models: naive_glm, glm_lag1, gam, dlnm, sdmtmb, rf
-[2026-12-08 14:03:41] task 1: 0 panels computed this call</code></pre>
+[2026-12-09 12:36:27] task 1/1 owns 120 panels; models: naive_glm, glm_lag1, gam, dlnm, sdmtmb, rf
+[2026-12-09 12:36:27] task 1: 0 panels computed this call</code></pre>
 </div>
 <div class="callout-tip" title="Output — verify_detection.R (ran_ok)" collapse="true">
 <p><strong>Output (stdout):</strong></p>
@@ -88060,7 +88040,7 @@ i_cum: n=41  min=0.01 p25=5.52 med=13.57 p75=62.49 p95=151.31 max=269.02 mean=40
 &gt; for (k in names(m)) lines &lt;- c(lines, sprintf(&quot;\\newcommand{\\%s}{%s}&quot;, k, m[[k]]))
 &gt; writeLines(lines, out)
 &gt; mhw_log(&quot;wrote %d macros to %s&quot;, length(m), out)
-[2026-12-08 14:03:48] wrote 108 macros to /sandbox/PapaYaw-Kwaafo/PapaYaw-Kwaafo-marine-heatwave-review-68a04f4/manuscript/results.tex
+[2026-12-09 12:36:35] wrote 108 macros to /sandbox/PapaYaw-Kwaafo/PapaYaw-Kwaafo-marine-heatwave-review-68a04f4/manuscript/results.tex
 &gt; cat(paste(lines[-(1:2)], collapse = &quot;\n&quot;), &quot;\n&quot;)
 \newcommand{\nScenarios}{108}
 \newcommand{\nPanels}{120}
@@ -88260,7 +88240,7 @@ i_cum: n=41  min=0.01 p25=5.52 med=13.57 p75=62.49 p95=151.31 max=269.02 mean=40
 &gt;   &quot;tab:runreport&quot;, c(&quot;Model&quot;, &quot;Fits&quot;, &quot;Estimate (\\%)&quot;, &quot;Interval (\\%)&quot;, &quot;Converged (\\%)&quot;, &quot;Median s&quot;))))
 &gt; writeLines(L, out)
 &gt; mhw_log(&quot;wrote %s&quot;, out)
-[2026-12-08 14:03:50] wrote /sandbox/PapaYaw-Kwaafo/PapaYaw-Kwaafo-marine-heatwave-review-68a04f4/manuscript/supp_tables.tex</code></pre>
+[2026-12-09 12:36:37] wrote /sandbox/PapaYaw-Kwaafo/PapaYaw-Kwaafo-marine-heatwave-review-68a04f4/manuscript/supp_tables.tex</code></pre>
 </div>
 <p>Dependencies were installed into a throwaway library before running:
 13 succeeded, 0 failed. dlnm, dplyr, ggplot2, heatwaveR, magick, purrr,
@@ -94488,8 +94468,9 @@ several sheets; a sheet of notes or a codebook is treated as
 documentation when the file has another table. Following DDI, a column
 is described by orthogonal facets rather than a single type:
 <code>representation</code> (numeric/text/datetime/code — how it is
-stored), <code>measurement_level</code> (Stevens:
-nominal/ordinal/interval/ratio), <code>concept</code> (what it measures:
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
 reaction_time/age/gender/likert/id/…), <code>role</code>
 (identifier/measure/condition/timestamp), <code>unit</code>, and a
 <code>quality</code> state (ok/empty/constant). Concepts are detected by
@@ -94821,21 +94802,30 @@ How Replication Check works
 studies for which replication or reproduction studies exist in the FLoRA
 database.</p>
 <p>The Replication Check module compares the reference list against
-studies in the FLoRA (FORRT Library of Replication Attempts) database
-based on the DOI. If a study in the database is found, a reminder is
-provided that a replication or reproduction of the original study
-exists, and should be cited. No reminder is given when the paper already
-cites that replication or reproduction (matched by its DOI).</p>
-<p>The module requires that the reference has a DOI: the DOI in the
-paper’s reference list, or one looked up with
-<code>add_bib_match()</code> before the module runs (see
-<code>ref_table()</code>). References without a DOI are not checked.</p>
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
 <p>It is possible the original study was cited for other reasons than
 the empirical claim tested, or that the replication/reproduction in the
 FLoRA database is for only one of the studies in the paper, and not the
 study the authors discuss.</p>
 <p>The database can be manually updated with the
-<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/FLoRA/" class="uri">https://forrt.org/FLoRA/</a>.</p>
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
 <p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
 Wallrich</p>
 <p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
