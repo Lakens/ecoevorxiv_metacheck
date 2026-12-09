@@ -196,7 +196,7 @@ Conservation genomics of threatened Mixophyes frog species from eastern
 Australia
 </p>
 <p class="meta">
-2026-12-08 · Metacheck 0.5.2.3
+2026-12-09 · Metacheck 0.5.2.29
 </p>
 </header>
 <div class="mc-main">
@@ -338,9 +338,9 @@ statistics written in APA format.</p>
 </div>
 <div class="d">
 <ul>
-<li>We found 0 files in 0 repositories.</li>
-<li>We did not check 1 linked deposit that is not this paper’s own: <a href="https://www.ebi.ac.uk/ena/browser/view/PRJNA991157" class="uri">https://www.ebi.ac.uk/ena/browser/view/PRJNA991157</a>
-(others’ data).</li>
+<li>The paper deposited a data set in archives for sequence and
+expression data (SRA / BioProject: PRJNA991157), which we list but do
+not check.</li>
 </ul>
 </div>
 </div>
@@ -457,38 +457,42 @@ indicated that with 64 participants in each group, and an alpha level of
 Repository Check
 </summary>
 <div class="fold">
-<h4 id="deposits-we-did-not-check">Deposits we did not check</h4>
-<p>The paper links these deposits, but the paper or the deposit itself
-shows that they hold other people’s work or the authors’ earlier work,
-so we did not check them as the data and code of this paper (the table
-Whose Deposits gives the reason for each). If one of them is where you
-shared the data or code of this paper, name this paper in it: its title
-or DOI in the deposit’s description or README. Metacheck then checks
-it.</p>
+<h4 id="sequence-and-expression-archives">Sequence and expression
+archives</h4>
+<p>The paper deposited a data set in an archive for sequence and
+expression data. We list them, but do not download them or check them as
+data and code: these archives keep raw data, such as sequencing reads,
+in their own formats.</p>
 <table class="dt-static">
 <thead>
 <tr>
 <th style="text-align:left;">
-Repository
+Deposit
 </th>
 <th style="text-align:left;">
-Whose
+Archive
 </th>
 <th style="text-align:left;">
-Why
+Title
+</th>
+<th style="text-align:left;">
+Holds
 </th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td style="text-align:left;">
-<a href="https://www.ebi.ac.uk/ena/browser/view/PRJNA991157" target="_blank">www.ebi.ac.uk/ena/browser/view/PRJNA991157</a>
+<a href="https://www.ebi.ac.uk/ena/browser/view/PRJNA991157" target="_blank">PRJNA991157</a>
 </td>
 <td style="text-align:left;">
-others’ data
+SRA / BioProject
 </td>
 <td style="text-align:left;">
-made by others, and not presented as the paper’s own
+NA
+</td>
+<td style="text-align:left;">
+8 runs, 154.8 GB
 </td>
 </tr>
 </tbody>
@@ -520,10 +524,10 @@ Why
 text
 </td>
 <td style="text-align:left;">
-others’ data
+the authors’, for this paper
 </td>
 <td style="text-align:left;">
-made by others, and not presented as the paper’s own
+a link in the main text, not shown to be anyone else’s
 </td>
 </tr>
 </tbody>
@@ -1258,8 +1262,9 @@ several sheets; a sheet of notes or a codebook is treated as
 documentation when the file has another table. Following DDI, a column
 is described by orthogonal facets rather than a single type:
 <code>representation</code> (numeric/text/datetime/code — how it is
-stored), <code>measurement_level</code> (Stevens:
-nominal/ordinal/interval/ratio), <code>concept</code> (what it measures:
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
 reaction_time/age/gender/likert/id/…), <code>role</code>
 (identifier/measure/condition/timestamp), <code>unit</code>, and a
 <code>quality</code> state (ok/empty/constant). Concepts are detected by
@@ -1591,21 +1596,30 @@ How Replication Check works
 studies for which replication or reproduction studies exist in the FLoRA
 database.</p>
 <p>The Replication Check module compares the reference list against
-studies in the FLoRA (FORRT Library of Replication Attempts) database
-based on the DOI. If a study in the database is found, a reminder is
-provided that a replication or reproduction of the original study
-exists, and should be cited. No reminder is given when the paper already
-cites that replication or reproduction (matched by its DOI).</p>
-<p>The module requires that the reference has a DOI: the DOI in the
-paper’s reference list, or one looked up with
-<code>add_bib_match()</code> before the module runs (see
-<code>ref_table()</code>). References without a DOI are not checked.</p>
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
 <p>It is possible the original study was cited for other reasons than
 the empirical claim tested, or that the replication/reproduction in the
 FLoRA database is for only one of the studies in the paper, and not the
 study the authors discuss.</p>
 <p>The database can be manually updated with the
-<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/FLoRA/" class="uri">https://forrt.org/FLoRA/</a>.</p>
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
 <p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
 Wallrich</p>
 <p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
