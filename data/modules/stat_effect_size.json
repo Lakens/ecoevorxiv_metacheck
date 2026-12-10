@@ -8,6 +8,7 @@
   "16046_v2",
   "16073_v2",
   "16103_v2",
+  "16106_v1",
   "16113_v1",
   "16114_v1",
   "16115_v1",
@@ -331,6 +332,22 @@
     {
      "sentence": "The flat regression slope was non-significant (slope = 0.100, SE = 0.346, p = 0.774) indicating consistent and tight thermal coupling between the leaf surface and the insect body, although a significant interaction existed between larval instar × chamber temperature (t = 3.892, p = <0.001), which was largely driven by lower body temperatures of 5 th instar larvae at 20 °C. However, body temperature recoupled to leaf at 30 °C, reducing the leaf offset from -1.6 °C to +0.2 °C. There was more variability in thermal coupling between the leaf and the 5 th instar operative model compared to 1 st instar larvae.",
      "mark": "t = 3.892",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "16106_v1",
+   "title": "Predicting future wolf density in Scandinavia under land-use and climate scenarios with an individual-based hybrid model",
+   "url": "https://ecoevorxiv.org/repository/view/16106/",
+   "published": "2026-11-14T22:14:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 t-test and/or F-test where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "Statistical power and minimum detectable effect. Each test uses n = 8 epoch means with midpoints treated as equally spaced (Δ = 6 years), leaving 6 residual degrees of freedom. Under the Holm correction, the most stringent two-sided level is α* = 0.05/2 = 0.025, with critical t = 2.97. With Σ(x i -x)² = n(n² -1)Δ²/12 = 1,512 yr², SE(β) = σ ε /38.9, where σ ε is the residual standard deviation of the estimand around the linear trend. At 80% power, the non-centrality",
+     "mark": "t = 2.97",
      "note": "No effect size reported with this test."
     }
    ]

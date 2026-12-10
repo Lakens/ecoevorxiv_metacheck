@@ -8,6 +8,7 @@
   "16046_v2",
   "16073_v2",
   "16103_v2",
+  "16106_v1",
   "16113_v1",
   "16114_v1",
   "16115_v1",
@@ -2541,6 +2542,44 @@
     }
    ],
    "scripts": 5
+  },
+  {
+   "id": "16106_v1",
+   "title": "Predicting future wolf density in Scandinavia under land-use and climate scenarios with an individual-based hybrid model",
+   "url": "https://ecoevorxiv.org/repository/view/16106/",
+   "published": "2026-11-14T22:14:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "app/wolf_map.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "RuntimeError: server.port does not work when global.developmentMode is true.",
+     "missing_files": null
+    },
+    {
+     "file": "gbif_download.py",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "FATAL: cannot reach GBIF: GBIF request failed after 6 tries: HTTPSConnectionPool(host='api.gbif.org', port=443): Max retries exceeded with url: /v1/occurrence/search?limit=1 (Caused by NameResolutionError(\"HTTPSConnection(host='api.gbif.org', port=443): Failed to resolve 'api.gbif.org' ([Errno -3] …",
+     "missing_files": null
+    },
+    {
+     "file": "rebuild_prey_projections.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Could not find 'deer_density_predictions' folder. Edit SRC_CANDIDATES at the top of this script.",
+     "missing_files": null
+    },
+    {
+     "file": "docs/tools/scandinavian-sdm/wolf_map.py",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ImportError: `Import fastparquet` failed. fastparquet is required for parquet support. Use pip, conda, or your preferred package management tool to install the fastparquet package.",
+     "missing_files": null
+    }
+   ],
+   "scripts": 8
   }
  ]
 }

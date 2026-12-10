@@ -8,6 +8,7 @@
   "16046_v2",
   "16073_v2",
   "16103_v2",
+  "16106_v1",
   "16113_v1",
   "16114_v1",
   "16115_v1",
@@ -418,6 +419,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://figshare.com/s/1c9756c8cac26812cef2 (could not be listed: private share link (figshare.com/s/...) cannot be resolved without a browser).",
+   "findings": []
+  },
+  {
+   "id": "16106_v1",
+   "title": "Predicting future wolf density in Scandinavia under land-use and climate scenarios with an individual-based hybrid model",
+   "url": "https://ecoevorxiv.org/repository/view/16106/",
+   "published": "2026-11-14T22:14:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 8 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in gbif_aggregate_and_calibrate.py, run.py.\n-  A list of Python packages was found (requirements.txt).",
    "findings": []
   }
  ]
