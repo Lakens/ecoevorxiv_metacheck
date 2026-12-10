@@ -82,9 +82,62 @@
   "16472_v1",
   "16480_v1",
   "16487_v1",
-  "16491_v1"
+  "16491_v1",
+  "16514_v1"
  ],
  "papers": [
+  {
+   "id": "16514_v1",
+   "title": "A body-size dataset for ants from digitized museum specimens",
+   "url": "https://ecoevorxiv.org/repository/view/16514/",
+   "published": "2026-12-10T01:01:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "audit_release.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "background_remove.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "background_remove.py: error: the following arguments are required: --input-dir, --output-dir",
+     "missing_files": null
+    },
+    {
+     "file": "build_measurements.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "build_measurements.py: error: the following arguments are required: --view, --labels-dir, --dimensions-csv, --calibration-csv, --output-csv",
+     "missing_files": null
+    },
+    {
+     "file": "run_inference.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "run_inference.py: error: the following arguments are required: task",
+     "missing_files": null
+    },
+    {
+     "file": "train_model.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "train_model.py: error: the following arguments are required: task",
+     "missing_files": null
+    },
+    {
+     "file": "build_zenodo_package.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "build_zenodo_package.py: error: the following arguments are required: project, --output, --doi",
+     "missing_files": null
+    }
+   ],
+   "scripts": 9
+  },
   {
    "id": "16464_v1",
    "title": "Internet search volume data could fill gaps in national monitoring for some insect taxa",
