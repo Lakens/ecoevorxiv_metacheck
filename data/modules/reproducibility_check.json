@@ -7,6 +7,7 @@
   "16036_v3",
   "16046_v2",
   "16073_v2",
+  "16092_v1",
   "16102_v1",
   "16103_v2",
   "16105_v1",
@@ -2638,6 +2639,128 @@
     }
    ],
    "scripts": 12
+  },
+  {
+   "id": "16092_v1",
+   "title": "Recording session leakage inflates accuracy in marine mammal call classification",
+   "url": "https://ecoevorxiv.org/repository/view/16092/",
+   "published": "2026-11-13T18:40:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "analysis.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "ValueError: need at least one array to concatenate",
+     "missing_files": null
+    },
+    {
+     "file": "download_clips.py",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "extract_features.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'librosa'",
+     "missing_files": null
+    },
+    {
+     "file": "make_figures.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "ValueError: need at least one array to concatenate",
+     "missing_files": null
+    },
+    {
+     "file": "pretrained/embed_birdnet.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'librosa'",
+     "missing_files": null
+    },
+    {
+     "file": "pretrained/embed_perch2.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'librosa'",
+     "missing_files": null
+    },
+    {
+     "file": "pretrained/evaluate_embeddings.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "evaluate_embeddings.py: error: the following arguments are required: embedding, classifier, task",
+     "missing_files": null
+    },
+    {
+     "file": "elifrey/elifrey-marine-mammal-acoustics-ml-d945a46/analysis.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "ValueError: need at least one array to concatenate",
+     "missing_files": null
+    },
+    {
+     "file": "elifrey/elifrey-marine-mammal-acoustics-ml-d945a46/download_clips.py",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "elifrey/elifrey-marine-mammal-acoustics-ml-d945a46/extract_features.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'librosa'",
+     "missing_files": null
+    },
+    {
+     "file": "elifrey/elifrey-marine-mammal-acoustics-ml-d945a46/make_figures.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "ValueError: need at least one array to concatenate",
+     "missing_files": null
+    },
+    {
+     "file": "elifrey/elifrey-marine-mammal-acoustics-ml-d945a46/pretrained/embed_birdnet.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'librosa'",
+     "missing_files": null
+    },
+    {
+     "file": "elifrey/elifrey-marine-mammal-acoustics-ml-d945a46/pretrained/embed_perch2.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'librosa'",
+     "missing_files": null
+    },
+    {
+     "file": "elifrey/elifrey-marine-mammal-acoustics-ml-d945a46/pretrained/evaluate_embeddings.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "elifrey/elifrey-marine-mammal-acoustics-ml-45f5a34/analysis.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'librosa'",
+     "missing_files": "manifest.csv"
+    },
+    {
+     "file": "marine_mammal_acoustics_analysis.ipynb",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'librosa'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 19
   }
  ]
 }
