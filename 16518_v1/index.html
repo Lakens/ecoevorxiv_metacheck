@@ -1,0 +1,1924 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Genetics of population adaptation to climate
+change in plants</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style></head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Genetics of population adaptation to climate change in plants
+</p>
+<p class="meta">
+2026-12-10 · Metacheck 0.5.2.32
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to fix</span></span><span class="count improve zero"><b>0</b><span>to check</span></span><span class="count decide zero"><b>0</b><span>to decide by
+hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>15</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="info">For information <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag info">Info</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-14">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>You cited 3 references with comments in PubPeer.</p>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(15)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found no method part, no sample description and no
+statistical results, and at most one sign that the authors collected
+data), so we do not expect an ethics statement.</p>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+<details id="detail-14">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 223 references with DOIs. You cited 3 references with
+comments in PubPeer.</p>
+<p>Pubpeer is a platform for post-publication peer review. We have
+filtered out Pubpeer comments by ‘Statcheck’. You can check out the
+comments by visiting the URLs below:</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Reference</th><th class="dt-right">Comments</th><th>Commenters</th><th>PubPeer Link</th></tr></thead><tbody><tr><td>Jones FC, Grabherr MG, Chan YF, Russell P, Mauceli E, Johnson J, Swofford R, Pirun M, Zody MC, White S, et al. 2012. The genomic basis of adaptive evolution in threespine sticklebacks. Nature 484: 55-61.</td><td class="dt-right">2</td><td>Peer 1, Johannes M Dijkstra</td><td><a href="https://pubpeer.com/publications/401F1C8BA88C7501CCA713688487A6" target="_blank">link</a></td></tr><tr><td>Nutman AP, Bennett VC, Friend CRL, Van Kranendonk MJ, Chivas AR. 2016. Rapid emergence of life shown by discovery of 3,700-million-year-old microbial structures. Nature 537: 535-538.</td><td class="dt-right">1</td><td>Asphodelus tenuifolius</td><td><a href="https://pubpeer.com/publications/1360D8D80784901C1FEFE27629E541" target="_blank">link</a></td></tr><tr><td>Romiguier J, Gayral P, Ballenghien M, Bernard A, Cahais V, Chenuil A, Chiari Y, Dernat R, Duret L, Faivre N, et al. 2014. Comparative population genomics in animals uncovers the determinants of genetic diversity. Nature 515: 261-263.</td><td class="dt-right">1</td><td>Anne Niknejad</td><td><a href="https://pubpeer.com/publications/0DAC7373B6B0BADE9EFB6322CE6597" target="_blank">link</a></td></tr></tbody></table></div>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 223 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 223 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Global climates are rapidly changing but we do not know if natural populations will adapt quickly enough to avoid extinctions, diversity loss, and collapse of ecosystem function. Researchers and managers seek to predict population responses to climate change, and to enhance fitness of threatened populations via e.g. targeted management and breeding. These actions could benefit from knowledge of which variants are adapted to what environments, and where they are distributed. Evolutionary biologists could answer these questions and in doing so assist in climate change mitigation. By determining where future-adapted genetic variants come from and what processes currently maintain their diversity, managers might better conserve and deploy these variants. By uncovering the architecture and the kinds of mutations most important for future climate adaptation, such variants can be more quickly identified and used. Ecological communities are important conservation units and can be used to test for generalities in climate adaptation and to test effectiveness of interventions. Longitudinal sampling will be essential to demonstrate climate change responses. Additionally, experimental validation of genomic inferences is key to determining the best methods and strategies. Much of humanity&#x27;s success combating problems of anthropogenic climate change may depend on our ability to leverage evolutionary genetics.</p>
+<p>Applied evolutionary genetics of climate change adaptation III.</p>
+<p>Sources of future selected variants IV.</p>
+<p>Architecture and molecular properties of future selected variants V.</p>
+<p>Community evolutionary genetics VI.</p>
+<p>The problem Earth&#x27;s climate is rapidly changing. Organisms have shown amazing evolutionary responses as environments have changed across 3 billion years (Nutman et al., 2016). But will organisms evolve over the next 3 decades fast enough to prevent the decimation of ecosystem services, agricultural production, and biodiversity?</p>
+<p>Rapid adaptation to anthropogenic change at these timescales has been documented (Cook &amp; Saccheri, 2013; Reid et al., 2016), but strategies for facilitating rapid adaptation across diverse species are still emerging. What kind of genetic changes will allow climate change adaptation? Even if population extinction is avoided, declines in population size may have drastic ecological effects (Spaak et al., 2017), so that the degree of decline, its duration, and the rate of adaptation will determine the effects of climate change.</p>
+<p>The magnitude of climate change will largely be determined by politics and geophysics. The effect of climate change on individual and population fitness over time will be determined by ecological and evolutionary processes. The evolutionary response of organisms will be determined by factors like past demography, the architecture of the genotype to phenotype map, and life history, as well as human actions that affect evolution. The genetics of evolution in response to climate change and its application is the focus of the present review.</p>
+<p>I review population, quantitative, and molecular genetics aspects of this problem and their connection to ecology.</p>
+<h3>Feedback between basic and applied questions</h3>
+<p>Anthropogenic climate change is a global experiment, affording researchers to uncover basic principles of how living systems respond to environmental change. For open questions about the genetic, physiological, and ecological basis of adaptation to different environments (Groen &amp; Purugganan, 2016; Argueso et al., 2019; Cavender-Bares et al., 2020), the responses of plants to anthropogenic climate change are an opportunity to uncover these mechanisms. Ideally, researchers and managers create a feedback cycle where management can be used as an acid test of basic understanding and predictive capabilities for evolution and ecology. Management lessons can highlight gaps in knowledge to prioritize basic research and improve future management, e.g. past ecological restoration efforts (Shackelford et al., 2021; Luong et al., 2023), plant breeding (Hammer et al., 2006), and infectious disease control (Dorigatti et al., 2018). My goal is to highlight evolutionary genetics questions that can be applied to climate change. By proposing these questions with connections to their applications, a &#x27;backwards design&#x27; could be implemented in evolutionary study of climate change responses (Wiggins &amp; McTighe, 1998). That is, if we identify genetic management objectives, we can then identify gaps in basic knowledge to address with research. A sketch of the field and this paper First, I will give a brief overview of current studies of evolutionary genetics of population adaptation to climate change. In later sections I will address applications of this research.</p>
+<p>Anthropogenic climate change poses a novel challenge to plants with little recent precedent and analog. The rate of change is faster than that observed in the last at least 22,000 years (Joos &amp; Spahni, 2008). Adaptations across paleoclimatic changes are known usually at larger phylogenetic scales than individual populations and likely accumulated over long time periods. Key examples of plant populations adapting in the face of very rapid environmental change exist for chemical/mineral stressors like herbicides and heavy metals, adaptations which likely have a simpler physiological basis and ecology than climate change traits (Macnair, 1987; Baucom, 2019). Land use changes have been very fast but are only emerging in research recently (Santangelo et al., 2022). Because of these novel aspects, knowledge from studies of adaptation to climate over deep time or other anthropogenic changes may be poor guides for anthropogenic climate change.</p>
+<p>The study of evolutionary rescue, when adaptation to an environmental change prevents extinction that would occur otherwise (Gomulkiewicz &amp; Holt, 1995), is relevant for anthropogenic climate change. Evolutionary rescue has been largely studied in theory and in experiments on microbes (Bell &amp; Gonzalez, 2009). These studies have emphasized the importance of immigration (Schiffers et al., 2012; Low-Décarie et al., 2015), standing genetic variation, and large population size driven supply of mutations (Orr &amp; Unckless, 2008) as facilitators of rescue. However, ecological details can be important, e.g. the rate of migration among populations and the magnitude of environmental change can have non-monotonic effects of the probability of rescue (Uecker et al., 2014).</p>
+<p>The largest relevant set of empirical studies currently are those on local adaptation to climate. Many studies have sought to identify the genetic basis of local adaptation to climate (Sork, 2018; Anderson &amp; Song, 2020). Often, researchers explicitly or implicitly connect local adaptation to climate change based on a space for time substitution: alleles adapted to specific current local climates are expected to be adapted to similar climates that arise elsewhere in the future (more on this hypothesis later) (Rellstab et al., 2021). Studies in this field address the history and sources of locally adapted variants, genetic architecture, the types of mutations involved, among other topics (Hoban et al., 2016; Flood &amp; Hancock, 2017; Xu et al., 2026).</p>
+<p>There are few published longitudinal genomic studies of natural populations across climate fluctuations. However, some prominent examples include those on two populations of Brassica rapa across a multi-year drought (Franks et al., 2007 (Franks et al., , 2016)), a population of Mimulus guttatus showing inter-annual fluctuating selection in 10 time intervals across 23 years (Kelly, 2022), 11 populations of Mimulus cardinalis across seven years and a major drought (Anstett et al., 2026), and &gt;100 year museum specimen time series of A. thaliana (Lang et al., 2024; Lopez et al., 2025) and Amaranthus tuberculatus (Pineau et al., 2025) (Figure 1). A key question is whether adaptive change in response to climate is occurring at all. Adaptation or trait evolution can be established using resurrection studies and common garden study of phenotypes thought to be under changing selection with climate shifts (Franks et al., 2007). Using only genetic data, authors have tested for shifts in allele frequency over time or in response to climate fluctuations at loci thought to control important traits for climate adaptation. Such studies have found mostly modest evidence of climate change-adaptive allele frequency changes in such loci (Franks et al., 2016; Kelly, 2022; Lang et al., 2024; Lopez et al., 2025; Pineau et al., 2026). As an alternative approach to detect adaption in temporal allele frequency dynamics, (Kelly, 2022) tested whether observed outlier allele frequency shifts were consistent with drift alone.</p>
+<p>Some of these studies have begun to address the source of alleles selected under new climates. For example, while (Franks et al., 2016) found that alleles selected by a drought did not show evidence of prior maintenance by selection, Kelly (2022) found that SNPs subject to temporally fluctuating selection were enriched in geographically variable SNPs. Franks et al. (2016) found that there was little parallel or shared allele frequency change among two populations experiencing drought, suggesting the same alleles do not confer fitness under new climates in different locations.</p>
+<p>There has been progress revealing the architecture and molecular basis of adaptations. For example, Franks (2007) found that adaptation to the major drought in Brassica involved largely additive (as opposed to epistatic) changes. Kelly (2022) characterized how evidence of fluctuating selection changed across regions of the Mimulus genome of varying linkage disequilibrium (likely corresponding to variation in recombination rate, gene, and repeat density). Lopez et al. (2025) found that outlier temporal allele frequency changes were depleted in conserved genes and genic regions, perhaps suggesting more labile genes or cis-regulatory regions are involved in adaptation to temporal change.</p>
+<p>The most extensive study is by Anstett et al. (2026) on Mimulus cardinalis. The authors showed in multiple populations that a multi-year mega-drought led to decreased population growth rates. They then showed that loci with outlier allele frequency associations with environment (genotype-environment associations, GEAs) showed significant directional temporal change in allele frequency, and photosynthetic rates and stomatal conductance evolved, but only in some populations. Populations also showed inconsistent trait changes across the drought (Anstett et al., 2021), and other populations of the same species showed limited trait evolution (Sheth et al., 2026), perhaps because alternate strategies were selected at variable strength among locations. Finally, Anstett et al. (2026) found that variation among populations in post-drought demographic recovery was predicted best by diversity and allele frequency change at the GEA loci, and not by genome wide diversity. This result suggests that locally adapted genes, where segregating, were most important in climate change adaptation, and that where they do not segregate at high frequency, adaptation may be slowed.</p>
+<p>Additional evidence of temporal changes in selection come from tree ring records in common gardens (Housset et al., 2018; Depardieu et al., 2021), with some studies identifying genomic regions associated with growth in stressful periods in wild individuals (Heer et al., 2018; Novikova et al., 2024). Others have used multi-year common gardens to study fluctuating selection in wild plant (Troth et al., 2018) and crop species (Clark et al., 2026). These studies can demonstrate changing selection, but natural populations typically harbor lower diversity, trait genetic variation, and heritability than genetic mapping populations, so the implications for adaptation in nature are unclear.</p>
+<h3>II. Applied evolutionary genetics of climate change adaptation</h3>
+<p>Applying backwards design, I first discuss problems and mitigations, and then how the evolutionary genetics of climate adaptation could be applied, highlighting gaps in knowledge, suggesting future research. I include both wild and cultivated species, but these systems differ in the available and applicable tools. Questions Managers often seek to promote the size or productivity of target populations, and ask how will a given population respond to climate change? Populations could go extinct due to limited adaptation, alternatively populations could adapt quickly or respond plastically in a way that prevents extinction or decline (Figure 2). If a population is likely to decline, actions available include facilitating natural adaptation, assisted gene flow, or breeding/engineering of novel genotypes (Gaitán-Espitia &amp; Hobday, 2021). Whether a population is threatened by climate change and the best course of action depends on specific facts. Researchers could use knowledge of which alleles and genotypes are adapted to which environments, and where these alleles are found and at what frequencies, to identify threats and plan action. Population ecology is essential but partly beyond the scope of this review Non-genetic considerations will influence climate change impacts and optimal management. Many issues depend on ecological complexity, from populations to ecosystems, topics partly beyond the scope of this review. These considerations include: vital rates and their relationship with fitness, seed banks and stage structure, intra and inter-specific competition, and more (Chevin et al., 2013). For example, in long-lived species, competition with established individuals can limit the fitness of young recruits carrying future climate-adapted alleles (Atkins &amp; Travis, 2010). These ecological effects on fitness are key to an integrated understanding of climate change impacts; this review focuses on the genetics of adaptation and variation in fitness.</p>
+<h3>Assessing threats of climate change to populations</h3>
+<p>Assessing potential threats is a common, but challenging task (Burgman et al., 1993). Predicting climate change responses by current genotypes in a population can be done with a wide range of tools, but accounting for genetic variation requires knowledge of population and genotypespecific reaction norms, i.e. variation in trait and fitness responses to climate (or some predictors thereof) (Lasky et al., 2020). Predictions of climate change adaptation could be facilitated with knowledge of heritability of traits under selection (Pujol et al., 2018) and some more specific ecological genetics (Bay et al., 2017): which alleles and genotypes are adapted to the future climate (i.e. allele and genotype-specific reaction norms of fitness), where these alleles are found, and at what frequencies. For example, if future-adapted alleles were already at moderate frequency in a target population, or at high frequency in a nearby population, it may be likely the target population would naturally adapt to future climates.</p>
+<h3>If a population is unlikely to adapt, what should be done?</h3>
+<p>Actions to promote adaptation (Figure 2) include enhancing gene flow via transplant or conservation of corridors, conservation of standing variation or mutational supply within populations, and breeding or engineering novel genotypes (Gaitán-Espitia &amp; Hobday, 2021). Strategies could be selected with knowledge of which alleles are adapted to future environments, where they are, and at what frequency. For example, if future-adapted alleles already exist within populations at low frequency, it could be most important to conserve that diversity, and to conserve the ecological and evolutionary processes maintaining it. What actions can promote climate adaptation of any population, threatened or not? Historically, biologists promoted restoration with local genotypes because they frequently have greater fitness than foreign genotypes, and this strategy maintains unique local diversity (McKay et al., 2005). Under climate change, foreign genotypes may have greatest fitness, but it can be challenging to identify optimal genotypes. If space-for-time substitutions are accurate, then genotypes from current environments in one location similar to projected future environments for the restoration site could be used (Supple et al., 2018). However, novel future climates may require novel genotypes, but designing those genotypes may require knowledge of which alleles are adapted to which environments.</p>
+<h3>Actions to predict and facilitate climate change adaptation</h3>
+<p>Genetic predictions of genotype and population responses to climate change have a range of applications. For example, these predictions could identify if a population is threatened by climate change (Q1, Figure 2) (Rhoné et al., 2020; Dauphin et al., 2021) and identify genotypes for assisted gene flow (Q2, Figure 2) (Supple et al., 2018; Browne et al., 2019; Anderson et al., 2025; McLaughlin et al., 2025) or breeding (Beck et al., 2025). Though not implemented widely, predictions could be applied to multiple species simultaneously (McLaughlin et al., 2025), allowing researchers to identify communities and ecosystems susceptible to maladaptation.</p>
+<p>Researchers frequently use genetic signatures of local adaptation to predict future climate adaptation, fitting genotype-environment associations (GEAs) to current conditions to predict populations at risk of failure to adapt, sometimes referred to as genetic offset modeling (Capblancq &amp; Forester, 2021; Láruson et al., 2022). Fitted GEA models have been applied to climate change predictions to understand populations at risk from recent (Bay et al., 2018) or future climate change (Rhoné et al., 2020; Dauphin et al., 2021; Caproni et al., 2023) and to identify assisted gene flow opportunities (McLaughlin et al., 2025). Fewer studies have compared GEA predictions with common gardens to validate predictions. Alternate approaches fit models of phenotype as a function of genotype and environment, potentially overcoming weaknesses of GEA-based predictions (Exposito-Alonso et al., 2019; Anderson et al., 2025; Li et al., 2025), a practice used in crop and livestock breeding (Heslot et al., 2014; Tiezzi et al., 2017), though these approaches require that target environments (e.g. future climates) are accurately represented by experimental conditions. Additionally, researchers may use genomewide diversity as a predictor of adaptive potential (Kardos et al., 2021). Assisted gene flow refers to managed movement to introduce future-adapted alleles (Aitken &amp; Whitlock, 2013). Assisted gene flow could be done haphazardly, adding random genotypes to a population to increase its diversity and chances that beneficial alleles are present. However, this strategy could result in swamping by maladapted alleles (&quot;migration load&quot;) (Barton, 2001; Aitken &amp; Whitlock, 2013). Assisted gene flow could be designed to maximize population fitness using knowledge of which alleles are adapted to future climates. Furthermore, because adaptation to local climate can fuel invasive species, preventing gene flow and adaptation to future climates may be powerful for management (Gamba et al., 2025). Assisted gene flow has been studied in experiments and theory, but large-scale implementation is in early stages (O&#x27;Neill et al., 2017). Conservation of existing diversity, mutational supply, and gene flow involves facilitation of natural adaptation from within and among populations. Because different conservation strategies trade off, there is likely a benefit to prioritizing the best approaches. For example, preserving habitat in large reserves for large populations trades off with preserving corridors for gene flow (Noss, 1987). Knowing whether adaptation from standing variation or from gene flow among locally adapted populations is most important for climate change adaptation could thus help target conservation actions for most likely sources of future-adapted variants. Breeding or engineering of future-adapted genotypes may be faster than natural adaptation, overcoming limitations like current low frequencies of future-adapted alleles and the generations required to increase their frequency (van Oppen et al., 2015). Even if an allele exists in nature, breeding and engineering could accelerate deployment into particular genetic backgrounds and locations. However, whether this strategy is fruitful and efficient depends on what kind of variants are future-adapted, e.g. common versus rare.</p>
+<p>Breeding may be important when natural adaptation is slow, for example when populations lack the variants needed for future climates, or when combinations of many variants will require many generations to achieve (Humanes et al., 2026). An example of this challenge is in trees, which are economically and ecologically important but with slow generation times and often low recruitment due to competition with larger but maladapted (to future climate) genotypes.</p>
+<p>Breeding for climate change adaptation is underway in crops, and will likely be implemented for important wild species (Humanes et al., 2026). Climate adaptation has long been recognized as an important breeding target for crops (Vavilov, 1951) while only in recent decades has climate change been explicitly discussed as a force shaping plant breeding targets (Chapman et al., 2012). Identifying genetic and physiological mechanisms of tolerating climaterelated stresses is a major field in plant biology; ideally knowledge of these mechanisms will enhance crop breeding (Hall, 1992; Cattivelli et al., 2008; Cooper &amp; Messina, 2022). How evolutionary genomics may help these efforts Conservation and plant improvement in the face of climate change do not need evolutionary genetics. Farmers selected on phenotypes and generated locally-adapted genotypes before evolution or genetics were understood (Vavilov, 1951). Even when breeders use genetic information, such as in marker assisted selection, success does not require knowledge of the molecular basis of how a variant works, or how the variant evolved.</p>
+<p>However, evolutionary genetics might greatly increase the efficiency and accuracy of predicting and mitigating climate change impacts. For example, the classic approaches of experimental genetics for identifying variants adapted to particular environments are painstaking work. Genomics offers many quickly and cheaply generated candidate variants or genotypes predicted to have high fitness in certain climates. These can then be used to build predictions and design the interventions described above. Furthermore, when searching for natural futureadapted variants and genotypes to use, breeders and managers have (too) many options. Wide crosses (e.g. with other species or crop wild relatives) may be rich sources of climate-adapted alleles (Dempewolf et al., 2017). Alternatively, one could exploit alleles already segregating within diverse populations, or instead prioritize populations from stressful climates as sources of climate-adapted variants (Bari et al., 2012). Evolutionary genetic studies can help prioritize which sources of genetic variation and specific variant types should be targeted (Xu et al., 2026).</p>
+<p>To summarize, predicting how populations will respond to climate change and deciding what actions to take could be more effective with knowledge of what alleles are adapted to which climates, the distributions of these alleles, and the processes maintaining them. III. Sources of future-selected variants If future-selected variants are those currently causing adaptation to local climates, then assisted gene flow or its conservation may be desirable (Figure 3). Alternatively, if these variants mostly exist at low frequency within populations, then conservation of standing variation could be favored. Natural populations often exhibit standing genetic variation for ecologically important traits (Geber &amp; Griffen, 2003), but many populations (e.g. those subject to repeated bottlenecks due to population ecology) have low diversity, potentially requiring de novo mutations or novel immigrating alleles to adapt to new climates (Willi et al., 2006; Olazcuaga et al., 2023). Theoretically, evolutionary rescue to environmental change is faster, with a higher population nadir, when standing variants fuel adaptation, compared to de novo variants (Orr &amp; Unckless, 2008 , 2014). Below I discuss the processes that maintain variation subject to climate-change altered selection, processes and variation that may facilitate adaptation.</p>
+<h3>Standing genetic variation within populations as a source of future-selected variants</h3>
+<p>Populations often exhibit standing variation in traits potentially under altered selection with climate change (Kooyers et al., 2021). For example, the timing of developmental transitions are frequently the traits with the clearest evidence of shifting selection along spatial climate gradients (Langlet, 1971; Anderson et al., 2011b; Nakamichi, 2015). These traits are often genetically variable within populations, e.g. in Solidago (Pors &amp; Werner, 1989), Lythrum, (O&#x27;Neil, 1997), Arabidopsis (Le Corre, 2005; Méndez-Vigo et al., 2022), Raphanus (Conner &amp; Via, 1993) etc. (Rathcke &amp; Lacey, 1985). Plants with persistent seedbanks (Tellier, 2019) or long lifespan (Hamrick &amp; Godt, 1997) may maintain high levels of standing genetic variation. In many realistic scenarios, climate change adaptation from standing variation is likely to be important (Terasaki Hart &amp; Wang, 2024).</p>
+<p>The balance of processes reducing or increasing standing variation within populations will affect the speed of adaptation. However, it is often unclear which processes maintain standing variation in ecologically important traits (and loci that will see shifts in selection under future climates). Important processes include: variable selection through space or time within populations, local adaptation with gene flow across environments, introgression from hybridization, and life history tradeoffs. For populations lacking standing variation, de novo mutations may be important; these arise more frequently in larger populations (Orr &amp; Unckless, 2008), suggesting a value to conserving large populations even if low in diversity.</p>
+<h3>Variable selection through space or time within populations</h3>
+<p>Variable selection through space and time within populations may maintain genetic polymorphisms within those populations (Delph &amp; Kelly, 2014; Bitter et al., 2026), variation that may be under selection in future climates. For a single locus, theory predicts polymorphism is maintained when geometric mean fitness of heterozygotes is greater than both homozygotes (Haldane &amp; Jayakar, 1963). For polygenic traits (e.g. those that may often underly climate adaptation), theory has suggested fluctuating selection would reduce genetic variation ( (Bull, 1987), but see (Wittmann et al., 2017)). In Drosophila, many loci are apparently subject to fluctuating temporal selection even as their diversity is maintained (Machado et al., 2021). These loci also have geographic clines, suggesting local adaptation and potential sources of adaptation to future climates. In general balancing selection within populations may be one of the strongest forces maintaining genetic diversity in climate-adapted traits (Bitter et al., 2026).</p>
+<p>In plants, studies of temporally-fluctuating selection (potentially due to climate) typically show variation between two time points (Kalisz, 1986; Kelly, 1992; Domínguez &amp; Dirzo, 1995; Troth et al., 2018); fewer have a longer record (Sletvold &amp; M. Grindeland, 2007; Kelly, 2022). Additionally, it is challenging to attribute fluctuating selection to climate fluctuations without stress treatments, because of the great variety of unknown factors (e.g. microbes) that also vary over time.</p>
+<p>Small-scale spatial variation in environment is common and may frequently impose changing selection (Silander, 1979; Stewart &amp; Schoen, 1987; McLeod et al., 2012; Delph &amp; Kelly, 2014), potentially promoting diversity in loci affected by climate change. The theoretical conditions under which polymorphism is maintained at a single locus within a population, i.e. among microsites connected by high gene flow, are somewhat restrictive (Levene, 1953) (Delph &amp; Kelly, 2014). Nevertheless, if selection is very strong, even proximate sites differing in environment may cause local adaptation within populations, potentially maintaining variation (Silander, 1979).</p>
+<h3>Introgression from hybridization</h3>
+<p>Introgression may be useful when new trait optima are distant, given the potential novelty of heterospecific alleles. Introgression has long been recognized as a potential source of adaptive variants (Stebbins, 1959) and hybridization and introgression are common in plants, so potentially important for climate adaptation (Hamilton &amp; Miller, 2016). Introgression&#x27;s promise can be seen in transgressive (i.e. beyond parental species) climate or abiotic stress adaptation in hybrids (Welch &amp; Rieseberg, 2002; Hamilton et al., 2013) and locally adaptive introgressions from crop wild relatives (Barnes et al., 2022). In admixed genotypes, the level of ancestry between two parental species has been linked to genotype-environment interactions or ecophysiology, suggesting introgressions carry climate-adaptive alleles (Whitney et al., 2010; Mead et al., 2025). However, introgressions may be limited to narrow geographic zones or temporal windows for species without long-distance pollination, constraining the distribution of admixed individuals. Studying the potential climate-adaptive value of specific introgressions in natural populations (Leroy et al., 2020) and breeding programs (Burgarella et al., 2019) will help determine introgression&#x27;s importance for adaptation to future climates. under selection may be maintained by a range of tradeoffs that manifest within populations, and also de novo mutation may be a source of variants for climate change adaptation. These processes may be enhanced by conserving/promoting large populations. (A) By contrast, tradeoffs among populations, local adaptation, and gene flow may support variation, in which case conserving or assisting gene flow may be important action. (D) If introgression is a key source, then conservation of hybrid genotypes and populations in hybrid zones may be important. While these multiple possible conservation actions may tradeoff against one another, these actions here are not mutually exclusive.</p>
+<h3>Life history tradeoffs</h3>
+<p>Life history tradeoffs may be ubiquitous in standing variation (Stearns, 1989). When variation at a locus is antagonistically pleiotropic across stages or vital rates, one allele causes a relative increase in one component of fitness at the cost of another component (Williams, 1957). If the tradeoff is symmetric and results in no net fitness change (i.e. neutral), such variation may persist. At the same time, life history is often under changing selection across environments; phenology is key to local adaptation (Hall &amp; Willis, 2006; Anderson et al., 2011a; Savolainen, 2011; Martínez-Berdeja et al., 2020; Gamba et al., 2025; Brachi et al., 2025). Thus while local adaptation alters mean life history, variation within populations can persist due to local tradeoffs (Austen et al., 2017), allowing adaptation from standing variation to future climates. If life history tradeoffs maintain local diversity despite shifting means across climates, then stabilizing selection may be weak within populations. Studies suggest life history could be under changing selection due to climate change (though attribution to climate is uncertain). Brassica evolved earlier flowering in two populations following multi-year drought (Franks et al., 2007). (Troth et al., 2018) found that loci under changing selection (potentially balancing selection) across years in two populations of Mimulus were also associated with life history tradeoffs and local adaptation between the two populations. These may be key loci that will underly climate change adaptation. Locally adapted variants: a goldmine of future-adapted alleles? Local adaptation is defined as a genotype-by-environment interaction favoring home genotypes (Kawecki &amp; Ebert, 2004) and is frequent in plants (Clausen et al., 1940; Leimu &amp; Fischer, 2008; Hereford, 2009; Sanford &amp; Kelly, 2010). Research on local adaptation is often motivated by a space for time substitution: if environments change, such that a given population of a species experience novel conditions to which it is maladapted, genotypes locally adapted to these novel conditions may already exist elsewhere in environments similar to the future environments of the former population (Rellstab et al., 2016).</p>
+<p>Theory predicts that gene flow along environmental gradients in locally adapted systems provides genetic diversity within populations via the immigration of maladapted genotypes (Haldane, 1930; Kirkpatrick &amp; Barton, 1997; Barton, 2001; Polechová et al., 2009). Empirical evidence for this process often leverages variation in the spatial slope of selective gradients. For example, amphibian and insect populations have shown reduced antipredator defense or wrong camouflage the closer they are to populations lacking predators (Storfer &amp; Sih, 1998) or with alternate colored environment, respectively (Farkas et al., 2016). Tree populations from more climatically heterogeneous regions were more diverse in performance traits involved in local adaptation (Yeaman &amp; Jarvis, 2006).</p>
+<p>Thus local adaptation might play a key role in determining response to climate change due to immigration enhancing genetic diversity (Polechová et al., 2009; Kremer et al., 2012).</p>
+<p>The key to the space for time substitution is that the trait under selection along spatial selective gradients (e.g. climate) is also responding to a shift in selection through time (Polechová et al., 2009). Space for time substitution is largely untested Unfortunately there is still little empirical evidence that adaptation to temporal climate change is primarily determined by variants causing current local adaptation ( (Evans et al., 2025) but see (Kelly, 2022; Anstett et al., 2026)). Space-for-time substitutions may not predict climate change adaptation for several reasons. First, the climate gradients most important for changing selection may be misidentified in correlational studies since many environmental gradients are correlated with each other (Evans et al., 2025). Second, local adaptation may be determined by unknown interactions between climate and other (potentially static) aspects of environment like geology, constraining evolutionary rescue (Schiffers et al., 2012; Sekely et al., 2024). Conversely, dynamic biotic interactions that influence fitness may depend on climate in complex ways (HilleRisLambers et al., 2013), such that space for time substitutions break down. Third, if future climates are novel, no-analog, then space-for-time substitutions may involve erroneous extrapolations if organisms respond non-linearly to climate (Lasky et al., 2020).</p>
+<h3>IV. Architecture and molecular properties of future-selected variants</h3>
+<p>To predict population vulnerability to climate change and facilitate adaptation, researchers could benefit from knowing what alleles are adapted to which environments. But genomes are large and researchers are faced with long-lists of genes from forward genetic screens or natural variants in candidate genes. The eukaryotic genome is a diverse landscape of features subject to variable selection and recombination that may influence which loci are subject to climate change selection. Moving along the genome, mutations may be neutral, subject to strong purifying selection, under positive or balancing selection, with limited recombination leading to nonindependence and interactions among these forces (Hill &amp; Robertson, 1966; Excoffier &amp; Ray, 2008; Cutter &amp; Payseur, 2013). Which genes and variants are most likely to be adapted to future climates? By learning more about the properties of adaptive variants researchers may be able to develop informed priors and increase their efficiency in identifying these variants (Figure 4). Because some of the approaches below require advanced molecular techniques, they may be challenging to implement in every species.</p>
+<h3>Genetic architecture and adaptation to climate change</h3>
+<p>Conservation and breeding strategies can depend on the genetic architecture of climate changeselected variants. For example, breeding challenges differ depending on whether adaptive variants are large-effect and highly pleiotropic or small-effect and lowly pleiotropic (Razgour et al., 2023). The risks of maladaptation and a failure to adapt following environmental change (Figure 2, Q1) are heavily influenced by genetic architecture, e.g. polygenic versus oligogenic (Kardos &amp; Luikart, 2021; Terasaki Hart &amp; Wang, 2024). For management (Figure 2) the value of identifying specific future-adapted variants is greater if these are of large effect; smaller effect variants need not be identified individually if they can be tagged by markers in aggregate (Lasky et al. 2023).</p>
+<p>Theory and experiments on adaptation to new phenotypic optima/environments have found that the genetic architecture of adaptation varies substantially depending various factors (Long et al., 2015) and that the architecture of standing variation in traits under changing selection can determine the rate of adaptation (Orr &amp; Unckless, 2008). When adaptation lacks standing variation and requires new mutations, a small number of adaptive large effect variants may fix initially followed by a diminishing returns exponential series of smaller effect variants (Fisher, 1930; Orr, 2005). Alternatively, if standing variation exists many of these variants will likely fuel adaptation (Long et al., 2015). While polygenic standing variation may better sustain genetic variance across multiple rounds of selection (Kardos &amp; Luikart, 2021), it may also slow the speed of adaptation and increase extinction risks in some scenarios (Gomulkiewicz et al., 2010; Terasaki Hart &amp; Wang, 2024).</p>
+<p>Many plant traits involved in local adaptation to climate are thought to exhibit polygenic standing variation, such as flowering time (Buckler et al., 2009). However, there are common segregating large effect flowering time variants (Neto &amp; Hancock, 2023), suggesting a mixture of effect sizes may be important. A current gap is a lack of empirical knowledge about the genetic architecture of standing variation that might fuel adaptation to ongoing and future climate change.</p>
+<h3>Parallel adaptation to climate change</h3>
+<p>The genetic architecture of adaptation will also likely determine its predictability among different populations (Long et al., 2015; Bellagio &amp; Exposito-Alonso, 2026). Some studies show genome-wide signals of convergence in local climate adaptation (Yeaman et al., 2016; Rellstab et al., 2020; Artur &amp; Kajala, 2021; Bohutínská et al., 2021). Among 25 plant species, (Whiting et al., 2024) found that a particular subset of gene families were enriched for genotypeenvironment associations indicative of local adaptation. Alternatively, climate change adaptation might be less predictable. For example, the longitudinal study of Brassica (Franks et al., 2016) found little similarity in drought-selected loci between two populations. Climate change may be smaller in magnitude than the environmental differences in range-wide studies of local adaptation. Thus adaptation to climate change may at least initially be driven by smaller effect variants already segregating locally that may show little predictability among diverse populations.</p>
+<h3>Molecular basis of climate change adaptation</h3>
+<p>By identifying the molecular characteristics of future-selected variants, researchers may become more efficient and accurate in identifying such variants to use in plant improvement, assisted gene flow, and prediction models. Variation in molecular function may correspond to an axis from small effect low pleiotropy mutations to large effect high pleiotropy mutations. Thus information may be shared between study of the genetic architecture and molecular functional basis of climate change adaptation.</p>
+<p>New genomic assays are opening many windows into the molecular state and cellular processes of the genome (Schones &amp; Zhao, 2008; Ding et al., 2015). These data are enhancing our ability to understand the genotype-to-phenotype map, which can clarify why evolution is heterogeneous across the genome. Furthermore, by learning the genotype-to-phenotype map we may build better mechanistic predictions of genotype response to environment (Ramstein et al., 2026). Model systems already have functional genomic data to identify how selection changes across distinct variant types (Brunner et al., 2004; Zhang et al., 2012 Zhang et al., , 2023 Zhang et al., , 2024a;; Evans et al., 2014; Raxwal et al., 2020).</p>
+<p>An example question in molecular evolution is the relative importance to adaptation of cis-regulatory versus amino acid sequence evolution (Wray et al., 2003; Hoekstra &amp; Coyne, 2007). Popultion studies frequently test for selection in amino acid substitutions (Sabeti et al., 2007; Hancock et al., 2011; Lynch et al., 2024), and conserved non-coding, putative regulatory sequences (Jones et al., 2012; Lasky et al., 2014). For local adaptation, genotype-climate associations have been found to be enriched in non-synonymous (Hancock et al., 2011; Lasky et al., 2012) and genic variants (Gould et al., 2018; Lasky et al., 2018; Xu et al., 2026), but not in all plants (Pyhäjärvi et al., 2013). Thus species will likely differ in the architecture and molecular mode of climate change adaptation; future studies may reveal the causes of species differences (see below). Additionally of interest to climate adaptation are structural variants, especially inversions which may be important to local adaptation (Lowry &amp; Willis, 2010; Hämälä et al., 2021; Zhuang et al., 2026).</p>
+<p>Determining the importance of regulatory evolution in adaptation has been hindered by a lack of understanding of cis-regulatory code and identification of cis-regulatory sequence. For example, accessible chromatin represents potential sites for transcription factor binding, and if cis-regulatory evolution is important to climate adaptation, these accessible chromatin sites, identified by e.g. ATACseq (assay for transposase-accessible chromatin) may be enriched for future-adapted alleles. Alternate approaches can characterize polymorphisms in known, conserved transcription factor binding site sequence motifs (Franco-Zorrilla et al., 2014) and ChIP-seq directly assaying transcription factor binding sites (Fu et al., 2022), though the latter approach may be limited to model systems. Applying these approaches across diverse genotypes (Marand et al., 2025) and tissues/cell types (Zhang et al., 2024b) may help reveal the molecular basis of climatic adaptation.</p>
+<p>The genetic architecture of climate adaptation may be partly explained by gene interaction networks that determine the effect size and pleiotropy of mutations, e.g. genes central in networks may be more pleiotropic (Promislow, 2004) and subject to purifying selection (Fraser et al., 2003; Hahn &amp; Kern, 2005; Josephs et al., 2017). Some studies have found genes with climate-allele frequency associations tend to be central in networks (Hämälä et al., 2020; Whiting et al., 2024). By contrast (Des Marais et al., 2017), found that genes with evidence of cold adaptation were central while those involved in drought adaptation in Arabidopsis were peripheral, potentially due to the phenotypic distance between optima along different climate gradients (Hämäla et al. 2020). Whether future climate change altered phenotypic optima will involve major shifts, selecting for pleiotropic mutations central to molecular networks, or a series of minor shifts, selecting for peripheral mutations, is unknown.</p>
+<p>Genes conserved across millions of years of evolution may seem unlikely to be good candidates for adaptation to rapid climate change. However, conserved genes can undergo repeated adaptive loss of function in similar environments in independent lineages or species (Monroe et al., 2016; Elfarargi et al., 2023; Lee et al., 2024). It is unclear to what degree existing genetic knowledge biases inflate the importance of such loci in the adaptation literature. There is often deep conservation of many genes with roles in abiotic stress (climate-related) responses (Liu et al., 2019), whether natural variation and climate adaptation preferentially target these genes is unknown. (Lopez et al., 2025) showed that conserved genes in Arabidopsis exhibited low allelic turnover over the last two centuries, perhaps due to overwhelming background selection. Empirical work that uses forward genetics approaches (e.g. GWAS and genome scans for adaptation) combined with experimental validation may be required to test these hypotheses. Comparative genomics could help answer this question by revealing the scale of conservation of genes under changing selection. Furthermore, the greater the role of conserved genes in climate adaptation, the more knowledge that can be transferred from one system to another to facilitate prediction of climate change adaptation in non-model species.</p>
+<h3>V. Community evolutionary genetics</h3>
+<p>Population conservation and breeding are best implemented in light of the relevant ecological community. Understanding genetics of climate change adaptation in diverse species is important given that multiple species often must be improved or conserved at the same time (Sgrò et al., 2011; Kremer et al., 2012; Aitken &amp; Whitlock, 2013). Conservation of landscape connectivity to promote gene flow and adaptation may benefit all community members, emphasizing the importance of the community unit (Cahill et al., 2017). Community conservation also presents an opportunity to evaluate the success of applied genetics across distinct species (i.e. actions in Figure 2). Low-cost genotyping now allows simultaneous study of the genomics of species in communities (Swenson &amp; Jones, 2017; O&#x27;Dwyer et al., 2025).</p>
+<p>To answer how will a given population change under future climates, and what should be done (Figure 2), studies of climate change adaptation in different community members may yield general conclusions to guide management. Communities offer opportunities to discover factors that determine the sources, genetic architecture, and molecular basis of future-adapted variants.</p>
+<p>For example, species within ecological communities likely differ in the genetic architecture of climate selected traits due to varied life history and demography, ultimately causing species differences in adaptation to climate. Applying a classic hypothesis: one species with standing polygenic variation before climate change may maintain genetic variance across rounds of consistent climate change directional selection, while an interacting species with oligogenic architecture for the same trait may rapidly fix the favored alleles and exhaust genetic variance (Barton &amp; Keightley, 2002). Evolutionary genomics of climate change adaptation in communities will help answer questions about: 1) evolution and demography of populations responding to environmental change, 2) community dynamics under environmental change, and 3) comparative genetics. While these topics can also be addressed using comparison of species from different communities, the importance of communities to conservation and ecosystem function suggests high utility for community genetics. strength of stabilizing selection on the trait optimum at a given point in time. Only the species with high rmax can sustain the cost of ongoing adaptation as climate undergoes a sustained shift through time (Lynch &amp; Lande, 1993).</p>
+<p>(2. B) The species differ in the scale of gene flow, which causes greater standing genetic variation within populations of the high gene flow species due to immigrant alleles better adapted elsewhere. The high gene flow species thus adapts faster to an abrupt climate change. Because the high gene flow species previously suffered from migration load but that is now overwhelmed by the advantage of faster adaptation, this species transiently dominates the community until the low gene flow species slowly adapts and catches up (Lasky, 2019).</p>
+<h3>Genetic factors determining response to climate change differ among species in a community</h3>
+<p>The impacts of climate change depend on at least two processes that likely differ among species: (1) how mean fitness changes across climate gradients (Chevin et al., 2010) and ( 2) adaptation following environmental change (Gomulkiewicz &amp; Holt, 1995).</p>
+<p>The first process may determine which species survive the initial climate shift, while the second may determine longer-term impacts on communities.</p>
+<p>Species and populations are likely to differ in immediate fitness effects of climate change. For example, when gene flow across environments is high or temporal climate fluctuations are large, generalists may be favored over local climate specialists (Gilchrist, 1995). Thus, interspecific differences in gene flow or lifespan may generate interspecific differences in fitness responses to temporal environmental change (Figure 5).</p>
+<p>Species may adapt to climate change at different rates for several reasons including the strength of selection, generation time, drift, and magnitude and architecture of standing variation. Generation time varies widely in communities (the asymmetry in generation time supports the hypothesis that hosts lag in coevolution against their parasites (Tooby, 1982)). For example, if host and shorter generation time parasite were both subject to changing climate selection, parasites may adapt faster, while hosts remain maladapted.</p>
+<p>Multiple processes vary among species in communities and if these control the magnitude and architecture of standing genetic variation, then researchers may be better able to predict species differences in adaptation to climate change. Gene flow may support standing variation, thus species differing in dispersal and pollination modes, and the rate of outcrossing, may differ in population diversity (Hamrick &amp; Godt, 1997). Mutation rates may differ among species, e.g. due to different generation times (Bergeron et al., 2023) or different effective population sizes that influence selection against deleterious mutator alleles, i.e. interspecific variation in the drift barrier (Lynch, 2011). By controlling the relative magnitude of these different potential sources of adaptive variants, species differences in life history may control the mechanisms and speed of adaptation to climate change. Community studies allow a test of these hypotheses.</p>
+<h3>Species population genetic differences may shape community responses to climate change</h3>
+<p>An implication of interspecific variation in adaptation to climate change is that climate change will induce shifts in community composition and ecosystem function (Turcotte et al., 2012; Pantel et al., 2015). In an extreme example, populations of some species may go extinct while others persist due to successful adaptation to novel climates. In particular, community inversion (when species reverse in relative abundance) may be likely whenever there is a negative relationship between census population size under stable climate and genetic diversity in the trait under changing selection (which determines the rate of adaptation to climate change), or, alternatively, a positive relationship between census population size and the level of adaptation/specialization to local climates (as opposed to generalism/plasticity). The former may be true because of interspecific variation in gene flow and migration load as in (Lasky, 2019) or when communities are dominated by low-genetic diversity species that have recently expanded ranges and populations like clonal invasive plants (Mounger et al., 2021).</p>
+<p>There have been few empirical studies of the genomics of adaptation in communities but there are many opportunities (Marden et al., 2017). Communities like the forest trees of North America have existing large scale demographic time series available (Tinkham et al., 2018) that could be paired with community-wide evolutionary genomic investigations of climate change.</p>
+<h3>Comparative population genomics of climate change in ecological communities</h3>
+<p>To draw general conclusions about the architecture and molecular basis of climate change adaptation, evidence is needed from a wide range of species. Because species in communities often cooccur across many locations (Wallace, 1876) likely due to similarity in climatic niche and biogeographic history, researchers might use communities to dissect how species differences influence population genomic patterns. Key parameters in population genetic models exhibit dramatic variation among species within a community, allowing empirical study of how these parameters influence population genetics. By studying species with similar demographic histories and ecologies (e.g. perennial grasses, forest trees), researchers could potentially gain power for comparative genomic study of how specific aspects of life history, physiology, or genome biology shape population genetics (Xue &amp; Hickerson, 2017).</p>
+<p>What determines levels of standing genetic variation among species (Nevo et al., 1984) remains poorly understood empirically (Crow, 2008; Leffler et al., 2012). For example, published meta-analyses indicate greater neutral diversity in arthropod compared to chordate animals and in outcrossing versus selfing plants (Leffler et al., 2012). In animals, smaller propagule size associated with higher genomic diversity (Romiguier et al., 2014). In plants, a synthesis of recent genomic data is needed to understand predictors of diversity (Hamrick &amp; Godt, 1997).</p>
+<h3>VI. Longitudinal sampling and experimental validation</h3>
+<p>Much of the study of climate adaptation genetics has heretofore been indirect and observational. Using single snapshots of population genomic composition for inference about past changes in selection has known limitations and major weaknesses. While the availability of sequence data from plant populations has exploded (Gaut et al., 2026); sequences per se are generally not limiting to this field. Instead, what is missing are time series for observing responses to temporal climate changes and experimental validation of evolutionary genetic inferences. These approaches allow direct observation of population responses to climatic shifts and rigorous experimental validation of inferences about the questions highlighted above.</p>
+<h3>Longitudinal sampling of populations</h3>
+<p>To observe evolutionary responses to climate change and effects on ecology researchers will need time series of samples for genotype and phenotype. Even better is pairing these data with germplasm for experiments. Multi-year common garden experiments can demonstrate the potential for changing selection (Villoutreix et al., 2025). However, there have been few studies in natural plant populations with multi-year sampling, those that exist have only approximately a decade of annual sampling at the longest (Kelly, 2022; Anstett et al., 2026).</p>
+<p>Future discoveries will depend on longitudinal/time-series sampling efforts that start right now. For evolutionary biologists and ecologists, your favorite population(s)&#x27; response to climate change can be best understood in light of stored samples that can be gathered right now. These efforts face structural limitations. Resources are required to bank tissues, nucleic acids, or seeds, but society and institutions often do not prioritize long-term visions for research. Seeds may be among the simplest to store, a notable effort being Project Baseline, which longitudinally samples seeds for hundreds of populations of &gt;60 plant species (Etterson et al., 2016).</p>
+<p>For the many species, regions, and populations for which such resources are not currently or immediately available, herbarium specimens represent a vast resource of plant response to climate change (Lopez et al., 2020; Heberling, 2021; Burbano &amp; Gutaker, 2023). Expanding this work is potentially powerful given that climates have already changed substantially over the last century (the period most well represented in herbaria) and many species have shown changing traits like phenology (Menzel et al., 2006), suggesting potential for underlying genetic change. However, herbarium collections have documented biases, meaning their sampling through time and space is not ideal (Daru et al., 2018).</p>
+<h3>Experimental validation</h3>
+<p>To demonstrate that a given allele is adapted to specific climates, it should be experimentally tested free of confounding variation in the genomic background and under ecologically relevant conditions (Barrett &amp; Hoekstra, 2011). Generating isogenic genotypes for experiments can be challenging when breeding is difficult and generation times long. Nevertheless, there are examples of testing genomic inferences of climate adaptation in isogenic lines in e.g. Arabidopsis and maize (Ferrero-Serrano et al., 2022; Barnes et al., 2022; Lee et al., 2024; Luo et al., 2025) Alternatively, to demonstrate that a given genome is adapted to specific climates, different natural genotypes can be experimentally tested across climates (as in forestry provenance trials). Genome-wide inferences and predictions of climate adaptation can be tested in this way (Lasky et al., 2015; Gienapp et al., 2017; Browne et al., 2019; McLaughlin et al., 2025; Li et al., 2025; Verrico et al., 2025), even if knowledge about which specific loci contribute remains murky. In many cases, these genome-wide predictions may be sufficient for identification of vulnerable genotypes/populations or optimal genotypes for specific climates (Figure 2).</p>
+<p>Unfortunately, most recent studies that seek to infer the genomic basis of climate adaptation do not test inferences with experiments. Instead, inferences are frequently based on genome scans (such as genotype-environment associations) alone, with no experiments. Genome scans and genotype-environment associations have become easy to implement, but these approaches typically generate many hypotheses that need to be tested. Without experiments it can be difficult to know the value of predictions of climate change impacts, regardless of the putative sophistication of modeling.</p>
+<p>By contrast, molecular plant biologists frequently show effects of mutations at specific genes on traits thought to play a role in climate adaptation. However, such studies are often limited by a lack of testing in ecologically relevant conditions. Instead, an integrative approach that links reverse and forward genetics perspectives may be best for building up specific knowledge about true climate-adapted variants that can be deployed for breeding, plant improvement or targeted assisted gene flow (Lasky et al., 2023).</p>
+<h3>VII. Conclusion</h3>
+<p>Climate change is a grave threat to natural and agricultural plants. Adaptive evolutionary change may ameliorate some of this threat, but to what degree? There have been too few longitudinal studies of adaptation to the climate change that has already occurred to provide empirical answers. Humans may facilitate adaptation to climate change, but uncertainties about the best approaches remain. By identifying the evolutionary processes maintaining future-selected alleles, humans can better design actions to conserve their diversity and ensure future availability. Furthermore, by uncovering the architecture and molecular basis of climate change adaptation, researchers can better predict climate change adaptation and design interventions like breeding and conservation. These are research priorities for experiments and data collection to discover the best paths for managing and predicting evolutionary adaptation to climate change.</p>
+<h3>Acknowledgements</h3>
+<p>I thank Seema Sheth, Diana Gamba, Erica Lawrence-Paul, and Kathryn Turner for constructive comments. I thank three anonymous reviewers for comments. Funding was provided by NIH award R35GM138300.</p>
+<h3>References</h3>
+<p>Aitken Sally N, Whitlock Michael C. 2013. Assisted Gene Flow to Facilitate Local Adaptation to Climate Change. Annual Review of Ecology, Evolution, and Systematics 44: 367-388.</p>
+<p>Anderson Jill T, DeMarche Megan L, Denney Derek A, Breckheimer Ian, Santangelo James, Wadgymar Susana M. 2025. Adaptation and gene flow are insufficient to rescue a montane plant under climate change. Science 388: 525-531.</p>
+<p>Anderson Jill T, Lee Cheng-Ruei, Mitchell-Olds T. 2011a. Life history QTLs and natural selection on flowering time in Boechera stricta, a perennial relative of Arabidopsis. Evolution; international journal of organic evolution 65: 771-787.</p>
+<p>Anderson JT, Song B-H. 2020. Plant adaptation to climate change-Where are we? Journal of Systematics and Evolution 58: 533-545.</p>
+<p>Anderson JT, Willis JH, Mitchell-Olds T. 2011b. Evolutionary genetics of plant adaptation. Trends in Genetics 27: 258-266.</p>
+<p>Anstett DN, Anstett J, Sheth SN, Moxley D, Jahani M, Huang K, Todesco M, Jordan R, Lazaro-Guevara JM, Rieseberg LH, et al. 2026. Rapid evolution predicts demographic recovery after extreme drought. Science 391: 1172-1176.</p>
+<p>Anstett DN, Branch HA, Angert AL. 2021. Regional differences in rapid evolution during severe drought. Evolution Letters 5: 130-142.</p>
+<p>Argueso CT, Assmann SM, Birnbaum KD, Chen S, Dinneny JR, Doherty CJ, Eveland AL, Friesner J, Greenlee VR, Law JA, et al. 2019. Directions for research and training in plant omics: Big Questions and Big Data. Plant Direct 3: e00133.</p>
+<p>Artur MAS, Kajala K. 2021. Convergent evolution of gene regulatory networks underlying plant adaptations to dry environments. Plant, Cell &amp; Environment 44: 3211-3222.</p>
+<p>Atkins KE, Travis JMJ. 2010. Local adaptation and the evolution of species&#x27; ranges under climate change. Journal of Theoretical Biology 266: 449-457.</p>
+<p>Austen EJ, Rowe L, Stinchcombe JR, Forrest JRK. 2017. Explaining the apparent paradox of persistent selection for early flowering. New Phytologist 215: 929-934.</p>
+<p>Bari A, Street K, Mackay M, Endresen DTF, De Pauw E, Amri A. 2012. Focused identification of germplasm strategy (FIGS) detects wheat stem rust resistance linked to environmental variables. Genetic Resources and Crop Evolution 59: 1465-1481.</p>
+<p>Barnes AC, Rodríguez-Zapata F, Juárez-Núñez KA, Gates DJ, Janzen GM, Kur A, Wang L, Jensen SE, Estévez-Palmas JM, Crow TM, et al. 2022. An adaptive teosinte mexicana introgression modulates phosphatidylcholine levels and is associated with maize flowering time. Proceedings of the National Academy of Sciences 119: e2100036119.</p>
+<p>Barrett RDH, Hoekstra HE. 2011. Molecular spandrels: tests of adaptation at the genetic level. Nature Reviews Genetics 12: 767-780.</p>
+<p>Barton NH. 2001. Adaptation at the edge of a species&#x27; range. Special Publication-British Ecological Society 14: 365-392.</p>
+<p>Barton NH, Keightley PD. 2002. Multifactorial genetics: Understanding quantitative genetic variation. Nature Reviews Genetics 3: 11-21.</p>
+<p>Baucom RS. 2019. Evolutionary and ecological insights from herbicide-resistant weeds: what have we learned about plant adaptation, and what is left to uncover? New Phytologist 223: 68- 82. Bay RA, Harrigan RJ, Underwood VL, Gibbs HL, Smith TB, Ruegg K. 2018. Genomic signals of selection predict climate-driven population declines in a migratory bird. Science 359: 83-86.</p>
+<p>Bay RA, Rose N, Barrett R, Bernatchez L, Ghalambor CK, Lasky JR, Brem RB, Palumbi SR, Ralph P. 2017. Predicting Responses to Contemporary Environmental Change Using Evolutionary Response Architectures. The American Naturalist 189: 463-473.</p>
+<p>Beck SV, May SA, Kess T, Bradbury IR, Lozada-Soto EA, Wellenreuther M. 2025. Applying Genomic Offsets to Breeding Programmes: Bridging Evolutionary Insights With Practical Applications. Evolutionary Applications 18: e70155.</p>
+<p>Bell G, Gonzalez A. 2009. Evolutionary rescue can prevent extinction following environmental change. Ecology Letters 12: 942-948.</p>
+<p>Bellagio T, Exposito-Alonso M. 2026. Polygenic and monogenic adaptation drive evolutionary rescue at different magnitudes of environmental change. Journal of Heredity 117: 1073-1086.</p>
+<p>Bergeron LA, Besenbacher S, Zheng J, Li P, Bertelsen MF, Quintard B, Hoffman JI, Li Z, St.</p>
+<p>Leger J, Shao C, et al. 2023. Evolution of the germline mutation rate across vertebrates. Nature 615: 285-291.</p>
+<p>Bitter MC, Schmidt P, Petrov D. 2026. Common, consequential, and actively maintained: a neo-balance view of genetic variation. EcoEvoRxiv.</p>
+<p>Bohutínská M, Vlček J, Yair S, Laenen B, Konečná V, Fracassetti M, Slotte T, Kolář F. 2021. Genomic basis of parallel adaptation varies with divergence in Arabidopsis and its relatives. Proceedings of the National Academy of Sciences 118: e2022713118.</p>
+<p>Brachi B, Filiault DL, Pisupati R, Dahan-Meir T, Igolkina A, Anastasio A, Box MS, Duncan S, Karasov TL, Kerdaffrec E, et al. 2025. Life-history trade-offs explain local adaptation in Arabidopsis thaliana. eLife 14.</p>
+<p>Browne L, Wright JW, Fitz-Gibbon S, Gugger PF, Sork VL. 2019. Adaptational lag to temperature in valley oak (Quercus lobata) can be mitigated by genome-informed assisted gene flow. Proceedings of the National Academy of Sciences of the United States of America 116: 25179-25185.</p>
+<p>Brunner AM, Busov VB, Strauss SH. 2004. Poplar genome sequence: functional genomics in an ecologically dominant plant species. Trends in Plant Science 9: 49-56.</p>
+<p>Buckler ES, Holland JB, Bradbury PJ, Acharya CB, Brown PJ, Browne C, Ersoz E, Flint- Garcia S, Garcia A, Glaubitz JC, et al. 2009. The Genetic Architecture of Maize Flowering Time. Science 325: 714-718.</p>
+<p>Bull JJ. 1987. Evolution of Phenotypic Variance. Evolution 41: 303-315.</p>
+<p>Burbano HA, Gutaker RM. 2023. Ancient DNA genomics and the renaissance of herbaria. Science 382: 59-63.</p>
+<p>Burgarella C, Barnaud A, Kane NA, Jankowski F, Scarcelli N, Billot C, Vigouroux Y, Berthouly-Salazar C. 2019. Adaptive Introgression: An Untapped Evolutionary Mechanism for Crop Adaptation. Frontiers in Plant Science 10.</p>
+<p>Burgman MA, Ferson S, Akçakaya HR. 1993. Risk assessment in conservation biology. Springer Science &amp; Business Media.</p>
+<p>Cahill AE, De Jode A, Dubois S, Bouzaza Z, Aurelle D, Boissin E, Chabrol O, David R, Egea E, Ledoux J-B, et al. 2017. A multispecies approach reveals hot spots and cold spots of diversity and connectivity in invertebrate species with contrasting dispersal modes. Molecular Ecology 26: 6563-6577.</p>
+<p>Capblancq T, Forester BR. 2021. Redundancy analysis: A Swiss Army Knife for landscape genomics. Methods in Ecology and Evolution 12: 2298-2309.</p>
+<p>Caproni L, Lakew BF, Kassaw SA, Miculan M, Ahmed JS, Grazioli S, Kidane YG, Fadda C, Pè ME, Dell&#x27;Acqua M. 2023. The genomic and bioclimatic characterization of Ethiopian barley (Hordeum vulgare L.) unveils challenges and opportunities to adapt to a changing climate. Global Change Biology 29: 2335-2350.</p>
+<p>Cattivelli L, Rizza F, Badeck F-W, Mazzucotelli E, Mastrangelo AM, Francia E, Marè C, Tondelli A, Stanca AM. 2008. Drought tolerance improvement in crop plants: An integrated view from breeding to genomics. Field Crops Research 105: 1-14.</p>
+<p>Cavender-Bares J, G. Fontes C, Pinto-Ledezma J. 2020. Open questions in understanding the adaptive significance of plant functional trait variation within a single lineage. New Phytologist 227: 659-663.</p>
+<p>Chapman SC, Chakraborty S, Dreccer MF, Howden SM. 2012. Plant adaptation to climate change-opportunities and priorities in breeding. Crop &amp; Pasture Science 63: 251-268.</p>
+<p>Chevin L-M, Collins S, Lefèvre F. 2013. Phenotypic plasticity and evolutionary demographic responses to climate change: taking theory out to the field. Functional Ecology 27: 967-979.</p>
+<p>Chevin L-M, Lande R, Mace GM. 2010. Adaptation, Plasticity, and Extinction in a Changing Environment: Towards a Predictive Theory. PLOS Biology 8: e1000357.</p>
+<p>Clark EI, Moore MA, Khoury CK, Hulke BS, Kane NC, Elmendorf SC. 2026. Climate drives variation in optimal phenology: 46 years of multi-environment trials in sunflower. New Phytologist 249: 1527-1541.</p>
+<p>Clausen J, Keck DD, Hiesey WM. 1940. Experimental Studies on the Nature of Species. I. Effect of Varied Environments on Western North American Plants. Carnegie Institution of Washington Publication No. 520. Washington, DC.</p>
+<p>Conner J, Via S. 1993. Patterns of Phenotypic and Genetic Correlations among Morphological and Life-History Traits in Wild Radish, Raphanus raphanistrum. Evolution 47: 704-711.</p>
+<p>Cook LM, Saccheri IJ. 2013. The peppered moth and industrial melanism: evolution of a natural selection case study. Heredity 110: 207-212.</p>
+<p>Cooper M, Messina CD. 2022. Breeding crops for drought-affected environments and improved climate resilience. The Plant Cell 35: 162-186.</p>
+<p>Crow JF. 2008. Mid-Century Controversies in Population Genetics. Annual Review of Genetics 42: 1-16.</p>
+<p>Cutter AD, Payseur BA. 2013. Genomic signatures of selection at linked sites: unifying the disparity among species. Nature Reviews Genetics 14: 262-274.</p>
+<p>Daru BH, Park DS, Primack RB, Willis CG, Barrington DS, Whitfeld TJS, Seidler TG, Sweeney PW, Foster DR, Ellison AM, et al. 2018. Widespread sampling biases in herbaria revealed from large-scale digitization. New Phytologist 217: 939-955.</p>
+<p>Dauphin B, Rellstab C, Schmid M, Zoller S, Karger DN, Brodbeck S, Guillaume F, Gugerli F. 2021. Genomic vulnerability to rapid climate warming in a tree species with a long generation time. Global Change Biology 27: 1181-1195.</p>
+<p>Delph LF, Kelly JK. 2014. On the importance of balancing selection in plants. New Phytologist 201: 45-56.</p>
+<p>Dempewolf H, Baute G, Anderson J, Kilian B, Smith C, Guarino L. 2017. Past and Future Use of Wild Relatives in Crop Breeding. Crop Science 57: 1070-1082.</p>
+<p>Depardieu C, Gérardi S, Nadeau S, Parent GJ, Mackay J, Lenz P, Lamothe M, Girardin MP, Bousquet J, Isabel N. 2021. Connecting tree-ring phenotypes, genetic associations and transcriptomics to decipher the genomic architecture of drought adaptation in a widespread conifer. Molecular Ecology 30: 3898-3917.</p>
+<p>Des Marais DL, Guerrero RF, Lasky JR, Scarpino SV. 2017. Topological features of a gene co-expression network predict patterns of natural diversity in environmental response. Proceedings of the Royal Society B: Biological Sciences 284.</p>
+<p>Ding Y, Kwok CK, Tang Y, Bevilacqua PC, Assmann SM. 2015. Genome-wide profiling of in vivo RNA structure at single-nucleotide resolution using structure-seq. Nature Protocols 10: 1050-1066.</p>
+<p>Domínguez CA, Dirzo R. 1995. Rainfall and flowering synchrony in a tropical shrub: Variable selection on the flowering time ofErythroxylum havanense. Evolutionary Ecology 9: 204-216.</p>
+<p>Dorigatti I, McCormack C, Nedjati-Gilani G, Ferguson NM. 2018. Using Wolbachia for Dengue Control: Insights from Modelling. Trends in Parasitology 34: 102-113.</p>
+<p>Elfarargi AF, Gilbault E, Döring N, Neto C, Fulgione A, Weber APM, Loudet O, Hancock AM. 2023. Genomic Basis of Adaptation to a Novel Precipitation Regime. Molecular Biology and Evolution 40: msad031.</p>
+<p>Etterson JR, Franks SJ, Mazer SJ, Shaw RG, Gorden NLS, Schneider HE, Weber JJ, Winkler KJ, Weis AE. 2016. Project Baseline: An unprecedented resource to study plant evolution across space and time. American Journal of Botany 103: 164-173.</p>
+<p>Evans MEK, Adler PB, Angert AL, Dey SMN, Girardin MP, Heilman KA, Klesse S, Perret DL, Sax DF, Sheth SN, et al. 2025. Reconsidering space-for-time substitution in climate change ecology. Nature Climate Change 15: 809-812.</p>
+<p>Evans LM, Slavov GT, Rodgers-Melnick E, Martin J, Ranjan P, Muchero W, Brunner AM, Schackwitz W, Gunter L, Chen J-G, et al. 2014. Population genomics of Populus trichocarpa identifies signatures of selection and adaptive trait associations. Nat Genet 46: 1089- 1096.</p>
+<p>Excoffier L, Ray N. 2008. Surfing during population expansions promotes genetic revolutions and structuration. Trends in Ecology &amp; Evolution 23: 347-351.</p>
+<p>Exposito-Alonso M, Burbano HA, Bossdorf O, Nielsen R, Weigel D. 2019. Natural selection on the Arabidopsis thaliana genome in present and future climates. Nature 573: 126-129.</p>
+<p>Farkas TE, Mononen T, Comeault AA, Nosil P. 2016. Observational evidence that maladaptive gene flow reduces patch occupancy in a wild insect metapopulation. Evolution 70: 2879-2888.</p>
+<p>Ferrero-Serrano Á, Sylvia MM, Forstmeier PC, Olson AJ, Ware D, Bevilacqua PC, Assmann SM. 2022. Experimental demonstration and pan-structurome prediction of climate- associated riboSNitches in Arabidopsis. Genome Biology 23: 101.</p>
+<p>Fisher RA. 1930. The genetical theory of natural selection. Oxford: Clarendon Press.</p>
+<p>Flood PJ, Hancock AM. 2017. The genomic basis of adaptation in plants. Current Opinion in Plant Biology 36: 88-94.</p>
+<p>Franco-Zorrilla JM, López-Vidriero I, Carrasco JL, Godoy M, Vera P, Solano R. 2014. DNA-binding specificities of plant transcription factors and their potential to define target genes. Proceedings of the National Academy of Sciences of the United States of America 111: 2367- 2372.</p>
+<p>Franks SJ, Kane NC, O&#x27;Hara NB, Tittes S, Rest JS. 2016. Rapid genome-wide evolution in Brassica rapa populations following drought revealed by sequencing of ancestral and descendant gene pools. Molecular Ecology: 3622-3631.</p>
+<p>Franks SJ, Sim S, Weis AE. 2007. Rapid evolution of flowering time by an annual plant in response to a climate fluctuation. Proceedings of the National Academy of Sciences 104: 1278- 1282.</p>
+<p>Fraser HB, Wall DP, Hirsh AE. 2003. A simple dependence between protein evolution rate and the number of protein-protein interactions. BMC Evolutionary Biology 3: 11.</p>
+<p>Fu L-Y, Zhu T, Zhou X, Yu R, He Z, Zhang P, Wu Z, Chen M, Kaufmann K, Chen D. 2022. ChIP-Hub provides an integrative platform for exploring plant regulome. Nature Communications 13: 3413.</p>
+<p>Gaitán-Espitia JD, Hobday AJ. 2021. Evolutionary principles and genetic considerations for guiding conservation interventions under climate change. Global Change Biology 27: 475-488.</p>
+<p>Gamba D, Vahsen ML, Maxwell TM, Pirtel N, Romero S, Ee JJV, Penn A, Das A, Ben- Zeev R, Baughman O, et al. 2025. Local adaptation to climate facilitates a global invasion. Nature Communications: 2024.09.12.612725.</p>
+<p>Gaut BS, Wright SI, Wang T, Morrell PL. 2026. What has population genomics told us about the dynamics of selection and plant adaptation? Molecular Biology and Evolution 43: msag171.</p>
+<p>Geber MA, Griffen LR. 2003. Inheritance and Natural Selection on Functional Traits. International Journal of Plant Sciences 164: S21-S42.</p>
+<p>Gienapp P, Fior S, Guillaume F, Lasky JR, Sork VL, Csilléry K. 2017. Genomic Quantitative Genetics to Study Evolution in the Wild. Trends in Ecology &amp; Evolution 32: 897- 908. Gilchrist GW. 1995. Specialists and Generalists in Changing Environments. I. Fitness Landscapes of Thermal Sensitivity. The American Naturalist 146: 252-270.</p>
+<p>Gomulkiewicz R, Holt RD. 1995. When does Evolution by Natural Selection Prevent Extinction? Evolution 49: 201-207.</p>
+<p>Gomulkiewicz R, Holt RD, Barfield M, Nuismer SL. 2010. Genetics, adaptation, and invasion in harsh environments. Evolutionary Applications 3: 97-108.</p>
+<p>Gould BA, Chen Y, Lowry DB. 2018. Gene regulatory divergence between locally adapted ecotypes in their native habitats. Molecular Ecology 27: 4174-4188.</p>
+<p>Groen SC, Purugganan MD. 2016. Systems genetics of plant adaptation to environmental stresses. American Journal of Botany 103: 2019-2021.</p>
+<p>Hahn MW, Kern AD. 2005. Comparative Genomics of Centrality and Essentiality in Three Eukaryotic Protein-Interaction Networks. Molecular Biology and Evolution 22: 803-806.</p>
+<p>Haldane JBS. 1930. A mathematical theory of natural and artificial selection.(Part VI, Isolation.). In: Mathematical Proceedings of the Cambridge Philosophical Society. Cambridge Univ Press, 220-230.</p>
+<p>Haldane JBS, Jayakar SD. 1963. Polymorphism due to selection of varying direction. Journal of Genetics 58: 237-242.</p>
+<p>Hall AE. 1992. Breeding for heat tolerance. Plant Breed. Rev 10: 129-168.</p>
+<p>Hall MC, Willis JH. 2006. Divergent selection on flowering time contributes to local adaptation in mimulus guttatus populations. Evolution 60: 2466-2477.</p>
+<p>Hämälä T, Gorton AJ, Moeller DA, Tiffin P. 2020. Pleiotropy facilitates local adaptation to distant optima in common ragweed (Ambrosia artemisiifolia). PLOS Genetics 16: e1008707.</p>
+<p>Hämälä T, Wafula EK, Guiltinan MJ, Ralph PE, dePamphilis CW, Tiffin P. 2021. Genomic structural variants constrain and facilitate adaptation in natural populations of Theobroma cacao, the chocolate tree. Proceedings of the National Academy of Sciences 118: e2102914118.</p>
+<p>Hamilton JA, Lexer C, Aitken SN. 2013. Genomic and phenotypic architecture of a spruce hybrid zone (Picea sitchensis × P. glauca). Molecular Ecology 22: 827-841.</p>
+<p>Hamilton JA, Miller JM. 2016. Adaptive introgression as a resource for management and genetic conservation in a changing climate. Conservation Biology 30: 33-41.</p>
+<p>Hammer G, Cooper M, Tardieu F, Welch S, Walsh B, Eeuwijk F van, Chapman S, Podlich D. 2006. Models for navigating biological complexity in breeding improved crop plants. Trends in Plant Science 11: 587-593.</p>
+<p>Hamrick JL, Godt MJW. 1997. Effects of life history traits on genetic diversity in plant species. Philosophical Transactions of the Royal Society of London. Series B: Biological Sciences 351: 1291-1298.</p>
+<p>Hancock AM, Brachi B, Faure N, Horton MW, Jarymowycz LB, Sperone FG, Toomajian C, Roux F, Bergelson J. 2011. Adaptation to Climate Across the Arabidopsis thaliana Genome. Science 334: 83-86.</p>
+<p>Heberling JM. 2021. Herbaria as Big Data Sources of Plant Traits. International Journal of Plant Sciences.</p>
+<p>Heer K, Behringer D, Piermattei A, Bässler C, Brandl R, Fady B, Jehl H, Liepelt S, Lorch S, Piotti A, et al. 2018. Linking dendroecology and association genetics in natural populations: Stress responses archived in tree rings associate with SNP genotypes in silver fir ( Abies alba Mill.). Molecular Ecology 27: 1428-1438.</p>
+<p>Hereford J. 2009. A Quantitative Survey of Local Adaptation and Fitness Trade-Offs. The American Naturalist 173: 579-588.</p>
+<p>Heslot N, Akdemir D, Sorrells ME, Jannink J-L. 2014. Integrating environmental covariates and crop modeling into the genomic selection framework to predict genotype by environment interactions. Theoretical and Applied Genetics 127: 463-480.</p>
+<p>Hill WG, Robertson A. 1966. The effect of linkage on limits to artificial selection. Genetics Research 8: 269-294.</p>
+<p>HilleRisLambers J, Harsch MA, Ettinger AK, Ford KR, Theobald EJ. 2013. How will biotic interactions influence climate change-induced range shifts? Annals of the New York Academy of Sciences 1297: 112-125.</p>
+<p>Hoban S, Kelley JL, Lotterhos KE, Antolin MF, Bradburd G, Lowry DB, Poss ML, Reed LK, Storfer A, Whitlock MC. 2016. Finding the Genomic Basis of Local Adaptation: Pitfalls, Practical Solutions, and Future Directions. The American Naturalist 188: 379-397.</p>
+<p>Hoekstra HE, Coyne JA. 2007. THE LOCUS OF EVOLUTION: EVO DEVO AND THE GENETICS OF ADAPTATION. Evolution 61: 995-1016.</p>
+<p>Housset JM, Nadeau S, Isabel N, Depardieu C, Duchesne I, Lenz P, Girardin MP. 2018. Tree rings provide a new class of phenotypes for genetic associations that foster insights into adaptation of conifers to climate change. The New Phytologist 218: 630-645.</p>
+<p>Humanes A, Bay L, Riginos C, Aguirre JD, Angilletta MJ, Aranda M, Baker AC, Baria- Rodriguez MV, Baums IB, Bhagooli R, et al. 2026. Accelerating coral assisted evolution to keep pace with climate change. Nature Reviews Biodiversity 2: 306-321.</p>
+<p>Jones FC, Grabherr MG, Chan YF, Russell P, Mauceli E, Johnson J, Swofford R, Pirun M, Zody MC, White S, et al. 2012. The genomic basis of adaptive evolution in threespine sticklebacks. Nature 484: 55-61.</p>
+<p>Joos F, Spahni R. 2008. Rates of change in natural and anthropogenic radiative forcing over the past 20,000 years. Proceedings of the National Academy of Sciences 105: 1425-1430.</p>
+<p>Josephs EB, Wright SI, Stinchcombe JR, Schoen DJ. 2017. The Relationship between Selection, Network Connectivity, and Regulatory Variation within a Population of Capsella grandiflora. Genome Biology and Evolution 9: 1099-1109.</p>
+<p>Kalisz S. 1986. Variable Selection on the Timing of Germination in Collinsia verna (Scrophulariaceae). Evolution 40: 479-491.</p>
+<p>Kardos M, Armstrong EE, Fitzpatrick SW, Hauser S, Hedrick PW, Miller JM, Tallmon DA, Funk WC. 2021. The crucial role of genome-wide genetic variation in conservation. Proceedings of the National Academy of Sciences of the United States of America 118: e2104642118.</p>
+<p>Kardos M, Luikart G. 2021. The Genetic Architecture of Fitness Drives Population Viability during Rapid Environmental Change. The American Naturalist 197: 511-525.</p>
+<p>Kawecki TJ, Ebert D. 2004. Conceptual issues in local adaptation. Ecology Letters 7: 1225- 1241.</p>
+<p>Kelly CA. 1992. Spatial and Temporal Variation in Selection on Correlated Life-History Traits and Plant Size in Chamaecrista fasciculata. Evolution 46: 1658-1673.</p>
+<p>Kelly JK. 2022. The genomic scale of fluctuating selection in a natural plant population. Evolution Letters 6: 506-521.</p>
+<p>Kirkpatrick M, Barton NH. 1997. Evolution of a Species&#x27; Range. The American Naturalist 150: 1-23.</p>
+<p>Kooyers NJ, Morioka KA, Colicchio JM, Clark KS, Donofrio A, Estill SK, Pascualy CR, Anderson IC, Hagler M, Cho C, et al. 2021. Population responses to a historic drought across the range of the common monkeyflower (Mimulus guttatus). American Journal of Botany 108: 284-296.</p>
+<p>Kremer A, Ronce O, Robledo-Arnuncio JJ, Guillaume F, Bohrer G, Nathan R, Bridle JR, Gomulkiewicz R, Klein EK, Ritland K, et al. 2012. Long-distance gene flow and adaptation of forest trees to rapid climate change. Ecology Letters 15: 378-392.</p>
+<p>Lang PLM, Erberich JM, Lopez L, Weiß CL, Fung HF, Latorre SM, Lasky JR, Burbano HA, Expósito-Alonso M, Bergmann DC. 2024. Century-long timelines of herbarium genomes predict plant stomatal response to climate change. Nature Ecology &amp; Evolution: 1-13.</p>
+<p>Langlet O. 1971. Two hundred years genecology. Taxon 20: 653-721.</p>
+<p>Láruson ÁJ, Fitzpatrick MC, Keller SR, Haller BC, Lotterhos KE. 2022. Seeing the forest for the trees: Assessing genetic offset predictions from gradient forest. Evolutionary Applications 15: 403-416.</p>
+<p>Lasky JR. 2019. Eco-evolutionary community turnover following environmental change. Evolutionary Applications 12: 1434-1448.</p>
+<p>Lasky JR, Des Marais DL, Lowry DB, Povolotskaya I, McKay JK, Richards JH, Keitt TH, Juenger TE. 2014. Natural variation in abiotic stress responsive gene expression and local adaptation to climate in Arabidopsis thaliana. Molecular Biology and Evolution 31: 2283-2296.</p>
+<p>Lasky JR, Des Marais DL, McKay JK, Richards JH, Juenger TE, Keitt TH. 2012. Characterizing genomic variation of Arabidopsis thaliana: the roles of geography and climate. Molecular Ecology 21: 5512-5529.</p>
+<p>Lasky JR, Forester BR, Reimherr M. 2018. Coherent synthesis of genomic associations with phenotypes and home environments. Molecular Ecology Resources 18: 91-106.</p>
+<p>Lasky JR, Hooten MB, Adler PB. 2020. What processes must we understand to forecast regional-scale population dynamics? Proceedings of the Royal Society B: Biological Sciences 287: 20202219.</p>
+<p>Lasky JR, Josephs EB, Morris GP. 2023. Genotype-environment associations to reveal the molecular basis of environmental adaptation. The Plant Cell 35: 125-138.</p>
+<p>Lasky JR, Upadhyaya HD, Ramu P, Deshpande S, Hash CT, Bonnette J, Juenger TE, Hyma K, Acharya C, Mitchell SE, et al. 2015. Genome-environment associations in sorghum landraces predict adaptive traits. Science Advances 1: e1400218.</p>
+<p>Le Corre V. 2005. Variation at two flowering time genes within and among populations of Arabidopsis thaliana: comparison with markers and traits. Molecular Ecology 14: 4181-4192.</p>
+<p>Lee G, Sanderson BJ, Ellis TJ, Dilkes BP, McKay JK, Ågren J, Oakley CG. 2024. A large- effect fitness trade-off across environments is explained by a single mutation affecting cold acclimation. Proceedings of the National Academy of Sciences 121: e2317461121.</p>
+<p>Leffler EM, Bullaughey K, Matute DR, Meyer WK, Ségurel L, Venkat A, Andolfatto P, Przeworski M. 2012. Revisiting an Old Riddle: What Determines Genetic Diversity Levels within Species? PLOS Biology 10: e1001388.</p>
+<p>Leimu R, Fischer M. 2008. A Meta-Analysis of Local Adaptation in Plants. PLoS ONE 3: e4010.</p>
+<p>Leroy T, Louvet J-M, Lalanne C, Le Provost G, Labadie K, Aury J-M, Delzon S, Plomion C, Kremer A. 2020. Adaptive introgression as a driver of local adaptation to climate in European white oaks. New Phytologist 226: 1171-1182.</p>
+<p>Levene H. 1953. Genetic Equilibrium When More Than One Ecological Niche is Available. The American Naturalist 87: 331-333.</p>
+<p>Li F, Gates DJ, Buckler ES, Hufford MB, Janzen GM, Rellán-Álvarez R, Rodríguez- Zapata F, Navarro JAR, Sawers RJH, Snodgrass SJ, et al. 2025. Environmental data provide marginal benefit for predicting climate adaptation. PLOS Genetics 21: e1011714.</p>
+<p>Liu Y, Dang P, Liu L, He C. 2019. Cold acclimation by the CBF-COR pathway in a changing climate: Lessons from Arabidopsis thaliana. Plant Cell Reports 38: 511-519.</p>
+<p>Long A, Liti G, Luptak A, Tenaillon O. 2015. Elucidating the molecular architecture of adaptation via evolve and resequence experiments. Nature Reviews Genetics 16: 567-582.</p>
+<p>Lopez L, Lang PLM, Marciniak S, Kistler L, Latorre SM, Haile A, Cerda EV, Gamba D, Xu Y, Woods P, et al. 2025. Museum genomics reveals temporal genetic stasis and global genetic diversity in Arabidopsis thaliana. Molecular Ecology In press: 2025.02.06.636844.</p>
+<p>Lopez L, Turner K g., Bellis E s., Lasky J r. 2020. Genomics of Natural History Collections for Understanding Evolution in the Wild. Molecular Ecology Resources 20: 1153-1160.</p>
+<p>Low-Décarie E, Kolber M, Homme P, Lofano A, Dumbrell A, Gonzalez A, Bell G. 2015. Community rescue in experimental metacommunities. Proceedings of the National Academy of Sciences: 201513125.</p>
+<p>Lowry DB, Willis JH. 2010. A Widespread Chromosomal Inversion Polymorphism Contributes to a Major Life-History Transition, Local Adaptation, and Reproductive Isolation. PLoS Biol 8: e1000500.</p>
+<p>Luo Y, Lorts CM, Lawrence-Paul E, Lasky JR. 2025. Experimental validation of genome- environment associations in Arabidopsis. Molecular Ecology In press: 2025.01.08.631904.</p>
+<p>Luong JC, Press DM, Holl KD. 2023. Lessons learned from an interdisciplinary evaluation of long-term restoration outcomes on 37 restored coastal grasslands in California. Biological Conservation 280: 109956.</p>
+<p>Lynch M. 2011. The Lower Bound to the Evolution of Mutation Rates. Genome Biology and Evolution 3: 1107-1118.</p>
+<p>Lynch M, Lande R. 1993. Evolution and extinction in response to environmental change. In: Kingsolver J, Kareiva P, eds. Biotic Interactions and Global Change. Sunderland, MA: Sinauer Associates, Inc, 234-250.</p>
+<p>Lynch M, Wei W, Ye Z, Pfrender M. 2024. The genome-wide signature of short-term temporal selection. Proceedings of the National Academy of Sciences 121: e2307107121.</p>
+<p>Machado HE, Bergland AO, Taylor R, Tilk S, Behrman E, Dyer K, Fabian DK, Flatt T, González J, Karasov TL, et al. 2021. Broad geographic sampling reveals the shared basis and environmental correlates of seasonal adaptation in Drosophila (M Nordborg, PJ Wittkopp, and M Nordborg, Eds). eLife 10: e67577.</p>
+<p>Macnair MR. 1987. Heavy metal tolerance in plants: A model evolutionary system. Trends in Ecology &amp; Evolution 2: 354-359.</p>
+<p>Marand AP, Jiang L, Gomez-Cano F, Minow MAA, Zhang X, Mendieta JP, Luo Z, Bang S, Yan H, Meyer C, et al. 2025. The genetic architecture of cell type-specific cis regulation in maize. Science 388: eads6601.</p>
+<p>Marden JH, Mangan SA, Peterson MP, Wafula E, Fescemyer HW, Der JP, dePamphilis CW, Comita LS. 2017. Ecological genomics of tropical trees: how local population size and allelic diversity of resistance genes relate to immune responses, cosusceptibility to pathogens, and negative density dependence. Molecular Ecology 26: 2498-2513.</p>
+<p>Martínez-Berdeja A, Stitzer MC, Taylor MA, Okada M, Ezcurra E, Runcie DE, Schmitt J. 2020. Functional variants of DOG1 control seed chilling responses and variation in seasonal life- history strategies in Arabidopsis thaliana. Proceedings of the National Academy of Sciences 117: 2526-2534.</p>
+<p>McKay JK, Christian CE, Harrison S, Rice KJ. 2005. &quot;How Local Is Local?&quot;-A Review of Practical and Conceptual Issues in the Genetics of Restoration. Restoration Ecology 13: 432- 440.</p>
+<p>McLaughlin C, Shi Y, Viswanathan V, Sawers RJH, Kemanian AR, Lasky JR. 2025. Maladaptation in cereal crop landraces following a soot-producing climate catastrophe. Nature Communications 16: 4289.</p>
+<p>McLeod KA, Scascitelli M, Vellend M. 2012. Detecting small-scale genotype-environment interactions in apomictic dandelion (Taraxacum officinale) populations. Journal of Evolutionary Biology 25: 1667-1675.</p>
+<p>Mead A, Beasley-Bennett JR, Bleich A, Fischer D, Flint S, Golightly J, Klopf SK, Kulbaba MW, Lasky JR, LeBoldus JM, et al. 2025. Variation in responses to temperature across admixed genotypes of Populus trichocarpa × P. balsamifera predict geographic shifts in regions where hybrids are favored. New Phytologist.</p>
+<p>Méndez-Vigo B, Castilla AR, Gómez R, Marcer A, Alonso-Blanco C, Picó FX. 2022. Spatiotemporal dynamics of genetic variation at the quantitative and molecular levels within a natural Arabidopsis thaliana population. Journal of Ecology 110: 2701-2716.</p>
+<p>Menzel A, Sparks TH, Estrella N, Koch E, Aasa A, Ahas R, Alm-Kübler K, Bissolli P, Braslavská O, Briede A, et al. 2006. European phenological response to climate change matches the warming pattern. Global Change Biology 12: 1969-1976.</p>
+<p>Monroe JG, McGovern C, Lasky JR, Grogan K, Beck J, McKay JK. 2016. Adaptation to warmer climates by parallel functional evolution of CBF genes in Arabidopsis thaliana. Molecular Ecology 25: 3632-3644.</p>
+<p>Mounger J, Ainouche ML, Bossdorf O, Cavé-Radet A, Li B, Parepa M, Salmon A, Yang J, Richards CL. 2021. Epigenetics and the success of invasive plants. Philosophical Transactions of the Royal Society B: Biological Sciences 376: 20200117.</p>
+<p>Nakamichi N. 2015. Adaptation to the Local Environment by Modifications of the Photoperiod Response in Crops. Plant and Cell Physiology 56: 594-604.</p>
+<p>Neto C, Hancock A. 2023. Genetic Architecture of Flowering Time Differs Between Populations With Contrasting Demographic and Selective Histories. Molecular Biology and Evolution 40: msad185.</p>
+<p>Nevo E, Beiles A, Ben-Shlomo R. 1984. The Evolutionary Significance of Genetic Diversity: Ecological, Demographic and Life History Correlates. In: Lecture Notes in Biomathematics. Evolutionary Dynamics of Genetic Diversity. Springer, Berlin, Heidelberg, 13-213.</p>
+<p>Noss RF. 1987. Corridors in Real Landscapes: A Reply to Simberloff and Cox. Conservation Biology 1: 159-164.</p>
+<p>Novikova SV, Oreshkova NV, Sharov VV, Kuzmin DA, Demidko DA, Bisirova EM, Zhirnova DF, Belokopytova LV, Babushkina EA, Krutovsky KV. 2024. Study of the Genetic Mechanisms of Siberian Stone Pine (Pinus sibirica Du Tour) Adaptation to the Climatic and Pest Outbreak Stresses Using Dendrogenomic Approach. International Journal of Molecular Sciences 25: 11767.</p>
+<p>Nutman AP, Bennett VC, Friend CRL, Van Kranendonk MJ, Chivas AR. 2016. Rapid emergence of life shown by discovery of 3,700-million-year-old microbial structures. Nature 537: 535-538.</p>
+<p>O&#x27;Dwyer JP, Lutz JA, Schappe T, Alegre D, Black AN, Grünwald NJ, Jones FA. 2025. Genomic demography predicts community dynamics in a temperate montane forest. Science 389: eadu6396.</p>
+<p>Olazcuaga L, Lincke B, DeLacey S, Durkee LF, Melbourne BA, Hufbauer RA. 2023. Population demographic history and evolutionary rescue: Influence of a bottleneck event. Evolutionary Applications 16: 1483-1495.</p>
+<p>O&#x27;Neil P. 1997. Natural Selection on Genetically Correlated Phenological Characters in Lythrum salicaria L. (Lythraceae). Evolution 51: 267-274.</p>
+<p>O&#x27;Neill G, Wang T, Ukrainetz N, Charleson L, McAuley L, Yanchuk A, Zedel S. 2017. A proposed climate-based seed transfer system for British Columbia. Prov. BC, Victoria. BC Tech. Rep. 099. www. for. gov. bc. ca/hfd/pubs/Docs/Tr/Tr099. htm.</p>
+<p>van Oppen MJH, Oliver JK, Putnam HM, Gates RD. 2015. Building coral reef resilience through assisted evolution. Proceedings of the National Academy of Sciences 112: 2307-2313.</p>
+<p>Orr HA. 2005. The genetic theory of adaptation: a brief history. Nature Reviews Genetics 6: 119-127.</p>
+<p>Orr HA, Unckless RL. 2008. Population Extinction and the Genetics of Adaptation. The American Naturalist 172: 160-169.</p>
+<p>Orr HA, Unckless RL. 2014. The Population Genetics of Evolutionary Rescue. PLOS Genetics 10: e1004551.</p>
+<p>Pantel JH, Duvivier C, Meester LD. 2015. Rapid local adaptation mediates zooplankton community assembly in experimental mesocosms. Ecology Letters 18: 992-1000.</p>
+<p>Pineau RM, Berchovich N, Rieseberg LH, Kreiner JM. 2025. The genomic response to drought across spatiotemporal scales in Amaranthus tuberculatus. : 2025.10.02.679894.</p>
+<p>Pineau RM, Bercovich N, Rieseberg LH, Kreiner JM. 2026. Genomic ancestry predicts rapid responses to drought across spatiotemporal scales. Proceedings of the National Academy of Sciences 123: e2531142123.</p>
+<p>Polechová J, Barton N, Marion G. 2009. Species&#x27; Range: Adaptation in Space and Time. The American Naturalist 174: E186-E204.</p>
+<p>Pors B, Werner PA. 1989. Individual Flowering Time in a Goldenrod (solidago Canadensis): Field Experiment Shows Genotype More Important Than Environment. American Journal of Botany 76: 1681-1688.</p>
+<p>Promislow DEL. 2004. Protein networks, pleiotropy and the evolution of senescence. Proceedings of the Royal Society of London. Series B: Biological Sciences 271: 1225-1234.</p>
+<p>Pujol B, Blanchet S, Charmantier A, Danchin E, Facon B, Marrot P, Roux F, Scotti I, Teplitsky C, Thomson CE, et al. 2018. The Missing Response to Selection in the Wild. Trends in Ecology &amp; Evolution 33: 337-346.</p>
+<p>Pyhäjärvi T, Hufford MB, Mezmouk S, Ross-Ibarra J. 2013. Complex Patterns of Local Adaptation in Teosinte. Genome Biology and Evolution 5: 1594-1609.</p>
+<p>Ramstein GP, Zhai J, Buckler ES, Tenaillon MI, Jannink J-L. 2026. Translating functional molecular knowledge into crop-breeding success. Nature Reviews Genetics 27: 797-812.</p>
+<p>Rathcke B, Lacey EP. 1985. Phenological patterns of terrestrial plants. Annual Review of Ecology and Systematics: 179-214.</p>
+<p>Raxwal VK, Ghosh S, Singh S, Katiyar-Agarwal S, Goel S, Jagannath A, Kumar A, Scaria V, Agarwal M. 2020. Abiotic stress-mediated modulation of the chromatin landscape in Arabidopsis thaliana. Journal of Experimental Botany 71: 5280-5293.</p>
+<p>Razgour O, Lasky JR, Capblancq T, Forester BR. 2023. Adaptive responses to the environment and environmental change. In: Applied Environmental Genomics. Clayton South, Australia: CSIRO Publishing, 156.</p>
+<p>Reid NM, Proestou DA, Clark BW, Warren WC, Colbourne JK, Shaw JR, Karchner SI, Hahn ME, Nacci D, Oleksiak MF, et al. 2016. The genomic landscape of rapid repeated evolutionary adaptation to toxic pollution in wild fish. Science 354: 1305-1308.</p>
+<p>Rellstab C, Dauphin B, Exposito-Alonso M. 2021. Prospects and limitations of genomic offset in conservation management. Evolutionary Applications 14: 1202-1212.</p>
+<p>Rellstab C, Zoller S, Sailer C, Tedder A, Gugerli F, Shimizu KK, Holderegger R, Widmer A, Fischer MC. 2020. Genomic signatures of convergent adaptation to Alpine environments in three Brassicaceae species. Molecular Ecology 29: 4350-4365.</p>
+<p>Rellstab C, Zoller S, Walthert L, Lesur I, Pluess AR, Graf R, Bodénès C, Sperisen C, Kremer A, Gugerli F. 2016. Signatures of local adaptation in candidate genes of oaks (Quercus spp.) with respect to present and future climatic conditions. Molecular Ecology 25: 5907-5924.</p>
+<p>Rhoné B, Defrance D, Berthouly-Salazar C, Mariac C, Cubry P, Couderc M, Dequincey A, Assoumanne A, Kane NA, Sultan B, et al. 2020. Pearl millet genomic vulnerability to climate change in West Africa highlights the need for regional collaboration. Nature Communications 11: 5274.</p>
+<p>Romiguier J, Gayral P, Ballenghien M, Bernard A, Cahais V, Chenuil A, Chiari Y, Dernat R, Duret L, Faivre N, et al. 2014. Comparative population genomics in animals uncovers the determinants of genetic diversity. Nature 515: 261-263.</p>
+<p>Sabeti PC, Varilly P, Fry B, Lohmueller J, Hostetter E, Cotsapas C, Xie X, Byrne EH, McCarroll SA, Gaudet R, et al. 2007. Genome-wide detection and characterization of positive selection in human populations. Nature 449: 913-918.</p>
+<p>Sanford E, Kelly MW. 2010. Local Adaptation in Marine Invertebrates. Annual Review of Marine Science 3: 509-535.</p>
+<p>Santangelo JS, Ness RW, Cohan B, Fitzpatrick CR, Innes SG, Koch S, Miles LS, Munim S, Peres-Neto PR, Prashad C, et al. 2022. Global urban environmental change drives adaptation in white clover. Science 375: 1275-1281.</p>
+<p>Savolainen O. 2011. Evolution. The genomic basis of local climatic adaptation. Science (New York, N.Y.) 334: 49-50.</p>
+<p>Schiffers K, Bourne EC, Lavergne S, Thuiller W, Travis JMJ. 2012. Limited evolutionary rescue of locally adapted populations facing climate change. Philosophical Transactions of the Royal Society B: Biological Sciences 368.</p>
+<p>Schones DE, Zhao K. 2008. Genome-wide approaches to studying chromatin modifications. Nature Reviews Genetics 9: 179-191.</p>
+<p>Sekely J, Marchelli P, Arana V, Dauphin B, Mattera MG, Pastorino M, Scotti I, Soliani C, Heer K, Opgenoorth L. 2024. Genomic responses to climate: Understanding local adaptation in the Andean tree species Nothofagus pumilio and implications for a changing world. Plants, People, Planet 6: 902-920.</p>
+<p>Sgrò CM, Lowe AJ, Hoffmann AA. 2011. Building evolutionary resilience for conserving biodiversity under climate change. Evolutionary Applications 4: 326-337.</p>
+<p>Shackelford N, Paterno GB, Winkler DE, Erickson TE, Leger EA, Svejcar LN, Breed MF, Faist AM, Harrison PA, Curran MF, et al. 2021. Drivers of seedling establishment success in dryland restoration efforts. Nature Ecology &amp; Evolution 5: 1283-1290.</p>
+<p>Sheth SN, Albano LJ, Blanchard C, Cook E, Diaz R, Gomez-Vega X, Kutella K, Moazed M, Patel M, Prange J, et al. 2026. Evolutionary Responses to Historic Drought across the Range of Scarlet Monkeyflower*. The American Naturalist 207: 135-155.</p>
+<p>Silander JA. 1979. Microevolution and Clone Structure in Spartina patens. Science 203: 658- 660.</p>
+<p>Sletvold N, M. Grindeland J. 2007. Fluctuating selection on reproductive timing in Digitalis purpurea. Oikos 116: 473-481.</p>
+<p>Sork VL. 2018. Genomic Studies of Local Adaptation in Natural Plant Populations. Journal of Heredity 109: 3-15.</p>
+<p>Spaak JW, Baert JM, Baird DJ, Eisenhauer N, Maltby L, Pomati F, Radchuk V, Rohr JR, Van den Brink PJ, De Laender F. 2017. Shifts of community composition and population density substantially affect ecosystem function despite invariant richness. Ecology Letters 20: 1315-1324.</p>
+<p>Stearns SC. 1989. Trade-Offs in Life-History Evolution. Functional Ecology 3: 259-268.</p>
+<p>Stebbins GL. 1959. The Role of Hybridization in Evolution. Proceedings of the American Philosophical Society 103: 231-251.</p>
+<p>Stewart SC, Schoen DJ. 1987. Pattern of Phenotypic Viability and Fecundity Selection in a Natural Population of Impatiens pallida. Evolution 41: 1290-1301.</p>
+<p>Storfer A, Sih A. 1998. Gene Flow and Ineffective Antipredator Behavior in a Stream-Breeding Salamander. Evolution 52: 558-565.</p>
+<p>Supple MA, Bragg JG, Broadhurst LM, Nicotra AB, Byrne M, Andrew RL, Widdup A, Aitken NC, Borevitz JO. 2018. Landscape genomic prediction for restoration of a Eucalyptus foundation species under climate change (DJ Kliebenstein, Ed.). eLife 7: e31835.</p>
+<p>Swenson NG, Jones FA. 2017. Community transcriptomics, genomics and the problem of species co-occurrence. Journal of Ecology 105: 563-568.</p>
+<p>Tellier A. 2019. Persistent seed banking as eco-evolutionary determinant of plant nucleotide diversity: novel population genetics insights. New Phytologist 221: 725-730.</p>
+<p>Terasaki Hart DE, Wang IJ. 2024. Genomic architecture controls multivariate adaptation to climate change. Global Change Biology 30: e17179.</p>
+<p>Terasaki Hart DE, Wang IJ. 2024. Genomic architecture controls multivariate adaptation to climate change. Global Change Biology 30: e17179.</p>
+<p>Tiezzi F, de los Campos G, Parker Gaddis KL, Maltecca C. 2017. Genotype by environment (climate) interaction improves genomic prediction for production traits in US Holstein cattle. Journal of Dairy Science 100: 2042-2056.</p>
+<p>Tinkham WT, Mahoney PR, Hudak AT, Domke GM, Falkowski MJ, Woodall CW, Smith AMS. 2018. Applications of the United States Forest Inventory and Analysis dataset: a review and future directions. Canadian Journal of Forest Research 48: 1251-1268.</p>
+<p>Tooby J. 1982. Pathogens, polymorphism, and the evolution of sex. Journal of Theoretical Biology 97: 557-576.</p>
+<p>Troth A, Puzey JR, Kim RS, Willis JH, Kelly JK. 2018. Selective trade-offs maintain alleles underpinning complex trait variation in plants. Science 361: 475-478.</p>
+<p>Turcotte MM, Corrin MSC, Johnson MTJ. 2012. Adaptive Evolution in Ecological Communities. PLOS Biology 10: e1001332.</p>
+<p>Uecker H, Otto SP, Hermisson J. 2014. Evolutionary Rescue in Structured Populations. The American Naturalist 183: E17-E35.</p>
+<p>Vavilov NI. 1951. The origin, variation, immunity and breeding of cultivated plants. LWW.</p>
+<p>Verrico BM, Capblancq T, Fitzpatrick MC, Keller SR. 2025. Reciprocal evaluation of genomic offset predictions of climate maladaptation with independent empirical datasets. The American Naturalist.</p>
+<p>Villoutreix R, Faure N, Glorieux C, Roux F. 2025. Predicting fitness in future climates: insights from temporally replicated field experiments in Arabidopsis thaliana. Evolution Letters 9: 392-407.</p>
+<p>Wallace AR. 1876. The geographical distribution of animals.</p>
+<p>Welch ME, Rieseberg LH. 2002. Habitat divergence between a homoploid hybrid sunflower species, Helianthus paradoxus (Asteraceae), and its progenitors. American Journal of Botany 89: 472-478.</p>
+<p>Whiting JR, Booker TR, Rougeux C, Lind BM, Singh P, Lu M, Huang K, Whitlock MC, Aitken SN, Andrew RL, et al. 2024. The genetic architecture of repeated local adaptation to climate in distantly related plants. Nature Ecology &amp; Evolution 8: 1933-1947.</p>
+<p>Whitney KD, Randell RA, Rieseberg LH. 2010. Adaptive introgression of abiotic tolerance traits in the sunflower Helianthus annuus. New Phytologist 187: 230-239.</p>
+<p>Wiggins G, McTighe J. 1998. What is backward design? Understanding by design 1: 7-19.</p>
+<p>Willi Y, Buskirk JV, Hoffmann AA. 2006. Limits to the Adaptive Potential of Small Populations. Annual Review of Ecology, Evolution, and Systematics 37: 433-458.</p>
+<p>Williams GC. 1957. Pleiotropy, Natural Selection, and the Evolution of Senescence. Evolution 11: 398-411.</p>
+<p>Wittmann MJ, Bergland AO, Feldman MW, Schmidt PS, Petrov DA. 2017. Seasonally fluctuating selection can maintain polymorphism at many loci via segregation lift. Proceedings of the National Academy of Sciences 114: E9932-E9941.</p>
+<p>Wray GA, Hahn MW, Abouheif E, Balhoff JP, Pizer M, Rockman MV, Romano LA. 2003. The Evolution of Transcriptional Regulation in Eukaryotes. Molecular Biology and Evolution 20: 1377-1419.</p>
+<p>Xu Y, Das A, Cruet-Burgos C, Morris GP, Lasky JR. 2026. Functional genomic map of local adaptation in sorghum to guide allele mining. : 2026.05.17.725773.</p>
+<p>Xue AT, Hickerson MJ. 2017. multi-dice: r package for comparative population genomic inference under hierarchical co-demographic models of independent single-population size changes. Molecular Ecology Resources 17: e212-e224.</p>
+<p>Yeaman S, Hodgins KA, Lotterhos KE, Suren H, Nadeau S, Degner JC, Nurkowski KA, Smets P, Wang T, Gray LK. 2016. Convergent local adaptation to climate in distantly related conifers. Science 353: 1431-1433.</p>
+<p>Yeaman S, Jarvis A. 2006. Regional heterogeneity and gene flow maintain variance in a quantitative trait within populations of lodgepole pine. Proceedings of the Royal Society B: Biological Sciences 273: 1587.</p>
+<p>Zhang Y, Dong Q, Wang Z, Liu Q, Yu H, Sun W, Cheema J, You Q, Ding L, Cao X, et al. 2024a. A fine-scale Arabidopsis chromatin landscape reveals chromatin conformation-associated transcriptional dynamics. Nature Communications 15: 3253.</p>
+<p>Zhang X, Marand AP, Yan H, Schmitz RJ. 2024b. scifi-ATAC-seq: massive-scale single-cell chromatin accessibility sequencing using combinatorial fluidic indexing. Genome Biology 25:</p>
+<p>Zhang W, Zhang T, Wu Y, Jiang J. 2012. Genome-Wide Identification of Regulatory DNA Elements and Protein-Binding Footprints Using Signatures of Open Chromatin in Arabidopsis. The Plant Cell 24: 2719-2731.</p>
+<p>Zhang S-Y, Zhao B-G, Shen Z, Mei Y-C, Li G, Dong F-Q, Zhang J, Chao Q, Wang B-C. 2023. Integrating ATAC-seq and RNA-seq to identify differentially expressed genes with chromatin-accessible changes during photosynthetic establishment in Populus leaves. Plant Molecular Biology 113: 59-74.</p>
+<p>Zhuang Z, Ferguson S, Mackinnon M, Burley J, Murray K, Borevitz J, Jones A. 2026. Complex Genomic Structural Variation Underlies Climate Adaptation across Eucalyptus species.</p>
+<p>Figure 1. Illustration of longitudinal sampling approaches for studying the genetics of adaptation to climate change. (A) gives higher confidence that environmental change was extreme enough for selection to occur, though often with few temporal windows sampled compared to (B) and (C). (B) and (C) may contain more information on continuous variation in genotype and population responses to climate. While (C) may cover a wide range of climatic variation, sampling is not randomized and with unknown biases.</p>
+<p>Figure 2. A key goal is to determine how populations will change under climate change (Q1) and those threatened (red) may then be targeted for mitigation with several tools (Q2): (2.1) assisted or conservation of natural gene flow, (2.2) conservation in situ of standing variation or mutational supply, and (2.3) breeding or genetic engineering. Determining threats (Q1) and choosing tools (Q2) can be done with evolutionary genetics knowledge of (I) future-adapted genotypes or alleles and (II) their sources and distributions.</p>
+<p>Figure 3. Competing hypotheses (A-D) for the sources of future-selected variants and conservation implications of these hypotheses being true. (B-C) Standing variation within populations in traits</p>
+<p>Figure 4. Some of the competing hypotheses (red versus blue in A-D) for the architecture and molecular properties of future-selected variants. Many hypotheses are left out due to space limitations. Mutations that underly traits selected under future climates may tend to have characteristics that can be learned from evolutionary genomic study. The conclusions of such studies can be important to informing breeding strategies, sustaining genetic variation under ongoing selection, and genomic prediction.</p>
+<p>Figure 5. Example scenarios of communities of species, each locally adapted along a climatic gradient, but where species differ in (1) fitness responses or (2) rate of adaptation to climate change. (1) The species differ in the strength of local adaptation, as defined as the fitness advantage of local versus foreign genotypes. The more closely locally adapted species is more sensitive to climate change. (2.A) The species differ in maximum fitness at low population density, rmax. Under the Lynch and Lande (1993) quantitative genetic model of adaptation to sustained environmental change, populations avoid extinction if the rate of environmental change remains below a critical level 𝑛 ! = 𝜎 &quot; # $2𝑟 $%&amp; /𝜎 &#x27; # where 𝜎 &quot; # is the additive genetic variance in the trait under selection by the changing environment, and 𝜎 &#x27; # determines the</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
