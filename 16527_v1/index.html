@@ -1,0 +1,1874 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Machine Learning for eDNA Metabarcoding:
+Opportunities and Challenges</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style></head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Machine Learning for eDNA Metabarcoding: Opportunities and Challenges
+</p>
+<p class="meta">
+2026-12-10 · Metacheck 0.5.2.32
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to fix</span></span><span class="count improve zero"><b>0</b><span>to check</span></span><span class="count decide zero"><b>0</b><span>to decide by
+hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>16</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="na">Not applicable <span class="n">(16)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-14">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found: a commentary), so we do not expect an ethics
+statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>In this Perspective, we invite machine learning researchers to engage
+with eDNA metabarcoding as a rich source of ecological data which opens
+novel machine learning research challenges.</p>
+</blockquote>
+<blockquote>
+<p>Constructing these sample-level representations that capture the
+important population-level characteristics and features of a large set
+of sequences is particularly challenging because eDNA read distributions
+are heavy-tailed.</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+<details id="detail-14">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 92 references with DOIs. No references with comments in
+PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 92 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 92 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Environmental DNA (eDNA) metabarcoding expands the observable biodiversity signal beyond what is detected by conventional field surveys or passive camera traps and acoustic sensors. With growing volumes of eDNA data, monitoring biodiversity at unprecedented scales becomes increasingly feasible. Yet eDNA remains underexplored as a data modality in ecological machine learning. In this Perspective, we invite machine learning researchers to engage with eDNA metabarcoding as a rich source of ecological data which opens novel machine learning research challenges. We provide an accessible on-ramp to understanding the structure and characteristics of eDNA metabarcoding data, and highlight key opportunities for machine learning to address practical limitations in current analytical workflows and enable new ecological insights.</p>
+<p>Fig. 1 This perspective highlights three key directions where innovations in machine learning for eDNA metabarcoding can lead to tangible improvements in ecological monitoring: (1) robust representations at the sequence-and sample-levels, (2) uncertainty-aware methods that attribute and propagate uncertainty across the eDNA processing pipeline, and (3) standardized benchmarks that enable measurable progress across challenges in eDNA.</p>
+<h3>1 eDNA expands the observable ecosystem</h3>
+<p>Organisms continually shed DNA into their surroundings, including water, air, sediment, and soil, through mucus, saliva, feces, gametes, blood, and other biological material. Once in the environment, DNA degrades into progressively shorter fragments through processes that include UV exposure, oxidation, and enzymatic and microbial activity [1]. In eDNA analysis, this fragmented genetic material is sampled in bulk and analyzed to characterize the organisms that contributed to it. Unlike surveys that require an observer to encounter and identify organisms in the field, eDNA samples can be collected without on-site taxonomic expertise, using replicable protocols across locations and time points. Although sampling and molecular processing introduce their own biases, this reduced dependence on individual observers creates opportunities for broad networks of regular biodiversity monitoring [2].</p>
+<p>eDNA expands what is observable in an ecosystem beyond organisms that can be directly seen or heard. By detecting biological traces left behind in the environment, it can reveal species that are rare, cryptic, or otherwise difficult or costly to observe with field surveys, camera traps, or acoustic sensors [3]. Studies comparing eDNA with camera traps and acoustic monitoring have found that these methods detect overlapping but distinct subsets of species [4] [5] [6]. Whereas many biodiversity records document an individual occurrence of a single species, a single environmental sample can contain DNA from hundreds of species. By targeting different regions of DNA, eDNA metabarcoding can detect organisms ranging from bacteria [7] to large marine animals [8], enabling the study of co-occurrence across taxonomic groups and trophic levels. This makes eDNA useful not only for species detection, but for tracking changes in community composition over time, comparing biodiversity across sites, detecting invasive species, and monitoring responses to conservation or restoration efforts [9, 10].</p>
+<p>Ecological AI already draws on camera trap images [11], acoustic recordings [12], and satellite and drone imagery [13], and multimodal approaches are beginning to Fig. 2 A single eDNA metabarcoding sample is collected in the field and processed in the lab (top), followed by conventional data analysis (bottom): organisms shed DNA into the environment, where it degrades over time into shorter fragments (a). These fragments are collected in bulk from the environment and brought to a lab (b-d), where appropriate primers are chosen for PCR amplification (e), before the resulting amplicons are sequenced (f). The read sequences are compared to a reference database (g-i), which is usually built from large public repositories before taxonomic assignment (j) and downstream analysis (k). See Appendix B for a detailed overview of eDNA metabarcoding.</p>
+<p>bring these observations together [14]. eDNA could broaden the range of taxa in ecosystems where many organisms are difficult to observe. Integrating eDNA with these other modalities could also enable ecological AI systems to characterize the broader communities and habitats in which they live. Falling sequencing costs [15] and increasingly widespread sampling [2, 16] make this molecular view of biodiversity increasingly accessible. Researchers working with eDNA are already developing machine learning methods for its analysis [17] [18] [19] [20], yet eDNA remains relatively underexplored in the broader ecological AI community. This Perspective is written for researchers at this intersection.</p>
+<p>We argue that one barrier to wider adoption in ecological AI is that understanding eDNA data requires tracing how the data is generated across environmental sampling, molecular biology, sequencing, and bioinformatics. Our goal is to provide an accessible entry point for researchers interested in this emerging data modality. We introduce the eDNA metabarcoding process, then highlight two opportunities: learning representations that capture ecological information and propagating uncertainty that current workflows ignore. Measurable progress in such machine learning methods for eDNA requires shared benchmarks. We outline the datasets, tasks, and ground truth needed to build them.</p>
+<h3>2 Understanding the eDNA pipeline</h3>
+<p>The eDNA metabarcoding pipeline begins by collecting environmental materialtypically water, soil, sediment, or air-from which DNA is extracted and purified.</p>
+<p>Because environmental DNA is fragmented and contains genetic material from many organisms, metabarcoding typically targets a short genomic barcode region shared across a taxonomic group, rather than attempting to recover complete genomes. Different taxonomic groups often use standard barcode regions; recovering barcodes simultaneously across populations of organisms gives eDNA metabarcoding its name.</p>
+<p>A pair of short synthetic DNA sequences called primers act as delimiters for this barcode region, which is amplified by polymerase chain reactions (PCR) into many copies, called amplicons. These amplicons are then passed as input into modern short-read sequencing platforms, yielding the raw sequence reads used for downstream analysis.</p>
+<p>Bioinformatic processing pipelines for processing raw eDNA metabarcoding reads vary across studies [21], but generally begin by filtering low-quality reads and dereplicating to yield a list of unique sequences along with their occurrence count.</p>
+<p>Because sequencing and PCR errors can introduce sequence variants that do not belong to the original sample, pipelines either cluster similar sequences into Operational Taxonomic Units (OTUs) [22], typically using a fixed similarity threshold, or more commonly, infer Amplicon Sequence Variants (ASVs) using denoising models that use sequence counts and per-base sequencing quality scores (see Fig. 3) to distinguish likely biological sequences from technical errors [23]. Finally, these OTUs or ASVs are assigned to taxa by comparison with reference sequences with known taxonomy, which are typically extracted from public databases based on the chosen primers.</p>
+<p>When there is a perfect or near-exact match between an observed ASV/OTU and a reference sequence with a clear taxonomic label, the taxon is considered to be present in the sample. As public repositories for creating reference databases are continuously growing in coverage and resolution, eDNA metabarcoding becomes increasingly practical for biodiversity monitoring. This also means that the value of eDNA data that is already obtained but currently lacks reference data will increase in the future.</p>
+<p>An extended introduction of eDNA metabarcoding aimed at machine learning researchers with no background in molecular biology is provided in the supplementary material (Appendix B).</p>
+<h3>3 A Machine Learning Agenda for eDNA</h3>
+<p>The growing volume of eDNA data opens new possibilities for integrating eDNA with other ecological evidence and learning how ecological communities assemble, change, and function. We argue that realizing the potential of eDNA requires methods designed around the specific properties of the data, rather than simply applying existing ML models to processed outputs.</p>
+<p>Much of the work on machine learning for eDNA has focused on individual tasks, such as assigning sequences to taxa within a particular dataset [24, 25] (see Appendix C for a detailed overview of current machine learning methods for eDNA). We highlight two concrete, promising directions for near-term progress that are critical for laying the foundation for future methods: (1) learning representations that capture complex Fig. 3 The standard output of eDNA sequencing is a FASTQ file. Illustrative records from an eDNA FASTQ file for a single eDNA sample. Each sequencing read occupies four lines: a read identifier, the nucleotide sequence, a separator, and a string of Phred-encoded base quality scores. A typical sample contains millions of reads, each approximately 100-300 bp long.</p>
+<p>taxonomic and spatial relationships in the data, and (2) instead of using uncertainty to filter the data, propagating it through the pipeline to inform downstream inference.</p>
+<h3>3.1 Learning representations of eDNA</h3>
+<p>In ecological AI, learned representations of images, audio, and remote sensing data have scaled data processing significantly by enabling models to generalize between taxa, tasks, and environments, across modalities [26] [27] [28]. eDNA offers an opportunity to extend these advances to molecular observations, but introduces a distinctive challenge: how can models learn meaningful representations of entire ecological communities from millions of short, noisy DNA sequences?</p>
+<p>Current eDNA metabarcoding pipelines operate on explicit sequence data before collapsing reads into feature-count tables of OTUs and ASVs. Raw reads provide a detailed representation of the sample, but they are noisy and redundant. OTU and ASV tables are more compact, but their contents depend on choices made during the bioinformatics pipeline (i.e. denoising, clustering, and filtering). Furthermore, OTU and ASV table rows are treated as categorical: two nearly identical variants are represented as no more similar than two distantly related variants. These matrices are also sparse because most features are absent or undetected in most samples, which can be challenging for downstream ecological analysis [19]. This motivates learning representations at two levels. Sequence representations can capture relationships among sequence variants, while sample representations can capture how those variants occur together within communities.</p>
+<p>At the individual sequence (raw read/OTU/ASV) level, the primary goal of learned representations is to predict taxonomy. This is achieved by either (1) directly predicting from the sequence (fast and conceptually simple) or (2) retrieving similar sequences from a database (interpretable but harder to scale). Both approaches must account for two sources of uncertainty. First, PCR and sequencing errors can introduce apparent differences between sequences derived from the same DNA template. Read-level quality scores help assess whether a particular base was called correctly. Second, even an error-free sequence may support only a genus-level assignment if several species share the same barcode or if the source species is missing from the reference database. A useful representation should therefore capture uncertainty about the taxonomy and about the sequence quality. The sampling environment and choice of primers can provide context about which taxa are likely to be detected. For reads from the same taxon that cover the same barcode region and have comparable sequence quality, differences in extraction kit, buffer, or sequencing platform should not systematically shift the predicted assignment at the taxonomic rank the barcode can resolve.</p>
+<p>Sample-level representations pose a different challenge: thousands to millions of sequence observations must be aggregated into a compact representation that preserves information relevant to a given downstream task. For directly inferring communitylevel measures such as species diversity without explicitly assigning every sequence to a taxon, termed &quot;taxonomy-free inference,&quot; representations should be invariant to sequence quality and capture taxonomic relationships. Conversely, representations for sample quality, which can be used to identify anomalous samples in large-scale eDNA analyses, should capture the noise of the data rather than taxonomic relationships.</p>
+<p>Other tasks require reasoning jointly across levels. Detecting an invasive species or contaminant, for example, may depend on identifying an unusual sequence in the context of the broader sample.</p>
+<p>Constructing these sample-level representations that capture the important population-level characteristics and features of a large set of sequences is particularly challenging because eDNA read distributions are heavy-tailed. A handful of sequence variants can dominate the read counts in a sample, while rare sequences may carry disproportionate ecological importance [29, 30]. Despite this, even conceptually simple approaches for creating sample-level representations have shown promising results. Initial work in representation learning for eDNA has shown that learning sample-level embeddings directly from subsets of raw reads can outperform conventional approaches on downstream ecological analyses [20]. However, more sophisticated aggregation methods can improve learned representations of eDNA samples to enable models to compare ecological communities, identify unusual biological signals, and predict ecosystem properties directly from molecular observations. Achieving this requires representations that preserve the information relevant to ecological questions, rather than simply compressing the sequences in a sample.</p>
+<h3>3.2 Towards uncertainty-aware machine learning for eDNA</h3>
+<p>The eDNA pipeline is inherently noisy, with errors and uncertainty introduced as DNA is shed and transported through the environment, collected in the field, processed in the laboratory and analyzed. Some of this noise is explicitly quantified: for example, Phred quality scores in FASTQ outputs estimate per-base error introduced during sequencing. Typically, these estimates are used to define thresholds for filtering out uncertain sequences and samples from downstream analysis. These decisions simplify downstream analysis, but can obscure how strongly the molecular evidence supports each ecological conclusion. We argue that eDNA analysis could instead preserve and propagate this uncertainty to retain information that would otherwise be discarded.</p>
+<p>A good example of this can be found when raw reads are aggregated into the ASV table: the commonly used DADA2 package [23] uses the Phred scores to fit a probabilistic model of sequencing errors to distinguish likely biological variants from sequencing errors. Although this algorithm incorporates uncertainty in the input reads, its output is a single ASV count table, rather than a posterior distribution over alternative possible sequence variants, so downstream analyses cannot directly recover uncertainty about alternative variants from the table. Preserving uncertainty at this stage could allow it to propagate into taxonomic assignment, another major source of uncertainty in eDNA metabarcoding.</p>
+<p>Taxonomic assignment introduces further uncertainty even when the sequence is known. A barcode may distinguish genera but provide little evidence for choosing among species within a genus. Reference databases may also lack the relevant species or their close relatives, particularly for groups with many undescribed species, such as fungi [31], and in environments where reference specimens are difficult to obtain, such as the deep sea [32]. Additionally, taxonomy is an active field where advances in molecular methods constantly revise our understanding of phylogenetic relationships between organisms. Machine learning methods already predict taxonomy from genomic sequences [33, 34] and have been applied to eDNA [17, 35]. Some methods account explicitly for the taxonomic hierarchy by allowing predictions at different ranks [34]. Less attention has been paid to the uncertainty of predictions where reference databases are incomplete or biased [36, 37].</p>
+<p>Additionally, machine learning methods for taxonomic assignment should output calibrated probabilities of detection, which capture uncertainties from taxonomic prediction and noise in the input sequence. Sequencing errors in the FASTQ outputs only capture one source of uncertainty: before a sample is ever sequenced, noise can also be introduced through field sampling and laboratory processing. Some uncertainty reflects the underlying ecological system. A species may be present but missed because it sheds little DNA [9], or because its DNA degrades [38], or is transported away from its source in rivers, streams, and coastal ecosystems [39]. The effects of these processes can sometimes be quantified through controlled experiments [40] or simulations [41? ]. Such approaches, however, often require experimentally-intensive domain-specific data and knowledge, and typically cover a small subset of species and environmental conditions.</p>
+<p>Controls and replicates provide complimentary evidence about field and laboratory processes that affect detection. Blanks or negative controls, in which a neutral medium such as pure water undergoes the same treatment as the true sample, can reveal noise or contamination introduced during field sampling or laboratory processing [9, 42, 43]. Similarly, replicates, such as repeated PCR runs, can be used to estimate the reliability of detections [43]. These measurements are typically used independently to flag or remove questionable observations. A more uncertainty-aware pipeline can instead combine them with sequencing quality and taxonomic uncertainty to estimate confidence in each detection.</p>
+<p>Machine learning methods for eDNA should explicitly account for uncertainty in both method design and evaluation. This applies across tasks, from learning sequence representations to combining eDNA with visual or acoustic surveys to model species distributions. The sources of uncertainty researchers can quantify depend in part on which auxiliary measurements are publicly available. As more public datasets report these measurements in a consistent format, researchers can test whether models remain calibrated across taxa, sites, and protocols, and whether propagating uncertainty improves ecological estimates over conventional filtering.</p>
+<h3>3.3 Building standardized benchmarks</h3>
+<p>Progress in eDNA methods is difficult to measure when studies use different datasets, preprocessing pipelines, task definitions, and evaluation metrics. To make meaningful advances in uncertainty-aware processing and representation learning, the machine learning community needs standardized benchmarks. Shared datasets, tasks, and metrics are needed to make results comparable, reveal shared failure modes, and test whether improvements generalize across studies. Such benchmarks would also lower the barrier for machine learning researchers to develop and evaluate new approaches for eDNA faster.</p>
+<h3>3.3.1 Assembling Datasets</h3>
+<p>Machine learning progress depends on large, standardized datasets, yet published eDNA data remain too fragmented across studies. Recent efforts have begun harmonizing datasets to evaluate the robustness of ecological conclusions across surveys conducted with varying protocols [21]. Machine learning benchmarks require an even broader scope: methods should generalize across taxa and ecosystems. With metadata and dataset standards being established for eDNA data release, assembling datasets across sources is becoming increasingly feasible [44] [45] [46].</p>
+<p>Fields adjacent to eDNA metabarcoding provide a useful precedent. Genomics researchers have invested effort into packaging and releasing large, standardized sequence datasets [47, 48], enabling the development of new representation learning methods [49] and broader multimodal ecological genomic benchmarks [50]. eDNA needs comparable infrastructure, while accounting for the added complexity of environmental sampling and incomplete reference databases.</p>
+<p>Existing archives provide a practical starting point: the NCBI Sequence Read Archive (SRA) and European Nucleotide Archive (ENA) host raw sequencing reads and associated metadata [51, 52]. These large sequence databases encourage scientists to share raw sequences alongside associated study, sample, and sequencing metadata. Table 1 lists additional public eDNA datasets with raw reads. Retaining reads alongside derived OTU or ASV tables allows researchers to compare processing methods on the same samples and test whether preserving read-level uncertainty improves downstream estimates. Community science initiatives are also expanding the geographic coverage of eDNA observations, with programs such as CALeDNA engaging volunteers in environmental sampling across diverse ecosystems [53].</p>
+<p>Where available, benchmark datasets should also retain the auxiliary information needed to characterize uncertainty and distribution shift, as previously discussed. Negative controls and blanks can help estimate contamination and background sequence abundance. Metadata should describe when and where samples were collected-including environmental medium, sampled volume or mass, and relevant site covariates-as well as how samples were processed, including filtration and preservation materials, extraction protocols, primers and marker regions, PCR setup, DNA concentrations, and sequencing platform. These variables enable controlled train-test splits that evaluate whether methods generalize across environments and protocols.</p>
+<h3>3.3.2 Defining Tasks</h3>
+<p>Benchmarks for eDNA metabarcoding should evaluate both the reliability of individual processing steps and the ecological information that models can recover from eDNA data. Table 2 summarizes candidate tasks, ranging from taxonomic assignment and sequence denoising to representation learning and downstream ecological prediction.</p>
+<p>At the sequence level, taxonomic assignment [34, 49] should be evaluated as an open-set, hierarchical prediction problem, where reference databases are incomplete and errors differ in severity across taxonomic ranks. Beyond classification accuracy, this task should measure hierarchical error and predictive uncertainty calibration [49, 54]. Contamination detection evaluates the ability to identify contaminant sequences along with the risk of discarding true biological signal. Cross-protocol transfer also tests robustness, measuring whether models trained under one sampling, amplification, or bioinformatic pipeline generalize to others. Table 2 is not exhaustive, and instead emphasizes tasks that can currently be evaluated systematically, and help establish the foundations needed for these more complex applications (i.e. prioritizing representation learning with eDNA before tackling multimodal representation learning).</p>
+<p>We also encourage researchers to evaluate whether methodological improvements translate into more reliable ecological analyses downstream. For example, longitudinal eDNA surveys can be used to evaluate community forecasting against detections in future sampling periods, while paired eDNA and environmental covariates can be used for predictive models of ecological indicators in taxonomy-free inference.</p>
+<p>Incorporating these tasks into the design of benchmarks, where appropriate, can help establish whether improvements in data processing and representation learning are relevant to answering real ecological questions. Appropriate baselines will vary by task, but should reflect established methods and current practices in eDNA analysis. Machine learning researchers should carefully consider how practitioners currently approach these problems to ensure that proposed methods are evaluated meaningfully. Examples include k-mer-based naive Bayes classifiers for taxonomic assignment, random forests on taxon profiles for ecological prediction, and prevalence-based contamination detection using negative controls [43].</p>
+<h3>3.3.3 Establishing Ground Truth</h3>
+<p>Ground truth for eDNA benchmarks should be task-specific. Some ground truth can be simulated effectively, while other tasks require controlled datasets for targeted evaluations.</p>
+<p>Simulated data can systematically vary raw reads and their relative abundance, introduce sequence noise and contaminants, and vary reference database completeness. This enables controlled tests of specific failure modes-for example, open-set taxonomic classification can be evaluated by removing taxa from the reference database, while contamination detection can be tested by adding known sequences to otherwise unchanged samples. Such experiments are substantially cheaper and easier to scale than targeted field collection. Their value, however, depends on the realism of the underlying generative process. Synthetic data generation should faithfully reproduce the errors and biases from real sampling, amplification, and sequencing processes. Existing pipelines can emulate certain characteristics of real eDNA data, such as sequencing errors [55] and community abundance distributions [56], but less well-understood biological and environmental processes cannot be simulated.</p>
+<p>Other tasks require observations from the field. For end-to-end species detection, the ecological question is whether a species was present at the site when the sample was collected. DNA can persist after an organism leaves or travel from another location, so even a correctly identified sequence provides only indirect evidence of local presence. Pairing eDNA sampling with visual surveys, trapping, netting, camera traps, or acoustic monitoring can independently confirm presence, although such paired observations remain limited in coverage [16, 57, 58]. Evaluating absences requires targeted data collection in controlled environments with a known set of species.</p>
+<p>For representation learning tasks, metadata can be used as a ground truth. In other modalities, this has been shown to enable powerful learned representations that improve on the ecologically relevant downstream tasks or reduce the amount of ground truth needed [20, 59, 60]. As eDNA datasets with ground truth continue to scale, future benchmarks can expand to evaluate richer ecological questions.</p>
+<p>When the target is a downstream ecological quantity, as in taxonomy-free inference, ground truth measurements may rely on complementary data sources, such as conventional field surveys or other sensing modalities. While this highlights the need for more paired datasets with independent ecological measurements, the datasets summarized in Table 1 offer initial starting points for such evaluations.</p>
+<p>Establishing these benchmarks is a critical step toward moving beyond isolated methodological advances to more advanced systems that can monitor biodiversity at scale.</p>
+<p>or at high spatiotemporal resolution, it contributes a different strength: detecting taxa that would otherwise be difficult to observe. Integrating these complementary signals creates opportunities for multimodal ecological AI systems that characterize ecosystems more comprehensively and at larger scales. Although current publicly available datasets pairing eDNA with other sensing modalities remain limited, efforts to collect these datasets are growing. For example, WildinSync aims to pair standardized eDNA surveys with satellite observations of habitat to monitor biodiversity change at a global scale [78]. By connecting molecular observations with other modalities, machine learning can drive adaptive sampling in biodiversity monitoring, guiding decisions about where, when, and how to monitor ecosystems. Developing more efficient, reliable methods for taxonomic assessment and in-situ sequencing could also enable near-real-time ecological risk assessment at scale, rapidly identifying emerging threats such as invasive species or unexpected shifts in community composition.</p>
+<p>Realizing this vision requires recognizing what eDNA currently can-and cannotreliably measure. eDNA is particularly informative for assessing presence and community composition, especially for species that are rare, cryptic, or otherwise difficult to observe directly, but it is less informative for other ecological questions. Because eDNA provides a snapshot in time and space, resolving changes at fine scales requires repeated sampling, which may be costly or impractical. Even when a campaign provides such data, for questions related to abundance or at high spatiotemporal resolution, eDNA is not the most effective data modality.</p>
+<h3>5 Conclusion</h3>
+<p>This Perspective aims to provide an accessible entry point for machine learning researchers interested in engaging with eDNA metabarcoding as a rapidly growing data modality. By making the key challenges underlying eDNA data generation, processing, and interpretation more legible to the machine learning community, we hope to lower the barrier to working with this modality. We articulate goals for learning representations of eDNA sequences and samples, advocate for methods that model uncertainty in the eDNA pipeline and propagate it to downstream analysis, and emphasize the need for shared datasets and benchmark tasks to enable measurable progress. In the face of unprecedented anthropogenic biodiversity decline, the urgency could not be higher: ecological monitoring must scale to inform effective conservation and restoration, and machine learning can help turn the growing volume of eDNA data into reliable, actionable ecological insight.</p>
+<h3>Appendix A Glossary</h3>
+<p>• Barcode region/marker: A targeted genomic region whose sequence variation can help distinguish organisms or taxonomic groups.</p>
+<p>• DNA barcoding: Identifying organisms using DNA sequences from known specimens, typically by comparing a barcode region against reference sequences.</p>
+<p>• Metabarcoding: Amplifying and sequencing targeted barcode regions from a mixture of DNA originating from multiple organisms to characterize a biological community.</p>
+<p>• Primer: A short synthetic DNA sequence that binds to a specific genomic region and enables its amplification during PCR.</p>
+<p>• PCR (Polymerase Chain Reaction): A laboratory process that amplifies a targeted DNA region into many copies.</p>
+<p>• Amplicon: A DNA fragment produced by PCR amplification of a targeted genomic region.</p>
+<p>• Negative control/blank: A sample expected to contain no target DNA, processed alongside real samples to identify contamination introduced during sampling or laboratory processing.</p>
+<p>• Positive control: A sample containing known target DNA, used to verify that laboratory procedures and detection methods are functioning as expected.</p>
+<p>• Replicate: A repeated sample collection, DNA extraction, or PCR reaction used to assess the consistency and reliability of results.</p>
+<p>• Demultiplexing: Separating reads from a pooled sequencing run into their originating samples using sample-specific DNA indices.</p>
+<p>• Paired-end sequencing: Sequencing both ends of a DNA fragment to produce forward (R1) and reverse (R²) reads, which can be merged when they overlap sufficiently.</p>
+<p>• Read length: The number of nucleotides in an individual sequencing read, typically measured in bases (bp).</p>
+<p>• Sequencing depth (read depth): The total number of sequencing reads obtained for a sample.</p>
+<p>• Read trimming and quality filtering: Removing primer or adapter sequences, low-quality bases, or entire reads that fail quality criteria before downstream analysis.</p>
+<p>• Dereplication: Collapsing identical sequencing reads into unique sequences and recording the number of occurrences of each.</p>
+<p>• OTU (Operational Taxonomic Unit): A group of similar DNA sequences clustered together, typically using a sequence-similarity threshold, as a proxy for a biological taxon or sequence group.</p>
+<p>• ASV (Amplicon Sequence Variant): A distinct DNA sequence inferred from amplicon sequencing reads using an error-aware denoising procedure, without clustering sequences at a fixed similarity threshold.</p>
+<p>• Reference database: A collection of DNA sequences associated with known taxonomic identities, used to identify or classify observed sequences.</p>
+<p>• Taxonomic rank: A level in the biological classification hierarchy, such as family, genus, or species.</p>
+<h3>Appendix B An Introduction to eDNA</h3>
+<h3>Metabarcoding for Machine Learning Practitioners</h3>
+<p>This supplementary section provides an extended introduction to eDNA metabarcoding aimed at machine learning researchers, and explains how each stage from field sampling to sequencing and data processing shapes the structure, scale, and quality of the resulting datasets.</p>
+<h3>B.1 Sampling eDNA</h3>
+<p>The sampling of eDNA is done by collecting the environmental medium in bulk: soil is commonly sampled directly, while water and air are pumped through a filter, constituting the sample. The sample is then cooled or preserved in a DNA-stabilizing buffer until processing in a lab [79]. Larger sampled volumes typically improve detection probability (subject to physical limits of filters clogging from suspended matter). All eDNA fieldwork is vulnerable to contamination, necessitating sterile single-use consumables (filters, gloves, plastic tubes) and careful decontamination of reusable equipment [80].</p>
+<p>Many eDNA studies include a negative field blank as a sanity check: for example, when sampling aquatic eDNA, it is common to repeat the procedure using the same field equipment and procedure, but filtering pure, sterile water. Environmental sampling can be performed using relatively inexpensive field equipment, although costs depend on the sampled medium, required volume, preservation method, and degree of automation. Much of the cost of an eDNA survey can therefore arise from repeated field sampling, laboratory processing, and sequencing, rather than from specialized field instrumentation alone.</p>
+<h3>Lab Work: DNA Extraction, Library Preparation &amp; Sequencing</h3>
+<h3>B.1.1 DNA extraction</h3>
+<p>The laboratory work starts with a standard extraction procedure, in which the DNA is isolated from the sample (the soil, sediment, or material on the filter). Cells are broken open (lysis), and the DNA is separated from the remaining cell material, proteins, and other debris or substances. The result is a cleaned DNA extract: a liquid containing many short DNA fragments from the environment. Turning this extract into DNA that a sequencing machine can read is referred to as library preparation.</p>
+<h3>B.1.2 Metabarcodes, primer selection and PCR</h3>
+<p>The DNA extracted from an environmental sample is typically too fragmented and too heterogeneous to recover complete genomes of the organisms. Instead, most eDNA studies target a short genomic region that is shared across a broad group of organisms.</p>
+<p>This target region should have two complementary properties: the sequences at its ends should be highly similar across many target taxa (i.e., evolutionarily conserved ), while the intervening region should vary enough to distinguish those taxa. The chosen variable marker region is commonly referred to as a DNA barcode; in eDNA studies, the process of recovering these genetic barcode markers simultaneously across populations of organisms in a mixed sample is known as metabarcoding. The barcode region is selected depending on the taxonomic group that is targeted by the study. For example, to target marine fish species, a commonly used primer pair-the V05F-898 and the Teleo-R-targets a 675-bp region of the mitochondrial 12S rRNA gene [3, 81]. For fungi, the primer pair ITS1F-ITS2 is commonly used to target the internal transcribed spacer 1 (ITS1) region of the nuclear ribosomal DNA [82].</p>
+<p>Disambiguation This Perspective emphasizes eDNA metabarcoding because of its practical and widespread use in ecological monitoring. This should be disambiguated from DNA barcoding, in which DNA is sampled directly from organisms (e.g. swabs of mucous, carcasses, or leaves). Because these samples typically contain less degraded DNA, they often permit amplification of longer barcode regions [3], providing greater taxonomic and, in many cases, intra-species resolution. Another technology related to eDNA metabarcoding is eDNA metagenomics, also known as shotgun sequencing, in which the sampling is the same as for eDNA metabarcoding, but the sequencing targets all DNA present in the sample. While this alleviates the bias introduced by the primers and PCR and recovers a broader range of taxa and functional genes, shotgun sequencing remains substantially more expensive, and the bioinformatic postprocessing and taxonomic assignment is more challenging. Consequently, eDNA metabarcoding is currently the dominant approach for large-scale ecological monitoring.</p>
+<p>To isolate this barcode region, a pair of short synthetic DNA sequences called primers is chosen. Because the amount of target DNA in an environmental sample is often small, PCR is used to amplify the barcode region into many copies (amplicons). The primers are essentially delimiters for the barcode regions that bind to the conserved flanking regions and define the segment that will be amplified. This amplification step makes the target detectable by sequencing, but it also effectively imposes a constraint on the sequence length: fragments lacking intact primer binding sites will not be amplified and are therefore usually absent from the final data. Multiple primer sets targeting different barcodes can be used in the same study to broaden taxonomic coverage, although each additional marker requires a separate PCR step in the lab.</p>
+<p>Because eDNA studies are sensitive, laboratory controls are used: negative controls like extraction and PCR blanks (water or buffer, with no biological material) aim to reveal contamination levels. Positive controls (purified known DNA sequences) are used to verify correct functioning of the laboratory workflow.</p>
+<h3>B.1.3 Sequencing</h3>
+<p>As the final step of library preparation, a sample-specific index adapter sequence is attached to each amplicon. This indexing allows many samples to be pooled together and sequenced in the same run, after which the obtained sequence reads can be computationally demultiplexed back to their source sample. Sequencing machines themselves can be noisy: the reads may contain substitutions, insertions, or deletions, with error rates that vary across positions along the read. The machine detects the incorporated nucleotides using a fluorescence signal and assigns each base a Phred quality score reflecting the estimated probability of a sequence error, which generally increases toward the end of the read. The most widely used platforms for short-read sequences are Illumina MiSeq/NextSeq, which have nucleotide error rates of 0.1-1%.</p>
+<p>The primers are also typically still visible in the raw sequences and are removed computationally during preprocessing. Sequencing may be single-end or paired-end.</p>
+<p>In paired-end sequencing, both ends of the same DNA fragment are read, which can be used recover the full amplicon in cases when the two opposing reads overlap.</p>
+<h3>B.1.4 The raw data</h3>
+<p>The result of the sequencing run is the raw data product in eDNA metabarcoding: the standard format is a FASTQ file, which stores both the DNA sequence and a basewise quality score for each read (Fig. 3). Essentially, one sample contains a list of reads that can vary in length. Commonly, there are millions of reads in one sample, and each read is between 100-300 base pairs in length: shorter sequence fragments often do not have intact primer binding sites, while longer sequence fragments are rarely found intact in eDNA.</p>
+<h3>B.2 Conventional data analysis for eDNA</h3>
+<p>The raw reads from eDNA metabarcoding are processed with bioinformatics pipelines to identify and characterize present taxa. Conventional pipelines exist within a complex tooling landscape: in order to effectively employ machine learning, it is necessary to understand the strengths and limitations of existing workflows. Data processing is often tailored to specific surveys, research questions, or monitoring needs. Nonetheless, these heterogeneous pipelines can give congruent results [21] and generally follow four principal steps: cleaning, deriving OTUs or ASVs, reference database curation, and matching.</p>
+<h3>B.2.1 Cleaning and Merging</h3>
+<p>As a first step, the demultiplexed reads are quality-checked and trimmed: sequences with low-quality bases by using the Phred scores are discarded, subsequently adapters and short reads are removed. Primers are trimmed using cutadapt [83], before merging paired-end reads into full-length amplicons (provided that there is sufficient overlap).</p>
+<h3>B.2.2 Deriving OTUs or ASVs</h3>
+<p>After cleaning, the sequences are de-replicated to yield a list of unique sequences along with the occurrence count of that sequence. However, because of sequencing errors, these unique observed sequences may not actually have been present in the sample. Therefore, the de-replicated reads are commonly grouped in one of two ways. Operational Taxonomic Units (OTUs) are obtained by clustering the de-replicated sequences by similarity and subsequently applying a similarity threshold [22], commonly using the VSEARCH/Swarm software packages [84, 85]. In contrast, the more modern approach of Amplicon Sequence Variants (ASVs) incorporates the sequence counts and Phred quality scores in the merging process, inferring the true present sequences as opposed to simply measuring sequence similarity. The DADA2 software package is the standard implementation for computing ASVs [23], and for subsequently removing chimeric sequences, which are artificial DNA sequences created during PCR amplification when two or more distinct parent sequences fuse together into a single sequence. Low-abundance ASVs and sequences detected in negative controls are commonly filtered out, including correction for tag-jumping, in which a sample&#x27;s index adapter is erroneously attached to a sequence from another sample, leading to wrong assignment during demultiplexing.</p>
+<h3>B.2.3 Reference Database Curation</h3>
+<p>To identify the corresponding taxa of OTUs/ASVs, they need to be matched against sequences from a reference database with known taxonomic information. For this, large public databases of DNA sequences, like the EMBL nucleotide sequence database or NCBI Genbank are scanned for sequences from known taxa that would be amplified by the chosen primer pair. This sequence search must match the geometry of PCR amplification: the forward and backward primers must be on opposite strands of the sequence and face each other, while being at appropriate gene locations and distances of each other, and the sequence search must accommodate imperfect matches that may still be amplified. This process of essentially simulating PCR on a known sequence database (&quot;in silico PCR&quot;) gives an initial seed library containing sequences of known taxa to match against, commonly using the ecoPCR/OBITools or CRABS software [86] [87] [88]. Because public sequence databases are growing rapidly [89] and taxonomies are consistently being updated [90], it is common to re-build this reference database for each eDNA study. The result is a curated, marker-specific reference database mapping barcode sequences to taxa, against which sample reads can be matched. The coverage of the database depends on which organisms have been sequenced, the genomic regions available for those organisms, and the quality of their annotations.</p>
+<h3>B.2.4 Taxonomic Assignment</h3>
+<p>Finally, each inferred OTU or ASV is assigned a taxonomy using the curated reference database. A common approach is sequence alignment, for example using BLAST [73], which identifies similar reference sequences: when the similarity is between an ASV/OTU and a reference sequence is sufficiently high, it is considered to be present in the sample. However, close sequence alignment does not necessarily support specieslevel taxonomic assignment. Multiple different full DNA sequences can share the same barcode, and a fundamental challenge is that reference databases are incomplete, such that detected ASVs/OTUs find no close match. To address this mismatch, pipelines might assign a sequence at a higher rank (i.e. at the genus-or family-level). Other approaches use probabilistic classification models, including naive Bayes classifiers [74]. Additional filtering after taxonomic assignment may remove probable contaminants and technical artifacts. This includes sequences detected in negative controls, sequences with unusually low read counts, or inconsistent detections across replicates.</p>
+<p>Expanding reference barcode databases are making eDNA increasingly practical for biodiversity monitoring. Large-scale initiatives such as BOLD [48] and UNITE [91], alongside community science efforts such as MycoMap [92] that link sequenced fungal specimens with photographic observations, are improving the reference coverage needed to interpret eDNA sequences.</p>
+<p>Table 1 Illustrative public data resources for machine learning with eDNA. These examples provide starting points rather than an exhaustive inventory, spanning large sequencing archives, study-specific surveys, and multimodal ecological surveys. An asterisk (*) indicates that raw sequencing reads are publicly available for at least some datasets within the resource.</p>
+<h3>Resource Scale and contents Potential benchmark use</h3>
+<p>Large sequencing archives</p>
+<h3>NCBI Sequence Read Archive (SRA) *</h3>
+<p>General-purpose sequencing archive containing raw reads from diverse organisms and environments, with linked study and sample metadata.</p>
+<p>Representation learning; sequence denoising; taxonomic assignment; cross-study transfer.</p>
+<h3>European Nucleotide Archive (ENA) *</h3>
+<p>Public nucleotide archive containing raw sequencing reads and associated study metadata.</p>
+<p>Representation learning; sequence denoising; taxonomic assignment; cross-study transfer.</p>
+<h3>Study-Specific Surveys</h3>
+<p>Global riverine fish eDNA synthesis * [21] 58 datasets from 1,818 sites worldwide, with raw reads, protocol metadata, and standardized community matrices.</p>
+<p>Cross-protocol transfer; representation learning; sequence denoising.</p>
+<h3>Mathon et al. fish benchmark * [61]</h3>
+<p>Simulated fish communities with known read proportions and real Mediterranean fish eDNA.</p>
+<p>Taxonomic assignment; sequence denoising; pipeline evaluation.</p>
+<h3>Evans et al. mesocosms * [62]</h3>
+<p>Controlled fish and amphibian communities with manipulated densities, six markers, and raw reads.</p>
+<p>Sequence denoising; taxonomic assignment; ecological prediction.</p>
+<p>Cross-ocean coral-reef fish data [63] 226 eDNA samples, 2,023 fish MOTUs, and 2,047 visual censuses.</p>
+<p>Spatial biodiversity prediction; comparison with visual surveys. Global marine-fish confidence data [64] 572 marine eDNA samples across 15 regions. Taxonomic assignment; uncertainty calibration. ANEMONE DB [65] Standardized eDNA-derived observations across Japanese freshwater and coastal sites.</p>
+<p>Community analysis; spatial and temporal modeling.</p>
+<p>Aquatic eDNAtlas [66] Targeted eDNA detections from thousands of US freshwater sites.</p>
+<p>Spatial biodiversity prediction; species detection modeling. Monterey Bay 18S time series [67] 18S observations from 2006 and 2013-2016, with ASVs, taxonomy, and environmental metadata.</p>
+<p>Community forecasting; representation learning.</p>
+<h3>NEON soil microbial sequencing *</h3>
+<p>Standardized 16S and ITS sequencing of soil microbial communities with environmental and laboratory metadata.</p>
+<p>Representation learning; cross-site and temporal transfer; ecological prediction.</p>
+<h3>LUCAS Soil Biodiversity * [68]</h3>
+<p>885 soil samples from 881 European sites, with 16S and ITS reads, soil properties, and environmental covariates.</p>
+<h3>Spatial biodiversity prediction; representation learning; cross-site transfer.</h3>
+<p>New Zealand riverine TICI dataset * [69] 848 eDNA samples from 53 freshwater monitoring sites, with eight metabarcoding assays and conventional stream-condition indices.</p>
+<p>Taxonomy-free ecological inference; representation learning; ecological prediction.</p>
+<p>CALeDNA [53] Community-collected soil, sediment, and water eDNA samples across California, with site metadata and taxonomic observations.</p>
+<h3>Spatial biodiversity analysis; community representation learning.</h3>
+<h3>Multimodal datasets</h3>
+<p>Scottish multi-tool monitoring * [5] eDNA from water, soil, tree surfaces, and scat, paired with acoustic monitoring and camera traps.</p>
+<p>Cross-modal detection prediction; multimodal representation learning.</p>
+<p>Danish wetland eDNA and camera traps [4] 113 freshwater eDNA samples and 24,376 camera-trap observations across multiple sites.</p>
+<h3>Cross-modal detection prediction; complementarity analysis.</h3>
+<p>Airborne eDNA and wildlife surveys [6] Agroforestry study combining airborne eDNA, acoustics, camera traps, and manual surveys.</p>
+<h3>Cross-modal detection prediction; complementarity analysis.</h3>
+<p>Table 2 Illustrative benchmark tasks and methodological opportunities for machine learning with eDNA. These examples provide potential starting points rather than an exhaustive set of benchmarks. Tasks are grouped into foundational methods for reliable eDNA processing and analysis, and downstream tasks that directly evaluate ecologically relevant predictions and inferences.</p>
+<h3>Challenge Task Existing work and baselines Potential methods</h3>
+<h3>Foundational eDNA processing and analysis</h3>
+<p>Sparse, compositional, and study-specific feature spaces Representation learning Conventional ordination/PCA over OTU or ASV matrices; ORDNA [20].</p>
+<p>Phylogeny-aware embeddings; contrastive learning across samples.</p>
+<h3>Sequencing errors and artifacts</h3>
+<h3>Sequence denoising</h3>
+<p>Quality-aware error models and ASV inference, including DADA2 [23], Deblur [70], and probabilistic mixture-based denoising such as AmpliCI [71].</p>
+<p>Posterior distributions over source sequences or ASV tables; realistic augmentation pipelines.</p>
+<h3>Contamination and laboratory artifacts</h3>
+<h3>Contamination detection</h3>
+<p>Negative-control filtering and prevalence-or frequency-based contaminant identification, including decontam [43].</p>
+<p>Per-sequence contamination probabilities; sequence-level anomaly detection.</p>
+<h3>Protocol-induced distribution shift</h3>
+<p>Cross-protocol transfer Batch correction (e.g., ComBat [72]).</p>
+<h3>Domain-adversarial learning; study-invariant representations; test-time adaptation. Incomplete and biased reference databases</h3>
+<p>Taxonomic assignment Sequence alignment and lowestcommon-ancestor assignment [73]; naive Bayes classifiers [74]; and probabilistic hierarchical assignment with PROTAX [75].</p>
+<p>Open-set hierarchical classifiers; phylogeny-aware embeddings; and conformal prediction.</p>
+<h3>Downstream ecological prediction and inference</h3>
+<p>Information loss from taxonomic assignment Taxonomy-free ecological inference Taxon-independent community indices [69] and supervised learning from ASVs [76].</p>
+<p>Calibrated prediction of ecological indicators directly from raw reads or sequence embeddings.</p>
+<h3>Temporal variation in ecological communities</h3>
+<h3>Community forecasting</h3>
+<p>Multispecies time-series models [77].</p>
+<h3>Probabilistic forecasting of community composition.</h3>
+<h3>Appendix C Current Machine Learning Use in eDNA</h3>
+<p>While deep learning methods for eDNA are rapidly emerging, statistical modeling remains ubiquitous. Examples of widely-used statistical models are the parametric sequencing-error model in the DADA2 [23] package which derives ASVs from raw reads, and the prevalence-based contaminant tests on negative controls in the decontam package [43]. Sample representations are traditionally obtained by unsupervised ordination of these tables, such as PCA, PCoA, or NMDS, and more recently by learned embeddings, ranging from co-occurrence-based embeddings of sequences [93] to neural networks trained on samples or directly on raw reads [18, 20].</p>
+<p>The most established application of machine learning in eDNA metabarcoding is in taxonomic assignment, which is framed as supervised (and often hierarchical) classification of individual ASV or OTU sequences into the labels of a reference database.</p>
+<p>The standard approach is a naive Bayes classifier over k-mer counts (equivalent to n-grams in natural language) with bootstrapped confidence scores, as in the RDP classifier and its QIIME 2 implementation [74, 94]. Similarly, probabilistic or tree-based classifiers on k-mer features have been used to estimate the probability of the true taxon being absent from the reference database [36, 37, 75]. Deep learning alternatives learn sequence features with convolutional networks [17, 33] or with transformers pretrained on DNA by masked language modeling and fine-tuned for classification [34, 49, 95], offering faster inference than alignment and better higher-rank predictions for sequences without close reference matches [35]. Downstream, supervised learning using ASV/OTU count tables as sparse input features has been used to bypass taxonomic assignment and directly predict biotic indices using tree-based models [69, 76, 96]. Detections from eDNA can ultimately serve as observations for species distribution models [19], community time-series models [77], and hierarchical Bayesian occupancy models that use replicates to estimate false-negative and false-positive rates [97, 98]. Across these applications, models are generally trained within single studies, and are not evaluated for transfer across protocols, sites, or reference database versions.</p>
+<h3>References</h3>
+<p>Brandão-Dias, P.F., Snyder, E., Tank, J.L., Mahl, U.H., Peters, B., Shogren, A.J., Bolster, D., Lamberti, G.A., Bibby, K., Egan, S.P.: Comparing the fate of eDNA by particle sizes and molecule lengths in recirculating streams. Environmental DNA 7(2), 70066 (2025)</p>
+<p>Thomsen, P.F., Jensen, M.R., Sigsgaard, E.E.: A vision for global eDNA-based monitoring in a changing world. Cell 187(17), 4444-4448 (2024)</p>
+<p>Thomsen, P.F., Willerslev, E.: Environmental DNA -an emerging tool in conser- vation for monitoring past and present biodiversity. Biological Conservation 183, 4-18 (2015) https://doi.org/10.1016/j.biocon.2014.11.019</p>
+<p>Holm, A.M.R., Knudsen, S.W., Månsson, M., Pedersen, D.E., Nordfoss, P.H., Johansson, D.K., Gramsbergen, M., Havmøller, R.W., Sigsgaard, E.E., Thomsen, P.F., et al.: Holistic monitoring of freshwater and terrestrial vertebrates by camera trapping and environmental DNA. Environmental DNA 5(6), 1608-1622 (2023)</p>
+<p>Cowgill, C., Gilbert, J.D., Convery, I., Deecke, V., Sellers, G., Lawson Handley, L.: Multi-tool monitoring: integrating non-invasive methods to assess vertebrate richness, functional diversity and trophic complexity. Ecological Solutions and Evidence 7(3), 70308 (2026)</p>
+<p>Warmer, F., Polling, M., Buij, R., Laros, I., Visser, T., Groot, G.: Validating airborne eDNA using manual surveys, acoustic monitoring and camera traps to detect birds and mammals in an agroforestry setting. Environmental DNA 7(6), 70222 (2025)</p>
+<p>Caporaso, J.G., Lauber, C.L., Walters, W.A., Berg-Lyons, D., Huntley, J., Fierer, N., Owens, S.M., Betley, J., Fraser, L., Bauer, M., et al.: Ultra-high-throughput microbial community analysis on the Illumina HiSeq and MiSeq platforms. The ISME Journal 6(8), 1621-1624 (2012)</p>
+<p>Sigsgaard, E.E., Nielsen, I.B., Bach, S.S., Lorenzen, E.D., Robinson, D.P., Knud- sen, S.W., Pedersen, M.W., Jaidah, M.A., Orlando, L., Willerslev, E., et al.: Population characteristics of a large whale shark aggregation inferred from seawater environmental DNA. Nature Ecology &amp; Evolution 1(1), 0004 (2016)</p>
+<p>Deiner, K., Bik, H.M., Mächler, E., Seymour, M., Lacoursière-Roussel, A., Alter- matt, F., Creer, S., Bista, I., Lodge, D.M., Vere, N., Pfrender, M.E., Bernatchez, L.: Environmental DNA metabarcoding: transforming how we survey animal and plant communities. Molecular Ecology 26(21), 5872-5895 (2017) https://doi.org/10.1111/mec.14350</p>
+<p>Ruppert, K.M., Kline, R.J., Rahman, M.S.: Past, present, and future perspectives of environmental DNA (eDNA) metabarcoding: a systematic review in methods, monitoring, and applications of global eDNA. Global Ecology and Conservation 17, 00547 (2019) https://doi.org/10.1016/j.gecco.2019.e00547</p>
+<p>Norouzzadeh, M.S., Nguyen, A., Kosmala, M., Swanson, A., Palmer, M.S., Packer, C., Clune, J.: Automatically identifying, counting, and describing wild animals in camera-trap images with deep learning. Proceedings of the National Academy of Sciences 115(25), 5716-5725 (2018)</p>
+<p>Kahl, S., Wood, C.M., Eibl, M., Klinck, H.: BirdNET: a deep learning solution for avian diversity monitoring. Ecological Informatics 61, 101236 (2021)</p>
+<p>Wu, Z., Zhang, C., Gu, X., Duporge, I., Hughey, L.F., Stabach, J.A., Skidmore, A.K., Hopcraft, J.G.C., Lee, S.J., Atkinson, P.M., et al.: Deep learning enables satellite-based monitoring of large populations of terrestrial mammals across heterogeneous landscape. Nature Communications 14(1), 3072 (2023)</p>
+<p>Zbinden, R., Monteith-Finas, W., Sumbul, G., Tiel, N., Vanalli, C., Tuia, D.: MIAM: modality imbalance-aware masking for multimodal ecological applica- tions. In: The Fourteenth International Conference on Learning Representations (2026)</p>
+<p>Wetterstrand, K.A.: DNA sequencing costs: data from the NHGRI Genome Sequencing Program (GSP). https://www.genome.gov/about-genomics/ fact-sheets/DNA-Sequencing-Costs-Data (2013)</p>
+<p>Iacaruso, N.J., Reves, O.P., Merkelz, S.J., Waldrep, C.L., Davis, M.A.: A system- atic review evaluating the performance of eDNA methods relative to conventional methods for biodiversity monitoring. Ecography 2026(5), 07952 (2026)</p>
+<p>Flück, B., Mathon, L., Manel, S., Valentini, A., Dejean, T., Albouy, C., Mouil- lot, D., Thuiller, W., Murienne, J., Brosse, S., et al.: Applying convolutional neural networks to speed up environmental DNA annotation in a highly diverse ecosystem. Scientific Reports 12(1), 10247 (2022)</p>
+<p>Lamperti, L., Sanchez, T., Si Moussi, S., Mouillot, D., Albouy, C., Flück, B., Bruno, M., Valentini, A., Pellissier, L., Manel, S.: New deep learning-based meth- ods for visualizing ecosystem properties using environmental DNA metabarcoding data. Molecular Ecology Resources 23(8), 1946-1958 (2023) https://doi.org/</p>
+<p>1111/1755-0998.13861 https://onlinelibrary.wiley.com/doi/pdf/10.1111/1755-0998.13861</p>
+<p>Lamperti, L., François, O., Mouillot, D., Mathon, L., Sanchez, T., Albouy, C., Pellissier, L., Manel, S.: A spatial matrix factorization method to characterize ecological assemblages as a mixture of unobserved sources: an application to fish eDNA surveys. Methods in Ecology and Evolution 15(12), 2301-2315 (2024)</p>
+<p>Sanchez, T., Stalder, S., Lamperti, L., Brosse, S., Frossard, A., Leugger, F., Rozanski, R., Zong, S., Manel, S., Medici, L., et al.: ORDNA: deep-learning- based ordination for raw environmental DNA samples. Methods in Ecology and Evolution 17(2), 404-417 (2026)</p>
+<p>Zhang, Y., Zhang, H., Akashi, H., Albouy, C.P., Andres, K.J., Barquín, J., Brantschen, J., Connon, R.E., Craine, J.M., Gleeson, D., et al.: Integrated reanal- ysis of global riverine fish eDNA datasets shows robustness and congruence of biodiversity conclusions. Molecular Ecology 35(8), 70340 (2026)</p>
+<p>Schloss, P.D., Handelsman, J.: Introducing DOTUR, a computer program for defining operational taxonomic units and estimating species richness. Applied and Environmental Microbiology 71(3), 1501-1506 (2005)</p>
+<p>Callahan, B.J., McMurdie, P.J., Rosen, M.J., Han, A.W., Johnson, A.J.A., Holmes, S.P.: DADA2: high-resolution sample inference from Illumina amplicon data. Nature Methods 13(7), 581-583 (2016)</p>
+<p>Yang, J., Li, C., Lo, L.S.H., Zhang, X., Chen, Z., Gao, J., U, C., Dai, Z., Nakaoka, M., Yang, H., et al.: Artificial intelligence-assisted environmental DNA metabarcoding and high-resolution underwater optical imaging for noninvasive and innovative marine environmental monitoring. Journal of Marine Science and Engineering 12(10), 1729 (2024)</p>
+<p>Yoon, H.J., Seo, J.H., Shin, S.H., Abdelhamid, M.A., Pack, S.P.: Bioinformation and monitoring technology for environmental DNA analysis: A review. Biosensors 15(8), 494 (2025)</p>
+<p>Ghani, B., Denton, T., Kahl, S., Klinck, H.: Global birdsong embeddings enable superior transfer learning for bioacoustic classification. Scientific Reports 13(1), 22876 (2023)</p>
+<p>Stevens, S., Wu, J., Thompson, M.J., Campolongo, E.G., Song, C.H., Carlyn, D.E., Dong, L., Dahdul, W.M., Stewart, C., Berger-Wolf, T., et al.: BioCLIP: a vision foundation model for the tree of life. In: 2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pp. 19412-19424 (2024). IEEE</p>
+<p>Klemmer, K., Rolf, E., Robinson, C., Mackey, L., Rußwurm, M.: SatCLIP: global, general-purpose location embeddings with satellite imagery. In: Proceedings of the AAAI Conference on Artificial Intelligence, vol. 39, pp. 4347-4355 (2025)</p>
+<p>Skelton, J., Cauvin, A., Hunter, M.E.: Environmental DNA metabarcoding read numbers and their variability predict species abundance, but weakly in non-dominant species. Environmental DNA 5(5), 1092-1104 (2023)</p>
+<p>Lynch, M.D., Neufeld, J.D.: Ecology and exploration of the rare biosphere. Nature Reviews Microbiology 13(4), 217-229 (2015)</p>
+<p>Tedersoo, L., Bahram, M., Zinger, L., Nilsson, R.H., Kennedy, P.G., Yang, T., Anslan, S., Mikryukov, V.: Best practices in metabarcoding of fungi: from experimental design to results. Molecular Ecology 31(10), 2769-2795 (2022)</p>
+<p>McClenaghan, B., Fahner, N., Cote, D., Chawarski, J., McCarthy, A., Rajabi, H., Singer, G., Hajibabaei, M.: Harnessing the power of eDNA metabarcoding for the detection of deep-sea fishes. PLOS ONE 15(11), 0236540 (2020)</p>
+<p>Liang, Q., Bible, P.W., Liu, Y., Zou, B., Wei, L.: DeepMicrobes: taxonomic classi- fication for metagenomics with deep learning. NAR Genomics and Bioinformatics 2(1), 009 (2020)</p>
+<p>Mock, F., Kretschmer, F., Kriese, A., Böcker, S., Marz, M.: Taxonomic classifi- cation of DNA sequences beyond sequence similarity using deep neural networks. Proceedings of the National Academy of Sciences 119(35), 2122636119 (2022)</p>
+<p>Stalder, S., Sanchez, T., Volpi, M., Manel, S., Mouillot, D., Auber, A., Bruno, M., Marques, V., Albouy, C., Pellissier, L.: Zero-shot deep learning for the annotation of unknown eDNA sequences using co-occurrences and phylogenetic embeddings. PLOS Computational Biology 21(12), 1013776 (2025) https://doi.org/10.1371/journal.pcbi.1013776</p>
+<p>Edgar, R.C.: SINTAX: a simple non-bayesian taxonomy classifier for 16S and ITS sequences. biorxiv, 074161 (2016)</p>
+<p>Murali, A., Bhargava, A., Wright, E.S.: IDTAXA: a novel approach for accurate taxonomic classification of microbiome sequences. Microbiome 6(1), 140 (2018)</p>
+<p>Collins, R.A., Wangensteen, O.S., O&#x27;Gorman, E.J., Mariani, S., Sims, D.W., Gen- ner, M.J.: Persistence of environmental DNA in marine systems. Communications Biology 1, 185 (2018) https://doi.org/10.1038/s42003-018-0192-6</p>
+<p>Shogren, A.J., Tank, J.L., Andruszkiewicz, E., Olds, B., Mahon, A.R., Jerde, C.L., Bolster, D.: Controls on eDNA movement in streams: transport, reten- tion, and resuspension. Scientific Reports 7, 5065 (2017) https://doi.org/10.1038/s41598-017-05223-1</p>
+<p>Sassoubre, L.M., Yamahara, K.M., Gardner, L.D., Block, B.A., Boehm, A.B.: Quantification of environmental DNA (eDNA) shedding and decay rates for three marine fish. Environmental science &amp; technology 50(19), 10456-10464 (2016)</p>
+<p>Zanni, M.Y., Trenkel, V.M., Albouy, C., Vaz, A.C., Paris, C.B., Faillettaz, R.: Beyond exponential decay: how biphasic and delayed decay dynamics shape marine eDNA dispersal. Ecology and Evolution 16(1), 72987 (2026)</p>
+<p>Darling, J.A., Jerde, C.L., Sepulveda, A.J.: What do you mean by false positive? Environmental DNA 3(5), 879-883 (2021)</p>
+<p>Davis, N.M., Proctor, D.M., Holmes, S.P., Relman, D.A., Callahan, B.J.: Simple statistical identification and removal of contaminant sequences in marker-gene and metagenomics data. Microbiome 6(1), 226 (2018)</p>
+<p>Field, D., Garrity, G., Gray, T., Morrison, N., Selengut, J., Sterk, P., Tatusova, T., Thomson, N., Allen, M.J., Angiuoli, S.V., et al.: The minimum information about a genome sequence (MIGS) specification. Nature biotechnology 26(5), 541-547 (2008)</p>
+<p>Yilmaz, P., Kottmann, R., Field, D., Knight, R., Cole, J.R., Amaral-Zettler, L., Gilbert, J.A., Karsch-Mizrachi, I., Johnston, A., Cochrane, G., et al.: Minimum information about a marker gene sequence (MIMARKS) and minimum informa- tion about any (x) sequence (MIxS) specifications. Nature biotechnology 29(5), 415-420 (2011)</p>
+<p>Klymus, K.E., Baker, J.D., Abbott, C.L., Brown, R.J., Craine, J.M., Gold, Z., Hunter, M.E., Johnson, M.D., Jones, D.N., Jungbluth, M.J., et al.: The miem guidelines: Minimum information for reporting of environmental metabarcoding data. Metabarcoding and Metagenomics 8, 128689 (2024)</p>
+<p>Grešová, K., Martinek, V., Čechák, D., Šimeček, P., Alexiou, P.: Genomic bench- marks: a collection of datasets for genomic sequence classification. BMC Genomic Data 24(1), 25 (2023)</p>
+<p>Ratnasingham, S., Hebert, P.D.N.: BOLD: The Barcode of Life Data System (www.barcodinglife.org). Molecular Ecology Notes 7(3), 355-364 (2007) https://doi.org/10.1111/j.1471-8286.2007.01678.x</p>
+<p>Millan Arias, P., Sadjadi, N., Safari, M., Gong, Z., Wang, A.T., Haurum, J.B., Zarubiieva, I., Steinke, D., Kari, L., Chang, A.X., et al.: BarcodeBERT: transformers for biodiversity analyses. Bioinformatics Advances 6(1), 054 (2026)</p>
+<p>Gharaee, Z., Lowe, S.C., Gong, Z., Arias, P.M., Pellegrino, N., Wang, A.T., Haurum, J.B., Zarubiieva, I., Kari, L., Steinke, D., et al.: BIOSCAN-5M: a multi- modal dataset for insect biodiversity. Advances in Neural Information Processing Systems 37, 36285-36313 (2024)</p>
+<p>Leinonen, R., Sugawara, H., Shumway, M., Collaboration, I.N.S.D.: The sequence read archive. Nucleic Acids Research 39(suppl 1), 19-21 (2011)</p>
+<p>Leinonen, R., Akhtar, R., Birney, E., Bower, L., Cerdeno-Tárraga, A., Cheng, Y., Cleland, I., Faruque, N., Goodgame, N., Gibson, R., et al.: The European nucleotide archive. Nucleic Acids Research 39(suppl 1), 28-31 (2011)</p>
+<p>Meyer, R.S., Ramos, M.M., Lin, M., Schweizer, T.M., Gold, Z., Ramos, D.R., Shi- razi, S., Kandlikar, G., Kwan, W.-Y., Curd, E.E., et al.: The CALeDNA program: citizen scientists and researchers inventory California&#x27;s biodiversity. California Agriculture 75(1) (2021)</p>
+<p>Snæbjarnarson, V., Du, K., Stoehr, N., Belongie, S., Cotterell, R., Lang, N., Frank, S.: Taxonomy-aware evaluation of vision-language models. In: 2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pp. 9109-9120 (2025). IEEE</p>
+<p>Gourlé, H., Karlsson-Lindsjö, O., Hayer, J., Bongcam-Rudloff, E.: Simulating Illumina metagenomic data with InSilicoSeq. Bioinformatics 35(3), 521-522</p>
+<p>Fritz, A., Hofmann, P., Majda, S., Dahms, E., Dröge, J., Fiedler, J., Lesker, T.R., Belmann, P., DeMaere, M.Z., Darling, A.E., et al.: CAMISIM: simulating metagenomes and microbial communities. Microbiome 7(1), 17 (2019)</p>
+<p>Muenzel, D., Bani, A., De Brauwer, M., Stewart, E., Djakiman, C., Halwi, Purnama, R., Yusuf, S., Santoso, P., Hukom, F.D., et al.: Combining environ- mental DNA and visual surveys can inform conservation planning for coral reefs. Proceedings of the National Academy of Sciences 121(17), 2307214121 (2024)</p>
+<p>Bohmann, K., Evans, A., Gilbert, M.T.P., Carvalho, G.R., Creer, S., Knapp, M., Yu, D.W., De Bruyn, M.: Environmental DNA for wildlife biology and biodiversity monitoring. Trends in Ecology &amp; Evolution 29(6), 358-367 (2014)</p>
+<p>Gardès, E., Yi, S.E., Ahuja, K., Moutakanni, T., Vo, H.V., Bojanowski, P., Per- nice, W.M., Landrieu, L., Couprie, C.: Who needs labels? adapting vision founda- tion models with the metadata you already have. arXiv preprint arXiv:2606.05107 (2026)</p>
+<p>Chasmai, M., Dumoulin, V., Hamer, J.: MetaPerch: Learning from meta- data for bioacoustics foundation models. In: Proceedings of the 43rd Inter- national Conference on Machine Learning. Proceedings of Machine Learning Research, vol. 306, pp. 13066-13088. PMLR, Seoul, South Korea (2026). https://proceedings.mlr.press/v306/chasmai26a.html</p>
+<p>Mathon, L., Valentini, A., Guérin, P.-E., Normandeau, E., Noel, C., Lionnet, C., Boulanger, E., Thuiller, W., Bernatchez, L., Mouillot, D., et al.: Bench- marking bioinformatic tools for fast and accurate eDNA metabarcoding species identification. Molecular Ecology Resources 21(7), 2565-2579 (2021)</p>
+<p>Evans, N.T., Olds, B.P., Renshaw, M.A., Turner, C.R., Li, Y., Jerde, C.L., Mahon, A.R., Pfrender, M.E., Lamberti, G.A., Lodge, D.M.: Quantification of mesocosm fish and amphibian species diversity via environmental DNA metabarcoding. Molecular Ecology Resources 16(1), 29-41 (2016)</p>
+<p>Mathon, L., Marques, V., Mouillot, D., Albouy, C., Andrello, M., Baletaud, F., Borrero-Pérez, G.H., Dejean, T., Edgar, G.J., Grondin, J., et al.: Cross-ocean patterns and processes in fish biodiversity on coral reefs through the lens of eDNA metabarcoding. Proceedings of the Royal Society B: Biological Sciences 289(1973), 20220162 (2022)</p>
+<p>Polanco F, A., Rozanski, R., Marques, V., Helmkampf, M., Mouillot, D., Manel, S., Albouy, C., Puebla, O., Pellissier, L.: A confidence scoring procedure for eDNA metabarcoding records and its application to a global marine fish dataset. Environmental DNA 7(2), 70077 (2025)</p>
+<p>Kondoh, M., Kasada, M., Abe, T., Kasai, A., Dazai, A., Masuda, R., Seino, S., Suzuki, S., Suzuki-Ohno, Y., Tanabe, A.S.: Community science initiatives utilizing environmental DNA. In: Suzuki-Ohno, Y. (ed.) Community Science in Ecology: Case Studies of Public Participation in Ecological Research in Japan, pp. 83-99.</p>
+<p>Springer, Singapore (2024). https://doi.org/10.1007/978-981-97-0304-3 5</p>
+<p>USDA Forest Service, Rocky Mountain Research Station: Aquatic eDNAt- las. https://research.fs.usda.gov/rmrs/projects/ednatlas. Updated May 11, 2026 (2023)</p>
+<p>Chavez, F., Pitz, K.: 18S Monterey Bay Time Series: an eDNA data set from Monterey Bay, California, including years 2006, 2013-2016. NOAA Integrated Ocean Observing System. Occurrence dataset (2025). https://doi.org/10.15468/84ntea . https://doi.org/10.15468/84ntea</p>
+<p>Orgiazzi, A., Panagos, P., Fernández-Ugalde, O., Wojda, P., Labouyrie, M., Ballabio, C., Franco, A., Pistocchi, A., Montanarella, L., Jones, A.: LUCAS soil biodiversity and LUCAS soil pesticides, new tools for research and policy development. European Journal of Soil Science 73(5), 13299 (2022)</p>
+<p>Wilkinson, S.P., Gault, A.A., Welsh, S.A., Smith, J.P., David, B.O., Hicks, A.S., Fake, D.R., Suren, A.M., Shaffer, M.R., Jarman, S.N., et al.: TICI: a taxon- independent community index for eDNA-based ecological health assessment. PeerJ 12, 16963 (2024)</p>
+<p>Amir, A., McDonald, D., Navas-Molina, J.A., Kopylova, E., Morton, J.T., Zech Xu, Z., Kightley, E.P., Thompson, L.R., Hyde, E.R., Gonzalez, A., et al.: Deblur rapidly resolves single-nucleotide community sequence patterns. MSystems 2(2), 10-1128 (2017)</p>
+<p>Peng, X., Dorman, K.S.: AmpliCI: a high-resolution model-based approach for denoising Illumina amplicon data. Bioinformatics 36(21), 5151-5158 (2020)</p>
+<p>Johnson, W.E., Li, C., Rabinovic, A.: Adjusting batch effects in microarray expression data using empirical bayes methods. Biostatistics 8(1), 118-127 (2007)</p>
+<p>Altschul, S.F., Gish, W., Miller, W., Myers, E.W., Lipman, D.J.: Basic local alignment search tool. Journal of molecular biology 215(3), 403-410 (1990)</p>
+<p>Wang, Q., Garrity, G.M., Tiedje, J.M., Cole, J.R.: Naive bayesian classifier for rapid assignment of rRNA sequences into the new bacterial taxonomy. Applied and Environmental Microbiology 73(16), 5261-5267 (2007)</p>
+<p>Li, R., Ratnasingham, S., Zarubiieva, I., Somervuo, P., Taylor, G.W.: PROTAX- GPU: a scalable probabilistic taxonomic classification system for DNA barcodes. Philosophical Transactions of the Royal Society B: Biological Sciences 379(1904), 20230124 (2024)</p>
+<p>Cordier, T., Lanzén, A., Apothéloz-Perret-Gentil, L., Stoeck, T., Pawlowski, J.: Embracing environmental genomics and machine learning for routine biomonitor- ing. Trends in Microbiology 27(5), 387-397 (2019)</p>
+<p>Ushio, M., Hsieh, C.-h., Masuda, R., Deyle, E.R., Ye, H., Chang, C.-W., Sugihara, G., Kondoh, M.: Fluctuating interaction network and time-varying stability of a natural fish community. Nature 554(7692), 360-363 (2018)</p>
+<p>WildinSync: WildinSync. https://www.wildinsync.org/</p>
+<p>Turner, C.R., Barnes, M.A., Xu, C.C.Y., Jones, S.E., Jerde, C.L., Lodge, D.M.: Particle size distribution and optimal capture of aqueous macrobial eDNA. Meth- ods in Ecology and Evolution 5(7), 676-684 (2014) https://doi.org/10.1111/2041-210X.12206</p>
+<p>Sepulveda, A.J., Hutchins, P.R., Forstchen, M., Mckeefry, M.N., Swigris, A.M.: The elephant in the lab (and field): contamination in aquatic environmental DNA studies. Frontiers in Ecology and Evolution 8, 609973 (2020) https://doi.org/10.3389/fevo.2020.609973</p>
+<p>Valentini, A., Taberlet, P., Miaud, C., Civade, R., Herder, J., Thomsen, P.F., Bellemain, E., Besnard, A., Coissac, E., Boyer, F., et al.: Next-generation monitor- ing of aquatic biodiversity using environmental DNA metabarcoding. Molecular Ecology 25(4), 929-942 (2016)</p>
+<p>Op De Beeck, M., Lievens, B., Busschaert, P., Declerck, S., Vangronsveld, J., Colpaert, J.V.: Comparison and validation of some ITS primer pairs useful for fungal metabarcoding studies. PLOS ONE 9(6), 97629 (2014)</p>
+<p>Martin, M.: Cutadapt removes adapter sequences from high-throughput sequenc- ing reads. EMBnet.journal 17(1), 10-12 (2011) https://doi.org/10.14806/ej.17.1.200</p>
+<p>Rognes, T., Flouri, T., Nichols, B., Quince, C., Mahé, F.: VSEARCH: a versatile open source tool for metagenomics. PeerJ 4, 2584 (2016) https://doi.org/10.7717/peerj.2584</p>
+<p>Mahé, F., Czech, L., Stamatakis, A., Quince, C., Vargas, C., Dunthorn, M., Rognes, T.: Swarm v3: towards tera-scale amplicon clustering. Bioinformatics 38(1), 267-269 (2022)</p>
+<p>Ficetola, G.F., Coissac, E., Zundel, S., Riaz, T., Shehzad, W., Bessière, J., Taber- let, P., Pompanon, F.: An in silico approach for the evaluation of DNA barcodes. BMC Genomics 11(1), 434 (2010) https://doi.org/10.1186/1471-2164-11-434</p>
+<p>Boyer, F., Mercier, C., Bonin, A., Le Bras, Y., Taberlet, P., Coissac, E.: OBITools: a Unix-inspired software package for DNA metabarcoding. Molecular Ecology Resources 16(1), 176-182 (2016) https://doi.org/10.1111/1755-0998.12428</p>
+<p>Jeunen, G.-J., Dowle, E., Edgecombe, J., Ammon, U., Gemmell, N.J., Cross, H.: crabs-a software program to generate curated reference databases for metabar- coding sequencing data. Molecular Ecology Resources 23(3), 725-738 (2023) https://doi.org/10.1111/1755-0998.13741</p>
+<p>Sayers, E.W., Cavanaugh, M., Frisse, L., Pruitt, K.D., Schneider, V.A., Under- wood, B.A., Yankie, L., Karsch-Mizrachi, I.: GenBank 2025 update. Nucleic Acids Research 53(D1), 56-61 (2025)</p>
+<p>Cox, E., Tsuchiya, M.T., Ciufo, S., Torcivia, J., Falk, R., Anderson, W.R., Holmes, J.B., Hem, V., Breen, L., Davis, E., et al.: NCBI taxonomy: enhanced access via NCBI datasets. Nucleic Acids Research 53(D1), 1711-1715 (2025)</p>
+<p>Abarenkov, K., Nilsson, R.H., Larsson, K.-H., Taylor, A.F., May, T.W., Frøslev, T.G., Pawlowska, J., Lindahl, B., Põldmaa, K., Truong, C., et al.: The UNITE database for molecular identification and taxonomic communication of fungi and other eukaryotes: sequences, taxa and classifications reconsidered. Nucleic Acids Research 52(D1), 791-797 (2024)</p>
+<p>MycoMap: MycoMap. https://mycomap.com/</p>
+<p>Woloszynek, S., Zhao, Z., Chen, J., Rosen, G.L.: 16S rRNA sequence embeddings: meaningful numeric feature representations of nucleotide sequences that are con- venient for downstream analyses. PLOS Computational Biology 15(2), 1006721</p>
+<p>Bokulich, N.A., Kaehler, B.D., Rideout, J.R., Dillon, M., Bolyen, E., Knight, R., Huttley, G.A., Gregory Caporaso, J.: Optimizing taxonomic classification of marker-gene amplicon sequences with QIIME 2&#x27;s q2-feature-classifier plugin. Microbiome 6(1), 90 (2018)</p>
+<p>Ji, Y., Zhou, Z., Liu, H., Davuluri, R.V.: DNABERT: pre-trained bidirectional encoder representations from transformers model for DNA-language in genome. Bioinformatics 37(15), 2112-2120 (2021)</p>
+<p>Cordier, T., Esling, P., Lejzerowicz, F., Visco, J., Ouadahi, A., Martins, C., Cedhagen, T., Pawlowski, J.: Predicting the ecological quality status of marine environments from eDNA metabarcoding data using supervised machine learn- ing. Environmental Science &amp; Technology 51(16), 9118-9126 (2017) https://doi.org/10.1021/acs.est.7b01518</p>
+<p>Schmidt, B.R., Kéry, M., Ursenbacher, S., Hyman, O.J., Collins, J.P.: Site occu- pancy models in the analysis of environmental DNA presence/absence surveys: a case study of an emerging amphibian pathogen. Methods in Ecology and Evolution 4(7), 646-653 (2013)</p>
+<p>Griffin, J.E., Matechou, E., Buxton, A.S., Bormpoudakis, D., Griffiths, R.A.: Modelling environmental DNA data; bayesian variable selection accounting for false positive and false negative errors. Journal of the Royal Statistical Society Series C: Applied Statistics 69(2), 377-392 (2020)</p>
+<p>DNA extraction and PCR amplification are standard molecular biology procedures that can be performed in most equipped laboratories. Sequencing is different: highthroughput sequencing platforms are expensive to acquire and maintain, and a run is only cost-efficient when many indexed samples are pooled together. It is therefore common for eDNA studies to outsource this step, sending prepared libraries to sequencing facilities (commercial or part of core infrastructure in research organizations), and receiving the demultiplexed reads.</p>
+<p>Looking to the future: What ML could unlock for eDNA Combining eDNA with complementary data modalities holds enormous potential for impact. Imagery and bioacoustics can capture information about individuals, behaviors, phenotypes, while remote sensing provides broader spatial and environmental context. While eDNA is currently not as effective for questions related to abundance</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
