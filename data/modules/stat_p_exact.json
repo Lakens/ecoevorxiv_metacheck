@@ -5,6 +5,7 @@
   "15075_v1",
   "15963_v1",
   "16036_v3",
+  "16045_v1",
   "16046_v2",
   "16048_v1",
   "16054_v1",
@@ -665,6 +666,22 @@
      "sentence": "False positives: proportion of data sets without turn-taking (p = 0) in which the test found an excess over the within-watch null model (D).",
      "mark": "p = 0",
      "note": "reported as zero"
+    }
+   ]
+  },
+  {
+   "id": "16045_v1",
+   "title": "Microclimate loggers: A matter of shielding… or wrapping?",
+   "url": "https://ecoevorxiv.org/repository/view/16045/",
+   "published": "2026-11-12T20:00:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 4 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Figure 3. Distribution of hourly errors (logger minus reference, °C; left y-axis) and error reduction by the aluminium wrap (right y-axis) per setup and radiation class over the 41-day study period. Boxes show the median and interquartile range, whiskers extend to 1.5 times the interquartile range, and points are outliers. Box colours indicate without (red) and with (blue) aluminium wrap. Letters give the result of Sidak-adjusted pairwise comparisons of the six setups within each radiation class, based on the mixed model. Setups sharing a letter within a panel do not differ (p > 0.05), and letters cannot be compared between panels. In the shaded area of each panel, points show the error reduction by the wrap (error without minus error with wrap) for each shield type, as model estimates with 95% confidence intervals, averaged over plots and wind classes; positive values mean the wrap reduced the error. The right y-axis is the left y-axis divided by 5, and the zero lines of both axes coincide.",
+     "mark": "p > 0.05",
+     "note": "imprecise"
     }
    ]
   }
