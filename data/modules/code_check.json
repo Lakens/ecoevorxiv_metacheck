@@ -6,6 +6,7 @@
   "15963_v1",
   "16036_v3",
   "16046_v2",
+  "16048_v1",
   "16054_v1",
   "16060_v2",
   "16073_v2",
@@ -481,6 +482,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 19 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  3 code files (embed_birdnet.py, evaluate_embeddings.py, marine_mammal_acoustics_analysis.ipynb) had no comments.\n-  Libraries/imports were loaded in multiple places in analysis.py, analysis.py, build_notebook.py.\n-  A list of Python packages was found (pyproject.toml, requirements.txt, requirements.txt, requirements.txt).",
+   "findings": []
+  },
+  {
+   "id": "16048_v1",
+   "title": "Who’s gonna feed the kids? Provisioning alternation in dunnock pairs and trios is largely explained by each parent’s own visiting pattern",
+   "url": "https://ecoevorxiv.org/repository/view/16048/",
+   "published": "2026-11-12T20:13:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 36 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   }
  ]

@@ -6,6 +6,7 @@
   "15963_v1",
   "16036_v3",
   "16046_v2",
+  "16048_v1",
   "16054_v1",
   "16060_v2",
   "16073_v2",
@@ -2762,6 +2763,58 @@
      "outcome": "dependency_unavailable",
      "reason": "package",
      "message": "ModuleNotFoundError: No module named 'librosa'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 19
+  },
+  {
+   "id": "16048_v1",
+   "title": "Who’s gonna feed the kids? Provisioning alternation in dunnock pairs and trios is largely explained by each parent’s own visiting pattern",
+   "url": "https://ecoevorxiv.org/repository/view/16048/",
+   "published": "2026-11-12T20:13:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "03_null_models.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "04_models.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "04a_power.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "05_figures.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": "models.rds"
+    },
+    {
+     "file": "06_build_results.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": "models.rds"
+    },
+    {
+     "file": "run_all.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in eval(e, envir = env) : 02_prepare_data.R failed",
      "missing_files": null
     }
    ],

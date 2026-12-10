@@ -6,6 +6,7 @@
   "15963_v1",
   "16036_v3",
   "16046_v2",
+  "16048_v1",
   "16054_v1",
   "16060_v2",
   "16073_v2",
@@ -441,6 +442,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 205 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "16048_v1",
+   "title": "Who’s gonna feed the kids? Provisioning alternation in dunnock pairs and trios is largely explained by each parent’s own visiting pattern",
+   "url": "https://ecoevorxiv.org/repository/view/16048/",
+   "published": "2026-11-12T20:13:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We parsed 13 variable definitions from codebook/README files.\n-  0 of 244 data columns (0%) are documented in a codebook; 244 are not.\n-  A codebook was found and parsed (13 variable definitions), but its variable names do not match the data columns, so the documentation could not be linked automatically (only 0% of columns matched). For example, the codebook documents ``est.rep``, ``nest.id``, ``sms`` while the data has `V1`, `est.rep`, `nest.id`. This often means the data holds computed scores or subscales while the codebook lists the underlying items. To make the codebook usable automatically, document variables under the exact names used in the data file (one row per data column), with a label and, for rating items, the response scale.",
    "findings": []
   }
  ]

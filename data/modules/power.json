@@ -6,6 +6,7 @@
   "15963_v1",
   "16036_v3",
   "16046_v2",
+  "16048_v1",
   "16054_v1",
   "16060_v2",
   "16073_v2",
@@ -229,6 +230,37 @@
    "light": "yellow",
    "summary": "No power analyses were detected. 2 of 4 paragraphs could not be checked by the LLM, so power analyses in them are not counted. Re-run the check, or check them manually.",
    "findings": []
+  },
+  {
+   "id": "16048_v1",
+   "title": "Who’s gonna feed the kids? Provisioning alternation in dunnock pairs and trios is largely explained by each parent’s own visiting pattern",
+   "url": "https://ecoevorxiv.org/repository/view/16048/",
+   "published": "2026-11-12T20:13:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 5 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "Females visited at similar rates in pairs (2.97 visits h-1, 95% CI 2.37-3.71) and trios (2.90, 2.40-3.50; ratio 0.98, 0.76-1.25) (Figure 3). Alpha males in trios visited at a rate similar to that of males in pairs (3.31 vs 3.22 visits h-1; ratio 1.03, 0.81-1.30). Beta males visited at about a third of the alpha rate (1.02 visits h-1; ratio 0.31, 0.25-0.38). The analysis was able to detect turn-taking when it was present (Table 5). With no turntaking added, the primary test found an excess over the within-watch null model (D) in 2.5% of simulated data sets for pairs (nominal 2.5%). Simulated t…",
+     "note": "Not found: the sample size, the alpha level, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "Females visited at similar rates in pairs (2.97 visits h-1, 95% CI 2.37-3.71) and trios (2.90, 2.40-3.50; ratio 0.98, 0.76-1.25) (Figure 3). Alpha males in trios visited at a rate similar to that of males in pairs (3.31 vs 3.22 visits h-1; ratio 1.03, 0.81-1.30). Beta males visited at about a third of the alpha rate (1.02 visits h-1; ratio 0.31, 0.25-0.38). The analysis was able to detect turn-taking when it was present (Table 5). With no turntaking added, the primary test found an excess over the within-watch null model (D) in 2.5% of simulated data sets for pairs (nominal 2.5%). Simulated t…",
+     "note": "Not found: the sample size, the alpha level, the software."
+    },
+    {
+     "sentence": "Females visited at similar rates in pairs (2.97 visits h-1, 95% CI 2.37-3.71) and trios (2.90, 2.40-3.50; ratio 0.98, 0.76-1.25) (Figure 3). Alpha males in trios visited at a rate similar to that of males in pairs (3.31 vs 3.22 visits h-1; ratio 1.03, 0.81-1.30). Beta males visited at about a third of the alpha rate (1.02 visits h-1; ratio 0.31, 0.25-0.38). The analysis was able to detect turn-taking when it was present (Table 5). With no turntaking added, the primary test found an excess over the within-watch null model (D) in 2.5% of simulated data sets for pairs (nominal 2.5%). Simulated t…",
+     "note": "Not found: the sample size, the alpha level, the software."
+    },
+    {
+     "sentence": "A key question is how much genuine coordination our analysis could have missed. In the power simulation, turn-taking that raised alternation by 3.1 percentage points in pairs, and by 2.3 points among trio members, was detected against the within-watch null model (D) in 80% of data sets (Table 5). The excesses over the within-watch model (D) that we observed, 2.5 points in pairs and 1.2 among trio members, are close to or below these thresholds. The null models that preserve the temporal order of intervals-the switched (E) and sorted (F) models-are less sensitive to real turn-taking. When a ca…",
+     "note": "Not found: the sample size, the alpha level, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "False posi tives (D) 80% power, D 80% power, E 80% power, F Pairs, female vs male 2.5% 3.1 4.6 11.2 Polyandrous groups, female vs males 3.0% 3.0 3.8 7.2 Trios, among individuals 4.0% 2.3 3.4 6.2 Polyandrous groups, alpha vs beta 5.0% 3.5 4.4 4.9 Pseudo-pairs, formed from 90 combinations of a female and a male at different nests filmed on the same date (37 dates), alternated on 75.3% of their opportunities. Their excess over the within-watch null model (D; 1.8 percentage points; OR = 1.11, 95% CI 0.94-1.31; date bootstrap 0.93-1.31) was similar to that of the real female-alpha male pairs of th…",
+     "note": "Not found: the sample size, the effect size, the effect size metric, the software."
+    }
+   ]
   }
  ]
 }

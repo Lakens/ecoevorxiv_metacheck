@@ -6,6 +6,7 @@
   "15963_v1",
   "16036_v3",
   "16046_v2",
+  "16048_v1",
   "16054_v1",
   "16060_v2",
   "16073_v2",
@@ -12709,6 +12710,137 @@
      "column": "Pinniped (seal / walrus)",
      "label": "Problematic column name",
      "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    }
+   ]
+  },
+  {
+   "id": "16048_v1",
+   "title": "Who’s gonna feed the kids? Provisioning alternation in dunnock pairs and trios is largely explained by each parent’s own visiting pattern",
+   "url": "https://ecoevorxiv.org/repository/view/16048/",
+   "published": "2026-11-12T20:13:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 76 files: 10 data, 38 code, 18 documentation, 8 materials, 2 output.\n-  We found 4 tabular data files and extracted 244 columns from 4 of them.\n-  We grouped the files into 1 study group (ex1), plus 4 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 244 columns; 20 columns have at least one potential issue (20 columns with no observed values (entirely empty)). We detected demographic columns for Age, Gender.",
+   "findings": [
+    {
+     "file": "data/raw/mono_sheet_coordination.csv",
+     "column": "male.b",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1561 values are missing."
+    },
+    {
+     "file": "data/raw/mono_sheet_coordination.csv",
+     "column": "b.visits",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1561 values are missing."
+    },
+    {
+     "file": "data/raw/mono_sheet_coordination.csv",
+     "column": "no.beta",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1561 values are missing."
+    },
+    {
+     "file": "data/raw/mono_sheet_coordination.csv",
+     "column": "alt.max.3",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1561 values are missing."
+    },
+    {
+     "file": "data/raw/mono_sheet_coordination.csv",
+     "column": "tx.alt.3",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1561 values are missing."
+    },
+    {
+     "file": "data/raw/mono_sheet_coordination.csv",
+     "column": "alt.max.m",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1561 values are missing."
+    },
+    {
+     "file": "data/raw/mono_sheet_coordination.csv",
+     "column": "tx.alt.m",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1561 values are missing."
+    },
+    {
+     "file": "data/raw/mono_sheet_coordination.csv",
+     "column": "tx.vis.b",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1561 values are missing."
+    },
+    {
+     "file": "data/raw/mono_sheet_coordination.csv",
+     "column": "vis.h.b",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1561 values are missing."
+    },
+    {
+     "file": "data/raw/mono_sheet_coordination.csv",
+     "column": "b.intervisit.st",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1561 values are missing."
+    },
+    {
+     "file": "esantos2ua/dunnock-provisioning-alternation-v1.0.0.zip/esantos2ua-dunnock-provisioning-alternation-ca1a42b/data/raw/mono_sheet_coordination.csv",
+     "column": "male.b",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1561 values are missing."
+    },
+    {
+     "file": "esantos2ua/dunnock-provisioning-alternation-v1.0.0.zip/esantos2ua-dunnock-provisioning-alternation-ca1a42b/data/raw/mono_sheet_coordination.csv",
+     "column": "b.visits",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1561 values are missing."
+    },
+    {
+     "file": "esantos2ua/dunnock-provisioning-alternation-v1.0.0.zip/esantos2ua-dunnock-provisioning-alternation-ca1a42b/data/raw/mono_sheet_coordination.csv",
+     "column": "no.beta",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1561 values are missing."
+    },
+    {
+     "file": "esantos2ua/dunnock-provisioning-alternation-v1.0.0.zip/esantos2ua-dunnock-provisioning-alternation-ca1a42b/data/raw/mono_sheet_coordination.csv",
+     "column": "alt.max.3",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1561 values are missing."
+    },
+    {
+     "file": "esantos2ua/dunnock-provisioning-alternation-v1.0.0.zip/esantos2ua-dunnock-provisioning-alternation-ca1a42b/data/raw/mono_sheet_coordination.csv",
+     "column": "tx.alt.3",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1561 values are missing."
+    },
+    {
+     "file": "esantos2ua/dunnock-provisioning-alternation-v1.0.0.zip/esantos2ua-dunnock-provisioning-alternation-ca1a42b/data/raw/mono_sheet_coordination.csv",
+     "column": "alt.max.m",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1561 values are missing."
+    },
+    {
+     "file": "esantos2ua/dunnock-provisioning-alternation-v1.0.0.zip/esantos2ua-dunnock-provisioning-alternation-ca1a42b/data/raw/mono_sheet_coordination.csv",
+     "column": "tx.alt.m",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1561 values are missing."
+    },
+    {
+     "file": "esantos2ua/dunnock-provisioning-alternation-v1.0.0.zip/esantos2ua-dunnock-provisioning-alternation-ca1a42b/data/raw/mono_sheet_coordination.csv",
+     "column": "tx.vis.b",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1561 values are missing."
+    },
+    {
+     "file": "esantos2ua/dunnock-provisioning-alternation-v1.0.0.zip/esantos2ua-dunnock-provisioning-alternation-ca1a42b/data/raw/mono_sheet_coordination.csv",
+     "column": "vis.h.b",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1561 values are missing."
+    },
+    {
+     "file": "esantos2ua/dunnock-provisioning-alternation-v1.0.0.zip/esantos2ua-dunnock-provisioning-alternation-ca1a42b/data/raw/mono_sheet_coordination.csv",
+     "column": "b.intervisit.st",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1561 values are missing."
     }
    ]
   }
