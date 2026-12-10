@@ -7,6 +7,7 @@
   "16036_v3",
   "16046_v2",
   "16073_v2",
+  "16074_v1",
   "16076_v1",
   "16084_v1",
   "16092_v1",
@@ -613,6 +614,32 @@
     {
      "sentence": "Figure 3 Leaf functional traits of trees associated with different mycorrhizal types. Fresh-leaf nitrogen concentration (A), chlorophyll concentration (B), and carbon-tonitrogen (C:N) ratio (C) of tree species associated with arbuscular mycorrhizal (AM), ectomycorrhizal (EcM), or both AM and EcM fungi (AM/EcM). Different lowercase letters indicate significant pairwise differences among mycorrhizal types based on generalized linear models (GLMs) followed by pairwise comparisons, with Benjamini-Hochberg FDR-adjusted P < 0.05. Numbers in parentheses indicate the number of tree species. Trait data were obtained from the TRY Plant Trait Database in 2022.",
      "mark": "P < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "16074_v1",
+   "title": "Recreation shifts North American mammals in time more than in space",
+   "url": "https://ecoevorxiv.org/repository/view/16074/",
+   "published": "2026-11-13T18:24:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 3 imprecise *p* values out of 20 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "We call an effect robust only if it has q < 0.05 and a permutation p < 0.05, and only robust effects are named in the main text.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure2: Few species were detected less often where traffic was high, but many were more active at night. Each row is one species, with its effect per tenfold increase in traffic on (a) detection rate (rate ratio) and (b) the share of detections at night (odds ratio). Values above one mean more detections, or a larger night share, at busier cameras. Points are estimates from the linear traffic term and lines are 95% confidence intervals, cut at the axis limits. Filled points are robust effects (false discovery rate q < 0.05 and array-permutation p < 0.05); open blue points pass the false-discovery-rate correction only; grey points are not significant. Species below the horizontal line have no night-share estimate, usually because they are almost entirely nocturnal.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Table 2: Robust traffic effects per tenfold increase in traffic, with 95% confidence intervals. Robust effects have a false discovery rate q < 0.05 and an array-permutation p < 0.05. Detection-rate effects are rate ratios; night-share effects are odds ratios.",
+     "mark": "p < 0.05",
      "note": "imprecise"
     }
    ]
