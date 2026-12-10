@@ -1,0 +1,1986 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Mathematically similar movement kernels yield
+contrasting ecological outcomes in insect trapping</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: Mathematically similar movement kernels yield contrasting ecological outcomes in insect trapping">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/ecoevorxiv_metacheck/16111_v1/">
+<meta property="og:image" content="https://lakens.github.io/ecoevorxiv_metacheck/16111_v1/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: Mathematically similar movement kernels yield contrasting ecological outcomes in insect trapping">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Mathematically similar movement kernels yield contrasting ecological
+outcomes in insect trapping
+</p>
+<p class="meta">
+2026-12-10 · Metacheck 0.5.2.32
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to
+fix</span></span><a class="count improve" href="#improve"><b>1</b><span>to
+check</span></a><span class="count decide zero"><b>0</b><span>to decide
+by
+hand</span></span><a class="count fine" href="#fine"><b>1</b><span>fine</span></a><a class="count na" href="#na"><b>12</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="improve">To check <span class="n">(1)</span></h2>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Code Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<ul>
+<li>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 9 MATLAB,
+and 0 JASP code files.</li>
+<li>All your code files had comments.</li>
+<li>All libraries/imports were loaded in one block.</li>
+</ul>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>Below, we describe some best coding practices and give the results of
+automatic evaluation of these practices in the code files below. This
+check may miss things or produce false positives if your scripts are
+less typical.</p>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:15em;overflow:auto;"><table class="dt-static"><thead><tr><th>File Name</th><th>% Comments</th><th class="dt-right">Missing Files</th><th class="dt-right">Absolute Paths</th><th class="dt-right">Code Between Libraries</th></tr></thead><tbody><tr><td><a href="https://raw.githubusercontent.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping/main/figure_1.m" target="_blank">figure_1.m</a></td><td>19%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right" data-na="1"></td></tr><tr><td><a href="https://raw.githubusercontent.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping/main/figure_2.m" target="_blank">figure_2.m</a></td><td>20%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right" data-na="1"></td></tr><tr><td><a href="https://raw.githubusercontent.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping/main/figure_3.m" target="_blank">figure_3.m</a></td><td>30%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right" data-na="1"></td></tr><tr><td><a href="https://raw.githubusercontent.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping/main/figure_4.m" target="_blank">figure_4.m</a></td><td>18%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right" data-na="1"></td></tr><tr><td><a href="https://raw.githubusercontent.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping/main/figure_5.m" target="_blank">figure_5.m</a></td><td>17%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right" data-na="1"></td></tr><tr><td><a href="https://raw.githubusercontent.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping/main/figure_6.m" target="_blank">figure_6.m</a></td><td>18%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right" data-na="1"></td></tr><tr><td><a href="https://raw.githubusercontent.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping/main/figure_6_and_7.m" target="_blank">figure_6_and_7.m</a></td><td>20%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right" data-na="1"></td></tr><tr><td><a href="https://raw.githubusercontent.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping/main/figure_7.m" target="_blank">figure_7.m</a></td><td>19%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right" data-na="1"></td></tr><tr><td><a href="https://raw.githubusercontent.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping/main/figure_8.m" target="_blank">figure_8.m</a></td><td>21%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right" data-na="1"></td></tr></tbody></table></div></div>
+<h4 id="code-comments">Code Comments</h4>
+<p>Best programming practice is to add comments to code, to explain what
+the code does (to yourself in the future, or peers who want to re-use
+your code). All your code files had comments.</p>
+<h4 id="missing-files">Missing Files</h4>
+<p>All files loaded in the code were present in the repository.</p>
+<h4 id="absolute-paths">Absolute Paths</h4>
+<p>Best programming practice is to use relative file paths (e.g.,
+‘./files’) instead of absolute file paths (e.g.,
+‘C://Lakens/project_dir/files’) as these folder names do not exist on
+other computers. No absolute file paths were found in any of the code
+files.</p>
+<h4 id="working-directory-setwd">Working Directory (setwd)</h4>
+<p>Best programming practice is to avoid <code>setwd()</code> in
+analysis code: it hardcodes an assumption about the working directory
+(often an absolute path on the author’s own machine), so the code breaks
+when run anywhere else. Keep the working directory as the caller sets it
+and use relative paths. No <code>setwd()</code> calls were found in any
+of the code files.</p>
+<h4 id="package-installation-install.packages">Package Installation
+(install.packages)</h4>
+<p>Best programming practice is to avoid <code>install.packages()</code>
+in analysis code: it installs software on whoever runs the script
+without asking, which is at minimum disruptive (an unexpected install,
+network access, a package version the author never tested against) and
+at worst a security risk if it points at an untrusted repository.
+Document required packages instead (a README, or a list of them: an
+<code>renv.lock</code>/<code>DESCRIPTION</code> for R, a
+<code>requirements.txt</code> for Python). No
+<code>install.packages()</code> calls were found in any of the code
+files.</p>
+<h4 id="libraries-imports">Libraries / Imports</h4>
+<p>Best programming practice is to load all required libraries/imports
+in one block near the top of the code. In all code files,
+libraries/imports were loaded in one block.</p>
+<h4 id="packages-dependencies">Packages / Dependencies</h4>
+<p>No packages/libraries were detected as loaded in the code files.
+(This check reads R and Python imports; other languages are not scanned
+for packages.) Even when no imports are detected, it is good practice to
+record the exact package versions the analysis depended on — see
+“Reproducible Environment” below.</p>
+<h4 id="reproducible-environment">Reproducible Environment</h4>
+<p>The repository holds MATLAB code. State the version of MATLAB used in
+the README, and list any add-ons the code needs (for Stata, the
+user-written commands installed with <code>ssc install</code>; for
+MATLAB, the toolboxes), so that readers can run the code with the same
+software.</p>
+<h4 id="parsable-code">Parsable code</h4>
+<p>All R-type code files (.R, .Rmd, .qmd) could be read in. There were
+no parsing issues.</p>
+</div>
+</details>
+</div>
+<h2 id="info">For information <span class="n">(2)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag info">Info</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-13">Reproducibility Check</a></p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R code to run, but did find other code with no
+reproducible output to check it against — see below.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag info">Info</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-14">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>You cited 1 reference with comments in PubPeer.</p>
+</div>
+</div>
+</div>
+<h2 id="fine">Fine <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag fine">Fine</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-10">Repository Check</a></p>
+</div>
+<div class="d">
+<ul>
+<li>We found 18 files in 1 repository.</li>
+<li>We found 1 README file and 0 repositories without READMEs.</li>
+</ul>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(12)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-12">Data Check</a></p>
+</div>
+<div class="d">
+<ul>
+<li>We classified 18 files: 9 code, 1 documentation, 8 materials.</li>
+<li>We found 0 tabular data files and extracted 0 columns from 0 of
+them.</li>
+<li>We grouped the files into 1 study group (ex1), plus 1
+collection-level file (README/ro-crate metadata). We found no readable
+tabular data files to validate.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="files">Files in the repository</h2>
+<p>Where the files sit within each repository. Each file is followed by
+how it was classified, which study it belongs to; junk files, hidden
+files and empty folders are marked.</p>
+<p><strong>Repository: <a href="https://github.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping" class="uri">https://github.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping</a></strong></p>
+<div style="max-height: 40em; overflow: auto;">
+<pre><code>├── figure_1.m        💻 code      ex1
+├── figure_1.png      📁 materials ex1
+├── figure_2.m        💻 code      ex1
+├── figure_2.png      📁 materials ex1
+├── figure_3.m        💻 code      ex1
+├── figure_3.png      📁 materials ex1
+├── figure_4.m        💻 code      ex1
+├── figure_4.png      📁 materials ex1
+├── figure_5.m        💻 code      ex1
+├── figure_5.png      📁 materials ex1
+├── figure_6_and_7.m  💻 code      ex1
+├── figure_6.m        💻 code      ex1
+├── figure_6.png      📁 materials ex1
+├── figure_7.m        💻 code      ex1
+├── figure_7.png      📁 materials ex1
+├── figure_8.m        💻 code      ex1
+├── figure_8.png      📁 materials ex1
+└── README.md         📄 readme</code></pre>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found: figures about groups or things), so we do not expect
+an ethics statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>In movement ecology, the probability distribution describing spatial
+displacement over a given time interval is commonly represented as a
+movement kernel, providing a mechanistic link between individual
+trajectories and population-level spatial redistribution.</p>
+</blockquote>
+<blockquote>
+<p>These differences extend beyond the appearance of individual
+trajectories: the tail structure of the underlying movement kernel can
+influence rates of spatial spread, boundary crossing, encounters with
+ecological targets and other emergent population-level outcomes (Kot
+2001; Petrovskii et al. 2014; Bearup et al. 2016; Ellis et
+al. 2019).</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+<details id="detail-10">
+<summary>
+Repository Check
+</summary>
+<div class="fold">
+<h4 id="whose-deposits">Whose Deposits</h4>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Cited in</th><th>Whose</th><th>Why</th></tr></thead><tbody><tr><td><a href="https://github.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping" target="_blank">github.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping</a></td><td>text</td><td>the authors&#39;, for this paper</td><td>the deposit names this paper (its DOI, its title, or a link to it)</td></tr></tbody></table></div>
+<h4 id="repositories">Repositories</h4>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Platform</th><th class="dt-right">All Files</th><th class="dt-right">Data Files</th><th class="dt-right">Code Files</th><th class="dt-right">READMEs</th><th class="dt-right">Archives</th></tr></thead><tbody><tr><td><a href="https://github.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping" target="_blank">github.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping</a></td><td>github</td><td class="dt-right">18</td><td class="dt-right">0</td><td class="dt-right">9</td><td class="dt-right">1</td><td class="dt-right">0</td></tr></tbody></table></div>
+<h4 id="files-1">Files</h4>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th>Repository</th><th>File</th><th>Size</th><th>Type</th></tr></thead><tbody><tr><td>https://github.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping</td><td><a href="https://raw.githubusercontent.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping/main/README.md" target="_blank">README.md</a></td><td>6.7 kB</td><td>readme</td></tr><tr><td>https://github.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping</td><td><a href="https://raw.githubusercontent.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping/main/figure_1.m" target="_blank">figure_1.m</a></td><td>17 kB</td><td>code</td></tr><tr><td>https://github.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping</td><td><a href="https://raw.githubusercontent.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping/main/figure_1.png" target="_blank">figure_1.png</a></td><td>150.2 kB</td><td>image</td></tr><tr><td>https://github.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping</td><td><a href="https://raw.githubusercontent.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping/main/figure_2.m" target="_blank">figure_2.m</a></td><td>20.3 kB</td><td>code</td></tr><tr><td>https://github.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping</td><td><a href="https://raw.githubusercontent.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping/main/figure_2.png" target="_blank">figure_2.png</a></td><td>279.6 kB</td><td>image</td></tr><tr><td>https://github.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping</td><td><a href="https://raw.githubusercontent.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping/main/figure_3.m" target="_blank">figure_3.m</a></td><td>18.3 kB</td><td>code</td></tr><tr><td>https://github.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping</td><td><a href="https://raw.githubusercontent.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping/main/figure_3.png" target="_blank">figure_3.png</a></td><td>278.7 kB</td><td>image</td></tr><tr><td>https://github.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping</td><td><a href="https://raw.githubusercontent.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping/main/figure_4.m" target="_blank">figure_4.m</a></td><td>20.7 kB</td><td>code</td></tr><tr><td>https://github.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping</td><td><a href="https://raw.githubusercontent.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping/main/figure_4.png" target="_blank">figure_4.png</a></td><td>346.3 kB</td><td>image</td></tr><tr><td>https://github.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping</td><td><a href="https://raw.githubusercontent.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping/main/figure_5.m" target="_blank">figure_5.m</a></td><td>25.1 kB</td><td>code</td></tr><tr><td>https://github.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping</td><td><a href="https://raw.githubusercontent.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping/main/figure_5.png" target="_blank">figure_5.png</a></td><td>251.2 kB</td><td>image</td></tr><tr><td>https://github.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping</td><td><a href="https://raw.githubusercontent.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping/main/figure_6.m" target="_blank">figure_6.m</a></td><td>26.6 kB</td><td>code</td></tr><tr><td>https://github.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping</td><td><a href="https://raw.githubusercontent.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping/main/figure_6.png" target="_blank">figure_6.png</a></td><td>278.2 kB</td><td>image</td></tr><tr><td>https://github.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping</td><td><a href="https://raw.githubusercontent.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping/main/figure_6_and_7.m" target="_blank">figure_6_and_7.m</a></td><td>30.2 kB</td><td>code</td></tr><tr><td>https://github.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping</td><td><a href="https://raw.githubusercontent.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping/main/figure_7.m" target="_blank">figure_7.m</a></td><td>24.9 kB</td><td>code</td></tr><tr><td>https://github.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping</td><td><a href="https://raw.githubusercontent.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping/main/figure_7.png" target="_blank">figure_7.png</a></td><td>383.8 kB</td><td>image</td></tr><tr><td>https://github.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping</td><td><a href="https://raw.githubusercontent.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping/main/figure_8.m" target="_blank">figure_8.m</a></td><td>25 kB</td><td>code</td></tr><tr><td>https://github.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping</td><td><a href="https://raw.githubusercontent.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping/main/figure_8.png" target="_blank">figure_8.png</a></td><td>224.2 kB</td><td>image</td></tr></tbody></table></div></div>
+<p>README files were found in all repositories.</p>
+<h4 id="file-classification">File Classification</h4>
+<details>
+<summary>
+See how every file was classified and grouped
+</summary>
+<p><strong>code</strong> (9 files)</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>figure_1.m</td><td>ex1</td><td>figure_1.m</td></tr><tr><td>figure_2.m</td><td>ex1</td><td>figure_2.m</td></tr><tr><td>figure_3.m</td><td>ex1</td><td>figure_3.m</td></tr><tr><td>figure_4.m</td><td>ex1</td><td>figure_4.m</td></tr><tr><td>figure_5.m</td><td>ex1</td><td>figure_5.m</td></tr><tr><td>figure_6.m</td><td>ex1</td><td>figure_6.m</td></tr><tr><td>figure_6_and_7.m</td><td>ex1</td><td>figure_6_and_7.m</td></tr><tr><td>figure_7.m</td><td>ex1</td><td>figure_7.m</td></tr><tr><td>figure_8.m</td><td>ex1</td><td>figure_8.m</td></tr></tbody></table></div>
+<p><strong>documentation</strong> (1 file)</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>README.md</td><td>—</td><td>README.md</td></tr></tbody></table></div>
+<p><strong>materials</strong> (8 files)</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>figure_1.png</td><td>ex1</td><td>figure_1.png</td></tr><tr><td>figure_2.png</td><td>ex1</td><td>figure_2.png</td></tr><tr><td>figure_3.png</td><td>ex1</td><td>figure_3.png</td></tr><tr><td>figure_4.png</td><td>ex1</td><td>figure_4.png</td></tr><tr><td>figure_5.png</td><td>ex1</td><td>figure_5.png</td></tr><tr><td>figure_6.png</td><td>ex1</td><td>figure_6.png</td></tr><tr><td>figure_7.png</td><td>ex1</td><td>figure_7.png</td></tr><tr><td>figure_8.png</td><td>ex1</td><td>figure_8.png</td></tr></tbody></table></div>
+</details>
+</div>
+</details>
+<details id="detail-12">
+<summary>
+Data Check
+</summary>
+<div class="fold">
+<p>This module classifies repository files and, for tabular data files
+available locally, extracts each column’s type and summary
+statistics.</p>
+</div>
+</details>
+<details id="detail-13">
+<summary>
+Reproducibility Check
+</summary>
+<div id="matlab-code-no-reproducible-output" class="fold">
+<h4>MATLAB code, no reproducible output</h4>
+<p>9 MATLAB code files are present, but this module has no way to
+extract statistics from MATLAB output, and no self-reproducible output
+(JASP/jamovi, SPSS-Viewer, a Stata output log, or Mplus output) was
+found to fall back on. Readers without a MATLAB license cannot currently
+see what the code produced. Consider depositing the results as well, so
+they are visible without MATLAB installed: run
+<code>diary(&#39;output.txt&#39;)</code> (or <code>diary on</code>) before the
+analysis and <code>diary off</code> after to save a plain-text
+transcript of everything printed to the Command Window, or use
+<code>publish(&#39;script.m&#39;, &#39;pdf&#39;)</code> (or the Live Editor’s
+Export/Save As) to generate a single readable document with the code,
+its output, and any figures together.</p>
+</div>
+</details>
+<details id="detail-14">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 90 references with DOIs. You cited 1 reference with
+comments in PubPeer.</p>
+<p>Pubpeer is a platform for post-publication peer review. We have
+filtered out Pubpeer comments by ‘Statcheck’. You can check out the
+comments by visiting the URLs below:</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Reference</th><th class="dt-right">Comments</th><th>Commenters</th><th>PubPeer Link</th></tr></thead><tbody><tr><td>Engel, J., Hertzog, L., Tiede, J., Wagg, C., Ebeling, A., Briesen, H., et al. (2017). Pitfall trap sampling bias depends on body mass, temperature, and trap number: Insights from an individual-based model. Ecosphere 8, e01790. https://doi.org/10.1002/ecs2.1790</td><td class="dt-right">1</td><td>Bunium stewartianum</td><td><a href="https://pubpeer.com/publications/C3EA5083FBF3E90A5393EB5CE3462B" target="_blank">link</a></td></tr></tbody></table></div>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 90 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 90 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Insect movement is often described using random-walk models but comparing ecological outcomes of short-and long-distance movement can depend on how their underlying movement kernels are related. Here, thin-and heavy-tailed step-length distributions are linked through a common survival probability and then optimally compared using a similarity measure, providing an objective comparison when an independent ecological basis is lacking.</p>
+<p>Because the optimal relationship differs among spatial dimensions, we examine its consequences across three insect-trapping systems: one-dimensional trap cropping, where pests are attracted from a cash crop to a terminal trap crop and may be retained, removed or emigrate; two-dimensional pitfall trapping, where randomly moving ground-dwelling arthropods encounter passive traps; and three-dimensional flight interception, where flying insects may encounter, be captured by, or bypass a finite panel. Across these systems, optimally related movement kernels produced contrasting ecological outcomes. In trapcropping, the relative advantage of long-distance movement depended on attraction strength and trap-crop allocation, reversing from greater to lower removal as attraction increased. In pitfall trapping, long-distance movement generally increased cumulative capture within a confined spatial domain, with trap counts increasing with survival probability. However, nonoptimal values could produce similar capture to short-distance movement, potentially masking the effect of movement type. In the flight interception model, long-distance movement reduced panel interception and capture while increasing edge leakage. Thus, mathematically optimal similarity between movement kernels does not ensure ecological equivalence. Rather, the remaining differences in displacement structure interact with behavioural responses, boundary effects and trapping geometry, producing outcomes that vary among ecological contexts.</p>
+<h3>1. Introduction</h3>
+<p>Insect movement is a fundamental driver of ecological dynamics, linking individual behaviour to processes ranging from resource acquisition and habitat use to population redistribution, biological invasions, disease transmission and species interactions (Turchin 1998; Bullock et al. 2002; Bowler and Benton 2005; Nathan et al. 2008; Hooten et al. 2017).</p>
+<p>Random-walk models provide a widely used framework for describing such movement at the individual level, representing trajectories as sequences of discrete displacements whose statistical properties determine how rapidly individuals explore space (Kareiva and Shigesada 1983; Berg 1993; Codling et al. 2008). In movement ecology, the probability distribution describing spatial displacement over a given time interval is commonly represented as a movement kernel, providing a mechanistic link between individual trajectories and population-level spatial redistribution. A particularly important distinction is between shortdistance, scale-specific movement and long-distance, scale-free movement. Brownian-type random walks are characterised by thin-tailed step-length distributions with finite variance, whereas Lévy-type movement is associated with a heavy-tail in which occasional very long movements occur more frequently (Viswanathan et al. 2000; Benhamou 2007; James et al. 2011; Reynolds 2018). Both forms of movement have been used extensively in ecological theory and empirical interpretation, with Brownian-like behaviour often associated with local movement or resource-rich environments (Kareiva 1983), whereas Lévy-like behaviour has been proposed under conditions involving long relocations or spatially extensive search (Bartumeus et al. 2005; Benhamou 2007; Reynolds et al. 2013). These differences extend beyond the appearance of individual trajectories: the tail structure of the underlying movement kernel can influence rates of spatial spread, boundary crossing, encounters with ecological targets and other emergent population-level outcomes (Kot 2001; Petrovskii et al. 2014; Bearup et al. 2016; Ellis et al. 2019).</p>
+<p>A key question, however, is determining how short-and long-distance movement processes should be compared (Kawai and Petrovskii 2012). For thin-tailed movement kernels, movement scales can often be related through finite moments such as the meansquared displacement, allowing random-walk processes to be compared on the basis of equivalent spatial spread, but such moment-based comparisons are not generally applicable to heavy-tailed movement because the step-length variance may be infinite (Codling et al. 2008). Previous theoretical studies have instead related Brownian-and Lévy-type movement by requiring the same tail survival probability 𝑝 of executing a displacement longer than a characteristic distance 𝑙 𝑐 . Yet the value of 𝑝 may be experiment-specific or lack a general criterion, with potentially important consequences for ecological outcomes (Rodrigues et al. 2015; Bearup et al. 2016; Choules and Petrovskii 2017; Ellis et al. 2019). An objective relationship can be obtained by imposing a common survival probability, 𝑃(𝑙 &gt; 𝑙 𝑐 ) = 𝑝, and identifying an optimal value 𝑝 * that minimises the squared Euclidean distance between the step-length distributions (Ahmed et al. 2025). This is particularly useful when no independent ecological basis exists for choosing 𝑝. However, mathematically relating two movement kernels does not imply that they are ecologically interchangeable. Even at the optimal relationship, the distributions retain fundamentally different shapes, particularly in their tails, and repeated movement can amplify relatively modest differences at the step level into pronounced differences in spatial redistribution and encounter processes (Ahmed et al. 2025).</p>
+<p>This raises a broader ecological question: whether mathematically similar short-and longdistance movement processes produce comparable ecological outcomes, particularly when encounters with spatial targets or boundaries are influenced by long steps and spatial geometry (Petrovskii et al. 2014; Ahmed and Petrovskii 2019; Ahmed et al. 2023).</p>
+<p>Insect interception and trapping provide a useful set of systems in which to investigate these ecological consequences because capture is intrinsically movement-dependent: an individual must first reach, cross or intersect a target before it can be retained or removed (Miller et al. 2015). The geometry of these encounters changes naturally across spatial dimensions. Trap cropping, in which an attractive crop diverts pests away from a cash crop, can be conceptualised in one-dimensional space as movement along a linear agricultural landscape towards a terminal trap-crop strip (Ahmed et al. 2026b), with the diamondback moth (Plutella xylostella) as a well-studied example (Badenes-Perez et al. 2004). Effective control depends not only on attraction, but also on pest redistribution, interception, retention and mortality after arrival (Hokkanen 1991; Shelton and Badenes-Pérez 2006; Cook et al. 2007; Holden 2026a). Movement behaviour is therefore central to whether insects reach and remain within the interception zone or subsequently emigrate. In two dimensions, passive pitfall trapping offers a complementary ecological setting in which variation in the movement behaviour of ground-dwelling arthropods, such as ground beetles (Poecilus cupreus), affects trap encounters (Bailey et al. 2021). Pitfall captures are influenced by several factors, including movement activity, trap number, trap size and inter-trap spacing, as well as spatial configuration (Brown and Matthews 2016; Hohbein and Conway 2018; Ahmed and Petrovskii 2019; Ahmed et al. 2023). Consequently, pitfall catches reflect an activity-density relationship, where capture depends not only on the abundance of individuals but also on their movement activity (Thomas et al. 1998). Typical sampling strategies, such as grid and transect spatial arrangements, provide contrasting geometries for examining how spatial arrangement influences movement-dependent capture (Crist and Wiens 1995; Larsen and Forsyth 2005). For flying insects, movement and trap encounters naturally extend into threedimensional space, with species such as mosquitoes (Aedes aegypti; Anopheles gambiae) and fruit flies (Drosophila melanogaster) providing relevant examples for flight tracking and interception studies (Butail et al. 2012; Vaxenburg et al. 2025; Jimenez-Vallejo et al. 2026; Le Roy et al. 2026). Three-dimensional random-walk models have also been used to represent movement incorporating directional bias, persistence and spatial exploration (Ahmed et al. 2021b; Klappstein et al. 2026). Finite planar surfaces such as sticky panels and coloured cards are commonly used for monitoring flying insects (Epsky et al. 2008; Benthall et al. 2022). Under directional bias towards the target, short-and long-distance trajectories can interact differently with finite trap geometry through patterns of panel interception, repeated contact and edge crossing, with consequences for captures.</p>
+<p>Here, we examine the ecological consequences of linking short-and long-distance movement kernels within three insect-trapping systems: trap cropping of insect pests, pitfall trapping of ground-dwelling arthropods, and planar interception of flying insects. Our aim is to determine how mathematical similarity between the movement kernels translates into ecological outcomes such as interception, capture and removal once movement interacts with habitat boundaries, trap configurations and surfaces, and whether the resulting differences are consistent or context-dependent across spatial dimensions.</p>
+<h3>2. One-dimensional random walk movement and trap cropping</h3>
+<p>&gt;One-dimensional random walk movement and trap cropping</p>
+<h3>2.1 Linking Gaussian and Cauchy displacements</h3>
+<p>The one-dimensional case represents movement along a single spatial axis. If an individual is located at 𝑥 𝑖-1 , its position after movement step 𝑖 is where ∆𝑥 𝑖 is the signed displacement during the 𝑖 th step.</p>
+<p>For Brownian movement, increments are sampled from a zero-centred Gaussian distribution, ∆𝑥 𝑖 ~𝒩(0, 𝜎 2 ), where 𝜎 defines the characteristic movement scale over one movement interval ∆𝑡. The corresponding probability density is</p>
+<p>Lévy-type movement is represented by a Cauchy distribution, where 𝛾 is the Cauchy scale parameter.</p>
+<p>These movement kernels differ by the rate of decay in the tails: the Gaussian distribution is thin-tailed, has finite variance and characterises shortdistance movement, whereas the Cauchy distribution is heavy-tailed, has infinite variance and characterises long-distance movement.</p>
+<p>The two distributions can be related by requiring the same tail probability 𝑝 of executing a step exceeding a characteristic step length 𝑙 𝑐 , i.e., 𝑃(|∆𝑥| &gt; 𝑙 𝑐 ) = 𝑝. For the Gaussian and Cauchy distributions, respectively,</p>
+<p>Equating the corresponding characteristic step lengths 𝑙 𝑐 gives the following relationship between the movement scales: expressed solely as a function of 𝑝.</p>
+<p>To obtain an objective relationship, the squared Euclidean distance between the Gaussian and Cauchy probability densities is minimised, which occurs at 𝑝 * = 0.721, 𝛾 𝜎 = 0.762, and characteristic step length 𝑙 𝑐 * = 0.357𝜎 (Ahmed et al. 2025).</p>
+<p>This defines the optimal similarity relationship between the movement kernels in one-dimensional space.</p>
+<h3>2.2 Trap cropping of insect pests</h3>
+<p>We represent a trap-cropping system as a one-dimensional field of total length 𝐿, partitioned into a cash crop occupying0 ≤ 𝑥 ≤ 𝑘𝐿 and a trap crop occupying 𝑘𝐿 &lt; 𝑥 ≤ 𝐿, where 0 &lt; 𝑘 &lt; 1 is the proportion of the field allocated to the cash crop. This formulation allows land allocation to be considered alongside attraction and retention, which are important components of trap-cropping performance (Holden 2026b). A population of 𝑁 0 insects is initially distributed uniformly throughout the cash crop. Movement is simulated in discrete time steps of Δ𝑡 over a total duration 𝑇. At movement step 𝑖, position is updated according to 𝑥 𝑖 = 𝑥 𝑖-1 + 𝛿 𝑖 𝑙 𝑖 , (7) where 𝛿 𝑖 denotes movement direction, taking the value -1 for movement away from the trap crop and +1 for movement towards it, and 𝑙 𝑖 = |∆𝑥 𝑖 | is the step length during the 𝑖 th movement step. Individuals may move beyond either field boundary, to 𝑥 &lt; 0 or 𝑥 &gt; 𝐿, where they are classified as emigrated while outside the field but remain active and may subsequently re-enter. Within the cash crop, short-and long-distance movement are generated from the magnitudes of the Gaussian and Cauchy displacement distributions in Eqs.</p>
+<p>(2) and (3), respectively, and are linked through the tail survival probability, with 𝑝 * = 0.721 defining the optimal one-dimensional relationship.</p>
+<p>Movement direction within the cash crop is biased towards the trap crop according to where 𝛽 max determines the maximum attraction strength at the cash crop-trap crop interface, with attraction increasing linearly with 𝑥.</p>
+<p>This bias may arise from orientation towards trapcrop-associated cues, including host-plant volatiles and aggregation pheromones that can direct pest movement towards attractive plants (Landolt et al. 1999; Martel et al. 2005; Brzozowski et al. 2020). The probabilities of moving towards (+) and away (-) from the trap crop are therefore</p>
+<p>Following entry into the trap crop, both types of movement switch to unbiased Gaussian movement, with behavioural arrestment represented by a reduction in movement scale, where 0 &lt; 𝜌 ≤ 1 determines the strength of arrestment, with smaller values indicating stronger local confinement and longer residence within the trap crop.</p>
+<p>Such arrestment may arise when insects settle on a preferred host and shift towards more localised movement associated with feeding or host exploitation (Badenes-Pérez et al. 2005; Gui et al. 2012; Boiteau et al. 2014). Outside the field, individuals are unaffected by trap-crop attraction, as the associated directional cues are assumed not to extend beyond the cropped area, or by arrestment, which is associated with residence within the trap crop. They therefore resume their respective Gaussian or Cauchy movement process at the full scale.</p>
+<p>Two removal processes operate following trap-crop encounter. On entry, an insect is removed with probability 𝛼 entry , representing interception at the cash crop-trap crop boundary, such as contact with an insecticide-treated border or sticky trap plants, physical trapping, or edge-focused predation (Holden et al. 2012; Macfadyen and Muller 2013). The limiting case 𝛼 entry = 1 represents perfect entry interception and an idealised dead-end trapcrop scenario (Badenes-Pérez 2025). Those that survive entry are subsequently exposed to a daily removal probability 𝛼 day while resident within the trap crop, representing mortality or other removal processes acting during residence. This is converted to the corresponding perstep probability according to where Δ𝑡 is measured in hours.</p>
+<p>The entry-triggered process is applied on each crossing from the cash crop into the trap crop, including subsequent re-entry, whereas within-trap removal operates only during residence within the trap crop. Removal is an absorbing outcome, while surviving insects may move between the cash crop, trap crop and emigration states. Rare long-distance steps that traverse the entire trap-crop strip are still treated as trap-crop encounters. and representing behavioural arrestment. Entry-triggered removal occurs with probability 𝛼 entry = 0.1, while removal during trap-crop residence occurs with daily probability 𝛼 day = 0.2. Green, purple and blue histogram bars represent the population (%) located in the cash crop, trap crop and emigration zones, respectively; the shaded purple region denotes the trap crop.</p>
+<p>Under short-distance movement (Figure 1a), individuals remained broadly distributed across the cash crop, although occupancy gradually declined over time. Within the trap crop, individuals became concentrated near the cash crop-trap crop interface, while emigration occurred only through the left field boundary. Under long-distance movement (Figure 1b), cash-crop occupancy declined more rapidly, leaving few individuals within the cash crop by day 10 and about 1% remaining by day 20. A concentration also developed near the cash crop-trap crop interface but extended further into the trap crop. Emigration occurred across both field boundaries at similar levels. Cash-crop occupancy declined under all movement cases, reaching about 55% of the initial population after 20 days under short-distance movement and only 1-8% under long-distance movement (Figure 2a). Trap crop occupancy peaked at about 6% under short-distance movement and at about 12-20% under long-distance movement, with the long-distance peaks occurring earlier before declining towards similar levels by day 20 (Figure 2b). Cumulative removal reached about 34% under short-distance movement and 45-55% under long-distance movement (Figure 2c), while emigration remained low under short-distance movement but reached around 40% under the long-distance cases by day 20 (Figure 2d). Among the longdistance cases, 𝑝 = 0.1 showed a slower decline in cash-crop occupancy, a lower trap-crop peak and lower cumulative removal than the higher-𝑝 cases, whereas 𝑝 = 0.5, the optimal case 𝑝 * = 0.721, and 𝑝 = 0.9 produced closely similar dynamics. Figure 3 showed that the effect of movement type on cumulative removal depended strongly on attraction strength. At low 𝛽 max , long-distance movement produced greater removal than short-distance movement across most trap-crop allocations, with differences reaching about 30-40 %-points in parts of the parameter space. As 𝛽 max increased, this difference diminished and then reversed. For 𝑝 = 0.1, similar removal for both movement processes generally occurred around 𝛽 max ≈ 0.1-0.2 once trap-crop allocation exceeded about 10% (Figure 3a). For 𝑝 ≥ 0.5, including the optimal case 𝑝 * = 0.721, this transition occurred at higher attraction strengths, generally around 𝛽 max ≈ 0.2-0.3 as trap-crop allocation increased (Figure 3b-d). Thus, all long-distance cases showed the same reversal from greater removal under long-distance movement at weaker attraction to greater removal under short-distance movement at stronger attraction. Trap-crop allocation affected the transition most when less than ≈ 10% of the field was allocated to the trap crop. Beyond this allocation, the transition boundary remained relatively stable despite further increases in trap-crop area. As a result, attraction strength was the main determinant of which movement process produced greater removal, while trap-crop allocation primarily modified the position of this transition at low allocation.</p>
+<h3>3. Two-dimensional random walk movement and pitfall trapping</h3>
+<p>&gt;Two-dimensional random walk movement and pitfall trapping</p>
+<h3>3.1 Linking Rayleigh and folded-Cauchy step lengths</h3>
+<p>In two-dimensional space, an individual movement path is represented as a sequence of discrete steps linking successive locations. If the individual is at position 𝐱 𝑖-1 = (𝑥 𝑖-1 , 𝑦 𝑖-1 ), its position after the 𝑖 th movement step is where ∆𝐱 𝑖 = (∆𝑥 𝑖 , ∆𝑦 𝑖 ) is the displacement vector over one movement interval ∆𝑡.</p>
+<p>For the unbiased and uncorrelated movement considered here, successive orientations are independent and uniformly distributed over (-𝜋, 𝜋], so that there is no directional persistence.</p>
+<p>With independent Gaussian displacement components, ∆𝑥 𝑖 , ∆𝑦 𝑖 ~𝒩(0, 𝜎 2 ), the resulting step length follows a Rayleigh distribution,</p>
+<p>This distribution is thin-tailed, with mean step length and variance</p>
+<p>Lévy-type movement is represented by a folded-Cauchy step-length distribution, where 𝛾 is the corresponding scale parameter.</p>
+<p>The folded-Cauchy distribution is heavy-tailed, with 𝜙 𝑓𝐶 (𝑙) ∼ 𝑙 -2 as 𝑙 → ∞, and has neither a finite mean nor variance.</p>
+<p>For a common survival probability 𝑝, the characteristic step lengths for the Rayleigh and folded-Cauchy distributions are, respectively,</p>
+<p>Equating these characteristic step lengths gives the relationship</p>
+<p>The corresponding squared Euclidean distance between the Rayleigh and folded-Cauchy step-length distributions is</p>
+<h3>3.2 Pitfall trapping of ground-dwelling arthropods</h3>
+<p>The movement of ground-dwelling arthropods was simulated within a two-dimensional circular sampling domain of radius 𝑅. Nine identical circular pitfall traps, each with radius 𝑟, were placed in two spatial arrangements. In the grid configuration, traps formed a 3 × 3 regular array centred on the origin, while in the transect configuration, nine traps were positioned along the horizontal axis with equal spacing. These arrangements were chosen to represent two commonly used pitfall-sampling configurations while maintaining the same number and size of traps. Empirical pitfall-trapping studies vary widely in spatial scale and design, but community monitoring often uses around 8-12 traps over relatively small sampling areas, with trap radii of about 0.05 m (Work et al. 2002; Brown and Matthews 2016), while commonly used inter-trap spacings are around 5-10 m (Ward et al. 2001; Hohbein and Conway 2018).</p>
+<p>At the start of each simulation, individuals were distributed independently and uniformly across the circular domain. To ensure uniform sampling by area, the angular coordinate was drawn as 𝜃 ∼ Unif(0, 2𝜋), while 𝑈 ∼ Unif(0, 1), giving the initial position (14). To provide an ecologically interpretable movement scale, the mean ground movement speed was set to 𝑣 = 2.5 mh -1 , based on empirical estimates for actively moving carabid beetles such as Pterostichus melanarius (Wallin and Ekbom 1988)</p>
+<p>At each sampled location, the distance to every trap centre was calculated. An individual was captured if any sampled location fell inside a trap, after which it was removed from the population. This sub-step procedure improves the detection of trap interceptions between successive recorded positions (Ahmed et al. 2021a).</p>
+<p>Cumulative trap capture at time 𝑡 was calculated from the number of individuals remaining in the sampling domain, 𝑁(𝑡), relative to the effective initial population 𝑁 0 ,</p>
+<p>This measure was used to compare capture dynamics across movement processes and trap configurations. The spatial snapshots showed that surviving individuals remained broadly distributed across the sampling domain under both movement processes and trap arrangements, with no clear aggregation around individual traps or the field boundary (Figure 4). In contrast, cumulative capture was movement-dependent (Figure 5). After 30 days, short-distance movement produced about 20% capture, whereas long-distance movement increased progressively with 𝑝, reaching about 22% at 𝑝 = 0.1, 49% at 𝑝 = 0.5, 56% for the optimally related case 𝑝 * = 0.658, and 73% at 𝑝 = 0.9. The grid and transect configurations produced broadly similar responses, indicating that movement process had a much greater effect on capture than trap arrangement. Notably, the non-optimal case 𝑝 = 0.1 produced capture trajectories close to those of short-distance movement, with overlapping confidence regions over much of the simulation duration. Based on trap counts alone, these two movement processes could therefore appear to have similar capture efficiency, even though this similarity depends on the relationship between their underlying step-length distributions. Under the optimal relationship 𝑝 * = 0.658, long-distance movement produced nearly three times the cumulative capture of short-distance movement by day 30. Thus, the choice of 𝑝 can determine whether movement-related effects on trapping are revealed or obscured; conversely, similar capture rates do not necessarily imply similar underlying movement processes.</p>
+<h3>4. Three-dimensional random walk movement and flight interception</h3>
+<p>&gt;Three-dimensional random walk movement and flight interception</p>
+<h3>4.1 Linking Chi and folded-Cauchy step lengths</h3>
+<p>In three-dimensional space, the same discrete-step framework is extended by adding a vertical coordinate, such that the position after the 𝑖 th movement step is represented by 𝐱 𝑖 = (𝑥 𝑖 , 𝑦 𝑖 , 𝑧 𝑖 ). Each displacement is described by a step length 𝑙 𝑖 , an azimuthal angle 𝜃 𝑖 , and a polar angle 𝜑 𝑖 , which together specify the direction of movement in spherical coordinates (Ahmed et al. 2021b; Klappstein et al. 2026). The azimuthal angle specifies direction in the horizontal plane, whereas the polar angle is measured from the vertical axis. For isotropic movement, directions are uniformly distributed over the surface of the unit sphere, such that all orientations are equally probable.</p>
+<p>With independent Gaussian displacement components, Δ𝑥 𝑖 , Δ𝑦 𝑖 , Δ𝑧 𝑖 ∼ 𝒩(0, 𝜎 2 ), the resulting step length follows a Maxwell distribution, equivalently a Chi distribution with three degrees of freedom (Ahmed et al. 2021b),</p>
+<p>This distribution is thin-tailed, with mean step length and variance</p>
+<p>Lévy-type movement is represented by a folded-Cauchy step-length distribution</p>
+<p>For a common survival probability 𝑝, the Chi distribution with three degrees of freedom satisfies where 𝑄 is the regularised upper incomplete gamma function.</p>
+<p>Hence, the characteristic step lengths for the Chi and folded-Cauchy distributions (Eq. 16) are, respectively, where 𝑄 -1 denotes the inverse of 𝑄, with respect to its second argument.</p>
+<p>Equating these characteristic step lengths gives 𝛾 𝜎 = √2𝑄 -1 ( 3 2 , 𝑝) tan[ 𝜋 2 (1-𝑝)]</p>
+<h3>4.2 Flight interception</h3>
+<p>To examine interception outcomes under optimally related short-and long-distance movement processes, we simulated individual flight towards a finite planar trapping surface as a discrete-time stochastic process in Cartesian space (Ahmed et al. 2026a). The position of an individual after movement step 𝑖 was updated according to where 𝑙 𝑖 is the step length and 𝐮 𝑖 is a unit vector defining the movement direction.</p>
+<p>Short- These temporal and spatial scales are not intended to represent a specific species, but are consistent with reported flight speeds of relatively small insects under odour and heat cues, including whiteflies (Bemisia tabaci) and mosquitoes (Anopheles gambiae) (Isaacs et al. 1999; Spitzen et al. 2013). The nominal flight speed was used only to calibrate the shortdistance movement scale and does not represent a mean speed for the folded-Cauchy process, whose theoretical mean step length is unbounded.</p>
+<p>The trapping surface was represented by a square panel of side length 𝐿 = 10 cm, centred at the origin in the plane 𝑥 = 0. Sticky-card traps used for insect monitoring vary in size and shape, but commonly include panels with dimensions on the order of approximately 10-20 cm per side (Pobozniak et al. 2020). 𝑁 individuals were released from the plane 𝑥 = -𝑑, with starting positions sampled uniformly within a circular release region of radius 𝑅 on this plane. A uniform radial position was generated using 𝑈 ∼ Unif(0, 1), together with an angular position in the release plane 𝜓 ∼ Unif(0, 2𝜋), giving 𝐱0 = (-𝑑, 𝑅√𝑈 cos 𝜓 , 𝑅√𝑈 sin 𝜓).</p>
+<p>This sampling procedure represented natural variation in short-range flight approaches to the trapping surface, allowing individuals to arrive from different lateral positions and approach angles rather than following a single release trajectory.</p>
+<p>Each individual was assigned a fixed target point on the square panel, 𝐪 = (0, 𝑦 tar , 𝑧 tar ), where target locations were sampled uniformly across the panel surface, with 𝑦 tar ∼ Unif (-𝐿 2 , 𝐿 2 ) and 𝑧 tar ∼ Unif (-𝐿 2 , 𝐿 2 ).</p>
+<p>Before the panel plane was crossed, the preferred direction at movement step 𝑖 was defined as and movement directions were sampled from a three-dimensional von Mises-Fisher distribution centred on 𝐠 𝑖 , by 𝐮 𝑖 ∼ vMF(𝐠 𝑖 , 𝜅).</p>
+<p>The concentration parameter 𝜅 controls the strength of orientation towards the assigned target. When 𝜅 = 0, movement directions are isotropic, whereas increasing values produce progressively stronger bias towards the panel.</p>
+<p>The same target-oriented mechanism was applied to both movement processes, with no localised directional persistence, such that previous headings did not influence subsequent directions. Following the first crossing of the plane 𝑥 = 0, including crossings outside the finite panel boundaries, this panel-oriented bias was removed, and subsequent headings were sampled uniformly over the unit sphere.</p>
+<p>Each trajectory was simulated for a maximum of 𝑛 max movement updates, corresponding to a duration of 𝑇 s, and was terminated earlier if ‖𝐱‖ &gt; 1 m. These limits prevented exceptionally long displacements from producing computationally unbounded trajectories while keeping the simulations focused on short-range flight dynamics. Panel interception was determined from the full straight-line segment connecting successive positions rather than from endpoint locations alone. This approach is important for longdistance movement steps, which may cross the panel plane even when neither endpoint lies on the finite trapping surface. For a segment connecting positions 𝐱 𝑖 and 𝐱 𝑖+1 , a crossing of the plane 𝑥 = 0 was identified when the segment intersected the plane. The fractional distance along the segment to the intersection was then calculated as where0 ≤ 𝜏 ≤ 1.</p>
+<p>The corresponding intersection point was then ) An encounter with the panel occurred when |𝑦 int | ≤ 𝐿 2 and |𝑧 int | ≤ 𝐿 2 ; crossings outside these limits were treated as passage through the panel plane without interception.</p>
+<p>Following contact, capture occurred with probability 𝑝 stick , representing imperfect adhesion or postcontact escape in sticky-trap systems (Benthall et al. 2022; Rehling et al. 2025; Roberts et al. 2025). If capture failed, movement resumed from the intersection point after sampling a postcontact heading from a von Mises-Fisher distribution centred on the outward panel normal (-1, 0, 0), with concentration 𝜅 post , restricted to directions with negative 𝑥-components. A small displacement 𝜖 ≪ 1 cm was applied to prevent numerical re-contact, after which step lengths were sampled from the same Chi or folded-Cauchy step length distribution as before contact. The panel-oriented directional bias was not reinstated following this interaction, but subsequent intersections with the panel were treated as additional contact events and subjected to the same capture probability. Using the optimally related movement scales as a common comparison framework, shortdistance Gaussian and long-distance folded-Cauchy movement produced distinctly different realised flight trajectories (Figures 6 and 7). Under the same panel-oriented bias, shortdistance trajectories remained relatively concentrated within the release-to-panel corridor, whereas long-distance trajectories showed greater spatial and lateral displacement associated with occasional large steps (Figures 6b,c and 7b,c). Despite these differences in trajectory structure, both movement processes generated trajectories that reached the finite interception panel through different movement paths (Figures 6d and 7d). These contrasting movement patterns provide a mechanistic basis for differences in panel interception and capture outcomes between the two movement processes. Short-and long-distance movement produced contrasting flight interception outcomes when interacting with a finite planar surface (Figure 8). Panel interception (%) increased with panel size under all movement processes, but the magnitude of this increase differed between movement types (Figure 8c). Short-distance Gaussian movement produced consistently higher panel interception, increasing rapidly with panel size before approaching a plateau at larger surfaces. In contrast, folded-Cauchy movement resulted in lower panel interception across the full range of panel sizes, with all long-distance cases remaining within a similar range. The optimally related case, 𝑝 * = 0.650, produced interception levels similar to the other folded-Cauchy cases and remained distinct from the short-distance Gaussian response. Capture (%) followed the same general pattern (Figure 8a, b). Increasing panel size improved capture for all movement processes, but short-distance movement consistently resulted in greater capture than long-distance movement. Differences among the folded-Cauchy cases were comparatively small, including the optimally related case, indicating that variation in the long-distance kernel relationship had a weaker influence on capture than the fundamental difference between thin-and heavy-tailed displacement structures. Because capture occurred following panel contact with fixed probabilities 𝑝 stick = 0.1 and 0.5, these differences primarily reflected variation in panel interception rather than differences in the post-contact capture process.</p>
+<p>The contrasting panel interception responses were explained by differences in edge leakage (Figure 8d). Under short-distance Gaussian movement, edge leakage declined as panel size increased, becoming negligible for larger interception surfaces. In comparison, folded-Cauchy movement maintained substantially higher edge-leakage values across all panel sizes, declining only modestly as the panel expanded. Thus, long-distance movement did not simply increase or decrease interception efficiency; rather, heavy-tailed step lengths altered how trajectories interacted with finite geometry by increasing the likelihood of crossing the interception plane outside the panel boundaries. Even when the Gaussian and folded-Cauchy distributions were optimally related, these geometric effects persisted, showing that objectively relating the movement kernels does not remove ecologically important differences in finite interception systems.</p>
+<h3>5. Discussion</h3>
+<p>&gt;Discussion</p>
+<h3>5.1 From movement kernels to ecological outcomes</h3>
+<p>The relationship between short-and long-distance movement processes has important implications for understanding how dispersal translates into ecological outcomes. Previous theoretical comparisons between thin-and heavy-tailed movement distributions have focused primarily on identifying meaningful relationships between the underlying kernels, particularly because conventional moment-based approaches cannot generally be applied to heavy-tailed processes (Rodrigues et al. 2015; Bearup et al. 2016; Choules and Petrovskii 2017; Ellis et al. 2019). Relating movement distributions through a common survival probability provides an objective framework for comparing short-and long-distance movement when no independent ecological criterion exists for selecting a characteristic scale (Ahmed et al. 2025). However, objectively relating movement distributions does not imply that the ecological processes generated by those movements will be comparable. Even when thin-and heavy-tailed movement kernels are optimally related, they retain different displacement structures, particularly in the frequency of long steps, and these differences can become amplified through repeated movement and interactions with spatial structure.</p>
+<p>Therefore, the ecological consequences of movement emerge from the interaction between displacement structure and spatial context, rather than from kernel properties alone. Similar amplification of differences between movement processes has been observed in population spread, boundary crossing and spatial redistribution, where rare long-distance events can disproportionately influence ecological dynamics (Petrovskii et al. 2012 (Petrovskii et al. , 2014;; Ellis et al. 2019; Ahmed and Petrovskii 2019; Ahmed et al. 2025). By extending these concepts to contrasting ecological contexts, the present framework highlights that movement kernel comparisons should consider the ecological process being modelled. For mathematical ecologists, this emphasises the importance of coupling dispersal kernels with explicit spatial mechanisms. For applied ecologists, it demonstrates that movement processes can interact with ecological context to produce different ecological outcomes.</p>
+<h3>5.2 Movement, interception and retention in trap-cropping systems</h3>
+<p>Trap cropping depends on a sequence of ecological processes: pests must first be attracted towards and encounter the trap crop and then remain there long enough for removal or mortality to occur. Attraction alone is therefore not sufficient for effective suppression, because insects may leave the trap crop or pass through it too quickly for management processes to act (Hokkanen 1991; Shelton and Badenes-Pérez 2006; Cook et al. 2007; Holden et al. 2012; Badenes-Pérez 2025). Previous modelling has similarly shown that trap-crop performance depends on the combined effects of pest movement, attraction, spatial configuration, retention and removal rather than on any single process (Banks and Ekbom 1999; Hannunen 2005; Holden et al. 2012; Fenoglio et al. 2017; Banks and Laubmeier 2024; Holden 2026a, b; Ahmed et al. 2026b). The one-dimensional framework used here builds on this movement-based representation, in which attraction promotes movement towards the trap crop, behavioural arrestment increases residence following entry, and removal can occur either upon entry or during residence within the trap crop (Ahmed et al. 2026b). Our results show that trap-cropping outcomes also depend on how frequently pests make long movements.</p>
+<p>Under weak attraction, long-distance movement generally produced greater cumulative removal than short-distance movement, because occasional large displacements increased the likelihood of pests reaching and entering the trap crop. As attraction increased, however, this advantage weakened and eventually reversed, with short-distance movement producing greater removal at stronger attraction. When insects are already being consistently directed towards the trap crop, additional long movements provide less benefit and can instead increase the chance of moving beyond the trapping region or crossing field boundaries. Trap-crop allocation also influenced this transition, particularly when only a small proportion of the field was assigned to the trap crop, although attraction strength became the dominant factor once the trap-crop strip was sufficiently large.</p>
+<p>This interaction between movement behaviour, attraction and trap-crop allocation is consistent with the broader understanding that trap-crop effectiveness depends on both behavioural responses to host-associated cues and the spatial opportunity for interception.</p>
+<p>Attraction may arise through plant volatiles, aggregation pheromones or differences in host preference that orient pests towards trap plants (Landolt et al. 1999; Martel et al. 2005; Brzozowski et al. 2020), while crop borders, host connectivity and local movement behaviour can alter whether attracted insects actually reach and remain within the trap crop (Gui et al. 2012; Boiteau et al. 2014). The same level of attraction may therefore lead to different management outcomes depending on whether pest movement is dominated by frequent short steps or includes occasional long displacements. These findings reinforce the distinction between encounter and post-encounter processes established in the underlying trap-cropping framework. Movement and attraction influence whether pests reach the trap crop, whereas arrestment, retention and removal determine what happens after arrival (Holden et al. 2012; Badenes-Pérez 2025; Holden 2026a; Ahmed et al. 2026b). Importantly, the effect of longdistance movement was context dependent: it enhanced removal when attraction was weak but became disadvantageous as attraction strengthened. This reversal persisted even when short-and long-distance movement were objectively related, showing that an objective relationship between movement processes does not remove their ecological consequences.</p>
+<p>Accounting for the form of pest movement, rather than only its average spatial scale, may therefore improve predictions of when trap crops are likely to intercept pests effectively and how their performance changes with attraction strength and trap-crop allocation.</p>
+<h3>5.3 Movement-dependent capture and the interpretation of pitfall trap counts</h3>
+<p>Pitfall trapping provides a useful ecological setting in which to examine whether mathematical similarity between movement kernels translates into similar sampling outcomes. Trap counts are widely used to infer activity, relative abundance, spatial distribution and community structure of ground-dwelling arthropods, yet capture depends on more than the number of individuals present (Work et al. 2002; Hohbein and Conway 2018).</p>
+<p>Individuals must physically encounter the trap, so observed counts reflect the interaction between population density, locomotor behaviour and sampling design. This dependence on movement has long been recognised, with capture influenced by activity level, path tortuosity, habitat conditions, trap size, spacing and spatial arrangement (Luff 1975; Crist and Wiens 1995; Koivula et al. 2003; Larsen and Forsyth 2005; Brown and Matthews 2016; Engel et al. 2017; Ahmed et al. 2023). Against this background, the present results show that the form of the movement kernel can itself be ecologically important. Heavy-tailed movement increases the frequency of long displacements, allowing individuals to explore a larger portion of the sampling domain and increasing opportunities to encounter spatially separated traps. In a confined system, where individuals cannot permanently leave the sampling area, this greater spatial exploration can translate into higher cumulative capture.</p>
+<p>The implication is not simply that more mobile individuals are caught more often, but that two movement processes with comparable characteristic scales can still generate different encounter rates because their displacement structures differ. This extends previous work showing that trap efficiency can change with movement persistence and mobility, and that movement type interacts with trap geometry and arrangement to determine capture (Ahmed and Petrovskii 2019; Ahmed et al. 2023).</p>
+<p>The relationship between the kernels is equally important. Similar trap counts can arise from distinct movement processes under some parameterisations, whereas objectively related thin-and heavy-tailed kernels can remain ecologically distinct. This echoes earlier findings that Brownian-and Lévy-type movement may produce comparable boundary or trap counts over particular parameter ranges, making the underlying movement process difficult to infer from capture data alone (Bearup et al. 2016; Ahmed and Petrovskii 2019; Ahmed et al. 2025). The present study therefore reinforces an important limitation of trap-based monitoring: similarity in capture does not necessarily imply similarity in movement, while differences in capture do not necessarily indicate differences in abundance. This distinction is especially relevant because pitfall data are often compared across habitats, seasons or taxa in which locomotor activity can vary independently of density. Temperature, vegetation structure, resource availability, sex, life stage and species-specific behaviour can all alter movement and therefore encounter probability (Melbourne 1999; Koivula et al. 2003; Schmidt et al. 2006; Yamashita et al. 2010; Engel et al. 2017). Likewise, sampling geometry can modify how movement differences are expressed. Previous studies have shown that trap shape, spacing and arrangement can alter capture efficiency, sometimes non-linearly, and that the relative performance of sampling designs depends on the spatial scale of movement (Miller et al. 2015; Brown and Matthews 2016; Ahmed and Petrovskii 2019; Ahmed et al. 2023). The comparatively small difference between grid and transect configurations here should therefore be interpreted as context dependent rather than as evidence that arrangement is generally unimportant.</p>
+<p>The broader implication is that pitfall counts should be interpreted as movementdependent observations rather than direct measures of population size. Mechanistic movement models can help separate changes caused by population abundance from those arising through altered movement behaviour or sampling geometry, improving both ecological interpretation and sampling design (Petrovskii et al. 2012 (Petrovskii et al. , 2014;; Miller et al. 2015; Ahmed et al. 2023). In this sense, objectively relating thin-and heavy-tailed kernels provides a useful baseline for identifying when differences in capture reflect genuine consequences of movement structure rather than arbitrary choices in how alternative movement processes are parameterised.</p>
+<h3>5.4 Movement-dependent planar interception in three-dimensional space</h3>
+<p>Flying insects provide a particularly clear example of how differences between movement kernels can be translated into ecological outcomes through spatial geometry. Flight occurs in three dimensions, while many monitoring and control devices are finite planar surfaces that must be physically intersected before capture can occur. Recent developments in threedimensional movement modelling allow directional persistence, attraction and spatial exploration to be represented explicitly (Benhamou 2018; Ahmed et al. 2021b; Klappstein et al. 2026), complementing rapid advances in technologies capable of resolving insect flight trajectories in three dimensions (Kirkeby et al. 2016; Batista et al. 2019; Sun and Gaydecki 2021; Dedic et al. 2024). Such models are particularly relevant for flying animals because reducing movement to two dimensions can obscure ecologically important interactions with vertically structured environments and targets (Ahmed et al. 2021b; Klappstein et al. 2026).</p>
+<p>Previous three-dimensional trapping models have shown that capture depends on the interaction between movement behaviour and trap geometry rather than on trap size alone.</p>
+<p>For volumetric traps, capture varies non-linearly with surface area and movement diffusion, while trap shape can also influence efficiency (Ahmed et al. 2021b). More recently, planar interception modelling has distinguished the probability of reaching a trapping surface from retention after contact and from edge leakage, where an insect crosses the plane of the trap outside its finite boundaries (Ahmed et al. 2026a). This distinction is ecologically important because increasing attraction or retention cannot guarantee capture if trajectories fail to intersect the trapping surface in the first place. Empirical studies similarly show that trap-associated cues can alter flight direction and approach behaviour, while initial contact does not necessarily result in retention (Hawkes and Gibson 2016; Cribellier et al. 2018; Rehling et al. 2025).</p>
+<p>The present comparison adds movement-kernel structure to this geometric interpretation. Even when short-and long-distance kernels were objectively related, heavytailed movement remained less readily intercepted by the finite panel. Occasional long displacements increase the possibility that an individual crosses the panel plane beyond the trapping surface, creating a geometric route to interception failure through edge leakage. The ecological implication is therefore not simply that long-distance movement changes the rate of spatial exploration, but that its effect depends on the geometry of the target being encountered. This contrasts with the confined pitfall system, where greater spatial exploration generally creates additional opportunities for trap encounter. In three-dimensional planar interception, the same capacity for larger displacement can instead carry individuals beyond the finite target. This mechanism is particularly relevant because insect flight behaviour is highly context dependent. Directional responses can change with visual and olfactory cues, physiological state and environmental conditions (Reynolds and Frye 2007; Osborne et al. 2013; Hawkes and Gibson 2016; Wainwright et al. 2017), while differences among species, sexes and reproductive states may alter flight speed, persistence and spatial extent (Rund et al. 2012; Somerville et al. 2019; Dong et al. 2025). Trap performance may therefore differ among populations exhibiting different movement characteristics even when trap design and abundance are unchanged. Likewise, increasing panel size can reduce opportunities for edge leakage, but trap effectiveness will still depend on how movement interacts with attraction, geometry and retention (Esterhuizen et al. 2011; Sbaraglia et al. 2025; Ahmed et al. 2026a).</p>
+<p>For planar monitoring systems, the broader implication is that finite trap geometry can amplify differences that remain between optimally related movement processes. Sticky cards, coloured panels and other interception surfaces should therefore not be interpreted solely in terms of attraction or surface area (Epsky et al. 2008; Benthall et al. 2022; Roberts et al. 2025). Incorporating species-and context-specific movement behaviour into threedimensional interception models may improve interpretation of trap catches and help distinguish low capture caused by weak attraction, geometric bypass or poor retention. More generally, these results show that objectively relating movement kernels does not remove the ecological consequences of their different displacement structures when movement interacts with spatially constrained targets.</p>
+<h3>6. Conclusion</h3>
+<p>Relating short-and long-distance movement kernels provides an objective basis for comparing fundamentally different dispersal processes, but mathematical similarity does not imply ecological equivalence. Our results show that differences retained in the displacement structure of thin-and heavy-tailed movement can be amplified, diminished or even reversed depending on the spatial and behavioural context in which movement occurs. Rare longdistance displacements may increase opportunities for ecological interaction in some settings while reducing them in others, particularly when movement is constrained by boundaries, finite targets or directional responses. The ecological consequences of dispersal therefore cannot be inferred from the movement kernel alone. They emerge from the interaction between movement behaviour, spatial structure and the processes that follow encounter.</p>
+<p>Mechanistic models that couple alternative movement kernels with explicit spatial structure can help distinguish ecological consequences arising from genuine differences in movement from those introduced by arbitrary parameterisation. More generally, incorporating movement structure into models of ecological encounters can improve interpretation of observed patterns and strengthen links between individual movement behaviour and emergent ecological outcomes.</p>
+<h3>Acknowledgments</h3>
+<p>During the preparation of this manuscript, the author used ChatGPT (OpenAI) to assist with the development and refinement of MATLAB simulation code and to improve the language and readability of the manuscript. The author subsequently reviewed and verified the code, reviewed and edited the manuscript, and takes full responsibility for the accuracy and integrity of the study and its findings.</p>
+<h3>Funding</h3>
+<p>The author received financial support from Gulf University for Science and Technology, Kuwait. The funder had no role in the study design, data analysis, interpretation of results, manuscript preparation, or decision to submit the article for publication.</p>
+<h3>Data availability statement</h3>
+<p>The results presented in this study were generated through numerical simulations. The MATLAB code used to perform the simulations and generate the figures is publicly available on GitHub (https://github.com/daa119/Ecological-consequences-of-movement-kernel-similarity-in-insect-interception-and-trapping).</p>
+<h3>Conflict of interest</h3>
+<p>The author declares that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.</p>
+<p>Author contribution statement DA: Conceptualization, Methodology, Software, Formal analysis, Investigation, Validation, Visualization, Funding acquisition, Writing -original draft, Writing -review &amp; editing.</p>
+<h3>References</h3>
+<p>Ahmed, D. A., and Petrovskii, S. V. (2019). Analysing the impact of trap shape and movement behaviour of ground-dwelling arthropods on trap efficiency. Methods Ecol. Evol. 10, 1246-1264. https://doi.org/10.1111/2041-210X.13207</p>
+<p>Ahmed, D. A., Bailey, J. D., Petrovskii, S. V., and Bonsall, M. B. (2021a). &quot;Mathematical bases for 2D insect trap counts modelling,&quot; in Advances in Artificial Intelligence, Computation, and Data Science, eds. T. D. Pham, H. Yan, M. W. Ashraf, and F. Sjöberg (Cham: Springer International Publishing), 133-159. https://doi.org/10.1007/978-3-030-69951-2_6</p>
+<p>Ahmed, D. A., Benhamou, S., Bonsall, M. B., and Petrovskii, S. V. (2021b). Three- dimensional random walk models of individual animal movement and their application to trap counts modelling. J. Theor. Biol. 524, 110728. https://doi.org/10.1016/j.jtbi.2021.110728</p>
+<p>Ahmed, D. A., Beidas, A., Petrovskii, S. V., Bailey, J. D., Bonsall, M. B., Hood, A. S. C., et al. (2023). Simulating capture efficiency of pitfall traps based on sampling strategy and the movement of ground-dwelling arthropods. Methods Ecol. Evol. 14, 2827- 2843. https://doi.org/10.1111/2041-210X.14174</p>
+<p>Ahmed, D. A., Petrovskii, S. V., Bailey, J. D., Bonsall, M. B., and Haubrock, P. J. (2025). Bridging short-and long-distance dispersal in individual animal movement. J. Theor. Biol. 614, 112227. https://doi.org/10.1016/j.jtbi.2025.112227</p>
+<p>Ahmed, D. A., Cuthbert, R. N., Fluck, I. E., Hawkes, F. M., and Garrod, G. (2026a). Movement-surface interactions of flying insects in three-dimensional space. EcoEvoRxiv [Preprint]. https://doi.org/10.32942/X2597X</p>
+<p>Ahmed, D. A., Tahat, N., Fluck, I. E., Holden, M. H., Bailey, J. D., Badenes-Pérez, F. R., et al. (2026b). Insect movement and spatial dynamics determine trap crop effectiveness. SSRN [Preprint]. https://doi.org/10.2139/ssrn.7122680</p>
+<p>Badenes-Pérez, F. R., Shelton, A. M., and Nault, B. A. (2004). Evaluating trap crops for diamondback moth, Plutella xylostella (Lepidoptera: Plutellidae). J. Econ. Entomol. 97, 1365-1372. https://doi.org/10.1093/jee/97.4.1365</p>
+<p>Badenes-Pérez, F. R., Nault, B. A., and Shelton, A. M. (2005). Manipulating the attractiveness and suitability of hosts for diamondback moth (Lepidoptera: Plutellidae). J. Econ. Entomol. 98, 836-844. https://doi.org/10.1603/0022-0493-98.3.836</p>
+<p>Badenes-Pérez, F. R. (2025). Dead-end trap cropping in pest management. Arthropod Plant Interact. 19, 97. https://doi.org/10.1007/s11829-025-10205-6</p>
+<p>Bailey, J. D., Benefer, C. M., Blackshaw, R. P., and Codling, E. A. (2021). Walking behaviour in the ground beetle, Poecilus cupreus: dispersal potential, intermittency and individual variation. Bull. Entomol. Res. 111, 200-209. https://doi.org/10.1017/S0007485320000565</p>
+<p>Banks, J. E., and Ekbom, B. (1999). Modelling herbivore movement and colonization: Pest management potential of intercropping and trap cropping. Agric. For. Entomol. 1, 165-170. https://doi.org/10.1046/j.1461-9563.1999.00022.x</p>
+<p>Banks, J. E., and Laubmeier, A. (2024). Modeling the effects of trap crop attraction strength, patch dispersion, and biological control on pest suppression. Arthropod Plant Interact. 18, 1151-1159. https://doi.org/10.1007/s11829-024-10106-0</p>
+<p>Bartumeus, F., Da Luz, M. G. E., Viswanathan, G. M., and Catalan, J. (2005). Animal search strategies: A quantitative random-walk analysis. Ecology 86, 3078-3087. https://doi.org/10.1890/04-1806</p>
+<p>Batista, E. P. A., Mapua, S. A., Ngowo, H., Matowo, N. S., Melo, E. F., Paixão, K. S., et al. (2019). Videographic analysis of flight behaviours of host-seeking Anopheles arabiensis towards BG-Malaria trap. PLoS ONE 14, e0220563. https://doi.org/10.1371/journal.pone.0220563</p>
+<p>Bearup, D., Benefer, C. M., Petrovskii, S. V., and Blackshaw, R. P. (2016). Revisiting Brownian motion as a description of animal movement: a comparison to experimental movement data. Methods Ecol. Evol. 7, 1525-1537. https://doi.org/10.1111/2041-210X.12615</p>
+<p>Benhamou, S. (2007). How many animals really do the Lévy walk? Ecology 88, 1962-1969. https://doi.org/10.1890/06-1769.1</p>
+<p>Benhamou, S. (2018). Mean squared displacement and sinuosity of three-dimensional random search movements. arXiv [Preprint]. https://doi.org/10.48550/arXiv.1801.02435</p>
+<p>Benthall, K. J., Avila, N., Leake, L. B., Althoff, E. R., Nielsen, A. L., and Rice, K. B. (2022). Comparison of parasitoid retention on yellow sticky card traps. Fla. Entomol. 105, 167-169. https://doi.org/10.1653/024.105.0210</p>
+<p>Berg, H. C. (1993). Random Walks in Biology: New and Expanded Edition. Princeton, NJ: Princeton University Press. https://doi.org/10.2307/j.ctv7r40w6</p>
+<p>Boiteau, G., Vincent, C., Leskey, T. C., Colpitts, B. G., MacKinley, P., and Lee, D.-H. (2014). Impact of host plant connectivity, crop border and patch size on adult Colorado potato beetle retention. PLoS ONE 9, e95717. https://doi.org/10.1371/journal.pone.0095717</p>
+<p>Bowler, D. E., and Benton, T. G. (2005). Causes and consequences of animal dispersal strategies: relating individual behaviour to spatial dynamics. Biol. Rev. 80, 205-225. https://doi.org/10.1017/S1464793104006645</p>
+<p>Brown, G. R., and Matthews, I. M. (2016). A review of extensive variation in the design of pitfall traps and a proposal for a standard pitfall trap design for monitoring ground- active arthropod biodiversity. Ecol. Evol. 6, 3953-3964. https://doi.org/10.1002/ece3.2176</p>
+<p>Brzozowski, L. J., Gardner, J., Hoffmann, M. P., Kessler, A., Agrawal, A. A., and Mazourek, M. (2020). Attack and aggregation of a major squash pest: Parsing the role of plant chemistry and beetle pheromones across spatial scales. J. Appl. Ecol. 57, 1442-1451. https://doi.org/10.1111/1365-2664.13689</p>
+<p>Bullock, J. M., Kenward, R. E., and Hails, R. S. (2002). Dispersal Ecology. Oxford: Blackwell.</p>
+<p>Butail, S., Manoukis, N., Diallo, M., Ribeiro, J. M., Lehmann, T., and Paley, D. A. (2012). Reconstructing the flight kinematics of swarming and mating in wild mosquitoes. J. R. Soc. Interface 9, 2624-2638. https://doi.org/10.1098/rsif.2012.0150</p>
+<p>Choules, J. D., and Petrovskii, S. (2017). Which random walk is faster? Methods to compare different step length distributions in individual animal movement. Math. Model. Nat. Phenom. 12, 22-45. https://doi.org/10.1051/mmnp/201712203</p>
+<p>Codling, E. A., Plank, M. J., and Benhamou, S. (2008). Random walk models in biology. J. R. Soc. Interface 5, 813-834. https://doi.org/10.1098/rsif.2008.0014</p>
+<p>Cook, S. M., Khan, Z. R., and Pickett, J. A. (2007). The use of push-pull strategies in integrated pest management. Annu. Rev. Entomol. 52, 375-400. https://doi.org/10.1146/annurev.ento.52.110405.091407</p>
+<p>Cribellier, A., van Erp, J. A., Hiscox, A., Lankheet, M. J., van Leeuwen, J. L., Spitzen, J., et al. (2018). Flight behaviour of malaria mosquitoes around odour-baited traps: Capture and escape dynamics. R. Soc. Open Sci. 5, 180246. https://doi.org/10.1098/rsos.180246</p>
+<p>Crist, T. O., and Wiens, J. A. (1995). Individual movements and estimation of population size in darkling beetles (Coleoptera: Tenebrionidae). J. Anim. Ecol. 64, 733-746. https://doi.org/10.2307/5852</p>
+<p>Dedic, E., Henry, D., Lihoreau, M., and Aubert, H. (2024). 3D detection of flying insects from a millimeter-wave radar imaging system. Comput. Electron. Agric. 226, 109357. https://doi.org/10.1016/j.compag.2024.109357</p>
+<p>Dong, L., Bradford, E. F., Barnett, J. M., and Duvall, L. B. (2025). Post-biting behavioral reprogramming underlies reproductive efficiency in Aedes aegypti mosquitoes. Cell Rep. 44, 116663. https://doi.org/10.1016/j.celrep.2025.116663</p>
+<p>Ellis, J., Petrovskaya, N. B., and Petrovskii, S. (2019). Effect of density-dependent individual movement on emerging spatial population distribution: Brownian motion vs Lévy flights. J. Theor. Biol. 464, 159-178. https://doi.org/10.1016/j.jtbi.2018.12.016</p>
+<p>Engel, J., Hertzog, L., Tiede, J., Wagg, C., Ebeling, A., Briesen, H., et al. (2017). Pitfall trap sampling bias depends on body mass, temperature, and trap number: Insights from an individual-based model. Ecosphere 8, e01790. https://doi.org/10.1002/ecs2.1790</p>
+<p>Epsky, N. D., Morrill, W. L., and Mankin, R. W. (2008). &quot;Traps for capturing insects,&quot; in Encyclopedia of Entomology, ed. J. L. Capinera (Dordrecht: Springer), 3887-3901. https://doi.org/10.1007/978-1-4020-6359-6_2523</p>
+<p>Esterhuizen, J., Rayaisse, J. B., Tirados, I., Mpiana, S., Solano, P., Vale, G. A., et al. (2011). Improving the cost-effectiveness of visual devices for the control of riverine tsetse flies, the major vectors of human African trypanosomiasis. PLoS Negl. Trop. Dis. 5, e1257. https://doi.org/10.1371/journal.pntd.0001257</p>
+<p>Fenoglio, M. S., Videla, M., and Morales, J. M. (2017). Evaluating trap cropping strategies for insect pest control through simulation models. J. Pest Sci. 90, 601-610. https://doi.org/10.1007/s10340-016-0807-y</p>
+<p>Gui, L., Boiteau, G., Colpitts, B. G., MacKinley, P., and McCarthy, P. C. (2012). Random movement pattern of fed and unfed adult Colorado potato beetles in bare-ground habitat. Agric. For. Entomol. 14, 59-68. https://doi.org/10.1111/j.1461-9563.2011.00539.x</p>
+<p>Hannunen, S. (2005). Modelling the interplay between pest movement and the physical design of trap crop systems. Agric. For. Entomol. 7, 11-20. https://doi.org/10.1111/j.1461-9555.2005.00237.x</p>
+<p>Hawkes, F., and Gibson, G. (2016). Seeing is believing: the nocturnal malarial mosquito Anopheles coluzzii responds to visual host-cues when odour indicates a host is nearby. Parasites Vectors 9, 320. https://doi.org/10.1186/s13071-016-1609-z Hohbein, R. R., and Conway, C. J. (2018). Pitfall traps: A review of methods for estimating arthropod abundance. Wildl. Soc. Bull. 42, 597-606. https://doi.org/10.1002/wsb.928</p>
+<p>Hokkanen, H. M. T. (1991). Trap cropping in pest management. Annu. Rev. Entomol. 36, 119-138. https://doi.org/10.1146/annurev.en.36.010191.001003</p>
+<p>Holden, M. H., Ellner, S. P., Lee, D.-H., Nyrop, J. P., and Sanderson, J. P. (2012). Designing an effective trap cropping strategy: The effects of attraction, retention and plant spatial distribution. J. Appl. Ecol. 49, 715-722. https://doi.org/10.1111/j.1365-2664.2012.02137.x</p>
+<p>Holden, M. H. (2026a). Modeling pest dynamics in trap cropping to improve yield: The effects of attraction, retention, and land allocation. arXiv [Preprint]. https://doi.org/10.48550/arXiv.2606.10605</p>
+<p>Holden, M. H. (2026b). Trap cropping to maximize agricultural yield: Balancing land allocation trade-offs between main crop production and effective pest management. Nat. Resour. Model. 39, e70020. https://doi.org/10.1111/nrm.70020</p>
+<p>Hooten, M. B., Johnson, D. S., McClintock, B. T., and Morales, J. M. (2017). Animal Movement: Statistical Models for Telemetry Data. Boca Raton, FL: CRC Press. https://doi.org/10.1201/9781315117744</p>
+<p>Ings, T. C., and Chittka, L. (2008). Speed-accuracy tradeoffs and false alarms in bee responses to cryptic predators. Curr. Biol. 18, 1520-1524. https://doi.org/10.1016/j.cub.2008.07.074</p>
+<p>Isaacs, R., Willis, M. A., and Byrne, D. N. (1999). Modulation of whitefly take-off and flight orientation by wind speed and visual cues. Physiol. Entomol. 24, 311-318. https://doi.org/10.1046/j.1365-3032.1999.00144.x</p>
+<p>James, A., Plank, M. J., and Edwards, A. M. (2011). Assessing Lévy walks as models of animal foraging. J. R. Soc. Interface 8, 1233-1247. https://doi.org/10.1098/rsif.2011.0200</p>
+<p>Jimenez-Vallejo, D., Gonzalez-Olvera, G., Che-Mendoza, A., Medina-Barreiro, A., Del Castillo-Centeno, F., Crews, S. A., et al. (2026). Drivers of mosquito free-flight and resting behavior indoors. bioRxiv [Preprint]. https://doi.org/10.64898/2026.02.11.705377</p>
+<p>Kareiva, P. M. (1983). Local movement in herbivorous insects: Applying a passive diffusion model to mark-recapture field experiments. Oecologia 57, 322-327. https://doi.org/10.1007/BF00377175</p>
+<p>Kareiva, P. M., and Shigesada, N. (1983). Analyzing insect movement as a correlated random walk. Oecologia 56, 234-238. https://doi.org/10.1007/BF00379695</p>
+<p>Kawai, R., and Petrovskii, S. V. (2012). Multiscale properties of random walk models of animal movement: lessons from statistical inference. Proc. R. Soc. A 468, 1428-1451. https://doi.org/10.1098/rspa.2011.0665</p>
+<p>Kirkeby, C., Wellenreuther, M., and Brydegaard, M. (2016). Observations of movement dynamics of flying insects using high resolution lidar. Sci. Rep. 6, 29083. https://doi.org/10.1038/srep29083</p>
+<p>Klappstein, N., Michelot, T., Togunov, R., and Mills Flemming, J. (2026). Three-dimensional correlated random walks for animal movement and habitat selection. Ecol. Lett. 29, e70414. https://doi.org/10.1111/ele.70414</p>
+<p>Koivula, M. J., Kotze, D. J., Hiisivuori, L. K. E., and Rita, H. J. (2003). Pitfall trap efficiency: Do trap size, collecting fluid and vegetation structure matter? Entomol. Fenn. 14, 1-14. https://doi.org/10.33338/ef.84167</p>
+<p>Kot, M. (2001). Elements of Mathematical Ecology. Cambridge: Cambridge University Press. https://doi.org/10.1017/CBO9780511608520</p>
+<p>Landolt, P. J., Tumlinson, J. H., and Alborn, D. H. (1999). Attraction of Colorado potato beetle (Coleoptera: Chrysomelidae) to damaged and chemically induced potato plants. Environ. Entomol. 28, 973-978. https://doi.org/10.1093/ee/28.6.973</p>
+<p>Larsen, T. H., and Forsyth, A. (2005). Trap spacing and transect design for dung beetle biodiversity studies. Biotropica 37, 322-325. https://doi.org/10.1111/j.1744-7429.2005.00042.x</p>
+<p>Le Roy, C., Bharathi, I., Engels, T., and Muijres, F. T. (2026). Dipteran flight diversity is shaped by aerodynamic constraints, scaling, and evolutionary trade-offs. PLoS Biol. 24, e3003473. https://doi.org/10.1371/journal.pbio.3003473</p>
+<p>Luff, M. L. (1975). Some features influencing the efficiency of pitfall traps. Oecologia 19, 345-357. https://doi.org/10.1007/BF00348110</p>
+<p>Macfadyen, S., and Muller, W. (2013). Edges in agricultural landscapes: Species interactions and movement of natural enemies. PLoS ONE 8, e59659. https://doi.org/10.1371/journal.pone.0059659</p>
+<p>Martel, J. W., Alford, A. R., and Dickens, J. C. (2005). Synthetic host volatiles increase efficacy of trap cropping for management of Colorado potato beetle, Leptinotarsa decemlineata (Say). Agric. For. Entomol. 7, 79-86. https://doi.org/10.1111/j.1461- 9555.2005.00248.x Melbourne, B. A. (1999). Bias in the effect of habitat structure on pitfall traps: An experimental evaluation. Austral Ecol. 24, 228-239. https://doi.org/10.1046/j.1442-9993.1999.00967.x</p>
+<p>Miller, J. R., Adams, C. G., Weston, P. A., and Schenker, J. H. (2015). Trapping of Small Organisms Moving Randomly: Principles and Applications to Pest Monitoring and Management. Cham: Springer. https://doi.org/10.1007/978-3-319-12994-5</p>
+<p>Nathan, R., Getz, W. M., Revilla, E., Holyoak, M., Kadmon, R., Saltz, D., et al. (2008). A movement ecology paradigm for unifying organismal movement research. Proc. Natl. Acad. Sci. U.S.A. 105, 19052-19059. https://doi.org/10.1073/pnas.0800375105</p>
+<p>Osborne, J. L., Smith, A., Clark, S. J., Reynolds, D. R., Barron, M. C., Lim, K. S., et al. (2013). The ontogeny of bumblebee flight trajectories: From naïve explorers to experienced foragers. PLoS ONE 8, e78681. https://doi.org/10.1371/journal.pone.0078681</p>
+<p>Petrovskii, S., Bearup, D., Ahmed, D. A., and Blackshaw, R. (2012). Estimating insect population density from trap counts. Ecol. Complex. 10, 69-82. https://doi.org/10.1016/j.ecocom.2011.10.002</p>
+<p>Petrovskii, S., Petrovskaya, N., and Bearup, D. (2014). Multiscale approach to pest insect monitoring: Random walks, pattern formation, synchronization, and networks. Phys. Life Rev. 11, 467-525. https://doi.org/10.1016/j.plrev.2014.02.001</p>
+<p>Pobozniak, M., Tokarz, K., and Musynov, K. (2020). Evaluation of sticky trap colour for thrips (Thysanoptera) monitoring in pea crops (Pisum sativum L.). J. Plant Dis. Prot. 127, 307-321. https://doi.org/10.1007/s41348-020-00301-5</p>
+<p>Rehling, L., Raaz, W., Vaske, J., and Döring, T. (2025). Do we need a scientific standard design for yellow sticky traps? J. Appl. Entomol. 149, 1084-1089. https://doi.org/10.1111/jen.13439</p>
+<p>Reynolds, A. M., and Frye, M. A. (2007). Free-flight odor tracking in Drosophila is consistent with an optimal intermittent scale-free search. PLoS ONE 2, e354. https://doi.org/10.1371/journal.pone.0000354</p>
+<p>Reynolds, A. M., Leprêtre, L., and Bohan, D. A. (2013). Movement patterns of Tenebrio beetles demonstrate empirically that correlated-random-walks have similitude with a Lévy walk. Sci. Rep. 3, 3158. https://doi.org/10.1038/srep03158</p>
+<p>Reynolds, A. M. (2018). Current status and future directions of Lévy walk research. Biol. Open 7, bio030106. https://doi.org/10.1242/bio.030106</p>
+<p>Roberts, N. S., Ndayiragije, J. C., Özek, T., Butt, T. M., Karaca, İ., Shah, F., et al. (2025). Visual modelling can optimise sticky trap design for simultaneous monitoring of multiple species of insect pests. Sci. Rep. 15, 17280. https://doi.org/10.1038/s41598-025-01954-8</p>
+<p>Rodrigues, L. A. D., Mistro, D. C., Cara, E. R., Petrovskaya, N., and Petrovskii, S. (2015). Patchy invasion of stage-structured alien species with short-distance and long- distance dispersal. Bull. Math. Biol. 77, 1583-1619. https://doi.org/10.1007/s11538-015-0097-1</p>
+<p>Rund, S. S. C., Lee, S. J., Bush, B. R., and Duffield, G. E. (2012). Strain-and sex-specific differences in daily flight activity and the circadian clock of Anopheles gambiae mosquitoes. J. Insect Physiol. 58, 1609-1619. https://doi.org/10.1016/j.jinsphys.2012.09.016</p>
+<p>Sbaraglia, C., Holm, I. M., Sverdrup-Thygeson, A., Åström, J., and Birkemoe, T. (2025). The shape and material of the flight interception trap matter for beetle sampling. J. Appl. Entomol. 149, 1467-1477. https://doi.org/10.1111/jen.13477</p>
+<p>Schmidt, M. H., Clough, Y., Schulz, W., Westphalen, A., and Tscharntke, T. (2006). Capture efficiency and preservation attributes of different fluids in pitfall traps. J. Arachnol. 34, 159-162. https://doi.org/10.1636/t04-95.</p>
+<p>Shelton, A. M., and Badenes-Pérez, F. R. (2006). Concepts and applications of trap cropping in pest management. Annu. Rev. Entomol. 51, 285-308. https://doi.org/10.1146/annurev.ento.51.110104.150959</p>
+<p>Somerville, A. G. T., Gleave, K., Jones, C. M., and Reimer, L. J. (2019). The consequences of Brugia malayi infection on the flight and energy resources of Aedes aegypti mosquitoes. Sci. Rep. 9, 18449. https://doi.org/10.1038/s41598-019-54819-2</p>
+<p>Spitzen, J., Spoor, C. W., Grieco, F., ter Braak, C., Beeuwkes, J., van Brugge, S. P., et al. (2013). A 3D analysis of flight behavior of Anopheles gambiae sensu stricto malaria mosquitoes in response to human odor and heat. PLoS ONE 8, e62995. https://doi.org/10.1371/journal.pone.0062995</p>
+<p>Sun, C., and Gaydecki, P. (2021). A visual tracking system for honey bee (Hymenoptera: Apidae) 3D flight trajectory reconstruction and analysis. J. Insect Sci. 21, 17. https://doi.org/10.1093/jisesa/ieab023</p>
+<p>Thomas, C. F. G., Parkinson, L., and Marshall, E. J. P. (1998). Isolating the components of activity-density for the carabid beetle Pterostichus melanarius in farmland. Oecologia 116, 103-112. https://doi.org/10.1007/s004420050568</p>
+<p>Turchin, P. (1998). Quantitative Analysis of Movement: Measuring and Modeling Population Redistribution in Animals and Plants. Sunderland, MA: Sinauer Associates.</p>
+<p>Vaxenburg, R., Siwanowicz, I., Merel, J., Robie, A. A., Morrow, C., Novati, G., et al. (2025). Whole-body physics simulation of fruit fly locomotion. Nature 643, 1312-1320. https://doi.org/10.1038/s41586-025-09029-4</p>
+<p>Viswanathan, G. M., Afanasyev, V., Buldyrev, S. V., Havlin, S., da Luz, M. G. E., Raposo, E. P., et al. (2000). Lévy flights in random searches. Physica A 282, 1-12. https://doi.org/10.1016/S0378-4371(00)00071-6</p>
+<p>Wainwright, C. E., Stepanian, P. M., Reynolds, D. R., and Reynolds, A. M. (2017). The movement of small insects in the convective boundary layer: linking patterns to processes. Sci. Rep. 7, 5438. https://doi.org/10.1038/s41598-017-04503-0</p>
+<p>Wallin, H., and Ekbom, B. S. (1988). Movements of carabid beetles (Coleoptera: Carabidae) inhabiting cereal fields: A field tracing study. Oecologia 77, 39-43. https://doi.org/10.1007/BF00380922</p>
+<p>Ward, D. F., New, T. R., and Yen, A. L. (2001). Effects of pitfall trap spacing on the abundance, richness and composition of invertebrate catches. J. Insect Conserv. 5, 47- 53. https://doi.org/10.1023/A:1011317423622</p>
+<p>Work, T. T., Buddle, C. M., Korinus, L. M., and Spence, J. R. (2002). Pitfall trap size and capture of three taxa of litter-dwelling arthropods: implications for biodiversity studies. Environ. Entomol. 31, 438-448. https://doi.org/10.1603/0046-225X-31.3.438</p>
+<p>Yamashita, H., Togashi, K., and Kiritani, K. (2010). Sex-related difference in the ability of Carabus lewisianus (Coleoptera: Carabidae) to escape from pitfall traps. Can. Entomol. 142, 589-595. https://doi.org/10.4039/n10-013</p>
+<p>Figure 1 Trap cropping dynamics in one-dimensional space. Histograms with 2.5 m spatial bins show insect population (%) at 𝑡 = 0, 10 and 20 days for (a) short-distance Gaussian movement and (b) optimally linked long-distance Cauchy movement. The field has total length 𝐿 = 100 m, with an 80 m cash crop and a 20 m trap crop (𝑘 = 0.8). 𝑁0 = 10 4 individuals are initially distributed uniformly within the cash crop. Movement occurs in discrete time steps of Δ𝑡 = 0.5 h. Short-distance movement uses Gaussian displacements with scale 𝜎 = 0.5 m, whereas long-distance movement uses Cauchy displacements with scale 𝛾 determined from the optimal relationship 𝑝 * = 0.721, giving 𝛾 = 0.381 m. Within the cash crop, movement is biased towards the trap crop through a linear attraction profile with maximum strength 𝛽 max = 0.1. Following entry into the trap crop, both movement types switch to unbiased Gaussian movement with 𝜌 = 1/3, giving a reduced scale 𝜎 trap = 0.167 m</p>
+<p>Figure 2 Trap-cropping dynamics under short-and long-distance movement. Temporal evolution over 20 days of (a) cash-crop occupancy, (b) trap-crop occupancy, (c) cumulative removal and (d) emigration beyond either field boundary. All quantities are expressed as % of the initial population, 𝑁0 = 10 4 ; the four states are mutually exclusive and sum to 100% at each time point. Short-distance movement is represented by Gaussian movement with 𝜎 = 0.5 m (black). Long-distance Cauchy movement is shown for 𝑝 = 0.1, 0.5 and 0.9 (blue), corresponding to 𝛾 = 0.130, 0.337 and 0.397 m, respectively, together with the optimally related case 𝑝 * = 0.721 (𝛾 = 0.381 m; red). All other model parameters are as in Figure 1.</p>
+<p>Figure 3 Heat maps showing the %-point difference in cumulative removal between long-and short-distance movement (Δ removal) after 20 days, across trap-crop allocation and attraction strength, 𝛽 max . Δ removal &gt; 0 indicates greater removal under long-distance movement (red), Δ removal &lt; 0 indicates greater removal under short-distance movement (blue), and Δ removal ≈ 0 indicates similar removal under the two movement processes (white). The solid black contour denotes Δ removal = 0 and marks the transition between parameter combinations producing greater removal under long-or short-distance movement. Trap-crop allocation, 1 -𝑘, was varied from 1% to 30% of the field, while maximum attraction strength, 𝛽 max , was varied from 0.01 to 0.50. Panels show the long-distance cases (a) 𝑝 = 0.1, (b) 𝑝 = 0.5, (c) the optimally related case 𝑝 * = 0.721, and (d) 𝑝 = 0.9. Simulations used 𝑁0 = 10 3 individuals for each parameter combination; all other model parameters are as in Figure 1.</p>
+<p>Each displacement is characterised by a step length 𝑙 𝑖 = |𝐱 𝑖 -𝐱 𝑖-1 | and orientation 𝜃 𝑖 , such that ∆𝑥 𝑖 = 𝑙 𝑖 cos(𝜃 𝑖 ) and ∆𝑦 𝑖 = 𝑙 𝑖 sin(𝜃 𝑖 ).</p>
+<p>) with 𝛾 𝜎 expressed as a function of 𝑝 through the survival-probability relationship. Minimising this distance gives 𝑝 * = 0.658, 𝛾 𝜎 = 1.536, with corresponding characteristic step length 𝑙 𝑐 * = 0.915𝜎 (Ahmed et al. 2025).</p>
+<p>𝐱0 = 𝑅√𝑈(cos 𝜃 , sin 𝜃). Those individuals initially located within any trap were removed prior to the first movement step. The remaining individuals defined the effective initial population 𝑁 0 separately for the grid and transect configurations, and all subsequent capture proportions were calculated relative to this post-exclusion population. This follows the virtual-trapping framework in which randomly distributed individuals move independently through a landscape containing fixed passive traps and are removed following trap encounters(Ahmed et al. 2023). Short-distance movement was represented by a two-dimensional Gaussian random walk with Rayleigh-distributed step lengths (Eq. 13), with mean step length given by Eq.</p>
+<p>. With movement simulated at fixed time intervals of Δ𝑡 = 10 min and 𝐸[𝑙] = 𝑣Δ𝑡, this gives a mean step length of 𝐸[𝑙] = 0.417 m and 𝜎 = 0.332 m. Long-distance movement was represented by Lévy-type movement with folded-Cauchy step lengths(Eq. 15). The scale parameter 𝛾 was related to 𝜎 through the common survival probability 𝑝 using Eq. (17), with the optimal relationship occurring at 𝑝 * = 0.658. Individuals were confined to the circular sampling domain throughout the simulations. At each movement step, a candidate endpoint was generated from the corresponding movement distribution. If the endpoint fell outside the domain, the movement was rejected and redrawn until the resulting position satisfied |𝐱| ≤ 𝑅. The same boundary procedure was applied to both short-and long-distance movement. Because the random-walk model is formulated as a position-jump process, trap interception may occur between successive recorded positions, particularly during long steps. Each movement segment was therefore sampled at 𝑆 equally spaced intermediate locations, 𝑥 𝑖,𝑠 = 𝑥 𝑖-1 + 𝑠 𝑆 Δ𝑥 𝑖 , 𝑠 = 1, … , 𝑆.</p>
+<p>Figure 4 Pitfall trapping under short-and long-distance movement within a circular sampling domain of radius 𝑅 = 40 m (0.5 ha; dashed circle). Nine circular pitfall traps (red circles), each of radius 𝑟 = 0.05 m, were arranged either as a 3 × 3 regular grid with 20 m inter-trap spacing (top row) or along a linear transect with 8 m inter-trap spacing (bottom row). A total of 100 individuals were initially distributed uniformly within the domain, with the same initial spatial realisation used for both trap configurations and movement processes. In this realisation, no individuals were initially located within a trap, so the effective initial population was 𝑁0 = 100 for both configurations. Columns show population distributions at 𝑡 = 0, 30 and 60 days. Green points denote initial positions, while black and blue points denote surviving individuals under short-and long-distance movement, respectively. Short-distance movement used 𝜎 = 0.332 m, corresponding to a mean ground movement speed of 2.5 mh -1 and movement interval Δ𝑡 = 10 min. Long-distance movement used folded-Cauchy step lengths for the optimally related case 𝑝 * = 0.658, with 𝛾 = 0.511 m. Each movement segment was sampled at 𝑆 = 100 intermediate locations to detect trap interceptions.</p>
+<p>Figure 5 Cumulative trap capture, 𝐶(𝑡), over 30 days under short-and long-distance movement for (a) the regular 3 × 3 grid and (b) the linear transect configurations. Each simulation run began with 𝑁0 = 10 2 individuals distributed uniformly across the sampling domain, and cumulative capture was averaged over 10 realisations. The same initial positions were used for the grid and transect before applying trap-specific exclusions; none occurred in any realisation, so 𝑁0 = 10 2 throughout. Movement trajectories were then generated independently for each movement case: short-distance movement used 𝜎 = 0.332 m, and longdistance movement used folded-Cauchy step lengths for 𝑝 = 0.1, 0.5, and 0.9, with 𝛾 = 0.113, 0.391, and 0.964 m, respectively. The optimally related case was 𝑝 * = 0.658, corresponding to 𝛾 = 0.511 m. Shaded regions denote pointwise 95% confidence intervals for the mean cumulative capture across realisations. All other modelling procedures are as in Figure 4.</p>
+<p>distance between the Chi and folded-Cauchy step-length distributions is 𝑑(𝜙 fC , 𝜙 𝜒 ) = ∫ [𝜙 fC (𝑙 | 𝛾) -𝜙 𝜒 (𝑙 | 𝜎)] function of 𝑝 through the survival-probability relationship. Minimising this distance gives 𝑝 * = 0.650 and 𝛾 𝜎 = 2.089, with corresponding characteristic step length 𝑙 𝑐 * = 1.282𝜎 (Ahmed et al. 2025).</p>
+<p>distance movement used Chi-distributed step lengths(Eq. 21), while long-distance movement used folded-Cauchy step lengths (Eq. 23) with the optimal relationship 𝑝 * and corresponding scale parameter relationship obtained from the matching procedure in Eqs. (24-27). Spatial quantities were expressed in centimetres and time in seconds. A movement interval of Δ𝑡 = 0.02 s was set to provide sufficient temporal resolution for resolving trajectory intersections with the finite trapping surface(Ings and Chittka 2008), while a nominal mean short-distance flight speed of 25 cms -1 was used. This gives 𝐸[𝑙] = 0.5 cm and therefore 𝜎 = 0.313 cm.</p>
+<p>Figure 6 Three-dimensional illustration of the short-and long-distance flight interception framework. (a) Initial configuration showing 𝑁 = 10 individuals with release positions sampled within a circular region of radius 𝑅 = 10 cm on the plane 𝑥 = -𝑑 = -50 cm, with the square interception panel of side length 𝐿 = 10 cm centred at the origin on 𝑥 = 0. Realisations generated under (b) short-distance movement, with Maxwell distributed (Chi with three degrees of freedom) step lengths from three-dimensional Gaussian movement (𝜎 = 0.313 cm), and (c) the optimally related long-distance process, with folded-Cauchy step lengths (𝛾 = 0.655 cm; 𝑝 * = 0.650, 𝛾/𝜎 = 2.089). In both cases, movement directions were sampled from a von Mises-Fisher distribution centred on randomly selected target points on the panel surface, with the same concentration parameter 𝜅 = 0.3, and no localised directional persistence. Target-oriented bias was removed after the first crossing of the panel plane. (d) Representative trajectories resulting in panel interception under short-distance Gaussian movement (black) and long-distance folded-Cauchy movement (blue), obtained from the full panel-contact simulations. Trajectories were simulated with Δ𝑡 = 0.02s for a maximum of 𝑛 max = 1000 movement updates, corresponding to a maximum duration of 𝑇 = 𝑛 max Δ𝑡 = 20 s. Following unsuccessful panel contact, post-contact movement was implemented with concentration 𝜅 post = 5 and displacement 𝜖 = 10 -3 cm.</p>
+<p>Figure 7 Two-dimensional projection of the three-dimensional flight trajectories shown in Figure 6 onto the 𝑥-𝑦 plane. Panels (a) show the same trajectory realisations, illustrating the initial configuration, (b) short-distance Gaussian movement, (c) optimally related long-distance folded-Cauchy movement, and (d) representative trajectories resulting in panel interception. The release region is shown as a vertical green line at 𝑥 = -50cm, and the interception panel is shown as a vertical red line at 𝑥 = 0.</p>
+<p>Figure 8 Effects of finite panel size on interception outcomes under short-and long-distance flight movement. Panel side length, 𝐿, was varied from 2 to 30 cm for a square panel centred at 𝑥 = 0. Panels show capture (%) following panel contact for (a) 𝑝 stick = 0.1 and (b) 𝑝 stick = 0.5. (c) Panel interception (%), defined as the proportion of trajectories crossing the panel plane within the finite panel boundaries, corresponding to the limiting case of 𝑝 stick = 1, where all panel contacts result in capture. (d) Edge leakage (%), defined as the proportion of trajectories crossing the panel plane outside the finite panel boundaries before any previous panel contact. Short-distance movement was represented by three-dimensional Gaussian movement with Maxwelldistributed (Chi with three degrees of freedom) step lengths (black), whereas long-distance movement was represented by folded-Cauchy step lengths for 𝑝 = 0.1, 0.5 and 0.9 (blue), with the optimally related case 𝑝 * = 0.650 (red). All other movement, geometric and simulation settings were as in Figure 6. Values were estimated from 𝑁 = 1000 independently simulated trajectories for each panel size and movement process.</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
