@@ -87,10 +87,308 @@
   "16516_v1",
   "16518_v1",
   "16533_v1",
+  "16556_v2",
   "16561_v1",
   "16587_v1"
  ],
  "papers": [
+  {
+   "id": "16556_v2",
+   "title": "A novel approach to develop community-specific metrics of terrestrial bird community condition",
+   "url": "https://ecoevorxiv.org/repository/view/16556/",
+   "published": "2026-12-10T01:45:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "TraitAssignmentForPrediction.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
+     "missing_files": "bhi_trait_database.xlsx, allspecialists.csv, uq_data_150223.csv, all_predicted_communities_06_11_25.csv"
+    },
+    {
+     "file": "TraitAssignment.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
+     "missing_files": "bhi_trait_database.xlsx, allspecialists.csv, uq_data_150223.csv, om_chosen_dataset.csv"
+    },
+    {
+     "file": "SEW_old_vs_new_comparison.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
+     "missing_files": null
+    },
+    {
+     "file": "Krippendorf_analysis.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
+     "missing_files": "all_kripp_data.csv"
+    },
+    {
+     "file": "Step2a_Krippendorf_single_survey_data_OM_2.0.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'R:/TEAMBCCM-A10940/BCCM_DATA_AND_ANALYSIS/2_Expert_Elicitation/Code/OM/Mallee_Workshop_Outputs.csv' does not exist.",
+     "missing_files": "mallee_workshop_outputs.csv"
+    },
+    {
+     "file": "Step2a_Krippendorf_single_survey_data_ECH.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'Inter_Rater_Data/All_kripp_data.csv' does not exist in current working directory: '/sandbox/inter rater reliability/inter-rater analyses/community_specific_krippendorf_analyses'.",
+     "missing_files": "all_kripp_data.csv, ech_model_ready_updated.csv"
+    },
+    {
+     "file": "Step2a_Krippendorf_single_survey_data_SM.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'C:/Users/hanna/OneDrive/Documents/BCCM/data/Combined_Data/SM_Combined_Ratings.csv' does not exist.",
+     "missing_files": "sm_combined_ratings.csv"
+    },
+    {
+     "file": "Step2a_Krippendorf_single_survey_data_NS.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! '2_Expert_Elicitation/Data_for_Krippendorf/surv_output_final_NTCFMT.csv' does not exist in current working directory: '/sandbox/inter rater reliability/inter-rater analyses/community_specific_krippendorf_analyses'.",
+     "missing_files": "surv_output_final_ntcfmt.csv"
+    },
+    {
+     "file": "Step2a_Krippendorf_single_survey_data_NTCFMT.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! '2_Expert_Elicitation/Data_for_Krippendorf/surv_output_final_ETSW.csv' does not exist in current working directory: '/sandbox/inter rater reliability/inter-rater analyses/community_specific_krippendorf_analyses'.",
+     "missing_files": "surv_output_final_etsw.csv"
+    },
+    {
+     "file": "Step2a_Krippendorf_single_survey_data_HETR.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! '2_Expert_Elicitation/Data_for_Krippendorf/surv_output_final_HETR.csv' does not exist in current working directory: '/sandbox/inter rater reliability/inter-rater analyses/community_specific_krippendorf_analyses'.",
+     "missing_files": "surv_output_final_hetr.csv"
+    },
+    {
+     "file": "Step2a_Krippendorf_single_survey_data_ETCFMT.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! '2_Expert_Elicitation/Data_for_Krippendorf/surv_output_final_ETCFMT.csv' does not exist in current working directory: '/sandbox/inter rater reliability/inter-rater analyses/community_specific_krippendorf_analyses'.",
+     "missing_files": "surv_output_final_etcfmt.csv"
+    },
+    {
+     "file": "Step2a_Krippendorf_single_survey_data_TD.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! '2_Expert_Elicitation/Data_for_Krippendorf/TD_all_ratings_and_attributes.csv' does not exist in current working directory: '/sandbox/inter rater reliability/inter-rater analyses/community_specific_krippendorf_analyses'.",
+     "missing_files": "td_all_ratings_and_attributes.csv, td_model_ready_updated.csv"
+    },
+    {
+     "file": "Step2a_Krippendorf_single_survey_data_SEW.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! '2_Expert_Elicitation/Data_for_Krippendorf/SEW_all_ratings_and_attributes.csv' does not exist in current working directory: '/sandbox/inter rater reliability/inter-rater analyses/community_specific_krippendorf_analyses'.",
+     "missing_files": "sew_all_ratings_and_attributes.csv"
+    },
+    {
+     "file": "Step2a_Krippendorf_single_survey_data_TW.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! '2_Expert_Elicitation/Data_for_Krippendorf/TW_all_ratings_and_attributes.csv' does not exist in current working directory: '/sandbox/inter rater reliability/inter-rater analyses/community_specific_krippendorf_analyses'.",
+     "missing_files": "tw_all_ratings_and_attributes.csv"
+    },
+    {
+     "file": "Step2a_Krippendorf_single_survey_data_SWW.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'C:/Users/hanna/OneDrive/Documents/BCCM/data/Combined_Data/SWW_Combined_Ratings.csv' does not exist.",
+     "missing_files": "sww_combined_ratings.csv, link_attr_wide_sww.csv"
+    },
+    {
+     "file": "Step2a_Krippendorf_single_survey_data_SWF.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! '2_Expert_Elicitation/Data_for_Krippendorf/surv_output_final_SWF.csv' does not exist in current working directory: '/sandbox/inter rater reliability/inter-rater analyses/community_specific_krippendorf_analyses'.",
+     "missing_files": "surv_output_final_swf.csv, link_attr_wide_swf.csv"
+    },
+    {
+     "file": "Step2a_Krippendorf_single_survey_data_SEOGW.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! '2_Expert_Elicitation/Data_for_Krippendorf/SEOGW_Model_Ready_updated.csv' does not exist in current working directory: '/sandbox/inter rater reliability/inter-rater analyses/community_specific_krippendorf_analyses'.",
+     "missing_files": "seogw_model_ready_updated.csv"
+    },
+    {
+     "file": "Step2a_Krippendorf_single_survey_data_MULGA.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! '2_Expert_Elicitation/Data_for_Krippendorf/surv_output_final_MUL.csv' does not exist in current working directory: '/sandbox/inter rater reliability/inter-rater analyses/community_specific_krippendorf_analyses'.",
+     "missing_files": "surv_output_final_mul.csv, link_attr_wide_mul.csv"
+    },
+    {
+     "file": "Step2a_Krippendorf_single_survey_data_MMH.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! '2_Expert_Elicitation/Data_for_Krippendorf/surv_output_final_MMH.csv' does not exist in current working directory: '/sandbox/inter rater reliability/inter-rater analyses/community_specific_krippendorf_analyses'.",
+     "missing_files": "surv_output_final_mmh.csv, link_attr_wide_mmh.csv"
+    },
+    {
+     "file": "Step2a_Krippendorf_single_survey_data_EWF.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! '2_Expert_Elicitation/Data_for_Krippendorf/EWF_Model_Ready_updated.csv' does not exist in current working directory: '/sandbox/inter rater reliability/inter-rater analyses/community_specific_krippendorf_analyses'.",
+     "missing_files": "ewf_model_ready_updated.csv"
+    },
+    {
+     "file": "Step2a_Krippendorf_single_survey_data_IWE.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! '2_Expert_Elicitation/Data_for_Krippendorf/surv_output_final_IWE.csv' does not exist in current working directory: '/sandbox/inter rater reliability/inter-rater analyses/community_specific_krippendorf_analyses'.",
+     "missing_files": "surv_output_final_iwe.csv, link_attr_wide_iwe.csv"
+    },
+    {
+     "file": "Step2a_Krippendorf_single_survey_data_ECHW.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! '2_Expert_Elicitation/Data_for_Krippendorf/ECHW_all_ratings_and_attributes.csv' does not exist in current working directory: '/sandbox/inter rater reliability/inter-rater analyses/community_specific_krippendorf_analyses'.",
+     "missing_files": "echw_all_ratings_and_attributes.csv"
+    },
+    {
+     "file": "ECW_ws_Metric.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
+     "missing_files": "tree_dummy.csv, nectar_dummy.csv"
+    },
+    {
+     "file": "ECHW_Metric_consistency.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
+     "missing_files": null
+    },
+    {
+     "file": "ETFMT_Metric_round2.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'R:/TEAMBCCM-A10940/BCCM_DATA_AND_ANALYSIS/2_Expert_Elicitation/Code/ETFMT/Round_2/small_dummy.csv' does not exist.",
+     "missing_files": "small_dummy.csv, tree_dummy.csv, shrub_dummy.csv"
+    },
+    {
+     "file": "ETSW_Metric.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
+     "missing_files": "small_dummy.csv, tree_dummy.csv, shrub_dummy.csv"
+    },
+    {
+     "file": "EWF Metric_round_4.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": "small_dummy.csv, tree_dummy.csv, shrub_dummy.csv, fruit_dummy.csv"
+    },
+    {
+     "file": "HETR_metric_Round_2.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'R:/TEAMBCCM-A10940/BCCM_DATA_AND_ANALYSIS/2_Expert_Elicitation/Code/HETR/Round_2/small_dummy.csv' does not exist.",
+     "missing_files": "small_dummy.csv, tree_dummy.csv, shrub_dummy.csv, fruit_dummy.csv"
+    },
+    {
+     "file": "IWE_Metric_4.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'R:/TEAMBCCM-A10940/BCCM_DATA_AND_ANALYSIS/2_Expert_Elicitation/Code/IWE/Round_4_analysis/shrub_dummy.csv' does not exist.",
+     "missing_files": "shrub_dummy.csv, tree_dummy.csv, ground_dummy.csv"
+    },
+    {
+     "file": "MMH_Metric_29_6_26.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
+     "missing_files": "small_dummy.csv"
+    },
+    {
+     "file": "MULGA_analysis.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
+     "missing_files": "gfint_dummy.csv, tint_dummy.csv"
+    },
+    {
+     "file": "NS_Metric_R2.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'R:/TEAMBCCM-A10940/BCCM_DATA_AND_ANALYSIS/2_Expert_Elicitation/Code/NS/Round_2_NS/tree_dummy.csv' does not exist.",
+     "missing_files": "tree_dummy.csv, small_dummy.csv"
+    },
+    {
+     "file": "NTCFMT_metric.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
+     "missing_files": "dummy_diet.csv"
+    },
+    {
+     "file": "OM_workshop_metric_round_2.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'R:/TEAMBCCM-A10940/BCCM_DATA_AND_ANALYSIS/2_Expert_Elicitation/Code/OM/OM_workshop_Round_2/dummy_shrub.csv' does not exist.",
+     "missing_files": "dummy_shrub.csv, dummy_foraging.csv"
+    },
+    {
+     "file": "SEOGW_Metric_R4.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'R:/TEAMBCCM-A10940/BCCM_DATA_AND_ANALYSIS/2_Expert_Elicitation/Code/SEOGW/SEOGW_Round_4/dummy_shrub.csv' does not exist.",
+     "missing_files": "dummy_shrub.csv, dummy_ground.csv"
+    },
+    {
+     "file": "SEW_Metric_R4.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": "shrub_dummy.csv, small_dummy.csv"
+    },
+    {
+     "file": "SM_Metric_consistent.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
+     "missing_files": "dummy_mallee.csv"
+    },
+    {
+     "file": "SWF_Metric_R4.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'R:/TEAMBCCM-A10940/BCCM_DATA_AND_ANALYSIS/2_Expert_Elicitation/Code/SWF/Round_4_Analysis/small_dummy.csv' does not exist.",
+     "missing_files": "small_dummy.csv, ground_dummy.csv, threatened_dummy.csv"
+    },
+    {
+     "file": "SWW_Metric_R4.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'R:/TEAMBCCM-A10940/BCCM_DATA_AND_ANALYSIS/2_Expert_Elicitation/Code/SWW/Round_4_Analysis/tree_dummy.csv' does not exist.",
+     "missing_files": "tree_dummy.csv"
+    },
+    {
+     "file": "TD_Condition_Metric_r4.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
+     "missing_files": null
+    },
+    {
+     "file": "TW_Condition_Metric.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 41
+  },
   {
    "id": "16514_v1",
    "title": "A body-size dataset for ants from digitized museum specimens",

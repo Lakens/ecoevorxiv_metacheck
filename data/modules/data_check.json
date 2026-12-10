@@ -87,10 +87,178 @@
   "16516_v1",
   "16518_v1",
   "16533_v1",
+  "16556_v2",
   "16561_v1",
   "16587_v1"
  ],
  "papers": [
+  {
+   "id": "16556_v2",
+   "title": "A novel approach to develop community-specific metrics of terrestrial bird community condition",
+   "url": "https://ecoevorxiv.org/repository/view/16556/",
+   "published": "2026-12-10T01:45:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 232 files: 160 data, 41 code, 31 documentation.\n-  We found 160 tabular data files and extracted 10121 columns from 131 of them.\n-  We grouped the files into 1 study group (ex1). We ran automated data-quality checks on 10121 columns; 16 columns have at least one potential issue (8 columns whose name contains file-illegal characters or is excessively long; 4 columns with numeric values stored as text; 3 columns with inconsistent category casing; 2 columns with leading/trailing whitespace; 1 column of free text that may contain personal detail). 1 of 2 spreadsheet files has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "SpcSpecialistClusC.csv",
+     "column": "Spc_index>1",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "SpcSpecialistClusB.csv",
+     "column": "Spc_index>1",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "SpcSpecialistClusD.csv",
+     "column": "Spc_index>1",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "SpcSpecialistClusA2.csv",
+     "column": "Spc_index>1",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "SpcSpecialistClusA3.csv",
+     "column": "Spc_index>1",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "SpcSpecialistClusE.csv",
+     "column": "Spc_index>1",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "SpcSpecialistClusA1.csv",
+     "column": "Spc_index>1",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "EPBC_Threat_status_HF.csv",
+     "column": "CommonName",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Christmas Island Hawk-Owl, Christmas Boobook \""
+    },
+    {
+     "file": "BirdTraits.csv",
+     "column": "BodyMass",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"V\""
+    },
+    {
+     "file": "BirdTraits.csv",
+     "column": "NestAgg_grouped/colonial",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Full_attribute_list.xlsx [All_attribute_versions]",
+     "column": "Raw attribute name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Miner_Pres_Abs/miner_pres_abs"
+    },
+    {
+     "file": "All_kripp_data_anon.csv",
+     "column": "comment",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: very unlikely/Very unlikely"
+    },
+    {
+     "file": "All_kripp_data_anon.csv",
+     "column": "comment",
+     "label": "Whitespace",
+     "detail": "14 values with leading/trailing whitespace: \"Miner presence mitigated by some small species being present. \", \"This survey would suggest very poor condition. I would imagine that the Blue-winged Parrot was not resident but passing through. \", \"no CAP species, mature remnant trees with hollows perha…"
+    },
+    {
+     "file": "All_kripp_data_anon.csv",
+     "column": "comment",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 80 characters, 98% distinct, 13% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "EasternCoastalWoodlandWorkshopExampleSurveyScores.xlsx [Original_elicitations]",
+     "column": "2020121.0",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"Survey 1\""
+    },
+    {
+     "file": "EasternCoastalWoodlandWorkshopExampleSurveyScores.xlsx [Original_elicitations]",
+     "column": "3172079.0",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"Survey 2\""
+    },
+    {
+     "file": "EasternCoastalWoodlandWorkshopExampleSurveyScores.xlsx [Original_elicitations]",
+     "column": "890226.0",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"Survey 3\""
+    },
+    {
+     "file": "SWW_Full_W_Attributes.csv",
+     "column": "experts",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: James Burgett_11-100/James BURGETT_11-100"
+    },
+    {
+     "file": "EasternCoastalWoodlandWorkshopExampleSurveyScores.xlsx",
+     "column": null,
+     "label": "New_elicitations",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "EasternCoastalWoodlandWorkshopExampleSurveyScores.xlsx",
+     "column": null,
+     "label": "Original_elicitations",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "EasternCoastalWoodlandWorkshopExampleSurveyScores.xlsx",
+     "column": null,
+     "label": "Survey 1 plot",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "EasternCoastalWoodlandWorkshopExampleSurveyScores.xlsx",
+     "column": null,
+     "label": "Survey 2 plot",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "EasternCoastalWoodlandWorkshopExampleSurveyScores.xlsx",
+     "column": null,
+     "label": "Survey 3 plot",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "EasternCoastalWoodlandWorkshopExampleSurveyScores.xlsx",
+     "column": null,
+     "label": "Survey 4 plot",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "EasternCoastalWoodlandWorkshopExampleSurveyScores.xlsx",
+     "column": null,
+     "label": "Survey 5 plot",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "EasternCoastalWoodlandWorkshopExampleSurveyScores.xlsx",
+     "column": null,
+     "label": "Survey 6 plot",
+     "detail": "1 column is empty or has a blank header."
+    }
+   ]
+  },
   {
    "id": "16514_v1",
    "title": "A body-size dataset for ants from digitized museum specimens",
