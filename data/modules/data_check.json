@@ -9,6 +9,7 @@
   "16073_v2",
   "16103_v2",
   "16106_v1",
+  "16108_v2",
   "16110_v1",
   "16111_v1",
   "16113_v1",
@@ -12059,6 +12060,629 @@
      "column": "decimalLongitude",
      "label": "Geographic coordinates",
      "detail": "Column name suggests geographic coordinates. Review before sharing."
+    }
+   ]
+  },
+  {
+   "id": "16108_v2",
+   "title": "Effects of interannual weather on understorey plant traits in old-growth beech forests",
+   "url": "https://ecoevorxiv.org/repository/view/16108/",
+   "published": "2026-11-13T19:47:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 262 files: 152 data, 30 code, 30 documentation, 2 materials, 48 output.\n-  We found 152 tabular data files and extracted 610 columns from 40 of them.\n-  We grouped the files into 2 study groups (ex1, ex2), plus 2 collection-level files (README/ro-crate metadata).\n-  2 R workspace files (`.RData`/`.rda`) contain no reusable tabular data — only fitted models or saved session objects. Such files need R (and the exact packages used) to open and are not machine-readable. Share the underlying data as CSV (or a documented `.sav`/`.dta`) with a codebook so it can be reused without R: intermediate/weather.RData, LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/intermediate/weather.RData.\n-  2 files read as a table but are not a usable rectangular dataset (output/itp_ofd_comparison.csv: 100% of columns are free text, not variables; LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/output/itp_ofd_comparison.csv: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: output/itp_ofd_comparison.csv, LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/output/itp_ofd_comparison.csv. We ran automated data-quality checks on 610 columns; 69 columns have at least one potential issue (30 columns with values in a legacy (non-UTF-8) encoding; 12 columns with inconsistent category casing; 10 columns that look like geographic coordinates; 8 columns with no observed values (entirely empty); 6 columns of free text that may contain personal detail; 6 columns with numeric values stored as text; 6 columns whose name suggests personal information; 6 columns whose name contains file-illegal characters or is excessively long; 3 columns whose values look like personal information; 3 columns with leading/trailing whitespace). 3 of 3 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "Data/sample_dates.csv",
+     "column": "latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Data/sample_dates.csv",
+     "column": "longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Data/traits.csv",
+     "column": "Notes clonality",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 67 characters, 100% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Data/traits.csv",
+     "column": "Notes aboveground",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"la and sla from ICP LII site CAL1, ssd from Crivellaro, A., & Schweingruber, F. H. (2013). Atlas of Wood, Bark and Pith Anatomy of Eastern Mediterranean Trees and Shrubs: With a Special Focus on Cyprus. Springer Science & Business Media. \""
+    },
+    {
+     "file": "Data/traits.xlsx",
+     "column": "Notes clonality",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 67 characters, 100% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Data/try_data.txt",
+     "column": "LastName",
+     "label": "Mixed encoding",
+     "detail": "146 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "Data/try_data.txt",
+     "column": "LastName",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: lastname). Review before sharing."
+    },
+    {
+     "file": "Data/try_data.txt",
+     "column": "FirstName",
+     "label": "Mixed encoding",
+     "detail": "185 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "Data/try_data.txt",
+     "column": "FirstName",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: firstname). Review before sharing."
+    },
+    {
+     "file": "Data/try_data.txt",
+     "column": "Dataset",
+     "label": "Mixed encoding",
+     "detail": "592 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "Data/try_data.txt",
+     "column": "DataName",
+     "label": "Mixed encoding",
+     "detail": "24 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Data/try_data.txt",
+     "column": "OriglName",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: lat/Lat/LAT; lon/Lon/LON; longitude/Longitude/LONGITUDE; latitude/Latitude/LATITUDE; Alt/alt/ALT; Reference/reference; altitude/Altitude/ALTITUDE; number of replicates/Number of replicates; leaf size/Leaf size; soil_pH/Soil_pH/soil_PH; light/Light; temperature/Tem…"
+    },
+    {
+     "file": "Data/try_data.txt",
+     "column": "OriglName",
+     "label": "Mixed encoding",
+     "detail": "195 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "Data/try_data.txt",
+     "column": "OrigValueStr",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Millstone Grit (acidic sandstone)/MILLSTONE GRIT (acidic sandstone); Magnesium Limestone/MAGNESIUM LIMESTONE; WOODLAND/woodland; Germinule/germinule; Seed/seed; sand/Sand; Diaspore/diaspore; mature/Mature; n/N; control/Control; p root collar/P root collar; Rubiace…"
+    },
+    {
+     "file": "Data/try_data.txt",
+     "column": "OrigValueStr",
+     "label": "Mixed encoding",
+     "detail": "717 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "Data/try_data.txt",
+     "column": "OrigValueStr",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (62 values, 0%). Review before sharing."
+    },
+    {
+     "file": "Data/try_data.txt",
+     "column": "OrigUnitStr",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: C/c; W/m2/w/m2; cm/Cm"
+    },
+    {
+     "file": "Data/try_data.txt",
+     "column": "OrigUnitStr",
+     "label": "Mixed encoding",
+     "detail": "502 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "Data/try_data.txt",
+     "column": "OrigUncertaintyStr",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 6 values cannot be parsed: \"10-100\", \"1-10\", \"25-250\", \"25 - 250\", \"2000-4500\", \"2000 - 4500\""
+    },
+    {
+     "file": "Data/try_data.txt",
+     "column": "Replicates",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 3 values cannot be parsed: \"27...\", \"90...\", \"45...\""
+    },
+    {
+     "file": "Data/try_data.txt",
+     "column": "Reference",
+     "label": "Mixed encoding",
+     "detail": "12301 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encodi…"
+    },
+    {
+     "file": "Data/try_data.txt",
+     "column": "Comment",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: sla (cm2/g): specific leaf area/SLA (cm2/g): specific leaf area; altitude/Altitude; Vegetation type/vegetation type; Site longitude/Site Longitude; soil pH/Soil pH; Lon/lon; Lat/lat"
+    },
+    {
+     "file": "Data/try_data.txt",
+     "column": "Comment",
+     "label": "Mixed encoding",
+     "detail": "136 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "Data/try_data.txt",
+     "column": "StdValueStr",
+     "label": "Mixed encoding",
+     "detail": "3 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Data/try_traits.csv",
+     "column": "LN_mg/g",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data/try_traits.csv",
+     "column": "SSD_g/cm3",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "intermediate/weat.rds",
+     "column": "solar_radiation_mean_ITP",
+     "label": "Empty column",
+     "detail": "Column is empty: all 665 values are missing."
+    },
+    {
+     "file": "intermediate/weat.rds",
+     "column": "solar_radiation_max_ITP",
+     "label": "Empty column",
+     "detail": "Column is empty: all 665 values are missing."
+    },
+    {
+     "file": "intermediate/weat.rds",
+     "column": "wind_speed_mean_ITP",
+     "label": "Empty column",
+     "detail": "Column is empty: all 665 values are missing."
+    },
+    {
+     "file": "intermediate/weat.rds",
+     "column": "wind_speed_max_ITP",
+     "label": "Empty column",
+     "detail": "Column is empty: all 665 values are missing."
+    },
+    {
+     "file": "output/clim_comparison.csv",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "output/clim_comparison.csv",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "traits.xlsx",
+     "column": "Notes clonality",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 67 characters, 100% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "try_traits.csv",
+     "column": "LN_mg/g",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "try_traits.csv",
+     "column": "SSD_g/cm3",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "try_data.txt",
+     "column": "LastName",
+     "label": "Mixed encoding",
+     "detail": "146 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "try_data.txt",
+     "column": "LastName",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: lastname). Review before sharing."
+    },
+    {
+     "file": "try_data.txt",
+     "column": "FirstName",
+     "label": "Mixed encoding",
+     "detail": "185 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "try_data.txt",
+     "column": "FirstName",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: firstname). Review before sharing."
+    },
+    {
+     "file": "try_data.txt",
+     "column": "Dataset",
+     "label": "Mixed encoding",
+     "detail": "592 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "try_data.txt",
+     "column": "DataName",
+     "label": "Mixed encoding",
+     "detail": "24 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "try_data.txt",
+     "column": "OriglName",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: lat/Lat/LAT; lon/Lon/LON; longitude/Longitude/LONGITUDE; latitude/Latitude/LATITUDE; Alt/alt/ALT; Reference/reference; altitude/Altitude/ALTITUDE; number of replicates/Number of replicates; leaf size/Leaf size; soil_pH/Soil_pH/soil_PH; light/Light; temperature/Tem…"
+    },
+    {
+     "file": "try_data.txt",
+     "column": "OriglName",
+     "label": "Mixed encoding",
+     "detail": "195 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "try_data.txt",
+     "column": "OrigValueStr",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Millstone Grit (acidic sandstone)/MILLSTONE GRIT (acidic sandstone); Magnesium Limestone/MAGNESIUM LIMESTONE; WOODLAND/woodland; Germinule/germinule; Seed/seed; sand/Sand; Diaspore/diaspore; mature/Mature; n/N; control/Control; p root collar/P root collar; Rubiace…"
+    },
+    {
+     "file": "try_data.txt",
+     "column": "OrigValueStr",
+     "label": "Mixed encoding",
+     "detail": "717 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "try_data.txt",
+     "column": "OrigValueStr",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (62 values, 0%). Review before sharing."
+    },
+    {
+     "file": "try_data.txt",
+     "column": "OrigUnitStr",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: C/c; W/m2/w/m2; cm/Cm"
+    },
+    {
+     "file": "try_data.txt",
+     "column": "OrigUnitStr",
+     "label": "Mixed encoding",
+     "detail": "502 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "try_data.txt",
+     "column": "OrigUncertaintyStr",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 6 values cannot be parsed: \"10-100\", \"1-10\", \"25-250\", \"25 - 250\", \"2000-4500\", \"2000 - 4500\""
+    },
+    {
+     "file": "try_data.txt",
+     "column": "Replicates",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 3 values cannot be parsed: \"27...\", \"90...\", \"45...\""
+    },
+    {
+     "file": "try_data.txt",
+     "column": "Reference",
+     "label": "Mixed encoding",
+     "detail": "12301 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encodi…"
+    },
+    {
+     "file": "try_data.txt",
+     "column": "Comment",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: sla (cm2/g): specific leaf area/SLA (cm2/g): specific leaf area; altitude/Altitude; Vegetation type/vegetation type; Site longitude/Site Longitude; soil pH/Soil pH; Lon/lon; Lat/lat"
+    },
+    {
+     "file": "try_data.txt",
+     "column": "Comment",
+     "label": "Mixed encoding",
+     "detail": "136 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "try_data.txt",
+     "column": "StdValueStr",
+     "label": "Mixed encoding",
+     "detail": "3 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "traits.csv",
+     "column": "Notes clonality",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 67 characters, 100% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "traits.csv",
+     "column": "Notes aboveground",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"la and sla from ICP LII site CAL1, ssd from Crivellaro, A., & Schweingruber, F. H. (2013). Atlas of Wood, Bark and Pith Anatomy of Eastern Mediterranean Trees and Shrubs: With a Special Focus on Cyprus. Springer Science & Business Media. \""
+    },
+    {
+     "file": "sample_dates.csv",
+     "column": "latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "sample_dates.csv",
+     "column": "longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/sample_dates.csv",
+     "column": "latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/sample_dates.csv",
+     "column": "longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/traits.csv",
+     "column": "Notes clonality",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 67 characters, 100% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/traits.csv",
+     "column": "Notes aboveground",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"la and sla from ICP LII site CAL1, ssd from Crivellaro, A., & Schweingruber, F. H. (2013). Atlas of Wood, Bark and Pith Anatomy of Eastern Mediterranean Trees and Shrubs: With a Special Focus on Cyprus. Springer Science & Business Media. \""
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/traits.xlsx",
+     "column": "Notes clonality",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 67 characters, 100% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/try_data.txt",
+     "column": "LastName",
+     "label": "Mixed encoding",
+     "detail": "146 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/try_data.txt",
+     "column": "LastName",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: lastname). Review before sharing."
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/try_data.txt",
+     "column": "FirstName",
+     "label": "Mixed encoding",
+     "detail": "185 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/try_data.txt",
+     "column": "FirstName",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: firstname). Review before sharing."
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/try_data.txt",
+     "column": "Dataset",
+     "label": "Mixed encoding",
+     "detail": "592 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/try_data.txt",
+     "column": "DataName",
+     "label": "Mixed encoding",
+     "detail": "24 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/try_data.txt",
+     "column": "OriglName",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: lat/Lat/LAT; lon/Lon/LON; longitude/Longitude/LONGITUDE; latitude/Latitude/LATITUDE; Alt/alt/ALT; Reference/reference; altitude/Altitude/ALTITUDE; number of replicates/Number of replicates; leaf size/Leaf size; soil_pH/Soil_pH/soil_PH; light/Light; temperature/Tem…"
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/try_data.txt",
+     "column": "OriglName",
+     "label": "Mixed encoding",
+     "detail": "195 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/try_data.txt",
+     "column": "OrigValueStr",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Millstone Grit (acidic sandstone)/MILLSTONE GRIT (acidic sandstone); Magnesium Limestone/MAGNESIUM LIMESTONE; WOODLAND/woodland; Germinule/germinule; Seed/seed; sand/Sand; Diaspore/diaspore; mature/Mature; n/N; control/Control; p root collar/P root collar; Rubiace…"
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/try_data.txt",
+     "column": "OrigValueStr",
+     "label": "Mixed encoding",
+     "detail": "717 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/try_data.txt",
+     "column": "OrigValueStr",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (62 values, 0%). Review before sharing."
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/try_data.txt",
+     "column": "OrigUnitStr",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: C/c; W/m2/w/m2; cm/Cm"
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/try_data.txt",
+     "column": "OrigUnitStr",
+     "label": "Mixed encoding",
+     "detail": "502 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/try_data.txt",
+     "column": "OrigUncertaintyStr",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 6 values cannot be parsed: \"10-100\", \"1-10\", \"25-250\", \"25 - 250\", \"2000-4500\", \"2000 - 4500\""
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/try_data.txt",
+     "column": "Replicates",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 3 values cannot be parsed: \"27...\", \"90...\", \"45...\""
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/try_data.txt",
+     "column": "Reference",
+     "label": "Mixed encoding",
+     "detail": "12301 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encodi…"
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/try_data.txt",
+     "column": "Comment",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: sla (cm2/g): specific leaf area/SLA (cm2/g): specific leaf area; altitude/Altitude; Vegetation type/vegetation type; Site longitude/Site Longitude; soil pH/Soil pH; Lon/lon; Lat/lat"
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/try_data.txt",
+     "column": "Comment",
+     "label": "Mixed encoding",
+     "detail": "136 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/try_data.txt",
+     "column": "StdValueStr",
+     "label": "Mixed encoding",
+     "detail": "3 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/try_traits.csv",
+     "column": "LN_mg/g",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/try_traits.csv",
+     "column": "SSD_g/cm3",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/intermediate/weat.rds",
+     "column": "solar_radiation_mean_ITP",
+     "label": "Empty column",
+     "detail": "Column is empty: all 665 values are missing."
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/intermediate/weat.rds",
+     "column": "solar_radiation_max_ITP",
+     "label": "Empty column",
+     "detail": "Column is empty: all 665 values are missing."
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/intermediate/weat.rds",
+     "column": "wind_speed_mean_ITP",
+     "label": "Empty column",
+     "detail": "Column is empty: all 665 values are missing."
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/intermediate/weat.rds",
+     "column": "wind_speed_max_ITP",
+     "label": "Empty column",
+     "detail": "Column is empty: all 665 values are missing."
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/output/clim_comparison.csv",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/output/clim_comparison.csv",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Data/traits.xlsx",
+     "column": null,
+     "label": "traits",
+     "detail": "91 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Data/traits.xlsx",
+     "column": null,
+     "label": "notes",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Data/traits.xlsx",
+     "column": null,
+     "label": "notes",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "Data/traits.xlsx",
+     "column": null,
+     "label": "notes",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "traits.xlsx",
+     "column": null,
+     "label": "traits",
+     "detail": "91 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "traits.xlsx",
+     "column": null,
+     "label": "notes",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "traits.xlsx",
+     "column": null,
+     "label": "notes",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "traits.xlsx",
+     "column": null,
+     "label": "notes",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/traits.xlsx",
+     "column": null,
+     "label": "traits",
+     "detail": "91 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/traits.xlsx",
+     "column": null,
+     "label": "notes",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/traits.xlsx",
+     "column": null,
+     "label": "notes",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "LucianoDeBenedictis/beech_weather_traits-v1.0.1.zip/LucianoDeBenedictis-beech_weather_traits-7fe07cc/Data/traits.xlsx",
+     "column": null,
+     "label": "notes",
+     "detail": "1 column is empty or has a blank header."
     }
    ]
   }

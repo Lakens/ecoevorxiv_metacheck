@@ -9,6 +9,7 @@
   "16073_v2",
   "16103_v2",
   "16106_v1",
+  "16108_v2",
   "16110_v1",
   "16111_v1",
   "16113_v1",
@@ -2582,6 +2583,58 @@
     }
    ],
    "scripts": 8
+  },
+  {
+   "id": "16108_v2",
+   "title": "Effects of interannual weather on understorey plant traits in old-growth beech forests",
+   "url": "https://ecoevorxiv.org/repository/view/16108/",
+   "published": "2026-11-13T19:47:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "5_simulations.qmd",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in `require_package()`: ! Please install the 'cmdstanr' package.",
+     "missing_files": null
+    },
+    {
+     "file": "6_fd_models.qmd",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in `require_package()`: ! Please install the 'cmdstanr' package.",
+     "missing_files": null
+    },
+    {
+     "file": "7_cwm_setup.qmd",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "8_cwm_models.qmd",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in `require_package()`: ! Please install the 'cmdstanr' package.",
+     "missing_files": null
+    },
+    {
+     "file": "99_extract_clim.qmd",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in eval(e, envir = env) : file not found",
+     "missing_files": "wc2.1_2.5m_bio_1.tif, wc2.1_2.5m_bio_12.tif, chelsa_bio01_1981-2010_v.2.1.tif, chelsa_bio12_1981-2010_v.2.1.tif"
+    },
+    {
+     "file": "9_figures.qmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(package, pos = pos, lib.loc = lib.loc, character.only = TRUE, : there is no package called ‘elementalist’",
+     "missing_files": null
+    }
+   ],
+   "scripts": 12
   }
  ]
 }
