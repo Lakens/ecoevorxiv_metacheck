@@ -7,6 +7,7 @@
   "16036_v3",
   "16046_v2",
   "16073_v2",
+  "16102_v1",
   "16103_v2",
   "16105_v1",
   "16106_v1",
@@ -588,6 +589,27 @@
     {
      "sentence": "Figure 4. Structural dependency and relative stability across complexity gradients in model food webs. (a) Standardised effect size (SES) of Re(λmax) under each dependency scenario relative to the original equilibrium interspecific Jacobian across richness bins. Positive SES indicates that mean Re(λmax) across randomisations exceeds the corresponding reference value, indicating lower relative stability. Boxes show medians and interquartile ranges, with whiskers extending to the most extreme values within 1.5 interquartile ranges of the box. Scenarios with no letters in common differ significantly within a richness bin according to Tukey-adjusted comparisons from the linear mixedeffects model (p < 0.05). (b-d) Partial relationships between the stabilising effect of full dependency, Edep, and richness, connectance, and maximum trophic level, estimated using multiple linear regression. E dep is the mean Re(λ max ) under no dependency minus that under full dependency, divided by the standard deviation under no dependency. Richness and connectance were natural-log transformed, and all predictors were standardised. Points show partial residuals, lines show fitted partial relationships, and shading indicates 95% confidence intervals. All Jacobians had zero diagonal elements.",
      "mark": "p < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "16102_v1",
+   "title": "Mycorrhizal evolution restructures forest ecosystems",
+   "url": "https://ecoevorxiv.org/repository/view/16102/",
+   "published": "2026-11-13T19:28:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 imprecise *p* values out of 5 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Different lowercase letters indicate significant pairwise differences among mycorrhizal types based on generalized linear models (GLMs) followed by pairwise comparisons, with Benjamini-Hochberg FDRadjusted P < 0.05.",
+     "mark": "P < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure 3 Leaf functional traits of trees associated with different mycorrhizal types. Fresh-leaf nitrogen concentration (A), chlorophyll concentration (B), and carbon-tonitrogen (C:N) ratio (C) of tree species associated with arbuscular mycorrhizal (AM), ectomycorrhizal (EcM), or both AM and EcM fungi (AM/EcM). Different lowercase letters indicate significant pairwise differences among mycorrhizal types based on generalized linear models (GLMs) followed by pairwise comparisons, with Benjamini-Hochberg FDR-adjusted P < 0.05. Numbers in parentheses indicate the number of tree species. Trait data were obtained from the TRY Plant Trait Database in 2022.",
+     "mark": "P < 0.05",
      "note": "imprecise"
     }
    ]
