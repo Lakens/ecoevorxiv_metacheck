@@ -8,6 +8,7 @@
   "16046_v2",
   "16073_v2",
   "16103_v2",
+  "16105_v1",
   "16106_v1",
   "16108_v2",
   "16109_v1",
@@ -566,6 +567,27 @@
     {
      "sentence": "Figure 3: Effects of the drought treatment (D) on the offspring response to offspring precipitation predictability (OP). The figure shows the offspring plant response to OP, while the control and drought levels are represented on the x-axis. Means ± standard errors (SE) of the measured traits are shown: (A) growth rate, (B) total biomass, (C) length of the longest leaf (leaf length), (D) Specific Root Length, (E) relative leaf chlorophyll content, and (F) Performance Index (photosynthetic performance). Blue and red colours indicate more (M o ) and less (L o ) predictable OP, respectively. Post-hoc contrasts among all treatment combinations (Tukey's tests on the model estimates) are indicated with letters; they are shown in all panels to allow comparison among treatment combinations, also where the underlying interaction is not significant. The significance of the corresponding model terms (OP, D and OP × D) is given in each panel (* 0.05 > P ≥ 0.01; ** 0.01 > P ≥ 0.001; *** P < 0.001; NS P ≥ 0.1; for details see Table1). For relative leaf chlorophyll content (E), the three-way",
      "mark": "P ≥ 0.001",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "16105_v1",
+   "title": "Structural dependencies in trophic interaction strengths explain stability in natural food webs",
+   "url": "https://ecoevorxiv.org/repository/view/16105/",
+   "published": "2026-11-13T19:35:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 imprecise *p* values out of 14 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Scenarios with no letters in common differ significantly in Tukey-adjusted comparisons from a linear mixed-effects model with food web identity as a random intercept (p < 0.05).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure 4. Structural dependency and relative stability across complexity gradients in model food webs. (a) Standardised effect size (SES) of Re(λmax) under each dependency scenario relative to the original equilibrium interspecific Jacobian across richness bins. Positive SES indicates that mean Re(λmax) across randomisations exceeds the corresponding reference value, indicating lower relative stability. Boxes show medians and interquartile ranges, with whiskers extending to the most extreme values within 1.5 interquartile ranges of the box. Scenarios with no letters in common differ significantly within a richness bin according to Tukey-adjusted comparisons from the linear mixedeffects model (p < 0.05). (b-d) Partial relationships between the stabilising effect of full dependency, Edep, and richness, connectance, and maximum trophic level, estimated using multiple linear regression. E dep is the mean Re(λ max ) under no dependency minus that under full dependency, divided by the standard deviation under no dependency. Richness and connectance were natural-log transformed, and all predictors were standardised. Points show partial residuals, lines show fitted partial relationships, and shading indicates 95% confidence intervals. All Jacobians had zero diagonal elements.",
+     "mark": "p < 0.05",
      "note": "imprecise"
     }
    ]
