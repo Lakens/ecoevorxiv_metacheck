@@ -1,0 +1,2016 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Destination Selection Function: a competing
+hazards model for redistribution data</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: Destination Selection Function: a competing hazards model for redistribution data">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/ecoevorxiv_metacheck/16026_v1/">
+<meta property="og:image" content="https://lakens.github.io/ecoevorxiv_metacheck/16026_v1/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: Destination Selection Function: a competing hazards model for redistribution data">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Destination Selection Function: a competing hazards model for
+redistribution data
+</p>
+<p class="meta">
+2026-12-11 · Metacheck 0.5.2.32
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to
+fix</span></span><a class="count improve" href="#improve"><b>2</b><span>to
+check</span></a><span class="count decide zero"><b>0</b><span>to decide
+by
+hand</span></span><a class="count fine" href="#fine"><b>1</b><span>fine</span></a><a class="count na" href="#na"><b>13</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="improve">To check <span class="n">(2)</span></h2>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Code Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<ul>
+<li>We found 7 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</li>
+<li>1 code file (testthat.R) had no comments.</li>
+<li>All libraries/imports were loaded in one block.</li>
+<li>No pinned R/package environment (renv.lock, sessionInfo(), or
+groundhog/checkpoint) was found. Consider adding a solution to improve
+computational reproducibility.</li>
+</ul>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>Below, we describe some best coding practices and give the results of
+automatic evaluation of these practices in the code files below. This
+check may miss things or produce false positives if your scripts are
+less typical.</p>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:15em;overflow:auto;"><table class="dt-static"><thead><tr><th>File Name</th><th>% Comments</th><th class="dt-right">Missing Files</th><th class="dt-right">Absolute Paths</th><th class="dt-right">Code Between Libraries</th></tr></thead><tbody><tr><td><a href="https://raw.githubusercontent.com/chrissuthy/dsf/main/R/cost_distance.R" target="_blank">cost_distance.R</a></td><td>42%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right" data-na="1"></td></tr><tr><td><a href="https://raw.githubusercontent.com/chrissuthy/dsf/main/R/dsf.R" target="_blank">dsf.R</a></td><td>58%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right" data-na="1"></td></tr><tr><td><a href="https://raw.githubusercontent.com/chrissuthy/dsf/main/R/dsf_frame.R" target="_blank">dsf_frame.R</a></td><td>38%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right" data-na="1"></td></tr><tr><td><a href="https://raw.githubusercontent.com/chrissuthy/dsf/main/R/simulate_dsf.R" target="_blank">simulate_dsf.R</a></td><td>52%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right" data-na="1"></td></tr><tr><td><a href="https://raw.githubusercontent.com/chrissuthy/dsf/main/R/utils.R" target="_blank">utils.R</a></td><td>79%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right" data-na="1"></td></tr><tr><td><a href="https://raw.githubusercontent.com/chrissuthy/dsf/main/tests/testthat.R" target="_blank">testthat.R</a></td><td>0%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/chrissuthy/dsf/main/tests/testthat/test-roundtrip.R" target="_blank">test-roundtrip.R</a></td><td>8%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right" data-na="1"></td></tr></tbody></table></div></div>
+<h4 id="code-comments">Code Comments</h4>
+<p>Best programming practice is to add comments to code, to explain what
+the code does (to yourself in the future, or peers who want to re-use
+your code).</p>
+<h4 id="missing-files">Missing Files</h4>
+<p>All files loaded in the code were present in the repository.</p>
+<h4 id="absolute-paths">Absolute Paths</h4>
+<p>Best programming practice is to use relative file paths (e.g.,
+‘./files’) instead of absolute file paths (e.g.,
+‘C://Lakens/project_dir/files’) as these folder names do not exist on
+other computers. No absolute file paths were found in any of the code
+files.</p>
+<h4 id="working-directory-setwd">Working Directory (setwd)</h4>
+<p>Best programming practice is to avoid <code>setwd()</code> in
+analysis code: it hardcodes an assumption about the working directory
+(often an absolute path on the author’s own machine), so the code breaks
+when run anywhere else. Keep the working directory as the caller sets it
+and use relative paths. No <code>setwd()</code> calls were found in any
+of the code files.</p>
+<h4 id="package-installation-install.packages">Package Installation
+(install.packages)</h4>
+<p>Best programming practice is to avoid <code>install.packages()</code>
+in analysis code: it installs software on whoever runs the script
+without asking, which is at minimum disruptive (an unexpected install,
+network access, a package version the author never tested against) and
+at worst a security risk if it points at an untrusted repository.
+Document required packages instead (a README, or a list of them: an
+<code>renv.lock</code>/<code>DESCRIPTION</code> for R, a
+<code>requirements.txt</code> for Python). No
+<code>install.packages()</code> calls were found in any of the code
+files.</p>
+<h4 id="libraries-imports">Libraries / Imports</h4>
+<p>Best programming practice is to load all required libraries/imports
+in one block near the top of the code. In all code files,
+libraries/imports were loaded in one block.</p>
+<h4 id="packages-dependencies">Packages / Dependencies</h4>
+<p>The code files load 6 distinct packages/libraries: dsf, fields,
+igraph, stats, terra, testthat. These are the names found in the source
+(no version information is available from static analysis).</p>
+<h4 id="reproducible-environment">Reproducible Environment</h4>
+<p>No <code>renv.lock</code> file,
+<code>sessionInfo()</code>/<code>session_info()</code> record, or
+<code>groundhog</code>/<code>checkpoint</code> date-pin call was found
+anywhere in the repository. Without one of these, the exact R and
+package versions used for the analysis are not recoverable, and package
+versions may drift between when this analysis was run and any later
+reproduction attempt. Consider depositing an <code>renv.lock</code> (via
+the <code>renv</code> package), a <code>sessionInfo()</code> text dump,
+or a <code>groundhog</code>/<code>checkpoint</code> date-pin alongside
+the code.</p>
+<h4 id="parsable-code">Parsable code</h4>
+<p>All R-type code files (.R, .Rmd, .qmd) could be read in. There were
+no parsing issues.</p>
+</div>
+</details>
+</div>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Reproducibility Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<ul>
+<li>We assessed 7 R code files for reproducibility and ran none of them
+(each in an isolated Docker container).</li>
+<li>5 installable dependencies detected.</li>
+</ul>
+</div>
+<div class="label">
+<p>Note</p>
+</div>
+<div class="text">
+<p>See the section <a href="#section-reproducibility_check">Reproducibility Check</a> below
+for the details.</p>
+</div>
+</div>
+</div>
+<h2 id="fine">Fine <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag fine">Fine</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-10">Repository Check</a></p>
+</div>
+<div class="d">
+<ul>
+<li>We found 19 files in 1 repository.</li>
+<li>We found 1 README file and 0 repositories without READMEs.</li>
+<li>We could not classify 2 files.</li>
+</ul>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(13)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-12">Data Check</a></p>
+</div>
+<div class="d">
+<ul>
+<li>We classified 19 files: 11 code, 4 documentation, 2 materials, 2
+unknown.</li>
+<li>We found 0 tabular data files and extracted 0 columns from 0 of
+them.</li>
+<li>We grouped the files into 1 study group (ex1), plus 1
+collection-level file (README/ro-crate metadata). We found no readable
+tabular data files to validate.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-14">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="section-reproducibility_check">Reproducibility Check</h2>
+<p>We ran none of the paper’s code files: none of them is a script with
+a result of its own.</p>
+<p><strong>0 of 0 scripts ran to the end</strong>.</p>
+<table>
+<colgroup>
+<col width="33%" />
+<col width="33%" />
+<col width="33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Script</th>
+<th>Result</th>
+<th>What happened</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>cost_distance.R</td>
+<td>Not run</td>
+<td>It is part of the code of the package dsf, which other files use; it
+is not a script to run on its own.</td>
+</tr>
+<tr class="even">
+<td>dsf_frame.R</td>
+<td>Not run</td>
+<td>It is part of the code of the package dsf, which other files use; it
+is not a script to run on its own.</td>
+</tr>
+<tr class="odd">
+<td>dsf.R</td>
+<td>Not run</td>
+<td>It is part of the code of the package dsf, which other files use; it
+is not a script to run on its own.</td>
+</tr>
+<tr class="even">
+<td>simulate_dsf.R</td>
+<td>Not run</td>
+<td>It is part of the code of the package dsf, which other files use; it
+is not a script to run on its own.</td>
+</tr>
+<tr class="odd">
+<td>test-roundtrip.R</td>
+<td>Not run</td>
+<td>It is a test of the software dsf, not part of the analysis.</td>
+</tr>
+<tr class="even">
+<td>testthat.R</td>
+<td>Not run</td>
+<td>It is a test of the software dsf, not part of the analysis.</td>
+</tr>
+<tr class="odd">
+<td>utils.R</td>
+<td>Not run</td>
+<td>It is part of the code of the package dsf, which other files use; it
+is not a script to run on its own.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="comparison-with-the-paper">Comparison with the paper</h3>
+<p>We found no statistical tests in the paper to compare with the output
+of the code.</p>
+<details>
+<summary>
+All details of the Reproducibility Check
+</summary>
+<div class="fold">
+<p>This module assesses whether the paper’s code could be run on its
+data, and — because <code>execute = TRUE</code> — <strong>actually ran
+it</strong>. We examined 7 R code files.</p>
+<h4 id="run-order">Run order</h4>
+<p>The scripts were ordered by their data dependencies (a script writing
+a file another reads runs first), <code>source()</code> calls, and
+numeric filename prefixes.</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th class="dt-right">Order</th><th>File</th><th>Runs after</th><th>Basis</th></tr></thead><tbody><tr><td class="dt-right">1</td><td>cost_distance.R</td><td>—</td><td>none</td></tr><tr><td class="dt-right">2</td><td>dsf_frame.R</td><td>—</td><td>none</td></tr><tr><td class="dt-right">3</td><td>dsf.R</td><td>—</td><td>none</td></tr><tr><td class="dt-right">4</td><td>simulate_dsf.R</td><td>—</td><td>none</td></tr><tr><td class="dt-right">5</td><td>test-roundtrip.R</td><td>—</td><td>none</td></tr><tr><td class="dt-right">6</td><td>testthat.R</td><td>—</td><td>none</td></tr><tr><td class="dt-right">7</td><td>utils.R</td><td>—</td><td>none</td></tr></tbody></table></div>
+<h4 id="file-paths">File paths</h4>
+<p>Every data path in the code works in the repository as deposited.</p>
+<h4 id="files-not-run-on-their-own">Files not run on their own</h4>
+<p>7 files are not part of the analysis but of software (a package, its
+tests or documentation, a tool, a web application), so they were not run
+or counted as scripts.</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Why</th></tr></thead><tbody><tr><td>cost_distance.R</td><td>It is part of the code of the package dsf, which other files use; it is not a script to run on its own.</td></tr><tr><td>dsf.R</td><td>It is part of the code of the package dsf, which other files use; it is not a script to run on its own.</td></tr><tr><td>dsf_frame.R</td><td>It is part of the code of the package dsf, which other files use; it is not a script to run on its own.</td></tr><tr><td>simulate_dsf.R</td><td>It is part of the code of the package dsf, which other files use; it is not a script to run on its own.</td></tr><tr><td>utils.R</td><td>It is part of the code of the package dsf, which other files use; it is not a script to run on its own.</td></tr><tr><td>testthat.R</td><td>It is a test of the software dsf, not part of the analysis.</td></tr><tr><td>test-roundtrip.R</td><td>It is a test of the software dsf, not part of the analysis.</td></tr></tbody></table></div>
+<h4 id="execution">Execution</h4>
+<p><strong>The code was run.</strong> Each script ran in an isolated
+Docker container against a throwaway copy of the repository, in the run
+order above, with a 300-second per-script timeout. Of 0 scripts: 0 ran
+without error, 0 errored, 0 timed out, 0 could not run because one of
+its own dependencies is unavailable, 0 did not parse. Running against
+current package versions: a break can reflect version drift, which
+argues for pinning versions.</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Outcome</th><th>Detail</th><th class="dt-right">Time (s)</th></tr></thead><tbody><tr><td>cost_distance.R</td><td>not_analysis</td><td></td><td class="dt-right">0</td></tr><tr><td>dsf_frame.R</td><td>not_analysis</td><td></td><td class="dt-right">0</td></tr><tr><td>dsf.R</td><td>not_analysis</td><td></td><td class="dt-right">0</td></tr><tr><td>simulate_dsf.R</td><td>not_analysis</td><td></td><td class="dt-right">0</td></tr><tr><td>test-roundtrip.R</td><td>not_analysis</td><td></td><td class="dt-right">0</td></tr><tr><td>testthat.R</td><td>not_analysis</td><td></td><td class="dt-right">0</td></tr><tr><td>utils.R</td><td>not_analysis</td><td></td><td class="dt-right">0</td></tr></tbody></table></div>
+</div>
+</details>
+<h2 id="files">Files in the repository</h2>
+<p>Where the files sit within each repository. Each file is followed by
+how it was classified, which study it belongs to; junk files, hidden
+files and empty folders are marked.</p>
+<p><strong>Repository: <a href="https://github.com/chrissuthy/dsf" class="uri">https://github.com/chrissuthy/dsf</a></strong></p>
+<div style="max-height: 40em; overflow: auto;">
+<pre><code>├── inst/
+│   └── CITATION              📖 documentation ex1
+├── man/
+│   ├── dsf_frame.Rd          💻 code          ex1
+│   ├── dsf.Rd                💻 code          ex1
+│   ├── make_cost_fun.Rd      💻 code          ex1
+│   └── simulate_dsf.Rd       💻 code          ex1
+├── R/
+│   ├── cost_distance.R       💻 code          ex1
+│   ├── dsf_frame.R           💻 code          ex1
+│   ├── dsf.R                 💻 code          ex1
+│   ├── simulate_dsf.R        💻 code          ex1
+│   └── utils.R               💻 code          ex1
+├── tests/
+│   ├── testthat/
+│   │   └── test-roundtrip.R  💻 code          ex1
+│   └── testthat.R            💻 code          ex1
+├── .gitignore                📁 materials     ex1
+├── .Rbuildignore             📁 materials     ex1
+├── DESCRIPTION               ❓ unknown
+├── LICENSE                   📖 documentation
+├── NAMESPACE                 ❓ unknown
+├── NOTES.md                  📖 documentation ex1
+└── README.md                 📄 readme</code></pre>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found: a simulation study named in the title or abstract;
+simulations), so we do not expect an ethics statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>Simulations show that conventional kernel estimators are negatively
+biased, with the bias related to the extent, and to a lesser extent,
+sampling intensity, whereas the DSF is unbiased and recovers individual,
+destination, and landscape effects.</p>
+</blockquote>
+<blockquote>
+<p>However, if the goal is to use the sample of observed movements to
+draw population-level inferences, it is not clear whether the additional
+complexity will yield inferential gains.</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+<details id="detail-10">
+<summary>
+Repository Check
+</summary>
+<div class="fold">
+<h4 id="whose-deposits">Whose Deposits</h4>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Cited in</th><th>Whose</th><th>Why</th></tr></thead><tbody><tr><td><a href="https://github.com/chrissuthy/dsf" target="_blank">github.com/chrissuthy/dsf</a></td><td>text</td><td>the authors&#39;, for this paper</td><td>the deposit names this paper (its DOI, its title, or a link to it)</td></tr></tbody></table></div>
+<h4 id="repositories">Repositories</h4>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Platform</th><th class="dt-right">All Files</th><th class="dt-right">Data Files</th><th class="dt-right">Code Files</th><th class="dt-right">READMEs</th><th class="dt-right">Archives</th></tr></thead><tbody><tr><td><a href="https://github.com/chrissuthy/dsf" target="_blank">github.com/chrissuthy/dsf</a></td><td>github</td><td class="dt-right">19</td><td class="dt-right">0</td><td class="dt-right">11</td><td class="dt-right">1</td><td class="dt-right">0</td></tr></tbody></table></div>
+<h4 id="files-1">Files</h4>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th>Repository</th><th>File</th><th>Size</th><th>Type</th></tr></thead><tbody><tr><td>https://github.com/chrissuthy/dsf</td><td><a href="https://raw.githubusercontent.com/chrissuthy/dsf/main/.Rbuildignore" target="_blank">.Rbuildignore</a></td><td>52 B</td><td>other</td></tr><tr><td>https://github.com/chrissuthy/dsf</td><td><a href="https://raw.githubusercontent.com/chrissuthy/dsf/main/.gitignore" target="_blank">.gitignore</a></td><td>57 B</td><td>other</td></tr><tr><td>https://github.com/chrissuthy/dsf</td><td><a href="https://raw.githubusercontent.com/chrissuthy/dsf/main/DESCRIPTION" target="_blank">DESCRIPTION</a></td><td>883 B</td><td>other</td></tr><tr><td>https://github.com/chrissuthy/dsf</td><td><a href="https://raw.githubusercontent.com/chrissuthy/dsf/main/LICENSE" target="_blank">LICENSE</a></td><td>46 B</td><td>other</td></tr><tr><td>https://github.com/chrissuthy/dsf</td><td><a href="https://raw.githubusercontent.com/chrissuthy/dsf/main/NAMESPACE" target="_blank">NAMESPACE</a></td><td>455 B</td><td>other</td></tr><tr><td>https://github.com/chrissuthy/dsf</td><td><a href="https://raw.githubusercontent.com/chrissuthy/dsf/main/NOTES.md" target="_blank">NOTES.md</a></td><td>13.7 kB</td><td>text</td></tr><tr><td>https://github.com/chrissuthy/dsf</td><td><a href="https://raw.githubusercontent.com/chrissuthy/dsf/main/R/cost_distance.R" target="_blank">cost_distance.R</a></td><td>12.9 kB</td><td>code</td></tr><tr><td>https://github.com/chrissuthy/dsf</td><td><a href="https://raw.githubusercontent.com/chrissuthy/dsf/main/R/dsf.R" target="_blank">dsf.R</a></td><td>11.4 kB</td><td>code</td></tr><tr><td>https://github.com/chrissuthy/dsf</td><td><a href="https://raw.githubusercontent.com/chrissuthy/dsf/main/R/dsf_frame.R" target="_blank">dsf_frame.R</a></td><td>9.4 kB</td><td>code</td></tr><tr><td>https://github.com/chrissuthy/dsf</td><td><a href="https://raw.githubusercontent.com/chrissuthy/dsf/main/R/simulate_dsf.R" target="_blank">simulate_dsf.R</a></td><td>17 kB</td><td>code</td></tr><tr><td>https://github.com/chrissuthy/dsf</td><td><a href="https://raw.githubusercontent.com/chrissuthy/dsf/main/R/utils.R" target="_blank">utils.R</a></td><td>473 B</td><td>code</td></tr><tr><td>https://github.com/chrissuthy/dsf</td><td><a href="https://raw.githubusercontent.com/chrissuthy/dsf/main/README.md" target="_blank">README.md</a></td><td>1.3 kB</td><td>readme</td></tr><tr><td>https://github.com/chrissuthy/dsf</td><td><a href="https://raw.githubusercontent.com/chrissuthy/dsf/main/inst/CITATION" target="_blank">CITATION</a></td><td>886 B</td><td>other</td></tr><tr><td>https://github.com/chrissuthy/dsf</td><td><a href="https://raw.githubusercontent.com/chrissuthy/dsf/main/man/dsf.Rd" target="_blank">dsf.Rd</a></td><td>7 kB</td><td>code</td></tr><tr><td>https://github.com/chrissuthy/dsf</td><td><a href="https://raw.githubusercontent.com/chrissuthy/dsf/main/man/dsf_frame.Rd" target="_blank">dsf_frame.Rd</a></td><td>3.7 kB</td><td>code</td></tr><tr><td>https://github.com/chrissuthy/dsf</td><td><a href="https://raw.githubusercontent.com/chrissuthy/dsf/main/man/make_cost_fun.Rd" target="_blank">make_cost_fun.Rd</a></td><td>4.9 kB</td><td>code</td></tr><tr><td>https://github.com/chrissuthy/dsf</td><td><a href="https://raw.githubusercontent.com/chrissuthy/dsf/main/man/simulate_dsf.Rd" target="_blank">simulate_dsf.Rd</a></td><td>9.3 kB</td><td>code</td></tr><tr><td>https://github.com/chrissuthy/dsf</td><td><a href="https://raw.githubusercontent.com/chrissuthy/dsf/main/tests/testthat.R" target="_blank">testthat.R</a></td><td>49 B</td><td>code</td></tr><tr><td>https://github.com/chrissuthy/dsf</td><td><a href="https://raw.githubusercontent.com/chrissuthy/dsf/main/tests/testthat/test-roundtrip.R" target="_blank">test-roundtrip.R</a></td><td>11.8 kB</td><td>code</td></tr></tbody></table></div></div>
+<p>README files were found in all repositories.</p>
+<h4 id="unclassified-files">Unclassified Files</h4>
+<p>2 files are of a kind metacheck does not know, so they are not
+counted as data, code or documentation: DESCRIPTION, NAMESPACE. This is
+no problem in itself.</p>
+<h4 id="file-classification">File Classification</h4>
+<details>
+<summary>
+See how every file was classified and grouped
+</summary>
+<p><strong>code</strong> (11 files)</p>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>cost_distance.R</td><td>ex1</td><td>R/cost_distance.R</td></tr><tr><td>dsf.R</td><td>ex1</td><td>R/dsf.R</td></tr><tr><td>dsf_frame.R</td><td>ex1</td><td>R/dsf_frame.R</td></tr><tr><td>simulate_dsf.R</td><td>ex1</td><td>R/simulate_dsf.R</td></tr><tr><td>utils.R</td><td>ex1</td><td>R/utils.R</td></tr><tr><td>dsf.Rd</td><td>ex1</td><td>man/dsf.Rd</td></tr><tr><td>dsf_frame.Rd</td><td>ex1</td><td>man/dsf_frame.Rd</td></tr><tr><td>make_cost_fun.Rd</td><td>ex1</td><td>man/make_cost_fun.Rd</td></tr><tr><td>simulate_dsf.Rd</td><td>ex1</td><td>man/simulate_dsf.Rd</td></tr><tr><td>testthat.R</td><td>ex1</td><td>tests/testthat.R</td></tr><tr><td>test-roundtrip.R</td><td>ex1</td><td>tests/testthat/test-roundtrip.R</td></tr></tbody></table></div></div>
+<p><strong>documentation</strong> (4 files)</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>LICENSE</td><td>—</td><td>LICENSE</td></tr><tr><td>NOTES.md</td><td>ex1</td><td>NOTES.md</td></tr><tr><td>README.md</td><td>—</td><td>README.md</td></tr><tr><td>CITATION</td><td>ex1</td><td>inst/CITATION</td></tr></tbody></table></div>
+<p><strong>materials</strong> (2 files)</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>.Rbuildignore</td><td>ex1</td><td>.Rbuildignore</td></tr><tr><td>.gitignore</td><td>ex1</td><td>.gitignore</td></tr></tbody></table></div>
+<p><strong>unknown</strong> (2 files)</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>DESCRIPTION</td><td>—</td><td>DESCRIPTION</td></tr><tr><td>NAMESPACE</td><td>—</td><td>NAMESPACE</td></tr></tbody></table></div>
+</details>
+</div>
+</details>
+<details id="detail-12">
+<summary>
+Data Check
+</summary>
+<div class="fold">
+<p>This module classifies repository files and, for tabular data files
+available locally, extracts each column’s type and summary
+statistics.</p>
+</div>
+</details>
+<details id="detail-14">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 51 references with DOIs. No references with comments in
+PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 51 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 51 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Dispersal is central to population dynamics, species distributions, and evolution, yet it is notoriously difficult to measure. The standard approach to estimating components of dispersal involves fitting a kernel to the straight-line distances between where individuals started and where they were next observed. In reality, however, an individual can only be observed where sampling takes place, so observed distances reflect both the movement process and the sampling design, a confounding that is widely recognised and biases inference. We propose the destination selection function (DSF), a model for redistribution data in which the origin, the destination, and the full set of locations at which the individual could have been detected, are known. Each candidate destination exerts a distancedependent hazard on the individual, modified by its attractiveness, and the observed destination is the outcome of these competing hazards. The selection function represents alternative locations directly from the sampling design, and it links the multi-catch observation model of spatial capture-recapture, in which the detectors are known but the source is latent, with resource-and step selection functions, in which the source is known but the alternatives are assumed. Individual covariates can be used to model variation in the dispersal scale and destination covariates can be used to quantify destination attractiveness, and least-cost distance through an estimated resistance surface can be used to relax Euclidean assumptions about movement. Simulations show that conventional kernel estimators are negatively biased, with the bias related to the extent, and to a lesser extent, sampling intensity, whereas the DSF is unbiased and recovers individual, destination, and landscape effects. We apply the DSF to data from an American mink removal programme and show that dispersal of this semi-aquatic habitat specialist follows watercourses and that this model outperforms a model that assumes isotropic movement.</p>
+<h3>Introduction</h3>
+<p>Dispersal, the departure from a source location (emigration), followed by a transfer phase and then settlement (immigration), plays an important role in population dynamics and species distributions, with consequential implications for conservation and evolution (Clobert et al. 2001 , Ronce 2007 , Cavanaugh et al. 2024). Each component of dispersal can depend on context, influenced by intrinsic factors (e.g., life history or condition), extrinsic factors (e.g., environmental conditions), and both inter-and intra-specific influences (Bowler and Benton 2005). The enduring challenge of developing generalities about dispersal is further complicated by the fact that measuring dispersal is equally challenging. In most cases the spatial extent of sampling is far smaller than required to estimate dispersal without bias (Franzén and Nilsson 2007, Doligez and Pärt 2008). Advancing understanding of dispersal is best achieved where both the start and destination locations are known, and when using methods that explicitly account for how movement data are observed (Cooper et al. 2008 , Chadœuf et al. 2018).</p>
+<p>A key component of dispersal is the distribution of distances over which individuals disperse (Bullock et al. 2006 , Nathan et al. 2012). When dispersal events are observed, the prevailing inferential approach is to fit dispersal kernels to the straight-line distances between start and end points, typically obtained from marked or tracked individuals (Fujiwara et al. 2006 , Nathan et al. 2012 , Melero et al. 2018).</p>
+<p>However, kernel-based methods are widely recognised as having limitations when it comes to linking dispersal data to the many contexts known to affect it: they describe an average process across individuals and environments at coarse resolutions (Nathan et al. 2012 , Chadœuf et al. 2018 , Bode et al. 2018 , Fandos et al. 2023). Moreover, kernel-based models use the Euclidean distance between start and end points, whereas in reality, distance alone may be a minor contributor to eventual settlement (Thomas and Kunin 1999 , Revilla et al. 2004 , Nathan et al. 2012). Purely distance-based approaches ignore habitat preferences for both travel and settlement and hence limit testing movement-habitat relationships (Sutherland et al. 2015 , Matthiopoulos et al. 2023). As such, dispersal distance data will almost always reflect a combination of the dispersal process itself and the characteristics of the sampling, a challenge that has long been acknowledged, yet which endures (Barrowclough 1978 , Baker et al. 1995 , Morton et al. 2018). Conceptually, this confounding of the dispersal and observation processes can be addressed explicitly by integrating aspects of the sampling design into the analytical method (Chadœuf et al. 2018).</p>
+<p>Recent spatially explicit methodological developments have addressed the confounding of the movement and observation processes. When data exist on both the locations where movement started and ended, and the spatiotemporal configuration of sampling, the process-observation confounding can be resolved. Two existing frameworks already exploit information of this kind: spatial capture-recapture (SCR: Borchers and Efford 2008 , Royle et al. 2013b , 2018) and resource and step selection functions (RSF/SSF: Manly et al. 2002 , Fortin et al. 2005). In SCR models, individuals are detected at any of a set of locations (the option set), usually a live trap, camera trap, non-invasive genetic methods (Royle et al. 2018). The probability of an individual being detected in any given detector is considered a function of distance from an unobserved, or latent, activity centre, which is the source location. Likewise, step-and resource selection functions model movement from one location (source) to another (endpoint) relative to a set of available alternatives (options), so that preference is estimated from the contrast between used and available points (Northrup et al. 2022). In SCR, the options are defined by sampling, whereas for selection functions, the options are all possible locations withing some defined radius of the source.</p>
+<p>Moreover, neither method applies directly to dispersal. SCR estimates the source by integrating over all possible truths, whereas in dispersal studies the origin is observed. Selection functions define the option set as any location under a movement kernel, regardless of whether those areas are sampled, whereas in many studies where dispersal data are observed, these options are defined by the sampling design.</p>
+<p>The application of SCR sampling ideas to the study of dispersal is analogous to methods developed in the plant literature. Here the source locations of successfully dispersed individuals are inferred from a finite set of candidate sources, the genetically determined putative parents, via an estimated kernel (Burczyk et al. 2002 , Oddou-Muratorio et al. 2005 , Klein et al. 2008). In general, however, there is a methodological gap for analysing dispersal data where an individual&#x27;s origin is known and its destination is one of a finite set of locations defined by the sampling design, and when covariate information on the individuals and the destination locations define the contexts under which dispersal decisions are made.</p>
+<p>Such data are routinely generated by removal and eradication programmes, nest-box and roost studies, and genetic parentage assignment, yet inference is largely made by fitting (often context-free) kernels to the observed distances. This approach conflates movement with sampling and thereby biases inference about dispersal distance.</p>
+<p>Here we fill this methodological gap and propose the destination selection function (DSF) for the case in which the origin, the destination, and the set of candidate destinations are all known. The model treats each candidate destination as exerting a distance-dependent hazard on the individual, and the destination at which the individual is observed is the outcome of these competing hazards. Conditional on the individual being observed, the likelihood has the form of a selection function, but the set of alternatives is taken directly from the sampling design, rather than sampled from an assumed movement model. The kernel is estimated rather than assumed. We show how the DSF extends naturally to include individual covariates that account for variation in dispersal scale, destination covariates that account for variation in the selection process, and non-Euclidean distance that accounts for movement-landscape relationships. Using simulation, we show that fitting a kernel to observed distances yields biased estimates of dispersal scale whose magnitude depends on the extent of sampling, and that the DSF resolves this issue. We then demonstrate how the DSF can include individual covariates, destination covariates, and non-Euclidean distances. Finally, we apply the DSF to data from an American mink (Neogale vison) removal programme in eastern England.</p>
+<h3>Methods</h3>
+<h3>The destination selection function</h3>
+<p>Here we develop a destination selection function (DSF), a model for redistribution data where at least three things are known: the start location of an individual (𝑠 𝑖 = (𝑠 𝑥𝑖 , 𝑠 𝑦𝑖 )), the end location of an individual (𝑒 𝑖 = (𝑒 𝑥𝑖 , 𝑒 𝑦𝑖 )), and, importantly, all possible end locations where a detection of a dispersal event can be made. Two canonical examples that motivate the development of this model are: nest box monitoring, where chicks are marked in boxes and are recorded as dispersed adults when and where they reproduce; and invasive species removal with subsequent genetic sampling such that parent offspring relationships can be inferred, and hence parent capture locations can be used as source locations.</p>
+<p>The DSF describes the probability that an individual with a known origin moves to each candidate destination as a function of the distance between them, the attributes of the disperser, the attributes of the origin, and the attributes of the destination. We represent this probability, or selection function, using a competing-hazards formulation. We first describe a null DSF as a half-normal dispersal kernel describing the distance-dependent redistribution from the source location:</p>
+<p>Here 𝜆(𝑣 𝑗 |𝑠 𝑖 ) is the hazard of individual with source location 𝑠 𝑖 being detected in destination location 𝑣 𝑗 . In other words, each operational trap exerts a distance-dependent hazard on individual 𝑖, and the location they are captured in or found at is the outcome of these competing hazards. Specifically, 𝑑(𝑠 𝑖 , 𝑣 𝑗 ) is the distance between the source and each possible destination and 𝜎 is a spatial scale parameter that determines how quickly redistribution probability decays with distance. Biologically, 𝜎 can be interpreted as being related to dispersal distance. Under this competing-hazards formulation, the capture of individual 𝑖 at location 𝑒 𝑖 , conditional on being captured at all, is a categorical random variable with probability vector 𝝅 𝑖 : .</p>
+<p>The key feature of this formulation, widely overlooked when modelling observed dispersal events, is that the traps in which the individual was not captured are informative. The parameter 𝜎 is estimated from the contrast between observed and available distances, and, importantly, this means the estimate is not biased by the spatial arrangement of traps in the way that a kernel fitted directly to the observed dispersal distances would be (Cooper et al. 2008 , Morton et al. 2018).</p>
+<h3>Extending the model: hazard covariates</h3>
+<p>The DSF described so far has a single parameter, 𝜎, and as such, treats every individual as having the same expected redistribution potential and the hazard of each destination varies only by distance (i.e., two destinations at the same distance have the same hazard).</p>
+<p>To facilitate learning about redistribution processes such as dispersal, the logical extension is to include covariates, including attributes of the individual (e.g., age or sex: Fandos et al. (2023)), of the origin (e.g., natal conditions: Benard and McCaulry (2008)), and of the characteristics of the possible destinations (e.g., breeding performance of conspecifics: Danchin et al., (1998)). Covariates can enter the DSF in two ways. First, individual covariates that influence dispersal distance, such as sex, age, or the quality of a natal site, are introduced as covariates on the spatial scale parameter 𝜎 𝑖 . Second, destination attributes that influence the attractiveness of a destination, such as whether a trap was baited or whether a nest box is in a vacant territory, are introduced via a parameter 𝜃 𝑗 , which can be thought of as a relative hazard modulator. The general form of the hazard with covariates is: λ 𝑖𝑗 = exp ( -𝑑(𝑠 𝑖 , 𝑣 𝑗 ) 2 2𝜎 𝑖 2 ) × 𝜃 𝑗 , where 𝜎 𝑖 is now indexed by individual 𝑖 and the hazard function is weighted by 𝜃 𝑗 , a function indexed by destination location 𝑗. These terms can be modelled using standard linear predictors with a log link function to ensure they are both non-negative: log(𝜎 𝑖 ) = 𝛽 0 + 𝛽 1 𝑥 1𝑖 + ⋯ + 𝛽 𝐾 𝑥 𝐾𝑖 , log(𝜃 𝑗 ) = 𝛾 1 𝑧 1𝑗 + ⋯ + 𝛾 𝐾 𝑧 𝐾𝑗 . Here, the spatial scale parameter 𝜎 𝑖 is individual-specific and depends on 𝐾 𝜎 individual covariates, 𝒙 𝑖 = (1, 𝑥 1𝑖 , … , 𝑥 𝐾 𝑖 𝜎 ) which are related to 𝜎 via the regression parameters 𝜷 = (𝛽 0 , 𝛽 1 , … 𝛽 𝐾 𝜎 ), which are estimated. Likewise, the hazard weighting term 𝜃 𝑗 depends on 𝐾 𝜃 potential destination-specific covariates 𝒛 𝑗 = (𝑧 1𝑗 , … , 𝑧 𝐾 𝑗 𝜃 ) which are related to 𝜃 via the regression parameters 𝜸 = (𝛾 1 , … 𝛾 𝐾 𝜃 ) which are also estimated.</p>
+<p>Note here that the intercept on the model for 𝜃 is not identifiable in the normalisation and is therefore removed.</p>
+<p>The DSF described above integrates ideas from two models familiar to statistical ecology. The kernel and its individual-specific scale parameter 𝜎 𝑖 is related to the multi-catch (competing hazards) observation model used in spatial capture-recapture in the case where individuals can be detected in at most one trap (Borchers and Efford 2008, Royle et al. 2013b). The difference being that the DSF is conditioned on an individual being captured and knowing the location of its activity centre. The destination term 𝜃 𝑗 is a resource selection function (Manly et al. 2002 , Fieberg 2007) where the destination locations represent the choices and the selected destination is the used point. Our approach is analogous to that of Royle et al. (2013c) who integrate an RSF into an SCR model; the points of difference here being that we observe a single step, with known start and end points, that we assume complete knowledge of the choice set, and that we are typically interested in dispersal movements. This is all formalised in a single dedicated inference framework (see code repository: Sutherland (2026)).</p>
+<h3>Non-Euclidean distance</h3>
+<p>The use of Euclidean (or isotropic) distance for dispersal has been challenged as being over simplified and potentially introducing bias (van Putten et al. 2012 , Simpkins et al. 2018). The DSF described above suffers the same limitation: the hazard declines with distance equally in all directions. The formal estimation of cost functions in spatial capture-recapture provides inspiration for relaxing the Euclidean assumption of the DSF making its relevance to biological learning far more meaningful (Sutherland et al. 2015 , Dupont et al. 2022 , Kervellec et al. 2026). The way the assumption of symmetry is relaxed in SCR, and by extension, the DSF, is by replacing Euclidean distance with a least-cost path distance through a resistance landscape. For example, consider a discretized surface of a landscape covariate assumed to impede or facilitate movement (a covariate raster) where each pixel 𝑥 has a covariate value 𝑐(𝑥). The &#x27;cost&#x27; of a pixel is related to the covariate via a log-linear model with a covariate-specific cost parameter, 𝛼 1 , which is estimated based on support in the data for deviations from Euclidean expectations. The cost of moving between adjacent pixels 𝑥 and 𝑥 ′ is then the average of the pixels&#x27; costs:</p>
+<p>A concrete example is the semi-aquatic riparian specialist the American mink (Neogale vison; &#x27;mink&#x27; from hereon). The habitat specialism of the mink means that their movement patterns and behaviours along rivers is likely to be different to that away from or perpendicular to rivers (Fuller et al. 2016 , Sutherland et al. 2018). For mink, therefore, a suitable covariate surface might be a continuous distance to water surface or a binary riparian/not riparian surface (Sutherland et al. 2018).</p>
+<p>The cost distance, or ecological distance, between the start and end points 𝑠 𝑖 and 𝑣 𝑗 , respectively, is the cost-weighted length of the least-cost path, i.e., the sequence of adjacent pixel transitions 𝑥 1 , … , 𝑥 𝐿 between the two points that minimizes the following: where 𝑑(𝑥 𝑙 , 𝑥 𝑙+1 ) is the Euclidean distance between the pixel centroids.</p>
+<p>When 𝛼1 = 0, the cost of every transition is 1 and 𝑑 * reduces to (approximately) Euclidean distance, so estimation of 𝛼 1 is an explicit test of the habitat-movement association (for full details see Royle et al. (2013a) and Sutherland et al., (2015)). Substituting 𝑑 * for 𝑑 in the hazard above gives the non-Euclidean DSF.</p>
+<h3>Assumptions</h3>
+<p>The model makes five assumptions: 1) that the start and end locations are measured without error (measurement error); 2) that the sampling locations that define the set of potential end points are equally effective or that any variation is modelled explicitly in the hazard term 𝜃 𝑗 , including any variation in sampling effort which can be included as a log-scale offset (heterogeneity); 3) that redistribution events are independent (independence); 4) that the assumed form of the kernel is correct (distributional assumption); and 5) that sampled locations are representative of the distribution of available locations.</p>
+<h3>Simulation 1 -Why not model observed distances?</h3>
+<p>Arguably, the most common and natural choice is to use straight-line distances between the start and end points of dispersal to estimate parameters of some defined kernel to draw inferences about the underlying redistribution. The half-normal with a scale parameter 𝜎 is a common choice, and the observed distances, 𝑑 𝑖 , are distributed as follows (i.e., the Rayleigh distribution): and the maximum likelihood estimator is 𝜎 ̂= √∑ 𝑑 𝑖 2 /2𝑛 𝑛 𝑖=1 .</p>
+<p>Alternative kernels and their implied distance distributions are available, but what follows generally holds for most. Where individuals end up under this model can be anywhere, whereas in truth they can only be observed where sampling takes place. We argue that an important confounding factor is that estimators based on observed distances reflect both movement and the spatial extent and configuration of sampling.</p>
+<p>To demonstrate that this is a problem worth developing a solution for, we simulated redistribution from a known kernel across a combination of sampling scenarios in which we vary the extent (area sampled) and intensity (number of sampling locations).</p>
+<p>We express both relative to the dispersal range 𝐷 = 2𝜎 (the distance containing about 86% of Gaussian dispersal events).</p>
+<p>Simulated landscapes were squares of 2 × 2, 4 × 4, and 6 × 6 dispersal ranges (area 4𝐷 2 , 16𝐷 2 and 36𝐷 2 , respectively). We simulated 100 individuals in each landscape with source locations selected uniformly from anywhere in the landscape.</p>
+<p>We expose individuals to detection at three densities of destination locations (e.g., traps or nest boxes): one, four, and nine locations per 𝐷 2 .</p>
+<p>This results in an equally spaced grid of end locations with spacing of 𝐷, 𝐷 2 and 𝐷 3 , respectively.</p>
+<p>Note we use a grid design to remove between-replicate variation that would result from randomly generated configurations, and therefore, uncertainty reflects the dispersal process alone. For each of the nine extent-intensity scenarios, we simulated redistribution events for each individual, using the competing-hazards DSF described above with 𝜎 = 5 km (and hence 𝐷 = 10 km), and then we compared estimates of 𝜎 under both the Rayleigh approach and the DSF. We conducted 100 replicates for this scenario and report the mean relative bias.</p>
+<h3>Simulation 2 -The DSF with covariates</h3>
+<p>The comparison of the DSF with an approach that analyses only the observed distances demonstrates the DSF approach and its relative value in terms of bias. In the next set of simulations, we evaluate the DSF under a more realistic design that mirrors a multi-year species eradication program, where individuals are captured (and removed) and hence their destination location is known, and where we also know their starting/birth location. This is the case when birth locations can be reliably inferred from auxiliary data, for example, when parent-offspring pairs can be identified by genetic assignment (Melero et al. 2017 , Bode et al. 2018). We generate a 100 × 100 km landscape containing 𝐽 = 500 traps at uniformly random locations, with the same trap array in every year. In each of five years, 100 individuals are &#x27;born&#x27; at uniformly random locations. Individuals are captured one, two, or three years after birth with probabilities 0.5, 0.3 and 0.2 respectively (i.e., at different ages). To examine the effect of sample size, we considered two cohort sizes: 10 sampled individuals born per year (n = 50 in total) and 100 born per year (n = 500). Captures were generated using the Euclidean DSF described above. To demonstrate implementations that we think will be of most interest to the user community, and having already demonstrated the null model in &#x27;Simulation 1&#x27;, we conducted a simulation study for the following four scenarios:</p>
+<p>The Euclidean DSF with covariate on 𝝈. In this scenario, 𝜎 increases with age at capture such that log(𝜎 𝑖 ) = 𝛽 0 + 𝛽 1 × (AGE 𝑖 -1). The data generating parameters were 𝛽0 = log(5) = 1.61 and 𝛽1 = 0.3, which results in dispersal scale parameters of 𝜎1 = 5, 𝜎2 = 6.7 and 𝜎3 = 9.1 km at ages one, two and three, respectively. We fit and compare the null DSF, where 𝜎 is assumed constant across the three ages, and the age specific DSF. There is no destination-level covariate and thus the hazard is purely distance dependent. We conducted 100 replicates for this scenario.</p>
+<p>The Euclidean DSF with covariate on 𝜽. In this scenario, selection for end locations is accommodated through a destination-specific selection term 𝜃. We randomly generate destination-level covariate 𝑧 𝑗 from a Uniform(-2, 2) distribution. Variation in the hazard is modelled as log(𝜃 𝑗 ) = 𝛾 1 𝑧 𝑗 , where 𝛾1 = 0.8. We fit and compare the null DSF, where 𝜃 is assumed constant across all destinations, and the varying hazard DSF. There is no variation in 𝜎 in this scenario which is fixed at 𝜎 = 5. We conducted 100 replicates for this scenario.</p>
+<h3>Non-Euclidean DSF.</h3>
+<p>In this scenario, movement through a resistance landscape depends on a landscape covariate 𝑐(𝑥). The resistance landscape was a simulated smooth random field on the same landscape as above. The resolution of the landscape raster was 500 × 500 m (i.e., a 200 × 200-pixel raster) and the covariate is a simulated Gaussian random field with exponential covariance and range 10 km, standardised to mean 0 and unit SD. Least-cost distances were computed using the eight-neighbour graph with a cost parameter 𝛼1 = 1. We analysed the resulting data using the Euclidean DSF, which assumes isotropic movement, and the non-Euclidean distance DSF which estimates the cost parameter and thus relaxes the Euclidean assumption. There is no structural variation in 𝜎 in this scenario which is fixed at 𝜎 = 5 and there is no covariate on 𝜃. We conducted 50 replicates for this more computationally intensive scenario.</p>
+<p>All models were fitted by maximum likelihood in R (R Core Team 2026) using the package dsf (Sutherland 2026), which also provides functions to simulate from and fit the DSF, including the covariate and non-Euclidean extensions described above.</p>
+<h3>Case study -American mink</h3>
+<p>We illustrate the DSF using data from an American mink removal programme in eastern England (Martin and Baker 2026, Bonet Bigata et al. 2026). The American mink is an invasive, semi-aquatic riparian specialist, and the programme operates a large network of traps across Norfolk and the surrounding counties, with every trapped animal removed. Genetic assignment of parent-offspring pairs among removed animals (sensu Bode et al. (2018), Melero et al. (Melero et al. 2017)) provides a source location for each offspring (we use the trap at which its parent was captured) and a destination, which is the trap at which the individual was captured (see Appendix 1). Because the location and operational status of every trap is recorded, the set of destinations at which an offspring could have been caught is known exactly. We analysed offspring captured in 2024 that have both source and destination inside Norfolk, Lincolnshire, Cambridgeshire, Peterborough, Suffolk and Essex, and at least 5 km inside the study-area boundary so that least-cost paths were contained within the resistance surface. This resulted in 295 inferred dispersal events and 1,167 operational traps. Because the DSF conditions on the set of potential destinations included, restricting captures and the choice set to the study area does not itself bias the estimates, the buffer simply allows us to illustrate the approach where the comparison between Euclidean and non-Euclidean models is fair.</p>
+<h3>Results</h3>
+<h3>Simulation 1</h3>
+<p>We used simulations to compare conventional kernel-based inference, which ignores the locations where sampling took place, with the destination selection function (DSF) approach. The Rayleigh estimator produced substantial negative bias in 𝜎 ̂ in every scenario (Figures 1 and 2). The sensitivity to sampling effort is shown where the amount of bias is related to the extent-intensity scenario, specifically that bias was more sensitive to the size of the survey (extent) than to the density of sampling points (intensity). The DSF, which conditions on where detection could occur, recovered σ without bias in all nine scenarios (Figures 1 and 2). for landscapes of 2×2, 4×4 and 6×6 dispersal ranges D sampled at one detector per 𝐷 2 . Lines are the mean kernel over 100 replicates and bands the 2.5 -97.5% quantiles. The DSF kernel is unbiased at every extent (see Figure 1), so the gap between the two is the error incurred by modelling observed distances directly.</p>
+<h3>Simulation 2</h3>
+<p>The Euclidean DSF with covariate on 𝝈. An appealing feature of the DSF approach is that it is able formally to account for context-dependency in dispersal. In our case we model the effect of age on dispersal. Our simulations demonstrate that an age-structured DSF can reliably recover data-generating scale parameters, i.e., there is no bias in age-specific estimates of 𝜎, and that more individuals yield higher accuracy in the estimates (Figure 3). In the 50 individual scenario, the null DSF, which ignores age, produced a 𝜎 averaged over the simulations of 𝜎 ̂= 6.74 (95% quantiles over the simulations: 5.82 -7.78), resulting in substantial positive bias for age 1 individuals (35%), negligible bias for age 2 individuals (0.25%), and substantial negative bias for age 3 individuals (-26%, Figure 3). In the 500 individual scenario, the null DSF produced a 𝜎 averaged over the simulations of 𝜎 ̂= 6.55 (95% quantiles over the simulations: 6.27 -6.82), also resulting in substantial positive bias for age 1 individuals (31%), a small negative bias for age 2 individuals (-3%), and substantial negative bias for age 3 individuals (-28%, Figure 3). While the magnitude of the bias represents proportional representation of ages in the data, the overall result that averaging will introduce bias is well supported (Figure 3). When comparing the AIC of the two models (Sutherland et al. 2023), the correct model (i.e., the covariate DSF that was used to generate the data) was favoured in 96% and 100% of the simulations in the 𝑛 = 50 individuals and 𝑛 = 500 scenarios, respectively. and the null DSF that assumes a single 𝜎 (right), for 50 (circles) and 500 (triangles) individuals. Data were generated on a 100 × 100 km landscape with 250 randomly placed detectors, five annual cohorts of 10 or 100 individuals born at random locations, and log(𝜎 𝑖 = 𝛽 0 + 𝛽 1 (𝐴𝐺𝐸 𝑖 -1)), where 𝛽0 = log(5) and 𝛽 = 0.3 (𝜎 = 5.0, 330 6.7 and 9.1 km at ages one, two, and three, respectively). Points are the mean over 100 replicates; vertical lines are the 2.5 and 97.5% quantiles over all the simulations.</p>
+<p>The Euclidean DSF with covariate on 𝜽. The DSF with a spatial covariate on the hazard recovered the selection coefficient 𝛾 1 without bias at 𝑛 = 500, but at lower 𝑛 (𝑛 = 50) the estimate had some positive bias (6%, Table 1). The intervals for the 𝑛 = 50 scenario were wider than for the 𝑛 = 500 scenario (0.28 -0.85 vs. 0.42 -0.60, respectively). Estimates of 𝜎 were unbiased under both models and at both sample sizes. Unlike the previous simulation where 𝜎 varied by age, ignoring the destination covariate altogether (𝜃 ~ 1) pools over destinations of differing quality but does not bias 𝜎 (Table 1).</p>
+<p>Table 1 -Simulation results for the DSF with a destination covariate on the hazard. Data were generated with 𝜎 = 344 Parameter Scenario Model Truth Estimate Lower Upper % Bias 𝛾 1 50 Individuals ~ covariate 0.50 0.53 0.28 0.856.04 ~1 ----500 Individuals ~ covariate 0.50 0.42 0.600.72 ~1 ----𝜎 50 Individuals ~ covariate 5.00 4.99 4.27 5.77 -0.25 ~1 4.97 4.27 5.74 -0.52 500 Individuals ~ covariate 4.98 4.74 5.23 -0.40 ~1 5.02 4.78 5.26 0.43 Non-Euclidean DSF. The non-Euclidean DSF estimated both the cost parameter 𝛼 1 and the movement parameter 𝜎 (now interpreted relative to the cost of movement) without bias in both sample size scenarios: 𝛼1 = 1.00 in both (Figure 3). Sample size did influence estimator accuracy for both parameters: for 𝛼 1 , the intervals for the 𝑛 = 50 and 𝑛 = 500 scenarios were 0.78 -1.21 vs. 0.93 -1.10, respectively. The estimates of 𝜎 were also unbiased: 4.91 and 4.99 for 𝑛 = 50 and 𝑛 = 500 scenarios, respectively, and the intervals were 4.14 -5.68 vs. 4.79 -5.22, respectively. Fitting the Euclidean DSF, and thus ignoring the habitat-movement relationship, resulted in overestimation of 𝜎 by about 90% at both sample sizes (Figure 3). In every simulation, AIC selected the non-Euclidean as the preferred model (i.e., it had the lowest AIC).</p>
+<h3>Case study -American mink</h3>
+<p>We compared a Euclidean and a non-Euclidean DSF. In both, we used the non-Euclidean model, but with the former having a flat zero-cost surface (cost~1) and the latter using distance to water (cost~d2water).</p>
+<p>The non-Euclidean model was preferred to the Euclidean analogue (ΔAIC = 9.62; Table 2). The cost parameter was estimated to be 𝛼 ̂= 3.43 (95% CI 2.87 -3.99), i.e., the cost of crossing a cell rises by a factor of exp(3.43 × 0.1) = 1.41 every 100 metres from the nearest watercourse (i.e., an increase of 41%). Because a cell at water has cost one, 𝜎 ̂ under the non-Euclidean model is the redistribution scale in kilometres along watercourses: 16.62 km (CI: 15.30 -18.06), which is higher than under the Euclidean analogue which was 11.11 km (10.40 -11.86, Table 2). The estimate of 𝜎 from using the Rayleigh estimator and the observed distances, was lower than the continuous space Euclidean DSF (Table 2), consistent with the simulation results (Figure 1 and 2). Figure 4 shows the fitted kernel for a representative source, demonstrating both the difference in the two assumptions, but also the value in terms of improved learning from the data.</p>
+<h3>Discussion</h3>
+<p>We developed a method for redistribution data that uses information about where dispersal started, where it ended and, importantly, about the sampling that generated the observation. The destination selection function does this by treating each observed movement as a choice among the detectors, with a hazard that declines with distance and is modified by the attractiveness of each destination relative to every other option. Through a series of simulations, we show that estimates of the scale of dispersal from conventional kernel-fitting are biased by the sampling design, and that the bias increases when there is unmodelled heterogeneity in dispersal propensity and when the dispersal path diverges from Euclidean assumptions. The DSF is a flexible model that combines thinking from spatial capturerecapture and resource/step-selection functions and, in doing so, resolves these sources of bias.</p>
+<p>The DSF combines features of two existing ecological models. The first is the multinomial (multi-catch) observation model of spatial capture-recapture which describes the probability of detection at each detector. Here, the sampling is explicit whereas the source location (activity centre) is latent (Borchers and Efford 2008 , Royle et al. 2013b , 2018). The second is the conditional-logit resource-or stepselection function (R/SSF), in which both the start and end points are known (Manly et al. 2002 , Fortin et al. 2005) but where the set of genuine alternative endpoints must be assumed, and the way these pseudo absences are generated can lead to bias (Hazen et al. 2021). Our contribution is the realisation these two models are related: known detectors with a latent source in SCR versus a known source with assumed alternatives in R/SSFs, and that combining the features of both solves a long-standing problem in dispersal studies (Barrowclough 1978 , Franzén and Nilsson 2007 , Doligez and Pärt 2008 , Chadœuf et al. 2018).</p>
+<p>The DSF requires data where the origin and destination of each individual&#x27;s movement are known (either observed or estimated) and also where the effort put into observation has been quantified. This may appear a restrictive set of data requirements, but we argue that this information is common in at least three important settings. The first is the most general and probably commonest scenario where studies are designed specifically to study dispersal (Cayuela et al. 2018). Such studies are regularly criticised for the types of design-induced bias we demonstrate (Barrowclough 1978, Franzén and Nilsson 2007; Figures 1 and 2). The DSF offers a modelling framework for unbiased inferences about dispersal but also emphasises the need explicitly to consider sampling design when studying dispersal. The second, more specific example is the study of birds breeding in artificial nest boxes, where every destination option is a box of known location, occupancy and quality (e.g., Szulkin and Sheldon 2008). In such studies, individuals are ringed in natal boxes and recovered, usually breeding, in another box. Here, the attributes of both the birth (and hence source) box and the destination box provide data for understanding factors that influence dispersal. The third, and increasingly pertinent means of studying dispersal, given developments in genetic methods, is the removal of mobile invasive species, where parentage assigned from DNA can be used to infer natal origin for an animal whose only field record is the trap it was caught in (Melero et al. 2017 , Bode et al. 2018). This is the case for the mink case study, which is likely to be perceived as exceptional data. However, these types of data are becoming increasingly common, in part due to the reduction in the cost of genotyping. Moreover, the DSF supports inferences that are directly related to informing targeted removal and evaluating success which contributes to the justification for the additional expense of the genetic analysis required to generate these data.</p>
+<p>The biological value of the DSF is not only the ability to estimate the scale of dispersal free from the biases induced by study design, but also, and arguably more importantly, to provide a modelling framework for formally testing predictions about context dependency across all three phases of dispersal (Bowler and Benton 2005, Clobert et al. 2009). Specifically, dispersal can be modelled as a function of known information about the natal location, destination location, the structure of the habitat matrix through which dispersal plays out, and even the individual itself. Covariates of the disperser enter the scale of movement (𝜎), so that condition, age, natal environment and other measurable properties can be used to explain variation in how far individuals disperse. Covariates of the destination can be used to characterise destination attractiveness (𝜃), so that habitat quality, conspecific density or occupancy can be used to explain variation in where individuals settle. For species whose movements do not conform to Euclidean assumptions, the non-Euclidean DSF directly estimates movement-habitat relationships.</p>
+<p>The DSF is general and flexible, with several extensions that follow naturally, including the origin as a candidate destination which allows philopatry to be estimated directly: when 𝑒 𝑖 = 𝑠 𝑖 , 𝜋 𝑖𝑖 = 1/(1 + 𝛴 𝑘≠𝑖 𝜆 𝑖𝑘 ) is the probability of remaining at the natal site and 1 -𝜋 𝑖𝑖 the probability of emigrating at all. This means the DSF can be extended to include both the decision to leave and the distance moved. The form of the kernel we use is the Gaussian hazard, but other kernels can be used. This means that assumptions about the shape of the dispersal distance profile can be tested using other forms (e.g., heavier-tailed, or even mixtures), and these can be formally compared. It is also worth noting that the DSF uses data from individuals where the start and end points are known, meaning there is no treatment of movements where either is not observed, for example beyond the array or between the recorded origin and destination. Extensions that allow the inclusion of all individuals that are observed only once, either at their source or destination location, are plausible. For example to estimate residual abundance (Bonet Bigata et al., Under Review), or infer birth sites (Melero et al. 2017 , Bode et al. 2018), respectively. However, if the goal is to use the sample of observed movements to draw population-level inferences, it is not clear whether the additional complexity will yield inferential gains.</p>
+<p>We have made the model available as an R package dsf (Sutherland 2026). Our approach has been to increase accessibility by developing the package, the helper functions and fitting functions, to follow the workflow logic and structures of the popular user-friendly packages unmarked (Fiske and Chandler 2011) and oSCR (Sutherland et al. 2019). A single data structure contains the four field objects: individual data, detector data, an operation matrix defining effort, and optional time-varying detector covariates.</p>
+<p>The function dsf() fits models specified by familiar R formula syntax for each of the sub models: 𝜎, 𝜃, and, optionally, the resistance surface 𝛼. A simulation function simulate_dsf() can be used to generate data using user-defined dispersal characteristics, attractiveness, and designs which we hope will offer example data structures but also, using the code provided in the supplement (Appendix 1), the opportunity to investigate model performance and potential biases under specific scenarios.</p>
+<p>In summary, dispersal kernels estimated from observed dispersal events can be biased by the extent and configuration of the study that produced them. The destination selection function resolves this issue by including the study design as part of the model, along with a wide range of information characterising the various contexts that are hypothesised to affect dispersal. The result is more than an unbiased estimator of dispersal, but a statistical framework for investigating context dependency in all phases of dispersal.</p>
+<p>system finally became unusable, we were forced to move to a web-based version of this software, called Microsatellite Analysis or MSA, available as freeware from ThermoFisher via their website. Although somewhat less efficient, MSA is based on the same core code as GeneMapper and the results are directly comparable.</p>
+<h3>Identification of family trios.</h3>
+<p>Mother-father-offspring trios were originally identified using a simple script written in VBA. More recently, this script was rewritten into C++ with the aid of ChatGPT. Although available on request, this is a custom script that is unlikely to be of use in other studies, given the wealth of data, including ages of more than half the animals, that we were able to call upon. The output of this script was scrutinised manually to make sure the results were plausible (most putative parents older than the offspring and trapped relatively nearby, taken as within 20km). Modest numbers of trios were incorrect, these almost invariably being due to the presence of full-siblings, which often fit each other as parent-offspring pairs but fail the compatible age test. Extremely small numbers of non-siblings (animals with different ages) gave implausible trios, these presumably being other combinations of very close relatives such as grandparents. A very high proportion of all putative parent-offspring comparisons were trapped within 10-15kn of each other. Since samples are drawn from across England, the near complete absence of larger distances provides robust evidence that random mis-assignments are effectively absent.</p>
+<h3>Literature Cited</h3>
+<p>Fleming, M. A., Ostrander, E. A. and Cook, J. A. 1999. Microsatellite markers for American mink (Mustela vison) and ermine (Mustela erminea). Mol. Ecol. 8: 1351-1362. O&#x27;Connell, M., Wright, J. M. and Farid, A. 1996.</p>
+<h3>Development of PCR primers for nine polymorphic</h3>
+<p>American mink Mustela vison microsatellite loci. Mol. Ecol. 5: 311-312. Vincent, I.R., Farid, A. and Otieno, C.J., 2003. Variability of thirteen microsatellite markers in American mink (Mustela vison). Canadian journal of animal science, 83(3), pp.597-599. Table S1: Previously published microsatellite primers. Mplex Marker Modification Paper D Mvi1321 Vincent et al., 2003 D Mvi5001 E Mvi232 O&#x27;Connell et al., 1996 E Mvi4057 H Mer022 2 RPIG sequences on rev Fleming et al., 1999 H Mvi054 O&#x27;Connell et al., 1996 H Mvi111 O&#x27;Connell et al., 1996 H Mvi1341 2 RPIG sequences on rev Vincent et al., 2003 H Mvi219 O&#x27;Connell et al., 1996 H Mvi4058 H Mvi87 H Mvi4037 H Mvi4066</p>
+<p>Table S2: New microsatellite primers. Many reverse primers have one or more &#x27;GTTT&#x27; added to the 5&#x27; 670 end (RPIGs). These were added both to reduce stutter bands and, in some cases, to make the product 671 larger. Larger changes in length were achieved by adding the M13 sequencing primer 672 (TGTAAAACGACGGCCAGT). The numbers of alleles found depends greatly on the geographic region 673 covered by the samples, but these markers typically carry between six and 14 alleles and are easy to 674 score. 675</p>
+<h3>Locus</h3>
+<p>Size Primer Dye Sequence Mplex D MN104 122-140 MN104_F HEX CACTGGCGTGGTATGGAAC MN104_R GTTTCCAGATGACCTGTCCACAAA MN105 188-205 MN105_F ROX CAGGTGTGAAATGCAAATGG MN105_R GTTTTCTGGGGAGCATCTGAGACT MN108 123-152 MN108_F ROX GGCTTGGGATGAGTGTTTGT MN108_R GTTTGGGTAGGGGCTTCTATGAGG MN11 175-191 MN11_F NED AAGTTCTTGCCTGCGTGTG MN11_R CCCACCACGTGTAAATCAAG MN114 169-187 MN114_F VIC TGCTCACGTTAGCTGCCTTA MN114_R GTTTTCAACTCTCCAGCCCACTTT MN12 210-255 MN12_F NED TTCCCGAAAGCAAATACTGG MN12_R GTCGCTTCTTGTCCCATTGT MN126 190-215 MN126_F ROX GACCAGGCTACCGTGGTGAGTTCCCACCTGTGTCC MN126_R GTTTTATGGCTGTCCTCTCCATCC MN134 224-256 MN134_F ROX ATCAAACCCTGTCCCATCAC MN134_R TGTAAAACGACGGCCAGTCTTGGGGAACCTGGATGTAAA MN14 281-293 MN14_F 6FAM CCACAGTGAATGGTGTGGAG MN14_R TGAGGCAATATCCTCCCAAG MN15 268-302 MN15_F VIC AATTCCCCATATGCCGTTCT MN15_R CCGACTGCCGTAGTTACCAT MN19 308-330 MN19_F VIC TGCCCCTTGAGACTGAAGAT MN19_R TTGCAGCTCATTCTGTTTGG MN23 227-251 MN23_F 6FAM CCATCGAACCTCAGGAGTTG MN23_R CTCCCACACAGGCTCTTCAT MN26 110-142 MN26_F 6FAM CCCATTAGGTCAAGGCAAAA MN26_R ACGGCCAGTCGGAGCAGCAAAGGAAGTCAG MN28 159-182 MN28_F 6FAM CCAAATCTGCTTTTGCCAGT MN28_R AAAATTCAAACGAAAGGATTTCA MN29 189-220 MN29_F 6FAM CAAGTGTGCCCTCTTTCTCA MN29_R GTCCATTTGCCTTACCCTCA MN30 162-184 MN30_F ROX GGCTTAGGGTGGGAGGTAGT MN30_R TGTTTGTCAGTGGAGCGTGT MN40 315-337 MN40_F 6FAM AGGAGAGTGGCCATATACCAA MN40_R ATGGGGTCCTTGGGTCTAAC MN5 263-287 MN5_F NED TAGGGCCAAAACAAGGACTG</p>
+<h3>Acknowledgements</h3>
+<p>We are deeply indebted to the Waterlife Recovery Trust for providing tissue samples from all mink captured during their program of eradication.</p>
+<h3>Open Research</h3>
+<p>Empirical data were not used for this research. The DSF package includes fitting and simulation functions, and can be found here: https://github.com/chrissuthy/dsf.</p>
+<h3>DNA extraction</h3>
+<p>DNA extractions were performed using a standard glass milk protocol adapted for use on microtitre plates. Approximately 2mm square pieces of ear were digested overnight at 55-60C in 150ul of 50mM Tris pH 8.0, 10mM EDTA, 0.5% SDS + 5ul of stock proteinase K at 100mg/ml. Each digestion was carried out in one well of a 96 well microtitre plate. To prevent evaporation, digestions were carried out inside a sealed plastic lunch box containing a few mm of water, the microtitre plate being placed on plastic block to prevent flooding.</p>
+<p>Following digestion, 25ul of the digestate were added to 60ul of 7M NaI + 5ul of glass milk (either commercial or home-made), mixed and left at room temperature for 20+ minutes to allow the DNA to adsorb to the glass. Plates were centrifuged in a plate-spinning centrifuge for 15 minutes at maximum speed (4000 rpm) and the supernatant gently tipped off. Glass pellets we washed twice in &#x27;New Wash&#x27; (50% ethanol, 100mM NaCl, 1mM EDTA, 10mM Tris pH 7.6), each time recovering the pellets by spinning at the same conditions. After the second wash, the centrifuged pellets were partially air-dried (dry but not bone dry, approximately 40 minutes at room temperature) and the DNA eluted in 150ul low TE at 55C for 30-45 minutes. After a final spin, 140ul of the supernatant were removed to a clean plate for storage, being careful to avoid taking any of the glass milk (an early trial indicated that storage of DNA over glass milk tended to inhibit PCR). Use of microtitre plates greatly increases the speed of extraction, with the protocol taking about 1.5 hours to process a pair of plates (2 X 96 samples).</p>
+<h3>Microsatellite genotyping</h3>
+<p>An original panel of 15 microsatellites was taken from previous work published by the Xavier Lambin and his group (Table 1). To extend this set, we scanned the newly published genome of the American mink, Neovison vison, for (AC)n microsatellites. Candidate loci to be carried forward to primer design were spaced at least 1Mb apart, carried at least 12 uninterrupted (AC)n repeats and had zero (preferably) or near-zero repetitivity in their flanking sequences, indicated in the genomic sequence by lower case letters. We designed primers for a further 145 new markers using the online program &#x27;Primer3&#x27;. Primer pairs were each tested on eight randomly selected mink. More than 85% amplified polymorphic products and after extensive trials we arrived at three final multiplexes (D, E, H) containing a total of 75 markers, three of which were sex-linked. These are sufficient for high confidence motherfather-offspring trios to be identified.</p>
+<p>Routine genotyping was conducted using the Qiagen multiplex mastermix, under conditions recommended by the manufacturer, though in 8ul reactions overlaid with mineral oil rather than 50ul. Many researchers avoid the use of oil by setting the PCR machines to run with heated lids. However, in our hands, the very small reaction volumes make the heated lid protocol less reliable.</p>
+<p>PCR conditions are: 15&#x27; at 95C; 35 cycles of 30&#x27;&#x27; @ 94C, 45&#x27;&#x27; @ 58C, 45&#x27;&#x27; @ 72C; followed by a terminal 20&#x27; at 60C. The resulting products were subjected to fragment analysis on an ABI 3730 machine using a G500LIZ sizing ladder diluted to 2% with formamide, using protocols according to the manufacturer. The resulting .fsa files were originally analysed using GeneMapper 3.8. Unfortunately, when this outdated</p>
+<p>MN5_R GGTTTGCTTCAGCCAGCTAC MN6 320-352 MN6_F NED CTTGCCCTTCTTGTTTCAGC MN6_R GGACCAGAAAGATGCCGTTA MN94 187-210 MN94_F HEX GGCATCTCTAGGGACACCAG MN94_R GTTTGTTTTGACCTCAGCTTCCTCCAGT SRY 155-158 SRY_F ROX TGAACGCAGTCATGGTGTGGT SRY_R AATCTCTGTGCCTCCTGGAA MN133 156-172 MN133_F NED GGTTCTGGAAAGCCTGATGA MN133_R GTTTGTTTGTTTGTTTCTGGGTTCTGACCCTCACAT MN73 MN73_F 6FAM ACCAATGCTGCTTTGTTTGA MN73_R GTTTTCTTCTAGGGCAGAAAAACACA Mplex E MN102 239-257 MN102_F ROX GTTGTAAAACGACGGCCAGTCAAATCACCTTGATGGCAAA MN102_R GTTTCCTTGTCTGAGCCTCCCTTA MN103 313-341 MN103_F HEX ATGTGGTTAGGACAGGTGGG MN103_R ACACAGCTCTCTAGGCATCC MN41 280-308 MN41_F PET GGAGGTTTACGCATCGCATT MN41_R CATTCCGTCCTGAGGCAATG MN44 294-318 MN44_F NED TTGCCCACAACAAGTTCACT MN44_R TGGTGCTCAATGAAACGAGT MN45 304-333 MN45_F 6FAM ATGGGGAGAGGACAGCAAC MN45_R GTTTGTTTGTTTGTTTGGGGAGTGAGTTTTGTGCAT MN48 210-238 MN48_F NED TGGACAAGGGATATGGAGAGG MN48_R ACAACACCTCTCCAAACCCA MN49 170-187 MN49_F PET ACGGTGTTTGTTGGCTTGTT MN49_R GTTGTTCCTCCTGCTCTCCT MN50 206-229 MN50_F 6FAM CTGAGCTAACGTCTTTTCTGCA MN50_R GTTTGTTTTGAACTTGGGAATTTTAATGGCC MN51 182-199 MN51_F 6FAM CCACGAACAGTTAGCTAGGGA MN51_R GTTTTGTGCCATTGGTCAGGGTTA MN53 206-237 MN53_F VIC ACTGTAGGAGGATGGTGGATG MN53_R GTTTGGTTTTTTCTCAGCCCCTTGAACA MN54 242-260 MN54_F VIC TGTTTTGGACCACACTGCAA MN54_R GTTTGTTTGTTTGTTTGGAGGACTGTGGATGCTGAT MN55 234-255 MN55_F PET ACCCTGACACACGTTAGTTT MN55_R GGAGACATTTTGTGGGTTGGA MN56 234-262 MN56_F 6FAM TGAAACAGTGCAGTTGGTGT MN56_R GTTTGTTTGTTTGGTTAGAAGACCGAGAGCCT MN57 168-194 MN57_F NED AAGGGAAAGACTGGGAGACG MN57_R AAAGCACCTAACTCCGACAG MN59 262-284 MN59_F NED GTCCCAGATCCTGCTCCTTG MN59_R AGACACTGGGGAGCTGAATT MN60 106-138 MN60_F NED CAGTCCCATTCCAACCACCT MN60_R GTTTTCCACACTTCATTTCTAGGAGCT MN61 114-138 MN61_F 6FAM GCATGGTGGGGAGCTTGATA MN61_R CCAAAGGATATAGAGTGTGACCA MN62 260-289 MN62_F VIC CGCACCCTTCTACCCCATTT MN62_R GGCCTCCAGACCTGTGTAAG MN65 266-294 MN65_F 6FAM TGGAAACCGTGACTATGCTT MN65_R GTTTGTTTGTTTTTCCCTAACACCCACCCATG MN69 190-200 MN69_F VIC ACATACAACGGCAGTCTTCAATT MN69_R CTCCAAAGCCTGTTTCTTGGT MN70 196-213 MN70_F PET TTCCCAGAGTTAGCACGGAG MN70_R TCTCACCTCCTTTCACTGGG MN78 147-172 MN78_F HEX GTGGAGACATGCAGCTTTGA MN78_R GTTTGGAATTGGCACTGAGGGATA MN87 219-234 MN87_F NED TCAGTCTGGGAGTGACATGG MN87_R TGTAAAACGACGGCCAGTCTTGTTTACCGCCTCTGCTATTTCCTT Mplex H MN100 224-257 MN100_F 6FAM GGAATGTCACCTGAGCACAA MN100_R GTTTCTCAATAGCCATCGTGGACA MN101 119-149 MN101_F ROX TTGAAAACAGAAGGCAAACG MN101_R GTTTGCTGCTTTCAAGCAAATCCT MN106 331-393 MN106_F HEX TTTCTCAGCTCATGGTCCCC MN106_R GTGTCCACCCCTCTCTGAAG MN107 210-235 MN107_F ROX GTCCTTCCCCTCACAAAACA MN107_R GTTTTGCAAGCTTACACCCAGTCA MN111 229-258 MN111_F NED GAAGGGGTGATCCTCCAAAT MN111_R GTTTGTTCATTCTGGTGCCCTGAT MN116 200-222 MN116_F HEX CTGAAGCTACCGTCCAGCAC MN116_R GTTTGCCGGTTGAACTGGAGTAGA MN124 330-361 MN124_F 6FAM CCAACTAACACGTTCTTCCTCC MN124_R GTAGGAAATAGGAAGCAGAGCC MN130 179-205 MN130_F ROX TCTTCAAAACCATGCAACCA MN130_R GTTTAGAAGTGGCCTCAAAAGCAG MN25 180-201 MN25_F HEX CACACCCACATCTCAGGAAA MN25_R GTGAAATGCTTGCTCCCTGT MN71 186-211 MN71_F 6FAM CCCCACCTATCTGAACTCCA MN71_R GTTTGGTATTGCTGGGATCTGGAA MN74 272-288 MN74_F 6FAM AATGCGGCAACTCTGAAAAT MN74_R GTTTGCGAGGCTTATTGGTTCAAA MN77 276-291 MN77_F ROX AAAATCTTGAGCCCATATCCA MN77_R GTTTGAAAGTCAACACTGGGCTTTG MN80 280-304 MN80_F HEX CATCTGATGCCTCCTCCAAG MN80_R GTTTGCATTTGTCATGGTGTTTGG MN91 152-170 MN91_F 6FAM ACTCAAGGACCCGAACTTCC MN91_R GTTTTGAGCCATCTCTCTGAAGCA MN95 276-292 MN95_F NED TACCCCATGCACATACCAAA MN95_R GTTTCCTTGCTCTCCTGTCTGACC</p>
+<h3>References</h3>
+<p>Baker, M., N. Nur, and G. R. Geupel. 1995. Correcting biased estimates of dispersal and survival due to limited study area: theory and an application using wrentits. The Condor 97:663-674.</p>
+<p>Barrowclough, G. F. 1978. Sampling bias in dispersal studies based on finite area. Bird-banding 49:333- 341.</p>
+<p>Benard, M. F., and S. J. McCauley. 2008. Integrating across life-history stages: consequences of natal habitat effects on dispersal. The American Naturalist 171:553-567.</p>
+<p>Bode, M., D. H. Williamson, H. B. Harrison, N. Outram, and G. P. Jones. 2018. Estimating dispersal kernels using genetic parentage data. Methods in Ecology and Evolution 9:490-501.</p>
+<p>Bonet Bigata, A., A. R. Martin, S. Baker, and X. Lambin. 2026. Invasive predator eradication programme yields recovery of an endangered native mammal. Animal Conservation.</p>
+<p>Borchers, D. L., and M. G. Efford. 2008. Spatially explicit maximum likelihood methods for capture- recapture studies. Biometrics 64:377-385.</p>
+<p>Bowler, D. E., and T. G. Benton. 2005. Causes and consequences of animal dispersal strategies: relating individual behaviour to spatial dynamics. Biological Reviews of the Cambridge Philosophical Society 80:205-225.</p>
+<p>Bullock, J. M., K. Shea, and O. Skarpaas. 2006. Measuring plant dispersal: an introduction to field methods and experimental design. Plant Ecology 186:217-234.</p>
+<p>Burczyk, J., W. T. Adams, G. F. Moran, and A. R. Griffin. 2002. Complex patterns of mating revealed in a Eucalyptus regnans seed orchard using allozyme markers and the neighbourhood model. Molecular Ecology 11:2379-2391.</p>
+<p>Cavanaugh, K. C., D. Carroll, R. Bardou, and T. Van der Stocken. 2024. Dispersal limits poleward expansion of mangroves on the west coast of North America. Ecography 2024:e07288.</p>
+<p>Cayuela, H., Q. Rougemont, J. G. Prunier, J.-S. Moore, J. Clobert, A. Besnard, and L. Bernatchez. 2018. Demographic and genetic approaches to study dispersal in wild animal populations: A methodological review. Molecular Ecology 27:3976-4010.</p>
+<p>Chadœuf, J., A. Millon, J.-L. Bourrioux, T. Printemps, B. van Hecke, V. Lecoustre, and V. Bretagnolle. 2018. Modelling unbiased dispersal kernels over continuous space by accounting for spatial heterogeneity in marking and observation efforts. Methods in Ecology and Evolution 9:331-339.</p>
+<p>Clobert, J., E. Danchin, A. A. Dhondt, and J. D. Nichols, editors. 2001. Dispersal. Oxford University Press.</p>
+<p>Clobert, J., J.-F. Le Galliard, J. Cote, S. Meylan, and M. Massot. 2009. Informed dispersal, heterogeneity in animal dispersal syndromes and the dynamics of spatially structured populations. Ecology Letters 12:197-209.</p>
+<p>Cooper, C. B., S. J. Daniels, and J. R. Walters. 2008. Can we improve estimates of juvenile dispersal distance and survival? Ecology 89:3349-3361.</p>
+<p>Danchin, E., T. Boulinier, and M. Massot. 1998. Conspecific reproductive success and breeding habitat selection: Implications for the study of coloniality. Ecology 79:2415.</p>
+<p>Doligez, B., and T. Pärt. 2008. Estimating fitness consequences of dispersal: a road to &quot;know-where&quot;? Non-random dispersal and the underestimation of dispersers&#x27; fitness. The Journal of Animal Ecology 77:1199-1211.</p>
+<p>Dupont, G., D. W. Linden, and C. Sutherland. 2022. Improved inferences about landscape connectivity from spatial capture-recapture by integration of a movement model. Ecology 103:e3544.</p>
+<p>Fandos, G., L. Talluto, W. Fiedler, R. A. Robinson, K. Thorup, and D. Zurell. 2023. Standardised empirical dispersal kernels emphasise the pervasiveness of long-distance dispersal in European birds. The Journal of Animal Ecology 92:158-170.</p>
+<p>Fieberg, J. 2007. Utilization distribution estimation using weighted kernel density estimators. The Journal of Wildlife Management 71:1669-1675.</p>
+<p>Fiske, I., and R. Chandler. 2011. Unmarked: AnRPackage for fitting hierarchical models of wildlife occurrence and abundance. Journal of Statistical Software 43.</p>
+<p>Fortin, D., H. L. Beyer, M. S. Boyce, D. W. Smith, T. Duchesne, and J. S. Mao. 2005. Wolves influence elk movements: behavior shapes a trophic cascade in yellowstone national park. Ecology 86:1320- 1330.</p>
+<p>Franzén, M., and S. G. Nilsson. 2007. What is the required minimum landscape size for dispersal studies? The Journal of Animal Ecology 76:1224-1230.</p>
+<p>Fujiwara, M., K. E. Anderson, M. G. Neubert, and H. Caswell. 2006. On the estimation of dispersal kernels from individual Mark-recapture data. Environmental and Ecological Statistics 13:183-197.</p>
+<p>Fuller, A. K., C. S. Sutherland, J. A. Royle, and M. P. Hare. 2016. Estimating population density and connectivity of American mink using spatial capture-recapture. Ecological applications: a publication of the Ecological Society of America 26:1125-1135.</p>
+<p>Hazen, E. L., B. Abrahms, S. Brodie, G. Carroll, H. Welch, and S. J. Bograd. 2021. Where did they not go? Considerations for generating pseudo-absences for telemetry-based habitat models. Movement Ecology 9:5.</p>
+<p>Kervellec, M., O. Gimenez, A. Sanz-Pérez, W. Zhang, R. Sollmann, R. Bischof, P. Dupont, P. de Valpine, D. Turek, C. Vanpé, P.-Y. Quenette, J. Sentilles, V. Sazatornil, S. Palazón, I. A. Jordana, R. Jato, M. M. Elósegui Irurtia, J. Solà de la Torre, and C. Milleret. 2026. A non-Euclidean movement model to quantify landscape connectivity with open spatial capture-recapture models. Ecology 107:e70480.</p>
+<p>Klein, E. K., N. Desassis, and S. Oddou-Muratorio. 2008. Pollen flow in the wildservice tree, Sorbus torminalis (L.) Crantz. IV. Whole interindividual variance of male fecundity estimated jointly with the dispersal kernel. Molecular Ecology 17:3323-3336.</p>
+<p>Manly, B. F. J., L. L. McDonald, D. L. Thomas, T. L. McDonald, and E. Wp. 2002. Resource Selection by Animals: Statistical Design and Analysis for Field Studies. Springer, Dordrecht.</p>
+<p>Martin, A. R., and S. J. Baker. 2026. Landscape-scale eradication of American mink: a successful feasibility trial. Biological Invasions 28.</p>
+<p>Matthiopoulos, J., J. R. Fieberg, and G. Aarts. 2023. Species-Habitat Associations: Spatial data, predictive models, and ecological insights.</p>
+<p>Melero, Y., T. Cornulier, M. K. Oliver, and X. Lambin. 2018. Ecological traps for large-scale invasive species control: Predicting settling rules by recolonising American mink post-culling. The Journal of Applied Ecology 55:1769-1779.</p>
+<p>Melero, Y., M. K. Oliver, and X. Lambin. 2017. Relationship type affects the reliability of dispersal distance estimated using pedigree inferences in partially sampled populations: A case study involving invasive American mink in Scotland. Molecular Ecology 26:4059-4071.</p>
+<p>Morton, E. R., M. J. McGrady, I. Newton, C. J. Rollie, G. D. Smith, R. Mearns, and M. K. Oli. 2018. Dispersal: a matter of scale. Ecology 99:938-946.</p>
+<p>Nathan, R., E. Klein, J. J. Robledo-Arnuncio, and E. Revilla. 2012. Dispersal kernels: review. Pages 186- 210 Dispersal Ecology and Evolution. Oxford University Press.</p>
+<p>Northrup, J. M., E. Vander Wal, M. Bonar, J. Fieberg, M. P. Laforge, M. Leclerc, C. M. Prokopenko, and B. D. Gerber. 2022. Conceptual and methodological advances in habitat-selection modeling: guidelines for ecology and evolution. Ecological Applications 32:e02470.</p>
+<p>Oddou-Muratorio, S., E. K. Klein, and F. Austerlitz. 2005. Pollen flow in the wildservice tree, Sorbus torminalis (L.) Crantz. II. Pollen dispersal and heterogeneity in mating success inferred from parent-offspring analysis. Molecular Ecology 14:4441-4452.</p>
+<p>van Putten, B., M. D. Visser, H. C. Muller-Landau, and P. A. Jansen. 2012. Distorted-distance models for directional dispersal: a general framework with application to a wind-dispersed tree: Distorted- distance models for directional dispersal. Methods in Ecology and Evolution 3:642-652.</p>
+<p>R Core Team. 2026. R: A Language and Environment for Statistical Computing. R Foundation for Statistical Computing, Vienna, Austria.</p>
+<p>Revilla, E., T. Wiegand, F. Palomares, P. Ferreras, and M. Delibes. 2004. Effects of matrix heterogeneity on animal dispersal: from individual behavior to metapopulation-level parameters. The American Naturalist 164:E130-53.</p>
+<p>Ronce, O. 2007. How does it feel to be like a Rolling Stone? Ten questions about dispersal evolution. Annual Review of Ecology, Evolution, and Systematics 38:231-253.</p>
+<p>Royle, J. A., R. B. Chandler, K. D. Gazenski, and T. A. Graves. 2013a. Spatial capture--recapture models for jointly estimating population density and landscape connectivity. Ecology 94:287-294.</p>
+<p>Royle, J. A., R. B. Chandler, R. Sollmann, and B. Gardner. 2013b. Spatial Capture-Recapture. Academic Press, San Diego, CA.</p>
+<p>Royle, J. A., R. B. Chandler, C. C. Sun, and A. K. Fuller. 2013c. Integrating resource selection information with spatial capture-recapture. Methods in Ecology and Evolution 4:520-530.</p>
+<p>Royle, J. A., A. K. Fuller, and C. Sutherland. 2018. Unifying population and landscape ecology with spatial capture-recapture. Ecography 41:444-456.</p>
+<p>Simpkins, C. E., T. E. Dennis, T. R. Etherington, and G. L. W. Perry. 2018. Assessing the performance of common landscape connectivity metrics using a virtual ecologist approach. Ecological Modelling 367:13-23.</p>
+<p>Sutherland, C. 2026. dsf: Destination selection functions for redistribution data. Github.</p>
+<p>Sutherland, C., A. K. Fuller, and J. A. Royle. 2015. Modelling non-Euclidean movement and landscape connectivity in highly structured ecological networks. Methods in ecology and evolution 6:169- 177.</p>
+<p>Sutherland, C., A. K. Fuller, J. A. Royle, M. P. Hare, and S. Madden. 2018. Large-scale variation in density of an aquatic ecosystem indicator species. Scientific reports 8:8958.</p>
+<p>Sutherland, C., D. Hare, P. J. Johnson, D. W. Linden, R. A. Montgomery, and E. Droge. 2023. Practical advice on variable selection and reporting using Akaike information criterion. Proceedings. Biological sciences 290:20231261.</p>
+<p>Sutherland, C., J. A. Royle, and D. W. Linden. 2019. oSCR: a spatial capture-recapture R package for inference about spatial ecological processes. Ecography 42:1459-1469.</p>
+<p>Szulkin, M., and B. C. Sheldon. 2008. Dispersal as a means of inbreeding avoidance in a wild bird population. Proceedings. Biological Sciences 275:703-711.</p>
+<p>Thomas, C. D., and W. E. Kunin. 1999. The spatial structure of populations. The Journal of Animal Ecology 68:647-657.</p>
+<p>Figure 1 -Percent bias in estimates of the dispersal scale σ from the Rayleigh distance model (red) and the destination selection function (DSF; blue) across nine sampling scenarios. Landscapes were squares of 2 × 2, 4 × 4 and 6 × 6 dispersal ranges (x-axis), sampled at one, four or nine detectors per 𝐷 2 on a regular grid (panels). Points are the mean over 100 replicates (𝜎 = 5 km, 𝐷 = 10 km); vertical lines are the 2.5 and 97.5% quantiles over all the replicates.</p>
+<p>Figure 2 -Estimated dispersal kernels, exp(-𝑑 2 /(2𝜎 ̂2)), from the DSF (blue) and the Rayleigh distance model (red)</p>
+<p>Figure 3 -Percent bias in estimates of the dispersal scale 𝜎 at each age at capture from the age-specific DSF (left)</p>
+<p>3395 km; log(𝜃 𝑗 ) = 𝛾 1 𝑧 𝑗 ; 𝑧 𝑗 ~Uniform(-2, 2); and 𝛾1 = 0.5. Simulations were conducted on a 100 × 100 km landscape with 250 randomly placed detectors and five annual cohorts of 10 or 100 individuals (n = 50 and 500). Each data set was fitted with the hazard DSF (𝜃 ~ 𝑐𝑜𝑣𝑎𝑟𝑖𝑎𝑡𝑒) and the null DSF (𝜃 ~ 1). Estimate is the mean over 100 replicates; Lower and Upper are the 2.5% and 97.5% quantiles of the replicate estimates; % Bias is the percent relative bias: (𝛿 ̂-𝛿)/𝛿, where 𝛿 is the parameter of interest.</p>
+<p>Figure 4 -Percent bias in estimates of the dispersal scale 𝜎 (left) and the resistance parameter 𝛼 (right) from the Euclidean and non-Euclidean DSF, for 𝑛 = 50 (blue) and 𝑛 = 500 (red) individuals. Data were generated on a 100 × 100 km landscape with 250 randomly placed detectors and five annual cohorts of 10 or 100 individuals born at random locations, with movement following least-cost paths through a resistance surface exp(𝛼 1 𝑐(𝑥)), where 𝑐(𝑥) is a Gaussian random field with exponential covariance and 10 km range on a 200 × 200 raster (500 m cells), standardised to mean 0 and unit SD; 𝜎 = 5 km and 𝛼1 = 1. Points are the mean over 5 replicates; vertical lines are the 2.5 and 97.5% quantiles over all the simulations.</p>
+<p>Figure 5 -Redistribution kernels for a single mink source location (white circle). The left panel is the distance to water resistance covariate (km, dark = close, light = far). The centre panel is the kernel calculated from the fitted Euclidean DSF. The right panel is the kernel calculated using fitted non-Euclidean DSF. The Euclidean kernel is an octagon because distances and cost paths move though the landscape via the nearest 8 neighbouring pixels.</p>
+<p>Table 2 - Model comparison for the mink case study. Estimates are maximum likelihood estimates, where 𝜎 is the redistribution scale (km; when cost = 0 for the non-Euclidean model) and 𝛼 is the resistance coefficient (per km distance to water). Estimates are provided with, in parentheses, 95% confidence intervals. AIC differences (ΔAIC) are relative to the best model; 𝑘 is the number of model parameters.</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
