@@ -6,6 +6,7 @@
   "15448_v1",
   "15959_v1",
   "15963_v1",
+  "16020_v1",
   "16024_v1",
   "16026_v1",
   "16033_v1",
@@ -746,6 +747,22 @@
    "findings": [
     {
      "sentence": "Figure 3. Distribution of hourly errors (logger minus reference, °C; left y-axis) and error reduction by the aluminium wrap (right y-axis) per setup and radiation class over the 41-day study period. Boxes show the median and interquartile range, whiskers extend to 1.5 times the interquartile range, and points are outliers. Box colours indicate without (red) and with (blue) aluminium wrap. Letters give the result of Sidak-adjusted pairwise comparisons of the six setups within each radiation class, based on the mixed model. Setups sharing a letter within a panel do not differ (p > 0.05), and letters cannot be compared between panels. In the shaded area of each panel, points show the error reduction by the wrap (error without minus error with wrap) for each shield type, as model estimates with 95% confidence intervals, averaged over plots and wind classes; positive values mean the wrap reduced the error. The right y-axis is the left y-axis divided by 5, and the zero lines of both axes coincide.",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "16020_v1",
+   "title": "Ericoid mycorrhizal fungi recover from nitrogen additions in a dry heathland experiment in southern England",
+   "url": "https://ecoevorxiv.org/repository/view/16020/",
+   "published": "2026-11-12T14:39:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 36 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "In mature plants, treatment had no overall effect on leaf N concentration, although treated plots had higher mean leaf N at T2 (OR = 0.89, t.ratio = -2.22, p = 0.033); this difference was no longer detected at T3 (p > 0.05).",
      "mark": "p > 0.05",
      "note": "imprecise"
     }
