@@ -116,6 +116,7 @@
   "16556_v2",
   "16561_v1",
   "16576_v1",
+  "16582_v1",
   "16587_v1",
   "16596_v1",
   "16601_v1",
@@ -123,6 +124,27 @@
   "16616_v1"
  ],
  "papers": [
+  {
+   "id": "16582_v1",
+   "title": "Loop entropy: A new measure of life history complexity",
+   "url": "https://ecoevorxiv.org/repository/view/16582/",
+   "published": "2026-12-11T01:07:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 imprecise *p* values out of 13 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "However, we found no such signal in plants (𝐻 𝜔 : Pagel's 𝜆=0.28, p=0.58; 𝐻 𝜙 : Pagel's 𝜆<0.001, p ≈ 1).",
+     "mark": "p ≈ 1",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Bars are 95% credible intervals; filled points are credible (or P < 0.05 for Pagel's λ).",
+     "mark": "P < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
   {
    "id": "16596_v1",
    "title": "Independent urban colonization events promote general and local restructuring of gut microbiomes in a common waterbird",
