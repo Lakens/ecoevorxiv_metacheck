@@ -1,0 +1,1883 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: The reproducibility of impact evaluations in
+Conservation Science</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: The reproducibility of impact evaluations in Conservation Science">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/ecoevorxiv_metacheck/16610_v1/">
+<meta property="og:image" content="https://lakens.github.io/ecoevorxiv_metacheck/16610_v1/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: The reproducibility of impact evaluations in Conservation Science">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+The reproducibility of impact evaluations in Conservation Science
+</p>
+<p class="meta">
+2026-12-11 · Metacheck 0.5.2.32
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to
+fix</span></span><a class="count improve" href="#improve"><b>1</b><span>to
+check</span></a><span class="count decide zero"><b>0</b><span>to decide
+by hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>14</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="improve">To check <span class="n">(1)</span></h2>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Repository Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<ul>
+<li>We found 1 file in 1 repository. The paper cites <a href="https://doi.org/10.5281/zenodo.25044540" class="uri">https://doi.org/10.5281/zenodo.25044540</a> only in its
+reference list; we checked it as the authors’ deposit for this paper.
+Linking it in the data availability statement as well makes it easier to
+find.</li>
+<li>We found 0 README files and 1 repository without READMEs.</li>
+<li>We found 1 archive file.</li>
+<li>We found 1 file naming problem to fix.</li>
+</ul>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>The paper cites <a href="https://doi.org/10.5281/zenodo.25044540" class="uri">https://doi.org/10.5281/zenodo.25044540</a> only in its
+reference list; we checked it as the authors’ deposit for this paper.
+Linking it in the data availability statement as well makes it easier to
+find.</p>
+<h4 id="whose-deposits">Whose Deposits</h4>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Cited in</th><th>Whose</th><th>Why</th></tr></thead><tbody><tr><td><a href="https://doi.org/10.5281/zenodo.25044540" target="_blank">doi.org/10.5281/zenodo.25044540</a></td><td>reference list</td><td>the authors&#39;, for this paper</td><td>the deposit names this paper (its DOI, its title, or a link to it)</td></tr><tr><td><a href="osf.io/KGNVA" target="_blank">osf.io/KGNVA</a></td><td>reference list</td><td>others&#39; data</td><td>an OSF project more than 5 years older than the paper, without a paper author</td></tr></tbody></table></div>
+<h4 id="repositories">Repositories</h4>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Platform</th><th class="dt-right">All Files</th><th class="dt-right">Data Files</th><th class="dt-right">Code Files</th><th class="dt-right">READMEs</th><th class="dt-right">Archives</th></tr></thead><tbody><tr><td><a href="https://doi.org/10.5281/zenodo.25044540" target="_blank">doi.org/10.5281/zenodo.25044540</a></td><td>zenodo</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr></tbody></table></div>
+<h4 id="files">Files</h4>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>File</th><th>Size</th><th>Type</th></tr></thead><tbody><tr><td>https://doi.org/10.5281/zenodo.25044540</td><td><a href="https://zenodo.org/api/records/25044540/files/The%20reproducibility%20of%20impact%20evaluations%20in%20Conservation%20Science.rar/content" target="_blank">The reproducibility of impact evaluations in Conservation Science.rar</a></td><td>161.2 MB</td><td>archive</td></tr></tbody></table></div>
+<h4 id="readme-files">README Files</h4>
+<p>README files are a way to document the contents and structure of a
+folder, helping users locate the information they need. You can use a
+README to document changes to a repository, and explain how files are
+named. Please consider adding a README to each repository or including
+‘README’ in the name of your overview document.</p>
+<h4 id="archive-files">Archive Files</h4>
+<p>The following files are not ZIP archives: The reproducibility of
+impact evaluations in Conservation Science.rar. We recommend the
+<code>.zip</code> format for archives: only ZIP stores its file listing
+in a way that lets a tool inspect the contents without downloading the
+whole archive, so a <code>.zip</code> is more discoverable and re-usable
+than a <code>.7z</code>, <code>.rar</code>, <code>.tar</code> or
+<code>.tar.gz</code>.</p>
+<h4 id="file-naming">File Naming</h4>
+<p>File names should be machine-parseable: no spaces or special
+characters, and every file should be classifiable by name or extension.
+We found 1 naming problem that should be fixed, and 1 file with a naming
+suggestion (not required, but a good habit).</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Rule</th><th>Severity</th><th>Detail</th></tr></thead><tbody><tr><td>The reproducibility of impact evaluations in Conservation Science.rar</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>The reproducibility of impact evaluations in Conservation Science.rar</td><td>filename-length-50</td><td>Suggestion</td><td>The file name is 69 characters, over the recommended 50</td></tr></tbody></table></div>
+<h4 id="file-classification">File Classification</h4>
+<details>
+<summary>
+See how every file was classified and grouped
+</summary>
+<p><strong>unknown</strong> (1 file)</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>The reproducibility of impact evaluations in Conservation Science.rar</td><td>—</td><td>The reproducibility of impact evaluations in Conservation Science.rar</td></tr></tbody></table></div>
+</details>
+</div>
+</details>
+</div>
+<h2 id="info">For information <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag info">Info</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-14">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>You cited 2 references with comments in PubPeer.</p>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(14)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-12">Data Check</a></p>
+</div>
+<div class="d">
+<ul>
+<li>We classified 1 file: 1 unknown.</li>
+<li>We found 0 tabular data files and extracted 0 columns from 0 of
+them. We found no readable tabular data files to validate.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="files">Files in the repository</h2>
+<p>Where the files sit within each repository. Each file is followed by
+how it was classified, and any file-naming issue found by repo_check;
+junk files, hidden files and empty folders are marked.</p>
+<p><strong>Repository: <a href="https://doi.org/10.5281/zenodo.25044540" class="uri">https://doi.org/10.5281/zenodo.25044540</a></strong></p>
+<div style="max-height: 40em; overflow: auto;">
+<pre><code>└── The reproducibility of impact evaluations in Conservation Science.rar  ❓ unknown contains a space</code></pre>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found: coding of published papers), so we do not expect an
+ethics statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>For instance, limiting the risk of re-identification through
+anonymisation could still negatively impact communities at the
+population-level (e.g., stigmatized or targeted for stricter
+enforcement) (St. John et al. 2016).</p>
+</blockquote>
+<p>Ethics statement:</p>
+<blockquote>
+<p>This approach was approved by the University of Oxford’s Medical
+Sciences Interdivisional Research Ethics Committee (MS IDREC) under the
+Reference ID 2541798.</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+<details id="detail-12">
+<summary>
+Data Check
+</summary>
+<div class="fold">
+<p>This module classifies repository files and, for tabular data files
+available locally, extracts each column’s type and summary
+statistics.</p>
+</div>
+</details>
+<details id="detail-14">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 77 references with DOIs. You cited 2 references with
+comments in PubPeer.</p>
+<p>Pubpeer is a platform for post-publication peer review. We have
+filtered out Pubpeer comments by ‘Statcheck’. You can check out the
+comments by visiting the URLs below:</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Reference</th><th class="dt-right">Comments</th><th>Commenters</th><th>PubPeer Link</th></tr></thead><tbody><tr><td>Munafò, M. R., Nosek, B. A., Bishop, D. V. M., Button, K. S., Chambers, C. D., Percie du Sert, N., Simonsohn, U., Wagenmakers, E.-J., Ware, J. J., and Ioannidis, J. P. A. (2017). A manifesto for reproducible science. Nature Human Behaviour, 1(1):0021. https://doi.org/10.1038/s41562-016-0021.</td><td class="dt-right">3</td><td>Saara asmussi, Peer 1</td><td><a href="https://pubpeer.com/publications/068E22FEE3975294619F4A3525E320" target="_blank">link</a></td></tr><tr><td>Wilkinson, M. D., Dumontier, M., Aalbersberg, I. J., Appleton, G., Axton, M., Baak, A., Blomberg, N., Boiten, J.-W., da Silva Santos, L. B., Bourne, P. E., Bouwman, J., Brookes, A. J., Clark, T., Crosas, M., Dillo, I., Dumon, O., Edmunds, S., Evelo, C. T., Finkers, R., Gonzalez-Beltran, A., Gray, A.…</td><td class="dt-right">5</td><td>Peter R. Oxley, Apiosordaria yaeyamensis, Lepiota perplexa, Bunomys andrewsi, Carl Taswell</td><td><a href="https://pubpeer.com/publications/F0481960C5C5A98F9CB1FF108E11D0" target="_blank">link</a></td></tr></tbody></table></div>
+<p><em>Cells longer than 300 characters are cut (…).</em></p>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 77 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 77 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Being able to independently reproduce past findings lies at the heart of scientific progress and is a central tenet of the Open Science movement. The reproducibility of impact evaluations in conservation science is of particular importance, as they are used to establish which interventions and policies work, and where to direct limited resources. However, such findings rest on analytical decisions that readers can only scrutinize if the underlying data and code are available. In economics, psychology and ecology, these materials are often withheld, and published results frequently cannot be reproduced. We assessed whether the same holds for conservation science, focusing on evaluations of protected area effectiveness. Of the 153 studies published between 2021 and 2026, 26 (17%) had both archived data and analytical code publicly available. We contacted the authors of 123 of the remaining 127 studies, excluding four whose data were stated to be confidential. Of these, 58 authors responded within four weeks (47.2%, 95% CI = 38.6 -55.9%) and 18 shared the necessary materials for reproduction (14.6%, 95% CI = 9.5 -21.9%). Materials were therefore obtained for 44 studies, one of which could not be assessed because its models exceeded our computational capacity. Among the remaining 43 studies, the equivalent of 21.3 papers were precisely or approximately reproducible (49.6%, 95% CI = 35.7 -62.9%), counts being fractional because studies that reproduced in part contribute proportionally. However, across the full sample, only 13.9% could be reproduced since most could not be assessed at all. Making findings reproducible requires a culture change in conservation science. Journals could check the materials they publish, funders could make data sharing a condition of their grants, and academic institutions could incentivize this work. The decisions these studies inform are only as reliable as the evidence behind them, and that evidence is currently difficult to reproduce.</p>
+<h3>1. INTRODUCTION</h3>
+<p>Scientific progress relies on the ability of researchers to verify and extend the findings of others. This principle underpins the Open Science movement, which seeks to make research more transparent, accessible, and accountable across the entire scientific process by encouraging openness in study design, methods, data, code, and publication (McKiernan et al. 2016; Arza and Fressoli 2017; Allen and Mehler 2019; Huston et al. 2019; Borycz et al. 2023; Logullo et al. 2024; Nosek et al. 2026). A central goal of Open Science is reproducibility: the ability to recreate published results using the original data and computational procedures (Center for Open Science 2025b; Grant et al. 2026). Reproducible research enables independent scrutiny of analyses, facilitates constructive scientific debate, and provides a reliable foundation for future research (Nosek et al. 2012; Munafò et al. 2017; Nosek et al. 2026; Weisberg and Thanukos 2025). When findings cannot be reproduced, their robustness cannot be effectively evaluated, undermining confidence in the evidence base and limiting scientific progress. Reproducibility and open materials are central to closing the knowledge-action gap between conservation research and practise (Roche et al. 2022), and whether the field&#x27;s published findings can be recovered from them is unknown.</p>
+<p>Numerous studies have assessed reproducibility in fields such as economics, psychology, political science, ecology, and biomedical research (Eubank 2016; Gertler et al. 2018; Hardwicke et al. 2018; Wood et al. 2018; Chang and Li 2022; Trisovic et al. 2022; Brodeur et al. 2024; Pérignon et al. 2024; Kambouris et al. 2024; Miske et al. 2026). These studies reveal that reproducibility varies considerably between scientific fields and between studies, but in almost every assessment conducted, a substantial proportion of published results cannot be reproduced from their underlying materials. A summary of the key findings of these studies is provided in Supplementary Information 1.</p>
+<p>Efforts to promote open science in conservation date back several years yet remain concentrated in a small number of conservation journals. The Transparency and Openness Promotion (TOP) Guidelines set out modular standards that journals, publishers and organisations can adopt to make their policies more aligned with open science principles (Nosek et al. 2015; Grant et al. 2026). The related field of ecology has engaged with them at scale. For example, The Ecological Society of America is a signatory at the society-level and requires data and code to be archived across the journals it publishes (ESA 2026). In conservation science, engagement with such policies have been on an individual journal basis, rather than society wide. Conservation Biology and Conservation Letters are both signatories to the TOP guidelines, as are a few other journals within the field (e.g., Nature Ecology &amp; Evolution and Biological Conservation) (Mellor et al. 2026), while the Society of Conservation Biology has made no equivalent commitment of its own. Conservation Biology has gone furthest in implementing open science practises and introduced registered reports and Open Science badges in 2019 and 2021 respectively (Parker et al. 2019; Jarrad et al. 2021). Despite these developments, there has not yet been an assessment of the reproducibility of research published in the field of conservation.</p>
+<p>Here we focus on quantitative impact evaluations in conservation science, an area where there is growing focus on the generation and use of robust evidence (Ferraro and Pattanayak 2006; Jones and Shreedhar 2024; Caruana et al. 2026a, in-press). Impact evaluations require somewhat arbitrary decisions to turn a dataset into an estimand of a treatment&#x27;s effect (Ferraro and Hanauer 2014; Desbureaux 2021). The ability of readers to reproduce an analysis and scrutinize those decisions is therefore crucial to both the development of the field, and to ensure that the best available evidence informs policy and practice. Drawing on a set of studies assessing the impact of protected areas on a wide range of outcomes globally, identified through a systematic review (Caruana et al. 2026a, in-press), we first assess data and code sharing practices among these studies, as what can be assessed for reproducibility is determined by what authors make available. Where materials were available, or could be obtained from the authors on request, we re-ran the original analyses ourselves to determine whether the reported results in each paper could be reproduced. Finally, we explore whether sharing practices and reproducibility have any associations with the policies journals employ, their publishers or journal rankings.</p>
+<h3>2. METHODS</h3>
+<p>&gt;METHODS</p>
+<h3>2.1. Systematic review dataset and refinement</h3>
+<p>Our dataset comes from a recent systematic review of protected area impact evaluations globally (Caruana et al. 2026a, in-press). That review identified all such evaluations published between 2006 and 2026 to assess trends in the use of study designs and to identify areas for improvement. The authors identified 614 studies in total, of which 308 used a causal identification strategy which are the studies of interest for this study. We focus on these studies as they use complex statistical methods to construct the counterfactuals required to causally attribute an observed outcome to the designation of protected areas. These studies span two decades, however, and from a practical perspective, data and code accessibility decrease over time as researchers change affiliations or careers, making older data increasingly difficult to obtain. There is no universal standard for how long data and code should be retained after publication, and requirements differ between institutions, publishers, funders, and journals. The TOP guidelines do not set a fixed retention period and instead encourage authors to share their materials on trusted repositories (Grant et al. 2026). Earlier policies were more explicit, with the journal Science requiring data being retained for at least five years following publication (Stodden et al. 2018). We therefore restricted the dataset to articles published in the last five years (2021 -2026), leaving 164 studies Figure 1:A. This window has the advantage of capturing contemporary practice which has been shaped by initiatives such as the founding of the Open Science Framework in 2013 (Center for Open Science 2025a) and prominent calls for greater transparency within ecology (Mislan et al. 2016; Culina et al. 2020). The 308 studies using causal identification strategies to estimate the impact of protected areas on any outcome of interest (Caruana et al. 2026a, in-press), were filtered to 164 studies published from 2021 onwards, and then further reduced to 153 after excluding non-peer-reviewed papers and those with prior contact between the authors and the first author (n = 11). (B) The studies were individually assessed and classified as having data and code publicly accessible (n = 26) or not (n = 127). After excluding studies which explicitly stated that data were confidential (n = 4), the remaining 123 studies were contacted, of which 18 shared their data and code (see Figure 2). (C) The 44 studies with data and code proceeded to the reproducibility analysis. First, we identified the total number of claims on the effectiveness of protected areas across these 44 studies (n = 179). Each claim was assigned one of five labels: precisely reproducible (n = 70), approximately reproducible (n = 17), non-reproducible (n = 67), materials insufficient (n = 11), or not assessed (n = 14) (refer to Table 2 for label definitions). Fractional weightings of the claims were aggregated at the paper-level and are reported in Figure 3.</p>
+<h3>2.2. Data &amp; Code sharing assessment methodology</h3>
+<p>We first assessed each of the 164 studies and documented whether data and code were publicly available, and where they were not, whether a data available statement had been provided. We treated data as available only when an archived version of the dataset could be located. We then excluded 11 studies from either because they had not been peer-reviewed (e.g., thesis and preprints) or because of a risk of bias arising from prior contact between the authors, which would make any response difficult to attribute to the data sharing request itself. This left 153 studies (Figure 1:A), of which 127 had either data, code, or both missing. Four of these studies explicitly stated data was confidential and thus were not contacted. This left 123 studies to be contacted via our survey (Figure 1:B).</p>
+<p>Each study was classified according to the extent to which data and code were available (Table 1) (Miske et al. 2026). Only studies for which both data and analytical code were obtained, whether thanks to public archive or on request, proceeded to the reproducibility assessment (Figure 1:C). These correspond to the first two labels in Table 1. An archived copy of the data was provided on request, and the analytical code was either publicly available or provided alongside the data.</p>
+<h3>Data obtained, code unavailable</h3>
+<p>Data open, code unavailable An archived copy of the data was publicly available, but the analytical code was neither publicly available nor provided on request. Data shared directly, code unavailable An archived copy of the data was provided on request. But the analytical code was neither publicly available nor provided.</p>
+<h3>Data restricted, code available</h3>
+<p>The data could not be shared due to restrictions, such as confidentiality agreements, but the analytical code was publicly available or provided on request.</p>
+<h3>Data restricted or unavailable</h3>
+<p>Data restricted, code unavailable</p>
+<p>The data and the analytical code could not be shared due to restrictions.</p>
+<h3>Data unavailable, code available</h3>
+<p>The data could not be provided for reasons other than formal restrictions, including loss or inability to locate the files, but the analytical code was publicly available or provided on request.</p>
+<h3>Nothing obtained Neither data nor code available</h3>
+<p>Neither data nor code were publicly available or obtained. This includes authors who did not respond, those who responded without providing materials and those who declined the request.</p>
+<p>To characterize the timing of the author responses, we fitted Kaplan-Meier survival curves (Therneau et al. 2026) to the correspondence data. Time was measured in days from the initial request. We fitted two curves: (i) the first treating any reply as the event of interest; and (ii) the second treating the sharing of data, code, or both as the event. Response and data sharing proportions are reported relative to the 123 studies contacted, with 95% confidence intervals calculated using the Wilson interval method.</p>
+<h3>2.3. Reproducibility assessment methodology</h3>
+<p>In total, 44 papers proceeded to the reproducibility assessment: 26 with data and code already publicly available, and 18 shared with us on request (Figure 1:B). To make our reproducibility assessment comparable with those in other fields, we followed the methodology of Miske et al. (2026), with minor alterations. For each of the 44 studies, we first extracted every claim in the paper concerning the effectiveness of protected areas, since papers commonly report multiple findings. We identified these claims from the published paper before any materials were examined, so that the set of claims assessed did not depend on what the author had made available (Figure 1:C). We then ran the authors&#x27; code on their data and compared the output with the values reported in the paper. Additional details on software and hardware used for reproduction are available in Supplementary Information 2. Each claim was assigned to one of five labels that are defined in Table 2 below.</p>
+<p>Table 2. Classification of reproducibility (for those studies where data and code were obtained)</p>
+<h3>Claim label Definition</h3>
+<h3>Precisely reproducible</h3>
+<p>The value we obtained is identical to the reported value in the paper for this specific claim. Approximately reproducible</p>
+<p>The value we obtained falls within 15% of the value reported in the paper, and the difference does not alter the interpretation of the finding.</p>
+<h3>Non-reproducible</h3>
+<p>The reported value could not be reproduced, either because the code would not run or because the value we obtained differed by more than 15%.</p>
+<h3>Materials insufficient</h3>
+<p>Despite the claim that data and code is publicly available, the claim could not be assessed because the data and code supplied did not cover it the claim. Not assessed</p>
+<p>We did not attempt to reproduce the results because of practical constraints.</p>
+<p>Instances included models which required over a week of computational run time, or datasets that exceeded two terabytes of storage and could not easily be shared. Claims labelled as not assessed were omitted from the reproducibility assessment results.</p>
+<p>After all the claims were labelled, each claim was weighted by the inverse of the number of claims in its paper (Miske et al. 2026). Each paper therefore contributes one unit of weight in total, regardless of how many claims it reports, and that weight is divided across the labels its claims received. For example, a paper with four claims, three of which were precisely reproducible and one which was not, contributes 0.75 to the former and 0.25 to the latter. Summing up these contributions across papers produces paper-level counts that are not whole numbers. Following the previous example, a second paper contributing 0.4 to precise reproducibility would bring the total for that label to 1.15 of the two papers assessed. The decimal therefore reflects papers that reproduced in part, rather than describing any individual paper. This avoids reducing a paper to a single label, which would discard information where claims within a paper differ, and prevents papers reporting many claims from exerting disproportionate influence on paper-level estimates. The weights were aggregates across papers and are reported in our results. A schematic of the reproducibility assessment protocol is provided in Supplementary Information 2. Additionally, we estimated the confidence intervals using a simple clustered bootstrap. The 95% CIs are estimated at the 2.5 and 97.5 percentile of the bootstrapped sample distribution, using 1,000 bootstrap iterations, identical to those by Miske et al. (2026).</p>
+<h3>2.4. Exploratory analysis of journal policies, publishers and ranking methodology</h3>
+<p>Journal policies on Open Science vary across conservation science. We therefore examined three characteristics of the 71 journals in which the 153 studies in our samples were published: (i) their data and code sharing policies; (ii) their publishers; and (iii) their rank on a composite of bibliometric indicators. These are reported alongside our data sharing and reproducibility findings.</p>
+<p>Data and code sharing policies were classified following Culina et al. (2020) as either (i) Mandatory; (ii) Mandatory/Encouraged; (iii) Encouraged or (iv) No mention. The intermediate category Mandatory/Encouraged accommodates policy language falling between a requirement and recommendation. An example of such policy is Wiley&#x27;s Data sharing policy (Wiley &amp; Sons Inc. 2026), followed by the journal Conservation Biology, which states that data sharing is &quot;expected&quot;. Policies were recorded as stated in 2026, and an archived version of every journal&#x27;s policy is available in Caruana et al. (2026b). We also recorded the publisher of each journal, and whether studies carrying an explicit data availability statement had made their data available.</p>
+<p>To rank the journals, we used the composite ranking methodology developed by Bradshaw and Brook (2016), which averages ranks across five metrics: (i) Google Scholar&#x27;s h-index and five-year h-index; (ii) Clarivate&#x27;s impact factor and five-year impact factor; (iii) Immediacy index; (iv) Source-normalized impact per paper; and (v) SCImago journal rank. The values were taken for 2025 from Clarivate&#x27;s journal citation reports using institutional access from the University of Oxford, Google scholar, the Center for Science and Technology Studies at Leiden University and SCImago (see Supplementary Information 2 for a table of sources). Journals were ranked and grouped into quartiles.</p>
+<h3>2.5. Ethics statement</h3>
+<p>Publicly labelling individual studies as irreproducible carries a risk of unintended reputational harm to the authors and the organizations involved. To minimize this risk, while the underlying list of the 308 studies included in our analysis is public, and the full analysis was made available during review to the editor and reviewers, we have anonymised the analysis presented here. This approach was approved by the University of Oxford&#x27;s Medical Sciences Interdivisional Research Ethics Committee (MS IDREC) under the Reference ID 2541798.</p>
+<p>3. RESULTS</p>
+<h3>3.1. Author data sharing practices</h3>
+<p>Across the 308 studies published between 2006 and 2026, 32 (10.4%) had both an archived dataset and their respective analytical code publicly available, of which 26 were published in the last five years (Figure 2:A). Within our sample of 153 studies published since 2021, this represents 17%. Four studies (3.2%) stated that the data used in their analysis was confidential and were not contacted. Of the remaining 123 studies whose material were not publicly available, 58 corresponding authors responded to our request within four weeks (47.2%, 95% CI = 38.6 -55.9%), and 18 shared the files necessary for reproduction (14.6%, 95% CI = 9.5 -21.9%) (Figure 2 Authors who had made a statement saying that data are available on request were no more likely to share data when approached than those who had not. Of the 57 studies which carried such a statement, 7 (12.3%) provided the necessary materials, compared with 10 of 43 studies (23.3%) which had no statement (Table 3). Among the authors who responded to our request but did not share, the most common reasons given were a lack of permissions or rights to share the data (n = 8), the content being sensitive or confidential (n = 6) and a lack of available time (n = 2). Full counts for each data sharing label together with the reasons given are provided in Supplementary Information 2.</p>
+<h3>3.2. Reproducibility results</h3>
+<p>We extracted 179 claims from the 44 studies for which materials were available, with a mean of 4.1 claims per paper (ranging from 1-9 per paper). One paper was excluded from the weighted analysis because we had insufficient computation memory to run their model, leaving 43 papers in the weighted analysis. After fractional weighting at the paper-level, we observed precise reproducibility for 17.1 papers (39.7%, 95% CI = 27.5 -51.2%) and approximate reproducibility for 4.3 papers (9.9%, 95% CI = 4.9 -15.2%) (Figure 3). A further 18.7 papers could not be reproduced (43.4%, 95% CI = 29.9 -56.9%) and 3.0 papers did not have sufficient material in their data or code to allow a reproduction attempt (7%, 95% CI = 0 -16.3%). Taken together, 21.3 papers were either precisely or approximately reproducible (49.6%, 95% CI = 35.7 -62.9%). This figure describes the 43 papers we were able to assess, therefore, across all 153 studies in the sample, only 13.9% were either precisely or approximately reproducible. Among claims that were only approximately reproduced, the most common causes were the absence of a random seed in the original code, which meant that analyses returned slightly different values on every run (n = 9) and discrepancies in the reported sample sizes (n = 6). For claims that could not be reproduced, the most common causes were missing code or data files (n = 29), and missing variables within datasets provided, such as an absent column (n = 22). Exact counts and an accompanying figure are available in Supplementary Information 2.</p>
+<h3>3.3. Data sharing and reproducibility by journal characteristics</h3>
+<p>Most of the high-ranked journals had mandatory data and code sharing requirements, while journals with no formal policy appeared in the lower-half of our rankings. Our sample of 153 papers was published across 71 scientific journals.</p>
+<p>Categorizing these journals by their data and code sharing policies, 13 had mandatory policies (18.3%), 30 had policies classified as in-between mandatory and encouraged (e.g., &#x27;expected&#x27;) (42.3%), 22 encouraged sharing without requiring it (31%) and 6 had no formal policy (8.5%). Journal metrics were collected for 2025, and the resulting ranking are shown in Figure 4. We then compared data sharing practices and reproducibility outcomes across journal policies, publishers and journal rankings (Figure 5). Studies published in journals with mandatory data sharing policies had data and code available more often than those published elsewhere, with 71.5% of studies in the mandatory category having either archived data and code publicly available or made available on request (Figure 5:B). Reproducibility outcomes showed no equivalent gradient (Figure 5:C). Data sharing practices also differed by publishers: 68.8% of studies published by the Nature Portfolio (n = 16) and 62.5% of those published by the American Association for the Advancement of Science (AAAS) had data and code publicly available. In contrast, 17.4% of those published by Elsevier, the largest publisher in our sample (n = 69), had data and code publicly available or made available on request (Figure 5:E).</p>
+<p>Journal rankings also corresponded to differences in data sharing practices, from 40.4% in the top quartile to 9% in the bottom (Figure 5:H). In neither case did the data sharing practices of publishers or a journal&#x27;s ranking quartiles correspond to higher reproducibility rates (Figure 5:F &amp; I) 4. DISCUSSION</p>
+<p>A reader that wishes to reproduce a published estimate of protected area effectiveness will, in most cases, be unable to do so. Only 13.9% of the 153 studies in our sample could be precisely or approximately reproduced. Of the 44 studies for which we could obtain the materials, roughly half could be reproduced, which is below the rates reported in the social and behavioural sciences (Miske et al. 2026). The presence of a data availability statement tells a reader very little about whether the materials of a study can be obtained. The ineffectiveness of these statements has been well documented in other fields such as psychology, ecology and the social sciences (Tedersoo et al. 2021; Hussey 2025; Dunić and Vilibić 2026) and is confirmed by our study. Most authors we contacted did not provide the files necessary for reproduction. Half of the studies in our sample carried an explicit data availability statement, and sharing in that group was lower than those studies with no statement.</p>
+<p>The ability to reproduce a result does not establish whether it is valid, but reproducibility is key for assessing the credibility of a quantitative claim (Nuijten et al. 2018; Nosek et al. 2026). A precisely reported estimate may still rest upon a confounded study design or prove sensitive to analytical choices the authors made (Desbureaux 2021). Caruana et al. (2026a, in-press) show that impact evaluations in this literature rarely test the sensitivity of their estimates to unobserved confounding. In addition, evidence from Ecology more broadly suggests that published effect sizes are commonly exaggerated (Kimmel et al. 2023). Reproducibility allows such issues to be identified.</p>
+<h3>4.1. What changes could the conservation science community make to improve reproducibility?</h3>
+<p>Verifying that the materials behind a published paper are available, and the findings reproducible, is not currently a routine part of publishing in conservation science, and making it so will require widespread cultural change. Publishers, research institutions, funders, and researchers each have a part to play (Munafò et al. 2017). Below we describe actions each group could take.</p>
+<p>Publishers have an important role to play. Our findings show that data and code sharing (although not reproducibility) was highest among studies published in journals mandating data and code sharing. Some conservation journals have developed clear policies, such as Conservation Biology&#x27;s adoption of Open Science badges in 2021 (Jarrad et al. 2021). However policies alone do not change outcomes. Scientific journals can appoint data editors to their editorial boards, whose role is to ensure that archived data and code run as submitted (Pick et al. 2025). Journals such as Ecology Letters and Proceedings of the Royal Society: B have implemented such policies (Thrall et al. 2023; Barrett 2024), with measurable improvements in data sharing compliance at the submission stage (Ivimey-Cook et al. 2025). Data editors improve the quality of the archived data and code, which in turn has been associated with higher citation rates for the original authors (Christensen et al. 2019; Maitner et al. 2024). The role also offers early-career researchers a route into editorial work. Guidelines for establishing such an editorial role exist (Pick et al. 2025; Grant et al. 2026) making wider application by journals straight forward. When a journal cannot support such a role, external verification could be an alternative. In economics and finance, the non-profit Certification Agency for Scientific Code and Data (CASCAD; https://www.cascad.tech/) verifies the reproducibility of studies on the authors&#x27; behalf and issues a certificate that leading journals accept as a pre-publication check (Pérignon et al. 2024).</p>
+<p>Academic institutions such as universities and research institutes shape how researchers are trained. Formal training in data management, version control and open science practices is rarely part of the core curriculum in graduate education (Kohrs et al. 2023). This leaves researchers attempting to fulfil publisher and funder requirements using skills they were never formally taught. Respondents to a recent survey identified training and support among the approaches most likely to improve the adoption of open science (Pennington et al. 2026). Institutions could therefore incorporate such training into course curricula and could require the adoption of open science practices in undergraduate and graduate thesis, giving students practical experiences before they begin independent research (Kohrs et al. 2023).</p>
+<p>Institutions can also change the incentive structures operating within their recruitment and promotion panels (Pennington et al. 2026). These panels generally rely on three main metrics; number of publications, citation counts and publications in high impact factor journals (DG-RTD 2021). Such criteria do not incentivize effort going into responding to data sharing requests and data and code management. Institutions could adopt frameworks set out by initiatives such as the Coalition for Advancing Research Assessment (CoARA; https://www.coara.org/) and the Declaration on Research Assessment (DORA; https://sfdora.org/), which broaden assessment criteria and give recognition to researchers who adopt open science practices in their work (Kohrs et al. 2023). Institutions could further facilitate community building around open science through journal clubs and coding groups. The Society for Open, Reliable, and Transparent Ecology and Evolutionary biology (SORTEE; https://sortee.org/) is welcoming to conservation scientists interested in this area.</p>
+<p>Funders can make data sharing a condition of their grants. Some funders already have such requirements in place. Funders such as the United Kingdom&#x27;s Biodiversity Challenge Funds do have clear requirements on data sharing (DEFRA 2026), however the extent to which such policies translate in true data sharing is unclear and has not been systematically assessed.</p>
+<p>Researchers themselves of course have a clear role to play and can plan for data management from the inception of a study, preparing the materials for publication rather than only considering data sharing once a paper is accepted. The cost of doing so is lowest at the point the analysis is being conducted, when the structure of the data and the logic of the code are still clear to the person who wrote them. Guidelines for data and code quality control already exist and can be immediately incorporated by researchers (Pick et al. 2025). Following these guidelines also requires data and code to adhere to the FAIR guiding principles, which require data and code to be findable through persistent digital object identifier, accessible through data repositories (e.g., Zenodo, Figshare and Dryad), interoperable through the use of non-propriety formats and reusable through clear documentation with an adequate license (Wilkinson et al. 2016). Research involving indigenous or local communities can also draw from the CARE Principles, which are a set of complementary expectations around collective benefit, authority to control responsibility and ethics (Carroll et al. 2020).</p>
+<h3>4.2. Barriers to data sharing and reproducibility</h3>
+<p>There are a series of well recognized barriers to data sharing and reproducibility. Below builds on the list presented in Gomes et al. (2022), with a particular emphasis on the context in which conservation science operates.</p>
+<p>The first is data confidentiality and ethics. Conservation science operates in an interdisciplinary landscape and often in partnership with local communities. There is a duty to ensure that the welfare of participants are protected and that research does not cause them harm (Brittain et al. 2020). There may be justified reasons that some data cannot be made public. Such limitations do not mean, however, that data cannot be shared responsibly. Tools are being developed in other fields to limit the risk of re-identification to permit responsible data sharing (Morehouse et al. 2025), but such tools might not work in conservation science&#x27;s context. For instance, limiting the risk of re-identification through anonymisation could still negatively impact communities at the population-level (e.g., stigmatized or targeted for stricter enforcement) (St. John et al. 2016). Clearer reporting of what is and is not sharable would help to make conservation science more transparent.</p>
+<p>The second concern is scooping, the risk that openly available data will be analysed and published by others before the data generators have finished with it (Laine 2017). This is a fairness issue, but also has implications for the sustainability of data generation. Journals could reduce the risk by offering a dedicated dataset publication type (Acevedo et al. 2026), so that sharing produces a citable output of its own. Researchers can also place an embargo on availability of datasets. Data repositories such as Zenodo allow researchers to specify embargo times which automatically release datasets once exceeded. However, this is a reasonable concern.</p>
+<p>A related concern surrounds the use of Large Language Models to mass produce papers that are poorly designed but built on real, openly accessible data (Naddaf 2025; Spick et al. 2026). There has been an explosion of such papers in medicine (Spick et al. 2026), where they often rely on inappropriate study designs and report false discoveries (Suchak et al. 2025). Whether the same threat is occurring in conservation science has not been examined. Journals can take a proactive approach by requiring authors of secondary analyses using publicly available data to complete a mandatory reporting framework, which covers the novelty of a study, its statistical rigor and the transparent disclosure of any AI-tools (e.g., see Rudan et al. (2025)).</p>
+<p>The fourth concern is rights and permissions. Many of the studies we assessed, drew on third-party data that the authors had no permission to redistribute in raw form. These are practical restrictions and they likely explained why some authors provided data tables with links to the original sources rather than the data themselves. Links are useful, but are not a durable means of preservation, since websites and URLs change and break for many reasons (a phenomena referred to as link rot) (Hennessey and Ge 2013; Klein et al. 2014; Król and Zdonek 2020). When raw data cannot be shared, authors could deposit the processed dataset underlying their analysis in an accessible format, which would allow others to build on the work without redistributing the source material. At the very least, authors can be explicit about what the restrictions are, provide clearer documentation on how said data is to be downloaded, processed and where it should be used within their analysis.</p>
+<p>The fifth concern is nervousness from authors about the quality of their code (Gomes et al. 2022). Conservation scientists are rarely formally trained as programmers, and most learn to code as a practical necessity alongside their work. Releasing code written in such conditions can feel like an invitation to be judged on a skill one was never formally taught (Hampton et al. 2015). One practical approach is through staged disclosures. Researchers can first share their data and code with other researchers within their research group as an informal peer-review, then with the reviewer and editors of the journal they submit too, and only then publicly.</p>
+<p>Currently, the majority of impact evaluations in conservation do not make their materials openly accessible nor are they reproducible, however this need not remain the case.</p>
+<p>There has been rapid progress in other fields (ecology, economics and psychology) and journal policies in conservation are advancing. Whether the conservation literature becomes properly reproducible depends largely on what publishers, funders and institutions choose to require or incentivize. It also rests on what individual researchers choose to do. On this, Barnes (2010, p. 753) remains right: &quot;. . . if your code is good enough to do the job, then it is good enough to release -and releasing it will help your research and your field.&quot; with an AMD Ryzen 5 7600X processor and 32 GB of DDR5 memory, running Windows 10 Version 22H2. Assessments were divided between the two devices, with computationally intensive models run on the desktop. Such instances were noted in the annotated code of some studies. Both machines ran the same version of R and R-packages. 3.2. Software 3.2.1. R and development environment Analyses were run in R 4.6.1 on both devices. The primary integrated development environment (IDE) was Positron (version 2026.02.0, build 139), an IDE developed by Posit on the foundations of Visual Code Studio (https://positron.posit.co/). On a small number of occasions, packages that failed to load or function correctly in Positron ran without issue in RStudio. Where any such problem arose, we re-ran the assessment in RStudio (2024.12.1, build 563) before reporting an outcome, so that no claim was labelled non-reproducible based on a fault in the development environment.</p>
+<p>Where authors supplied materials specifying a project setup or package environment, such as an R project file or a renv lockfile, these were respected. In most cases the materials provided consisted of a spreadsheet and one or more r-scripts.</p>
+<p>For R packages, we installed the current version at the time of running each script. We recognize that package updates can alter code behavior and, in principle, results. However, it is important to note that most studies did not report the package versions used, so the environment to be reconstructed was unspecified. In addition, claims that could not be reproduced were generally traced to more fundamental problems, such as missing data or incomplete code, rather than to package versions. Nevertheless, in Supplementary Table 3 we list all R packages installed on both machines with their respective versions. Not all listed packages were necessarily used in these assessments.</p>
+<p>3.2.2. Stata Stata code was run only on the laptop due to licensing restrictions. The version installed was StataNow/BE 19.5, licensed through the University of Oxford. 3.2.3. MATLAB MATLAB code was run only on the laptop and was used for one study. The version installed was MATLAB R2026a Update 4 (26.1.0.3312084), using institutional access from the University of Oxford. Supplementary Table 3. R packages and their versions Package Version Package Version Package Version abind 1.4-8 ape 5.8-1 arg 0.2.1 arkdb 0.0.19 arm 1.15-3 askpass 1.2.1 backports 1.5.1 base 4.6.1 base64enc 0.1-6 bayesplot 1.15.0 bayestestR 0.18.1 betareg 3.2-5 BH 1.90.0-1 bit 4.6.0 bit64 4.8.2 bitops 1.1-0 blob 1.3.0 boot 1.3-32 bridgesampling 1.2-1 brms 2.23.0 Brobdingnag 1.2-9 broom 1.0.13 bslib 0.12.0 cachem 1.1.0 callr 3.8.0 car 3.1-5 carData 3.0-6 caret 7.0-1 cellranger 1.1.0 checkmate 2.3.4 chk 0.10.0 class 7.3-23 classInt 0.4-11 cli 3.6.6 clipr 0.8.1 clock 0.7.4 cluster 2.1.8.2 cmdstanr 0.8.0 cobalt 5.0.0 coda 0.19-4.1 codetools 0.2-20 colorspace 2.1-3 colourpicker 1.3.0 commonmark 2.0.0 compiler 4.6.1 conflicted 1.2.0 corrplot 0.95 cowplot 1.2.0 cpp11 0.5.5 crayon 1.5.3 crosstalk 1.2.2 curl 7.1.0 data.table 1.18.4 datasets 4.6.1 datawizard 1.3.1 DBI 1.3.0 dbplyr 2.6.0 deldir 2.0-4 dendextend 1.19.1 Deriv 4.3.0 desc 1.4.3 diagram 1.6.5 DiceKriging 1.6.1 dichromat 2.0-1 digest 0.6.39 distributional 0.8.1 doBy 4.7.2 doFuture 1.3.0 doParallel 1.0.17 doRNG 1.8.6.3 dplyr 1.2.1 dreamerr 1.5.0 DT 0.34.0 dtplyr 1.3.3 duckdb 1.5.5 duckdbfs 0.1.2 dygraphs 1.1.1.6 e1071 1.7-17 effectsize 1.0.3 ellipse 0.5.0 emmeans 2.0.4 estimability 2.0.0 estimatr 1.0.6 evaluate 1.0.5 exactextractr 0.10.1 extrafont 0.2 extrafontdb 1.1 factoextra 2.2.0 FactoMineR 2.16 farver 2.1.2 fastmap 1.2.0 fect 2.4.5 FishLife 3.1.0 fixest 0.14.2 flashClust 1.1-4 flexmix 2.3-20 flextable 0.10.0 fontawesome 0.5.3 fontBitstreamVera 0.1.1 fontLiberation 0.1.0 fontquiver 0.2.1 forcats 1.0.1 foreach 1.5.2 forecast 9.0.2 foreign 0.8-91 Formula 1.2-6 fracdiff 1.5-4 fs 2.1.0 furrr 0.4.0 future 1.75.0 future.apply 1.20.2 gargle 1.6.1 gbm 2.3.1 gdtools 0.5.1 generics 0.1.4 geosphere 1.6-8 GGally 2.4.0 Supplementary Table 3 continued on next page Supplementary Table 3 (continued) Package Version Package Version Package Version gganimate 1.0.11 ggeffects 2.3.2 ggfittext 0.10.4 ggmap 4.0.2 ggplot2 4.0.3 ggpubr 1.0.0 ggrepel 0.9.8 ggridges 0.5.7 ggsci 5.2.0 ggsignif 0.6.4 ggstats 0.13.0 ggtext 0.1.2 gh 1.6.1 gitcreds 0.1.2 globals 0.19.1 glue 1.8.1 googledrive 2.1.2 googlesheets4 1.1.2 gower 1.0.2 graphics 4.6.1 grDevices 4.6.1 grf 2.6.1 grid 4.6.1 gridBase 0.4-7 gridExtra 2.3.1 gridGraphics 0.5-1 gridtext 0.1.6 gsynth 1.4.0 gtable 0.3.6 gtools 3.9.5 hardhat 1.4.3 haven 2.5.5 here 1.0.2 highr 0.12 hms 1.1.4 hrbrthemes 0.9.3 htmltools 0.5.9 htmlwidgets 1.6.4 httpuv 1.6.17 httr 1.4.8 httr2 1.3.0 ids 1.0.1 igraph 2.3.3 ini 0.3.1 inline 0.3.21 insight 1.5.2 ipred 0.9-15 irlba 2.3.7 isoband 0.3.0 iterators 1.0.14 jagsUI 1.6.3 janitor 2.2.1 jpeg 0.1-11 jquerylib 0.1.4 jsonlite 2.0.0 kableExtra 1.4.1 kernlab 0.9-33 KernSmooth 2.23-26 knitr 1.51 labeling 0.4.3 later 1.4.8 lattice 0.22-9 lava 1.9.2 lazyeval 0.2.3 leaps 3.2 lifecycle 1.0.5 listenv 1.0.0 litedown 0.1 lme4 2.0-6 lmtest 0.9-40 loo 2.10.1 lpSolve 5.6.23 lubridate 1.9.5 magrittr 2.0.5 mapproj 1.2.12 maps 3.4.3 marginaleffects 1.0.0 markdown 2 MASS 7.3-65 Matching 4.10-15 MatchIt 4.7.2 mathjaxr 2.0-0 Matrix 1.7-5 MatrixModels 0.5-4 matrixStats 1.5.0 memoise 2.0.1 metadat 1.6-0 metafor 5.0-1 methods 4.6.1 mfx 1.2-4 mgcv 1.9-4 mi 1.3.1 mime 0.13 miniUI 0.1.2 minqa 1.2.8 misc3d 0.9-2 ModelMetrics 1.2.2.2 modelr 0.1.11 modelsummary 2.6.0 modeltools 0.2-24 moranfast 1 multcompView 0.1-12 mvtnorm 1.4-2 nleqslv 3.3.7 nlme 3.1-169 nloptr 2.2.1 nnet 7.3-20 numDeriv 2016.8-1.1 officer 0.7.6 openssl 2.4.2 optimx 2025-4.9 otel 0.2.0 pals 1.1 panelView 1.3.1 parallel 4.6.1 parallelly 1.48.0 parameters 0.29.2 patchwork 1.3.2 pbapply 1.7-4 pbkrtest 0.5.5 pdp 0.8.3 performance 0.17.1 pillar 1.11.1 Supplementary Table 3 continued on next page</p>
+<p>ACKNOWLEDGMENTS A.C. thanks the Clarendon Fund, Oxford-NaturalMotion Scholarship and the Hertford College Graduate Scholarship for funding this research. J.P.G.J. thanks the Prince Bernhard Chair Foundation.</p>
+<p>This document is part of &quot;The reproducibility of impact evaluations in Conservation Science&quot; by Caruana, A, Jones, J. P. G. and Bull, J.W.</p>
+<p>&quot;The reproducibility of impact evaluations in Conservation Science&quot; by Caruana, A, Jones, J. P. G. and Bull, J.W.</p>
+<h3>DATA AVAILABILITY</h3>
+<p>This manuscript&#x27;s data, code and project files are all publicly available on Zenodo (Caruana et al. 2026b).</p>
+<h3>CONFLICT OF INTEREST DECLARATION</h3>
+<p>We declare we have no competing interests.</p>
+<h3>ARTIFICIAL INTELLIGENCE TOOL USE DISCLOSURE</h3>
+<p>Claude Opus-5 was used to assist in proofreading, data analysis and troubleshooting issues encountered during the reproducibility assessments. No privately shared data or code was shared or uploaded in the model to respect confidentiality.</p>
+<p>AUTHOR CONTRIBUTIONS Alex Caruana: Conceptualization, Data curation, Formal analysis, Funding acquisition, Investigation, Methodology, Project administration, Resources, Software, Validation, Visualization, Writing -Original Draft, Writing -Review &amp; Editing; Julia P. G. Jones: Conceptualization, Funding acquisition, Investigation, Methodology, Supervision, Validation, Visualization, Writing -Review &amp; Editing; Joseph W. Bull: Conceptualization, Funding acquisition, Investigation, Methodology, Supervision, Validation, Visualization, Writing -Review &amp; Editing</p>
+<h3>Supplementary Information for</h3>
+<p>The reproducibility of impact evaluations in Conservation Science by Caruana, A, Jones J.P.G., and Bull, J. W.</p>
+<h3>Supplementary Information 1</h3>
+<p>Summaries of past reproducibility studies</p>
+<h3>Supplementary Information 3 Additional Results</h3>
+<p>This document is part of &quot;The reproducibility of impact evaluations in Conservation Science&quot; by Caruana, A, Jones, J. P. G. and Bull, J.W.</p>
+<h3>SUPPLEMENTARY INFORMATION 1 -SUMMARIES OF PAST REPRODUCIBILITY STUDIES</h3>
+<p>Supplementary Table 1. Previous assessments of computational reproducibility across scientific fields.</p>
+<p>Study Field Period Key summary Eubank (2016) Political Science 2012 -2015 Assessed 24 empirical papers published in the Quarterly Journal of Political Science. Only 4 (16.7%) ran without modification, and 14 (58%) produced results differing from those reported in the paper. Gertler et al. (2018) Economics Up until 2016 Examined 203 articles across nine leading economics journals. The estimation code was the most provided material, however, it only ran in 40% of cases. Only 37% of studies could reproduce the final reported tables and figures. Hardwicke et al. (2018) Psychology 2014 -2017 Of the 35 articles the authors assessed, the outcomes were reproducible without author assistance in 11 articles (31%). Author assistance increased reproducibility by another 11 articles (31%), while 13 (37%) could not be reproduced even with assistance. Wood et al. (2018) Economics 2010 -2012, 2014 The authors requested materials from 109 articles. 59 authors declined, 15 provided incomplete material and 3 stated the data is propriety. Of the remaining 32 studies assessed, 27 produced comparable outcomes and 5 showed minor differences.</p>
+<h3>Chang and Li (2022)</h3>
+<p>Economics 2008 -2013 Assessed 67 papers from 13 journals. 33% of studies were replicated successfully (22 out of 67), which increased to 43% (29 out of 67) when the original authors aided. Excluding studies with confidential data or missing software, the overall figure is a 49% successful reproduction rate (29 out of 59).</p>
+<p>Trisovic et al. (2022) Multidisciplinary 2010 -2020 Examined 9,078 R scripts from 2,109 publicly available replication packages deposited in the Harvard Dataverse. 74% failed to execute, falling to 56% after automated code cleaning. Outputs were not compared with published results, so study assesses code execution than reproducibility (However, code execution is still critical for reproduction). Kambouris et al. (2024) Ecology &amp; Evolutionary Biology 2015 -2017 Assessed 177 meta-analyses, of which 15% shared both data and code. Depending on the stringency of what&#x27;s considered a &#x27;successful reproduction&#x27;, between 4.0% and 10.7% of all articles were reproducible, or between 26.9% and 73.1% of those for which materials were available. Brodeur et al. (2024) Economics 2022 -2024 Reported computational reproducibility for over 85% of 110 empirical studies. Supplementary Table 1 continued on next page Supplementary Table 1 (continued) Study Field Period Key summary Pérignon et al. (2024) Finance Unclear, c. 2020 -2021 Focusing on the assessment of 32 papers submitted to American Economic Association and Royal Economic Society journals, 30.3% could not be reproduced despite the journals&#x27; verification requirements. Miske et al. (2026) Multidisciplinary 2009 -2018 Assessed 600 papers across 62 journals. Data were available for 144 (24%). Of the 143 papers assessed, 105 papers (73.5%) were approximately or precisely reproducible. Precise reproducibility was reported for 76.6 papers (56.3%). SUPPLEMENTARY INFORMATION 2 -ADDITIONAL METHODOLOGY 1. EMAIL TEMPLATES 1.1. First-contact email If the authors published one paper: Dear [Corresponding Author], I am a doctorate student in the Department of Biology at the University of Oxford, and I have recently come across your publication [Full Title of Relevant Paper] in [Journal Name]. Could you kindly share the dataset you used and the code from your paper, as I am interested in reproducing the analysis. I am sure you are very busy, so I appreciate your cooperation. Sincerely, Alex Caruana If the authors published two papers or more: Dear [Corresponding Author], I am a doctorate student in the Department of Biology at the University of Oxford, and I have recently come across your publication [Full Title of Relevant Paper 1] in [Journal Name 1] and [Full Title of Relevant Paper 2] in [Journal Name 2]. Could you kindly share the dataset you used and the code from your paper, as I am interested in reproducing the analysis. I am sure you are very busy, so I appreciate your cooperation. Sincerely, Alex Caruana 1.2. Reminder email If the authors published one paper: Dear [Corresponding Author], I recently sent you an inquiry regarding your publication [Full Title of Relevant Paper] in [Journal Name]. I would like to access the dataset you used and the code from your paper. Could you kindly send me the associated files? Sincerely, Alex Caruana If the authors published two papers or more: Dear [Corresponding Author], I recently sent you an inquiry regarding your publications [Full Title of Relevant Paper 1] in [Journal Name 1] and [Full Title of Relevant Paper 2] in [Journal Name 2]. I would like to access the dataset you used and the code from your paper. Could you kindly send me the associated files? Sincerely, Alex Caruana 1.3. Additional details email Any author that responded asking for additional details had individually written responses, however they all broadly covered the same central important topics as in the template below: Dear [Corresponding Author], Thanks so much for responding! To be transparent about my intentions, I&#x27;m currently doing an interdisciplinary study on the state of data and code sharing practices in Conservation Science Impact Evaluations and their reproducibility, hence my original request.</p>
+<p>It is also worth mentioning that these emails, and any shared data and code are all confidential and won&#x27;t be shared further.</p>
+<p>[Tailored section based on specific questions asked by the relevant corresponding author.] Sincerely, Alex Caruana 2.</p>
+<p>JOURNAL METRIC SOURCES Supplementary Table 2. Journal metrics and their sources Company/Organization Journal Metric Sources Clarivate Number of publications Number of citations Impact factor (2025) Five-year impact factor Immediacy index https://clarivate.com/academia-government/scientific-and-academic-research/research-funding-analytics/journal-citation-reports/infographic/ Google h-index Five-year h-index https://scholar.google.com/citations?view_op=metrics_intro&amp;hl=en Leiden University Source-normalized impact per paper Impact per publication score https://www.journalindicators.com/ SCImago Lab/ SRG S.L SCImago journal rank https://www.scimagojr.com/journalrank.php 3. REPRODUCTION SOFTWARE &amp; HARDWARE 3.1. Hardware and operating environment Two machines were used for the reproducibility assessment. The first was a Dell Latitude 5500 laptop with an Intel Core Ultra 7 165U processor and 16 GB of DDR5 memory, running Windows 11 Enterprise. The second was a desktop 3.3</p>
+<h3>. Reproducibility methodology illustration</h3>
+<p>Supplementary Figure 1. Schematic of the reproducibility assessment protocol. This figure illustrates the methodology described in the main text. From the 44 studies for which both data and code were available (A), we extracted all claims relating to the effectiveness of protected areas (B). Each claim was assigned one of five reproducibility labels (C). Claims labelled &quot;Not assessed&quot; were then excluded, and each remaining claim in a paper was weighted by the inverse of the number of claims still in that paper, so that every paper contributes one unit of weight in total (D). These weights were aggregated across papers and are reported in the main manuscript (E). Panels D and E use a synthetic dataset of four studies for illustrative purposes.</p>
+<p>Supplementary</p>
+<h3>References</h3>
+<p>Acevedo, M., DiRenzo, G., Kandlikar, G., Picardi, S., and Ye, H. (2026). Data Papers 2.0: Reimagining the future of open science and reproducibility. Ecology, 107(6):e70434. https://doi.org/10.1002/ecy.70434.</p>
+<p>Allen, C. and Mehler, D. M. A. (2019). Open science challenges, benefits and tips in early career and beyond. PLOS Biology, 17(5):e3000246. https://doi.org/10.1371/journal.pbio.3000246.</p>
+<p>Arza, V. and Fressoli, M. (2017). Systematizing benefits of open science practices. Information Services and Use, 37(4):463-474. https://doi.org/10.3233/ISU-170861.</p>
+<p>Barnes, N. (2010). Publish your computer code: It is good enough. Nature, 467(7317):753-753. https://doi.org/10.1038/467753a.</p>
+<p>Barrett, S. C. H. (2024). Proceedings B 2023: The year in review. Proceedings of the Royal Society B: Biological Sciences, 291(2014):20232691. https://doi.org/10.1098/rspb.2023.2691.</p>
+<p>Borycz, J., Olendorf, R., Specht, A., Grant, B., Crowston, K., Tenopir, C., Allard, S., Rice, N. M., Hu, R., and Sandusky, R. J. (2023). Perceived benefits of open data are improving but scientists still lack resources, skills, and rewards. Humanities and Social Sciences Communications, 10(1):1-12. https://doi.org/10.1057/s41599-023-01831-7.</p>
+<p>Bradshaw, C. J. A. and Brook, B. W. (2016). How to Rank Journals. PLOS ONE, 11(3):e0149852. https://doi.org/10.1371/journal.pone.0149852.</p>
+<p>Brittain, S., Ibbett, H., de Lange, E., Dorward, L., Hoyte, S., Marino, A., Milner-Gulland, E. J., Newth, J., Rakotonarivo, S., Veríssimo, D., and Lewis, J. (2020). Ethical considerations when conservation research involves people. Conservation Biology, 34(4):925-933. https://doi.org/10.1111/cobi.13464.</p>
+<p>Brodeur, A., Mikola, D., and Cook, N. (2024). Mass Reproducibility and Replicability: A New Hope. SSRN Electronic Journal. https://doi.org/10.2139/ssrn.4790780.</p>
+<p>Carroll, S. R., Garba, I., Figueroa-Rodríguez, O. L., Holbrook, J., Lovett, R., Materechera, S., Parsons, M., Raseroka, K., Rodriguez-Lonebear, D., and Rowe, R. (2020). The CARE principles for indigenous data governance. Data science journal, 19(1):43-43. https://doi.org/10.5334/dsj-2020-043.</p>
+<p>Caruana, A., Bull, J. W., Ferraro, P. J., Wauchope, H. S., Christie, A. P., and Jones, J. P. G. (2026a). Still Money for Nothing? Two Decades of Empirical Evaluation of Conservation Investments.</p>
+<p>Caruana, A., Jones, J. P. G., and Bull, J. W. (2026b). The reproducibility of impact evaluations in Conservation Science [Dataset]. https://doi.org/10.5281/zenodo.25044540. Center for Open Science (2025a). Anniversary Timeline. https://www.cos.io/timeline. https://www.cos.io/timeline. Center for Open Science (2025b). TOP Guidelines. https://www.cos.io/initiatives/top-guidelines. https://www.cos.io/initiatives/top-guidelines.</p>
+<p>Chang, A. C. and Li, P. (2022). Is Economics Research Replicable? Sixty Published Papers From Thirteen Journals Say &quot;Often Not&quot;. Critical Finance Review, 11(1):185-206. https://doi.org/10.1561/104.00000053.</p>
+<p>Christensen, G., Dafoe, A., Miguel, E., Moore, D. A., and Rose, A. K. (2019). A study of the impact of data sharing on article citations using journal policies as a natural experiment. PloS one, 14(12):e0225883.</p>
+<p>Culina, A., van den Berg, I., Evans, S., and Sánchez-Tójar, A. (2020). Low availability of code in ecology: A call for urgent action. PLOS Biology, 18(7):e3000763. https://doi.org/10.1371/journal.pbio.3000763. DEFRA (2026). Darwin Initiative: Guidance Notes for Applicants. https://www.darwininitiative.org.uk/media/4wunuyhn/r32-darwin-initiative-guidance-may26-final.pdf.</p>
+<p>Desbureaux, S. (2021). Subjective modeling choices and the robustness of impact evaluations in conservation science. Conservation Biology, 35(5):1615-1626. https://doi.org/10.1111/cobi.13728.</p>
+<p>DG-RTD (2021). Towards a reform of the research assessment system: Scoping report. https://doi.org/10.2777/707440.</p>
+<p>Dunić, N. and Vilibić, I. (2026). Do data availability statements increase the sharing of research data? Research Integrity and Peer Review. https://doi.org/10.1186/s41073-026-00248-5.</p>
+<p>ESA (2026). Open Research. https://esa.org/publications/open-research/. https://esa.org/publications/open-research/.</p>
+<p>Eubank, N. (2016). Lessons from a Decade of Replications at the Quarterly Journal of Political Science. PS: Political Science &amp; Politics, 49(2):273-276. https://doi.org/10.1017/S1049096516000196.</p>
+<p>Ferraro, P. J. and Hanauer, M. M. (2014). Advances in Measuring the Environmental and Social Impacts of Environmental Programs. Annual Review of Environment and Resources, 39(Volume 39, 2014):495-517. https://doi.org/10.1146/annurev-environ-101813-013230.</p>
+<p>Ferraro, P. J. and Pattanayak, S. K. (2006). Money for Nothing? A Call for Empirical Evaluation of Biodiversity Conservation Investments. PLOS Biology, 4(4):e105. https://doi.org/10.1371/journal.pbio.0040105.</p>
+<p>Gertler, P., Galiani, S., and Romero, M. (2018). How to make replication the norm. Nature, 554(7693):417-419. https://doi.org/10.1038/d41586-018-02108-9.</p>
+<p>Gomes, D. G., Pottier, P., Crystal-Ornelas, R., Hudgins, E. J., Foroughirad, V., Sánchez-Reyes, L. L., Turba, R., Martinez, P. A., Moreau, D., and Bertram, M. G. (2022). Why don&#x27;t we share data and code? Perceived barriers and benefits to public archiving practices. Proceedings of the Royal Society B: Biological Sciences, 289(1987):20221113. https://doi.org/10.1098/rspb.2022.1113.</p>
+<p>Grant, S., Corker, K. S., Mellor, D., Stewart, S. L. K., Mayo-Wilson, E., Cashin, A. G., Lagisz, M., Moher, D., Umpierre, D., Barbour, V., Buck, S., Collins, G. S., Hazlett, H. F., Hrynaszkiewicz, I., Lee, C. J., Parker, T. H., Rethlefsen, M. L., Toomey, E., Nosek, B. A., and the TOP Advisory Board (2026). TOP 2025: An update to the Transparency and Openness Promotion Guidelines. Research Integrity and Peer Review, 11(1):40. https://doi.org/10.1186/s41073-026-00223-0.</p>
+<p>Hampton, S. E., Anderson, S. S., Bagby, S. C., Gries, C., Han, X., Hart, E. M., Jones, M. B., Lenhardt, W. C., MacDonald, A., Michener, W. K., Mudge, J., Pourmokhtarian, A., Schildhauer, M. P., Woo, K. H., and Zimmerman, N. (2015). The Tao of open science for ecology. Ecosphere, 6(7):art120. https://doi.org/10.1890/ES14-00402.1.</p>
+<p>Hardwicke, T. E., Mathur, M. B., MacDonald, K., Nilsonne, G., Banks, G. C., Kidwell, M. C., Hofelich Mohr, A., Clayton, E., Yoon, E. J., Henry Tessler, M., Lenne, R. L., Altman, S., Long, B., and Frank, M. C. (2018). Data availability, reusability, and analytic reproducibility: Evaluating the impact of a mandatory open data policy at the journal Cognition. Royal Society Open Science, 5(8):180448. https://doi.org/10.1098/rsos.180448.</p>
+<p>Hennessey, J. and Ge, S. X. (2013). A cross disciplinary study of link decay and the effectiveness of mitigation techniques. BMC bioinformatics, 14(Suppl 14):S5. https://doi.org/10.1186/1471-2105-14-s14-s5.</p>
+<p>Hussey, I. (2025). Data is not available upon request. Meta-Psychology, 9. https://doi.org/10.15626/MP.2023.4008.</p>
+<p>Huston, P., Edge, VL., and Bernier, E. (2019). Reaping the benefits of Open Data in public health. Canada Communicable Disease Report, 45(11):252-256. https://doi.org/10.14745/ccdr.v45i10a01.</p>
+<p>Ivimey-Cook, E. R., Sánchez-Tójar, A., Berberi, I., Culina, A., Roche, D. G., A. Almeida, R., Amin, B., Bairos-Novak, K. R., Balti, H., Bertram, M. G., Bliard, L., Byrne, I., Chan, Y.-C., Cioffi, W. R., Corbel, Q., Elsy, A. D., Florko, K. R. N., Gould, E., Grainger, M. J., Harshbarger, A. E., Hovstad, K. A., Martin, J. M., Martinig, A. R., Masoero, G., Moodie, I. R., Moreau, D., O&#x27;Dea, R. E., Paquet, M., Pick, J. L., Rizvi, T., Silva, I., Szabo, B., Takola, E., Thoré, E. S. J., Verberk, W. C. E. P., Windecker, S. M., Winter, G., Zajková, Z., Zeiss, R., and Moran, N. P. (2025). From policy to practice: Progress towards data-and code-sharing in ecology and evolution. Proceedings of the Royal Society B: Biological Sciences, 292(2055):20251394. https://doi.org/10.1098/rspb.2025.1394.</p>
+<p>Jarrad, F., Main, E., and Burgman, M. (2021). Increasing transparency through open science badges. Conservation Biology, 35(3):764-765. https://doi.org/10.1111/cobi.13735.</p>
+<p>Jones, J. P. G. and Shreedhar, G. (2024). The causal revolution in biodiversity conservation. Nature Human Behaviour, 8(7):1236-1239. https://doi.org/10.1038/s41562-024-01897-6.</p>
+<p>Kambouris, S., Wilkinson, D. P., Smith, E. T., and Fidler, F. (2024). Computationally reproducing results from meta-analyses in ecology and evolutionary biology using shared code and data. PLOS ONE, 19(3):e0300333. https://doi.org/10.1371/journal.pone.0300333.</p>
+<p>Kimmel, K., Avolio, M. L., and Ferraro, P. J. (2023). Empirical evidence of widespread exaggeration bias and selective reporting in ecology. Nature Ecology &amp; Evolution, 7(9):1525-1536. https://doi.org/10.1038/s41559-023-02144-3.</p>
+<p>Klein, M., Van de Sompel, H., Sanderson, R., Shankar, H., Balakireva, L., Zhou, K., and Tobin, R. (2014). Scholarly context not found: One in five articles suffers from reference rot. PloS one, 9(12):e115253. https://doi.org/10.1371/journal.pone.0115253.</p>
+<p>Kohrs, F. E., Auer, S., Bannach-Brown, A., Fiedler, S., Haven, T. L., Heise, V., Holman, C., Azevedo, F., Bernard, R., and Bleier, A. (2023). Eleven strategies for making reproducible research and open science training the norm at research institutions. Elife, 12:e89736. https://doi.org/10.7554/eLife.89736.</p>
+<p>Król, K. and Zdonek, D. (2020). Peculiarity of the bit rot and link rot phenomena. Global Knowledge, Memory and Communication, 69(1-2):20-37. https://doi.org/10.1108/GKMC-06-2019-0067.</p>
+<p>Laine, H. (2017). Afraid of scooping-case study on researcher strategies against fear of scooping in the context of open science. Data Science Journal, 16:29-29. https://doi.org/10.5334/dsj-2017-029.</p>
+<p>Logullo, P., de Beyer, J. A., Kirtley, S., Schlüssel, M. M., and Collins, G. S. (2024). Open access journal publication in health and medical research and open science: Benefits, challenges and limitations. BMJ Evidence-Based Medicine, 29(4):223-228. https://doi.org/10.1136/bmjebm-2022-112126.</p>
+<p>Maitner, B., Santos Andrade, P. E., Lei, L., Kass, J., Owens, H. L., Barbosa, G. C., Boyle, B., Castorena, M., Enquist, B. J., and Feng, X. (2024). Code sharing in ecology and evolution increases citation rates but remains uncommon. Ecology and Evolution, 14(8):e70030. https://doi.org/10.1002/ece3.70030.</p>
+<p>McKiernan, E. C., Bourne, P. E., Brown, C. T., Buck, S., Kenall, A., Lin, J., McDougall, D., Nosek, B. A., Ram, K., Soderberg, C. K., Spies, J. R., Thaney, K., Updegrove, A., Woo, K. H., and Yarkoni, T. (2016). How open science helps researchers succeed. eLife, 5:e16800. https://doi.org/10.7554/eLife.16800.</p>
+<p>Mellor, D. T., Esposito, J., DeHaven, A. C., Stodden, V., Lowrey, O., and Boycan, E. (2026). TOP Resources -Evidence and Practices. https://doi.org/10.17605/OSF.IO/KGNVA.</p>
+<p>Miske, O., Abatayo, A. L., Daley, M., Dirzo, M., Fox, N., Haber, N., Hahn, K. M., Struhl, M. K., Mawhinney, B., Silverstein, P., Stankov, T., Tyner, A. H., Adamkovič, M., Alzahawi, S., Anafinova, S., Awtrey, E., Axxe, E., Bailey, J., Bakker, B. N., Balaji, A., Banik, G., Bartoš, F., Berkman, H., Berry, Z., Bethke, F. S., Brady, T. F., Breznau, N., Capitan, S., Capitán, T., Caquelin, L., Cheng, K. J., Chopik, W. J., Clochard, G.-J., Coupé, T., Cummins, J., Burak, E. G. D., Duan, J., Esterling, K. M., Evans, T. R., Fiala, N., Field, J., Gay, V., Geng, J., Gereke, J., Gleibs, I. H., Gourdon-Kanhukamwe, A., Grigoryev, D., Gunby, N., Hanel, P. H. P., Hong, S., Houlihan, S. D., Huntington-Klein, N., Izydorczak, K., Jankowsky, K., Jonas, K., Kačmár, P., Kapoor, H., Karcher, S., Ko lczyńska, M., Kretschmer, D., Lazarevic, L., Leahy, K. E., Lee, J. C., Limnios, C., Liu, A.-C., Lloyd, J. W., Lopez-Nicolas, R., Lou, N. M., Lucas, R. E., Maier, M., Mallinson, D. J., Martončik, M., McCall, M. C., Mehta, N., Méndez, E., Michalak, J., Molden, D. C., Mushtaq, F., Neuendorf, C., Nichols, A. L., Nilsonne, G., O&#x27;Boyle, E., Oh, J., Ostermann, T., Oyebanjo, A., Panczak, R., Pavlov, Y. G., Pavlović, Z., Peter, N., Peters, K., Porter, N. D., Purol, M., Puthillam, A., Ramljak, M., Reader, A. T., Reed, W. R., Röer, J. P., Ropovik, I., Savi, A. O., Schmidt, K., Schnabel, L., Sevigny, E. L., Shaki, S., Shakya, S., Soh, A., Somo, A., Sonmez, F., Strømland, E., Suchow, J. W., Szabelska, A., Tagat, A., Tutor, M. V., Urbanska, K., Van Dessel, P., Vargo, E. J., Vo, D. T. H., Volkman, V., Wang, K., Wichman, A. L., Williams, J. R., Winter, F., Wintermantel, F., Zhang, N., Ziano, I., Zogmaister, C., Zupan, Z., Nosek, B. A., and Errington, T. M. (2026). Investigating the reproducibility of the social and behavioural sciences. Nature, 652(8108):126-134. https://doi.org/10.1038/s41586-026-10203-5.</p>
+<p>Mislan, K. A. S., Heer, J. M., and White, E. P. (2016). Elevating The Status of Code in Ecology. Trends in Ecology &amp; Evolution, 31(1):4-7. https://doi.org/10.1016/j.tree.2015.11.006.</p>
+<p>Morehouse, K. N., Kurdi, B., and Nosek, B. A. (2025). Responsible data sharing: Identifying and remedying possible re-identification of human participants. American Psychologist, 80(6):928. https://doi.org/10.1037/amp0001346.</p>
+<p>Munafò, M. R., Nosek, B. A., Bishop, D. V. M., Button, K. S., Chambers, C. D., Percie du Sert, N., Simonsohn, U., Wagenmakers, E.-J., Ware, J. J., and Ioannidis, J. P. A. (2017). A manifesto for reproducible science. Nature Human Behaviour, 1(1):0021. https://doi.org/10.1038/s41562-016-0021.</p>
+<p>Naddaf, M. (2025). Low-quality papers based on public health data are flooding the scientific literature. Nature. https://doi.org/10.1038/d41586-025-02241-2.</p>
+<p>Nosek, B. A., Allison, D. B., Jamieson, K. H., McNutt, M., Nielsen, A. B., and Wolf, S. M. (2026). A framework for assessing the trustworthiness of scientific research findings. Proceedings of the National Academy of Sciences, 123(6):e2536736123. https://doi.org/10.1073/pnas.2536736123.</p>
+<p>Nosek, B. A., Alter, G., Banks, G. C., Borsboom, D., Bowman, S. D., Breckler, S. J., Buck, S., Chambers, C. D., Chin, G., Christensen, G., Contestabile, M., Dafoe, A., Eich, E., Freese, J., Glennerster, R., Goroff, D., Green, D. P., Hesse, B., Humphreys, M., Ishiyama, J., Karlan, D., Kraut, A., Lupia, A., Mabry, P., Madon, T., Malhotra, N., Mayo-Wilson, E., McNutt, M., Miguel, E., Paluck, E. L., Simonsohn, U., Soderberg, C., Spellman, B. A., Turitto, J., VandenBos, G., Vazire, S., Wagenmakers, E. J., Wilson, R., and Yarkoni, T. (2015). Promoting an open research culture. Science, 348(6242):1422-1425. https://doi.org/10.1126/science.aab2374.</p>
+<p>Nosek, B. A., Spies, J. R., and Motyl, M. (2012). Scientific Utopia: II. Restructuring Incentives and Practices to Promote Truth Over Publishability. Perspectives on Psychological Science, 7(6):615-631. https://doi.org/10.1177/1745691612459058.</p>
+<p>Nuijten, M. B., Bakker, M., Maassen, E., and Wicherts, J. M. (2018). Verify original results through reanalysis before replicating. Behavioral and Brain Sciences, 41:e143. https://doi.org/10.1017/S0140525X18000791.</p>
+<p>Parker, T., Fraser, H., and Nakagawa, S. (2019). Making conservation science more reliable with preregistration and registered reports. Conservation Biology, 33(4):747-750. https://doi.org/10.1111/cobi.13342.</p>
+<p>Pennington, C. R., Norris, E., Skubera, M., Ba, Y., Moffat, R., Amaral, O. B., Adamkovič, M., Adıgüzel, A., Almeida, R. A., and Baldwin, J. R. (2026). Awareness and use of open research practices: An international survey of researchers across disciplines. Royal Society open science, 13(8). https://doi.org/10.1098/rsos.260462.</p>
+<p>Pérignon, C., Akmansoy, O., Hurlin, C., Dreber, A., Holzmeister, F., Huber, J., Johannesson, M., Kirchler, M., Menkveld, A. J., and Razen, M. (2024). Computational reproducibility in finance: Evidence from 1,000 tests. The Review of Financial Studies, 37(11):3558-3593. https://doi.org/10.1093/rfs/hhae029.</p>
+<p>Pick, J., Allen, B., Bachelot, B., Bairos-Novak, K., Brand, J., Class, B., Dallas, T., D&#x27;Amelio, P., Fenollosa, E., Fernández-Juricic, E., Gomes, D., Grainger, M., Guillemaud, T., John, C., Krasnow, R., Lagisz, M., Lequime, S., Maynard, D., Nakagawa, S., O&#x27;Dea, R., Paquet, M., Petitjean, Q., Sánchez-Tójar, A., Van Dis, N., Wilson, L., and Ivimey-Cook, E. R. (2025). The SORTEE Guidelines for Data and Code Quality Control in Ecology and Evolutionary Biology. https://doi.org/10.32942/X24P8S.</p>
+<p>Roche, D. G., O&#x27;Dea, R. E., Kerr, K. A., Rytwinski, T., Schuster, R., Nguyen, V. M., Young, N., Bennett, J. R., and Cooke, S. J. (2022). Closing the knowledge-action gap in conservation with open science. Conservation Biology, 36(3):e13835. https://doi.org/10.1111/cobi.13835.</p>
+<p>Rudan, I., Song, P., Adeloye, D., and Campbell, H. (2025). Journal of Global Health&#x27;s Guidelines for Reporting Analyses of Big Data Repositories Open to the Public (GRABDROP): Preventing &#x27;paper mills&#x27;, duplicate publications, misuse of statistical inference, and inappropriate use of artificial intelligence. Journal of Global Health, 15:01004. https://jogh.org/2025/jogh-15-01004.</p>
+<p>Spick, M., Onoja, A., Harrison, C., Stender, S., Byrne, J., and Geifman, N. (2026). Quantifying new threats to health and biomedical literature integrity from rapidly scaled publications and problematic research. Journal of Clinical Epidemiology, 193. https://doi.org/10.1016/j.jclinepi.2026.112203.</p>
+<p>St. John, F. A. V., Brockington, D., Bunnefild, N., Duffy, R., Homewood, K., Jones, J. P., Keane, A. M., Milner-Gulland, E. J., Nuno, A., and Razafimanahaka, J. H. (2016). Research ethics: Assuring anonymity at the individual level may not be sufficient to protect research participants from harm. Biological Conservation, 196:208-209. https://doi.org/10.1016/j.biocon.2016.01.025.</p>
+<p>Stodden, V., Seiler, J., and Ma, Z. (2018). An empirical analysis of journal policy effectiveness for computational reproducibility. Proceedings of the National Academy of Sciences, 115(11):2584-2589. https://doi.org/10.1073/pnas.1708290115.</p>
+<p>Suchak, T., Aliu, A. E., Harrison, C., Zwiggelaar, R., Geifman, N., and Spick, M. (2025). Explosion of formulaic research articles, including inappropriate study designs and false discoveries, based on the NHANES US national health database. PLOS Biology, 23(5):e3003152. https://doi.org/10.1371/journal.pbio.3003152.</p>
+<p>Tedersoo, L., Küngas, R., Oras, E., Köster, K., Eenmaa, H., Leijen, Ä., Pedaste, M., Raju, M., Astapova, A., Lukner, H., Kogermann, K., and Sepp, T. (2021). Data sharing practices and data availability upon request differ across scientific disciplines. Scientific Data, 8(1):192. https://doi.org/10.1038/s41597-021-00981-0.</p>
+<p>Therneau, T. M., Lumley, T., Atkinson, E., and Crowson, C. (2026). Package &#x27;survival&#x27;. R Top Doc. https://vps.fmvz.usp.br/CRAN/web/packages/survival/survival.pdf.</p>
+<p>Thrall, P. H., Chase, J., Drake, J., Espuno, N., Hello, S., Ezenwa, V., Han, B., Mori, A., and Muller-Landau, H. (2023). From raw data to publication: Introducing data editing at Ecology Letters. https://doi.org/10.1111/ele.14210.</p>
+<p>Trisovic, A., Lau, M. K., Pasquier, T., and Crosas, M. (2022). A large-scale study on research code quality and execution. Scientific Data, 9(1):60. https://doi.org/10.1038/s41597-022-01143-6.</p>
+<p>Weisberg, M. and Thanukos, A. (2025). How Science Works. In Reference Manual on Scientific Evidence, pages 47-111. National Academies Press, Washington, DC, 4 edition. https://doi.org/10.17226/26919.</p>
+<p>Wiley &amp; Sons Inc. (2026). Data Sharing Policy | Wiley. https://authors.wiley.com/author-resources/Journal-Authors/open-access/data-sharing-citation/data-sharing-policy.html.</p>
+<p>Wilkinson, M. D., Dumontier, M., Aalbersberg, I. J., Appleton, G., Axton, M., Baak, A., Blomberg, N., Boiten, J.-W., da Silva Santos, L. B., Bourne, P. E., Bouwman, J., Brookes, A. J., Clark, T., Crosas, M., Dillo, I., Dumon, O., Edmunds, S., Evelo, C. T., Finkers, R., Gonzalez-Beltran, A., Gray, A. J. G., Groth, P., Goble, C., Grethe, J. S., Heringa, J., &#x27;t Hoen, P. A. C., Hooft, R., Kuhn, T., Kok, R., Kok, J., Lusher, S. J., Martone, M. E., Mons, A., Packer, A. L., Persson, B., Rocca-Serra, P., Roos, M., van Schaik, R., Sansone, S.-A., Schultes, E., Sengstag, T., Slater, T., Strawn, G., Swertz, M. A., Thompson, M., van der Lei, J., van Mulligen, E., Velterop, J., Waagmeester, A., Wittenburg, P., Wolstencroft, K., Zhao, J., and Mons, B. (2016). The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data, 3(1):160018. https://doi.org/10.1038/sdata.2016.18.</p>
+<p>Wood, B. D. K., Müller, R., and Brown, A. N. (2018). Push button replication: Is impact evaluation evidence for international development verifiable? PLOS ONE, 13(12):e0209416. https://doi.org/10.1371/journal.pone.0209416.</p>
+<p>Brodeur, A., Mikola, D., and Cook, N. (2024). Mass Reproducibility and Replicability: A New Hope. SSRN Electronic Journal. https://doi.org/10.2139/ssrn.4790780.</p>
+<p>Chang, A. C. and Li, P. (2022). Is Economics Research Replicable? Sixty Published Papers From Thirteen Journals Say &quot;Often Not&quot;. Critical Finance Review, 11(1):185-206. https://doi.org/10.1561/104.00000053.</p>
+<p>Eubank, N. (2016). Lessons from a Decade of Replications at the Quarterly Journal of Political Science. PS: Political Science &amp; Politics, 49(2):273-276. https://doi.org/10.1017/S1049096516000196.</p>
+<p>Gertler, P., Galiani, S., and Romero, M. (2018). How to make replication the norm. Nature, 554(7693):417-419. https://doi.org/10.1038/d41586-018-02108-9.</p>
+<p>Hardwicke, T. E., Mathur, M. B., MacDonald, K., Nilsonne, G., Banks, G. C., Kidwell, M. C., Hofelich Mohr, A., Clayton, E., Yoon, E. J., Henry Tessler, M., Lenne, R. L., Altman, S., Long, B., and Frank, M. C. (2018). Data availability, reusability, and analytic reproducibility: Evaluating the impact of a mandatory open data policy at the journal Cognition. Royal Society Open Science, 5(8):180448. https://doi.org/10.1098/rsos.180448.</p>
+<p>Kambouris, S., Wilkinson, D. P., Smith, E. T., and Fidler, F. (2024). Computationally reproducing results from meta-analyses in ecology and evolutionary biology using shared code and data. PLOS ONE, 19(3):e0300333. https://doi.org/10.1371/journal.pone.0300333.</p>
+<p>Miske, O., Abatayo, A. L., Daley, M., Dirzo, M., Fox, N., Haber, N., Hahn, K. M., Struhl, M. K., Mawhinney, B., Silverstein, P., Stankov, T., Tyner, A. H., Adamkovič, M., Alzahawi, S., Anafinova, S., Awtrey, E., Axxe, E., Bailey, J., Bakker, B. N., Balaji, A., Banik, G., Bartoš, F., Berkman, H., Berry, Z., Bethke, F. S., Brady, T. F., Breznau, N., Capitan, S., Capitán, T., Caquelin, L., Cheng, K. J., Chopik, W. J., Clochard, G.-J., Coupé, T., Cummins, J., Burak, E. G. D., Duan, J., Esterling, K. M., Evans, T. R., Fiala, N., Field, J., Gay, V., Geng, J., Gereke, J., Gleibs, I. H., Gourdon-Kanhukamwe, A., Grigoryev, D., Gunby, N., Hanel, P. H. P., Hong, S., Houlihan, S. D., Huntington-Klein, N., Izydorczak, K., Jankowsky, K., Jonas, K., Kačmár, P., Kapoor, H., Karcher, S., Ko lczyńska, M., Kretschmer, D., Lazarevic, L., Leahy, K. E., Lee, J. C., Limnios, C., Liu, A.-C., Lloyd, J. W., Lopez-Nicolas, R., Lou, N. M., Lucas, R. E., Maier, M., Mallinson, D. J., Martončik, M., McCall, M. C., Mehta, N., Méndez, E., Michalak, J., Molden, D. C., Mushtaq, F., Neuendorf, C., Nichols, A. L., Nilsonne, G., O&#x27;Boyle, E., Oh, J., Ostermann, T., Oyebanjo, A., Panczak, R., Pavlov, Y. G., Pavlović, Z., Peter, N., Peters, K., Porter, N. D., Purol, M., Puthillam, A., Ramljak, M., Reader, A. T., Reed, W. R., Röer, J. P., Ropovik, I., Savi, A. O., Schmidt, K., Schnabel, L., Sevigny, E. L., Shaki, S., Shakya, S., Soh, A., Somo, A., Sonmez, F., Strømland, E., Suchow, J. W., Szabelska, A., Tagat, A., Tutor, M. V., Urbanska, K., Van Dessel, P., Vargo, E. J., Vo, D. T. H., Volkman, V., Wang, K., Wichman, A. L., Williams, J. R., Winter, F., Wintermantel, F., Zhang, N., Ziano, I., Zogmaister, C., Zupan, Z., Nosek, B. A., and Errington, T. M. (2026). Investigating the reproducibility of the social and behavioural sciences. Nature, 652(8108):126-134. https://doi.org/10.1038/s41586-026-10203-5.</p>
+<p>Pérignon, C., Akmansoy, O., Hurlin, C., Dreber, A., Holzmeister, F., Huber, J., Johannesson, M., Kirchler, M., Menkveld, A. J., and Razen, M. (2024). Computational reproducibility in finance: Evidence from 1,000 tests. The Review of Financial Studies, 37(11):3558-3593. https://doi.org/10.1093/rfs/hhae029.</p>
+<p>Trisovic, A., Lau, M. K., Pasquier, T., and Crosas, M. (2022). A large-scale study on research code quality and execution. Scientific Data, 9(1):60. https://doi.org/10.1038/s41597-022-01143-6.</p>
+<p>Wood, B. D. K., Müller, R., and Brown, A. N. (2018). Push button replication: Is impact evaluation evidence for international development verifiable? PLOS ONE, 13(12):e0209416. https://doi.org/10.1371/journal.pone.0209416.</p>
+<p>Figure1. The workflow for our reproducibility assessment. (A) The 308 studies using causal identification strategies to estimate the impact of protected areas on any outcome of interest(Caruana et al. 2026a, in-press), were filtered to 164 studies published from 2021 onwards, and then further reduced to 153 after excluding non-peer-reviewed papers and those with prior contact between the authors and the first author (n = 11). (B) The studies were individually assessed and classified as having data and code publicly accessible (n = 26) or not (n = 127). After excluding studies which explicitly stated that data were confidential (n = 4), the remaining 123 studies were contacted, of which 18 shared their data and code (see Figure2). (C) The 44 studies with data and code proceeded to the reproducibility analysis. First, we identified the total number of claims on the effectiveness of protected areas across these 44 studies (n = 179). Each claim was assigned one of five labels: precisely reproducible (n = 70), approximately reproducible (n = 17), non-reproducible (n = 67), materials insufficient (n = 11), or not assessed (n = 14) (refer to Table2for label definitions). Fractional weightings of the claims were aggregated at the paper-level and are reported in Figure3.</p>
+<p>:B). Combining these with the 26 studies for which materials were already public, data and code were obtained for 44 of 153 studies (28.8%) (Figure2:C).</p>
+<p>Figure 2. Data and code availability, and author outreach outcomes. (A) Protected area impact evaluations published between2008 and 2026(Caruana et al. 2026a, in-press). Blue bars indicate papers with both an archived dataset and analytical code publicly available. For our sample, 153 papers published from 2021 to 2026, 26 had their data and code available, which equates to 17% or 1 in 6 papers. (B) Cumulative proportion of the 123 studies contacted for which authors responded (blue) and for which the files necessary for reproduction were provided (green), over the four-week period. The dashed line marks the reminder sent at two weeks. (C) Data and code availability across the 153 studies published from 2021 to 2026, shows as a percentage of papers (left) and as raw counts (right).</p>
+<p>Figure 3. Reproducibility of protected area impact evaluations. (A) Reproducibility outcomes by year of publication across the studies for which materials were available (n = 43), shown as a percentage of the paper-level weights. Claims (n = 179) were weighted by the inverse number of claims in their paper, so each paper contributes one unit of weight distributed across the outcomes of its claims received. (B) The same outcomes shown as counts, with each square representing one paper, coloured by its predominant outcome. Papers with claims in more than one label are shown by their most frequent label.</p>
+<p>Figure 4. Journal rankings and data sharing policies for the 71 journals in which the sampled studies were published. Journals are ranked following Bradshaw and Brook (2016)&#x27;s approach, which takes the mean of each journal&#x27;s rank across five bibliometric metrics for 2025. Points show the median resampled rank and horizontal lines the 2.5 th and 97.5 th percentiles across 10,000 resamples of journals with replacement. Colours indicate our classification of each journal&#x27;s data and code sharing policy.</p>
+<p>Figure 5. Data sharing practices and reproducibility outcomes by journal policy, publisher and journal ranking. (A) Number of studies in our sample of 153 protected area impact evaluations published in journals within each category of data and code sharing policies. (B) Data and code availability for those studies as a proportion with each policy category. (C) Reproducibility outcomes for the subset of studies assessed, shown as aggregated fractional paper weights within each policy category. (D -F) The same three quantities categorized by the major publisher. Publishers with individual studies were combined to preserve anonymity. (G -I) The same three quantities categorized by journal ranking quartiles, derived from the ranking shown in Figure 4. Panels C, F &amp; I include only studies for which a reproduction could be attempted, so their denominators are smaller than those in the corresponding left-hand panels.</p>
+<p>Table 1. Classifications of data and code availability (adapted from Miske et al. (2026))</p>
+<p>Table 3. Data availability statements and author practices</p>
+<p>Table 3 (continued)</p>
+<p>Table 4. Data sharing label counts and percentages</p>
+<p>Table 5. Type of response received from authors</p>
+<p>Table 6. Reasons given by authors for being unable to shareThe analysis at the time was conducted using propriety software (specifically STATA) which requires annual fees to use. The authors do not have access to the software anymore and thus couldn&#x27;t reliably verify which files were correct and thus did not share. The authors made it explicit that they would share if fees were covered. Supplementary Figure2. Causes of approximate reproduction, non-reproduction or insufficient materials. Each cause is shown as a percentage of claims within its label. Causes attributable to software or hardware restrictions are excluded.</p>
+<p>Table 7. Raw counts for approximate or irreproducibility underling Supplementary Figure2.</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
