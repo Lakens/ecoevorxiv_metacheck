@@ -132,6 +132,7 @@
   "16601_v1",
   "16610_v1",
   "16616_v1",
+  "16622_v1",
   "16623_v1"
  ],
  "papers": [
@@ -143,6 +144,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 3 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://github.com/tiago-simoes/PTB_PyRate_simul (could not be listed: invalid or inaccessible GitHub repository).\n-  All your code files had comments.\n-  setwd() calls were found.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "16622_v1",
+   "title": "comdynamite: an R package to simulate and infer eco-evolutionary metacommunity dynamics, from populations to biogeographic regions",
+   "url": "https://ecoevorxiv.org/repository/view/16622/",
+   "published": "2026-12-14T10:47:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 258 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 2 repositories, so the checks did not see all their files: https://doi.org/10.5281/zenodo.24958608 (could not be listed: unfound); https://doi.org/10.5281/zenodo.24510552 (could not be listed: unfound).\n-  11 code files (01_ecoregions.R, 03_explore.R, bridge_narrow.R, tt_match.R, branch-rates.Rmd, correlated-traits.Rmd, dispersal-disturbance.Rmd, replication-leibold.Rmd, _body-v2.qmd, _body.qmd, appendix-s1.qmd) had no comments.\n-  setwd() calls were found.\n-  Libraries/imports were loaded in multiple places in figures.R.\n-  A pinned R/package environment was found (sessionInfo).",
    "findings": []
   },
   {

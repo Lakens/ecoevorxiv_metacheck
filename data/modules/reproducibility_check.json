@@ -132,6 +132,7 @@
   "16601_v1",
   "16610_v1",
   "16616_v1",
+  "16622_v1",
   "16623_v1"
  ],
  "papers": [
@@ -165,6 +166,1080 @@
     }
    ],
    "scripts": 3
+  },
+  {
+   "id": "16622_v1",
+   "title": "comdynamite: an R package to simulate and infer eco-evolutionary metacommunity dynamics, from populations to biogeographic regions",
+   "url": "https://ecoevorxiv.org/repository/view/16622/",
+   "published": "2026-12-14T10:47:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "abc_anurans_evolution.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "abc_capacity.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "abc_colonisation.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "abc_conserved_filter.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "abc_cv.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "abc_detection.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "abc_diagnose.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "abc_g_orientation.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "abc_genetic_variance.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "abc_joint_scales.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "abc_lambda.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "abc_lambda_shape.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "abc_model_choice.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "abc_npe_tests.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "abc_recalibration.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "abc_recovery.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "abc_sequential.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "abc_sequential_diagnostics.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "abc_temporal_drift.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "abc_variable_design.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "animation_dynamics.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "animation_env_space_time.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "animation_livingston2017.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": "livingston2017.rda"
+    },
+    {
+     "file": "animation_quantgen.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "animation_river_pantanal.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "animation_urban_gradient.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "animation_wright.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "anurans.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "abundance.txt, environment.txt, ponds_coord.txt"
+    },
+    {
+     "file": "01_ecoregions.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": "anurans.rda"
+    },
+    {
+     "file": "02_gbif.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": "anurans.rda"
+    },
+    {
+     "file": "03_explore.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": "anurans.rda, treepl-rooted_anura_besttree.tre, nunes-de-almeida_supplementarytable.xlsx"
+    },
+    {
+     "file": "04_synonyms.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "anurans.rda"
+    },
+    {
+     "file": "05_build.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": "anurans.rda, treepl-rooted_anura_besttree.tre, nunes-de-almeida_supplementarytable.xlsx, data_amphibian.xls"
+    },
+    {
+     "file": "06_download.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: lexical error: invalid char in json text. data-raw/anurans_pool/query_eco (right here) ------^",
+     "missing_files": null
+    },
+    {
+     "file": "application_jeliazkov2014.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "benchmark_dynamics.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "benchmark_regression.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "benicio2021_omission.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "frog_data.csv, coordinates.csv, atlantic_amphibians_sites.csv, atlantic_amphibians_species.csv, atlantic_amphibians_references.csv"
+    },
+    {
+     "file": "benicio2021_trees.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"r\") : cannot open the connection",
+     "missing_files": "frog_data.csv, treepl-rooted_anura_besttree.tre, treepl-rooted_anura_bootstraps.tre, atlantic_amphibians_sites.csv, atlantic_amphibians_species.csv"
+    },
+    {
+     "file": "benicio_null_shape.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "blockB_hajian.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "blockB_leibold.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "blockB_urban.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "summarise_blockB.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "bridge_bootstrap.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "bridge_experiments.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "bridge_narrow.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "bulmer_leibold2019.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "compare_hajian2026.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in eval(e, envir = env) : Set HFC_RDS to the path of their RDS file.",
+     "missing_files": null
+    },
+    {
+     "file": "damocles_bamm.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "damocles_clads.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "daphniids.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in file(con, \"r\") : cannot open the connection to 'https://archive.epa.gov/emap/archive-emap/web/txt/zoocnt.txt'",
+     "missing_files": null
+    },
+    {
+     "file": "demo_tstats.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "evolution_leibold.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "evolving_migration_min.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "evolving_neutral.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "evolving_pbd.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "evolving_peripheral.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "food_web_gif.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "ibm_leibold_study.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "ibm_prototype_ibmpopsim.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "ibm_selection_gradients.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "ibm_urban_study.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in loadNamespace(x) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "januario_essim.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "januario_power.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "januario_power_ols.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "januario_size.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "januario_their_power.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "leibold_realised_dispersal.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "loci_leibold2019.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "mechanism_leibold2019.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "mechanisms_urban2009.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "compare_versions.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "runs.csv, stops.csv, counts.csv"
+    },
+    {
+     "file": "longevity_coverage.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\", encoding = fileEncoding) : cannot open the connection",
+     "missing_files": "geb12804-sup-0001-appendixs1.csv, appendixs1.xlsx, tetrapodtraits_v3.0.1.csv, runs.csv, stops.csv, counts.csv"
+    },
+    {
+     "file": "pgls_persistence.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "runs.csv, stops.csv, counts.csv, tetrapodtraits_v3.0.1.csv, treepl-rooted_anura_besttree.tre"
+    },
+    {
+     "file": "pilot2b.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": "runs.csv, stops.csv, counts.csv"
+    },
+    {
+     "file": "pilot3.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": "runs.csv, stops.csv, counts.csv"
+    },
+    {
+     "file": "pilot4.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": "runs.csv, stops.csv, counts.csv"
+    },
+    {
+     "file": "proxy_size_habitat.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": "treepl-rooted_anura_besttree.tre, treepl-rooted_anura_bootstraps.tre, tetrapodtraits_v3.0.1.csv"
+    },
+    {
+     "file": "species_table.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\", encoding = fileEncoding) : cannot open the connection",
+     "missing_files": "geb12804-sup-0001-appendixs1.csv, appendixs1.xlsx, tetrapodtraits_v3.0.1.csv, runs.csv, stops.csv, counts.csv"
+    },
+    {
+     "file": "tt_match.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "tetrapodtraits_v3.0.1.csv"
+    },
+    {
+     "file": "pilot_identifiability.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "pilot_tstats_identifiability.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "real_data_nulls.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "replication_wisnoski2022.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "river_pantanal.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "river_persistence.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "s1_type1_shifts.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "s2_power.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "s3_clads_validation.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "s3_integration.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "s5_benicio_spatial.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": "frog_data.csv, coordinates.csv"
+    },
+    {
+     "file": "s5_corrections.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "s5_spatial.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "s6_detection.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "analyse_pilot.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "run_pilot.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "selection_design.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "selection_gradients.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "sigma_leibold2019.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "spatial_guariento2026_scale.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "trait_change.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "trophic_validation.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "validation_adaptive_dynamics.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "validation_bamm.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": "mcmc_out.txt"
+    },
+    {
+     "file": "validation_continuous_nulls.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "validation_damocles.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "validation_detection_availability.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "validation_detection_step_availability.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "validation_detection_visits.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "validation_dormancy_storage_effect.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "validation_drift.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "validation_edges.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "validation_events.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "validation_food_web.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "validation_fractions.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "validation_fractions_check.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "validation_fractions_null.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "validation_gap.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "validation_gradient.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "validation_guariento2026.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "validation_herodotools.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "validation_mcomsimr.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "validation_mcomsimr_time.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "validation_mvtraits.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "validation_node.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "validation_nulls_check.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "validation_offgrid.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "validation_pcc.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "validation_pcps.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "validation_pglmm.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "validation_phylo_beta.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "validation_rates.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "validation_rigid.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "validation_shift_tree.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "validation_storage_effect_helper.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "validation_sympatry.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "validation_table5.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "validation_temporal_incidence.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "validation_temporal_null.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "validation_thompson_cc.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "vignette_ecology.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "vignette_method.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "vignette_rates.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "vignette_trait_gradient.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    },
+    {
+     "file": "wright_gene_flow.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "branch-rates.Rmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "correlated-traits.Rmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "dispersal-disturbance.Rmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "herodotools.Rmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
+    },
+    {
+     "file": "phylogenetic-structure.Rmd",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "figures.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
+     "missing_files": null
+    }
+   ],
+   "scripts": 258
   },
   {
    "id": "16556_v2",

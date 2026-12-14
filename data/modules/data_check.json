@@ -132,6 +132,7 @@
   "16601_v1",
   "16610_v1",
   "16616_v1",
+  "16622_v1",
   "16623_v1"
  ],
  "papers": [
@@ -167,6 +168,77 @@
      "column": "Locality",
      "label": "Case issues",
      "detail": "Categories differing only by case: Eastern Cape/Eastern cape; KwaZulu-Natal/Kwazulu-Natal"
+    }
+   ]
+  },
+  {
+   "id": "16622_v1",
+   "title": "comdynamite: an R package to simulate and infer eco-evolutionary metacommunity dynamics, from populations to biogeographic regions",
+   "url": "https://ecoevorxiv.org/repository/view/16622/",
+   "published": "2026-12-14T10:47:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not list every file of 2 repositories, so the checks did not see all their files: https://doi.org/10.5281/zenodo.24958608 (could not be listed: unfound); https://doi.org/10.5281/zenodo.24510552 (could not be listed: unfound).\n-  We classified 540 files: 208 data, 274 code, 23 documentation, 33 materials, 2 unknown.\n-  We found 203 tabular data files and extracted 292 columns from 24 of them.\n-  We grouped the files into 4 study groups (pilot1, pilot2b, pilot3, pilot4), plus 5 collection-level files (README/ro-crate metadata).\n-  2 files read as a table but are not a usable rectangular dataset (gbif_download.txt: 100% of columns are free text, not variables; gbif_query_info.txt: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: gbif_download.txt, gbif_query_info.txt. We ran automated data-quality checks on 292 columns; 3 columns have at least one potential issue (3 columns with numeric values stored as text). We detected demographic column for Age. 1 of 1 spreadsheet file has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "Jeliazkov2014_AJ.xlsx [traitsfull]",
+     "column": "Reproductive_output_y",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Jeliazkov2014_AJ.xlsx [traitsfull]",
+     "column": "Offspring_size_min_mm",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Jeliazkov2014_AJ.xlsx [traitsfull]",
+     "column": "Offspring_size_max_mm",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Jeliazkov2014_AJ.xlsx",
+     "column": null,
+     "label": "splist",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Jeliazkov2014_AJ.xlsx",
+     "column": null,
+     "label": "DataKey",
+     "detail": "1 merged range (E17:E32) breaks the rectangular grid."
+    },
+    {
+     "file": "Jeliazkov2014_AJ.xlsx",
+     "column": null,
+     "label": "DataKey",
+     "detail": "3 fully empty rows inside the data range."
+    },
+    {
+     "file": "Jeliazkov2014_AJ.xlsx",
+     "column": null,
+     "label": "DataKey",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Jeliazkov2014_AJ.xlsx",
+     "column": null,
+     "label": "Notes",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Jeliazkov2014_AJ.xlsx",
+     "column": null,
+     "label": "Notes",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "Jeliazkov2014_AJ.xlsx",
+     "column": null,
+     "label": "Notes",
+     "detail": "2 columns are empty or have a blank header."
     }
    ]
   },

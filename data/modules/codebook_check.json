@@ -132,6 +132,7 @@
   "16601_v1",
   "16610_v1",
   "16616_v1",
+  "16622_v1",
   "16623_v1"
  ],
  "papers": [
@@ -143,6 +144,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We parsed 6 variable definitions from codebook/README files.\n-  0 of 174 data columns (0%) are documented in a codebook; 174 are not.\n-  A codebook was found and parsed (6 variable definitions), but its variable names do not match the data columns, so the documentation could not be linked automatically (only 0% of columns matched). For example, the codebook documents ``id``, ``occurrence_no``, ``Taxon`` while the data has `id`, `occurrence_no`, `Taxon`. This often means the data holds computed scores or subscales while the codebook lists the underlying items. To make the codebook usable automatically, document variables under the exact names used in the data file (one row per data column), with a label and, for rating items, the response scale.",
+   "findings": []
+  },
+  {
+   "id": "16622_v1",
+   "title": "comdynamite: an R package to simulate and infer eco-evolutionary metacommunity dynamics, from populations to biogeographic regions",
+   "url": "https://ecoevorxiv.org/repository/view/16622/",
+   "published": "2026-12-14T10:47:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We parsed 30 variable definitions from codebook/README files.\n-  0 of 292 data columns (0%) are documented in a codebook; 292 are not.\n-  A codebook was found and parsed (30 variable definitions), but its variable names do not match the data columns, so the documentation could not be linked automatically (only 0% of columns matched). For example, the codebook documents `Site identifier`, `[all species]`, `Fish presence` while the data has `RM`, `definition`, `city`. This often means the data holds computed scores or subscales while the codebook lists the underlying items. To make the codebook usable automatically, document variables under the exact names used in the data file (one row per data column), with a label and, for rating items, the response scale.",
    "findings": []
   },
   {
