@@ -135,6 +135,7 @@
   "16622_v1",
   "16623_v1",
   "16627_v1",
+  "16629_v2",
   "16634_v1",
   "16637_v1",
   "16668_v1"
@@ -158,6 +159,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We parsed 150 variable definitions from codebook/README files.\n-  156 of 252 data columns (62%) are documented in a codebook; 96 are not.",
+   "findings": []
+  },
+  {
+   "id": "16629_v2",
+   "title": "Ocean acidification and metal toxicity in marine early life stages: a meta-analysis",
+   "url": "https://ecoevorxiv.org/repository/view/16629/",
+   "published": "2026-12-14T14:27:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We parsed 13 variable definitions from codebook/README files.\n-  1 of 88 data columns (1%) is documented in a codebook; 87 are not.\n-  A codebook was found and parsed (13 variable definitions), but its variable names do not match the data columns, so the documentation could not be linked automatically (only 1% of columns matched). For example, the codebook documents ``row``, ``study``, ``species`, `metal`, `endpoint`` while the data has `row`, `study`, `species`. This often means the data holds computed scores or subscales while the codebook lists the underlying items. To make the codebook usable automatically, document variables under the exact names used in the data file (one row per data column), with a label and, for rating items, the response scale.",
    "findings": []
   },
   {
