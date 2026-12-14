@@ -131,9 +131,41 @@
   "16596_v1",
   "16601_v1",
   "16610_v1",
-  "16616_v1"
+  "16616_v1",
+  "16623_v1"
  ],
  "papers": [
+  {
+   "id": "16623_v1",
+   "title": "Climatic drivers of amniote diversification dynamics across Earth’s greatest faunal turnover on land",
+   "url": "https://ecoevorxiv.org/repository/view/16623/",
+   "published": "2026-12-14T10:53:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "rep_all.Rmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(DeepDiveR) : there is no package called ‘DeepDiveR’",
+     "missing_files": null
+    },
+    {
+     "file": "rep_terr.Rmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(DeepDiveR) : there is no package called ‘DeepDiveR’",
+     "missing_files": null
+    },
+    {
+     "file": "syn.Rmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(DeepDiveR) : there is no package called ‘DeepDiveR’",
+     "missing_files": null
+    }
+   ],
+   "scripts": 3
+  },
   {
    "id": "16556_v2",
    "title": "A novel approach to develop community-specific metrics of terrestrial bird community condition",

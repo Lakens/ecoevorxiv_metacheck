@@ -131,9 +131,45 @@
   "16596_v1",
   "16601_v1",
   "16610_v1",
-  "16616_v1"
+  "16616_v1",
+  "16623_v1"
  ],
  "papers": [
+  {
+   "id": "16623_v1",
+   "title": "Climatic drivers of amniote diversification dynamics across Earth’s greatest faunal turnover on land",
+   "url": "https://ecoevorxiv.org/repository/view/16623/",
+   "published": "2026-12-14T10:53:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not list every file of 1 repository, so the checks did not see all its files: https://github.com/tiago-simoes/PTB_PyRate_simul (could not be listed: invalid or inaccessible GitHub repository).\n-  We classified 64 files: 39 data, 9 code, 13 documentation, 3 unknown.\n-  We found 12 tabular data files and extracted 174 columns from 12 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 174 columns; 4 columns have at least one potential issue (3 columns with numeric values stored as text; 1 column with inconsistent category casing).",
+   "findings": [
+    {
+     "file": "rep_all_dd_final.csv",
+     "column": "occurrence_no",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 211 values cannot be parsed: \"N46\", \"N315\", \"N327\", \"N328\", \"N329\", \"N330\", \"N331\", \"N332\", \"N333\", \"N334\""
+    },
+    {
+     "file": "rep_terr_dd_final.csv",
+     "column": "occurrence_no",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 211 values cannot be parsed: \"N1\", \"N2\", \"N3\", \"N4\", \"N9\", \"N10\", \"N31\", \"N32\", \"N33\", \"N34\""
+    },
+    {
+     "file": "syn_dd_final.csv",
+     "column": "occurrence_no",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 315 values cannot be parsed: \"N523\", \"N316\", \"N317\", \"N367\", \"N5\", \"N6\", \"N7\", \"N8\", \"N14\", \"N15\""
+    },
+    {
+     "file": "syn_dd_final.csv",
+     "column": "Locality",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Eastern Cape/Eastern cape; KwaZulu-Natal/Kwazulu-Natal"
+    }
+   ]
+  },
   {
    "id": "16601_v1",
    "title": "Cross-seasonal rainfall predicts pair bonding, but not divorce, in a long-lived monogamous lizard",
