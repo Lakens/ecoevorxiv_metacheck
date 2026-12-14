@@ -135,9 +135,20 @@
   "16622_v1",
   "16623_v1",
   "16627_v1",
+  "16634_v1",
   "16668_v1"
  ],
  "papers": [
+  {
+   "id": "16634_v1",
+   "title": "The Biodiversity Outcomes Index: combining complementary dimensions of biodiversity into one interpretable, decomposable metric",
+   "url": "https://ecoevorxiv.org/repository/view/16634/",
+   "published": "2026-12-14T14:49:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 38 files: 11 data, 9 code, 10 documentation, 8 materials.\n-  We found 11 tabular data files and extracted 278 columns from 8 of them.\n-  We grouped the files into 2 study groups (ex1, ex2), plus 4 collection-level files (README/ro-crate metadata).\n-  1 tabular data file could not be read because it was not downloaded. This can happen for private repositories or failed downloads; you can also pass `local_path` to point at a local copy.\n-  2 files read as a table but are not a usable rectangular dataset (data/thailand/trait_name_matches.csv: 100% of columns are free text, not variables; trait_name_matches.csv: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: data/thailand/trait_name_matches.csv, trait_name_matches.csv. We ran automated data-quality checks on 278 columns and found no issues.",
+   "findings": []
+  },
   {
    "id": "16623_v1",
    "title": "Climatic drivers of amniote diversification dynamics across Earth’s greatest faunal turnover on land",

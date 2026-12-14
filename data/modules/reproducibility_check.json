@@ -135,9 +135,34 @@
   "16622_v1",
   "16623_v1",
   "16627_v1",
+  "16634_v1",
   "16668_v1"
  ],
  "papers": [
+  {
+   "id": "16634_v1",
+   "title": "The Biodiversity Outcomes Index: combining complementary dimensions of biodiversity into one interpretable, decomposable metric",
+   "url": "https://ecoevorxiv.org/repository/view/16634/",
+   "published": "2026-12-14T14:49:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "01_simulation_tutorial.qmd",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "download_data.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in download.file(url, dest, mode = \"wb\") : cannot open URL 'https://zenodo.org/records/24727125/files/occupancy_draws.rds?download=1'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 6
+  },
   {
    "id": "16627_v1",
    "title": "Evaluating the Accuracy of Age-from-Stage Methods Across Diverse Life Histories",
