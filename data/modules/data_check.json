@@ -136,6 +136,7 @@
   "16623_v1",
   "16627_v1",
   "16634_v1",
+  "16637_v1",
   "16668_v1"
  ],
  "papers": [
@@ -148,6 +149,473 @@
    "light": "yellow",
    "summary": "-  We classified 38 files: 11 data, 9 code, 10 documentation, 8 materials.\n-  We found 11 tabular data files and extracted 278 columns from 8 of them.\n-  We grouped the files into 2 study groups (ex1, ex2), plus 4 collection-level files (README/ro-crate metadata).\n-  1 tabular data file could not be read because it was not downloaded. This can happen for private repositories or failed downloads; you can also pass `local_path` to point at a local copy.\n-  2 files read as a table but are not a usable rectangular dataset (data/thailand/trait_name_matches.csv: 100% of columns are free text, not variables; trait_name_matches.csv: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: data/thailand/trait_name_matches.csv, trait_name_matches.csv. We ran automated data-quality checks on 278 columns and found no issues.",
    "findings": []
+  },
+  {
+   "id": "16637_v1",
+   "title": "No cool refuge below: European subterranean spiders will suffer large-scale impacts from climate change",
+   "url": "https://ecoevorxiv.org/repository/view/16637/",
+   "published": "2026-12-14T14:43:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We classified 143 files: 100 data, 12 code, 8 documentation, 21 materials, 2 output.\n-  We found 88 tabular data files and extracted 252 columns from 4 of them.\n-  We grouped the files into 2 study groups (ex1, ex2), plus 2 collection-level files (README/ro-crate metadata).\n-  84 files read as a table but are not a usable rectangular dataset (1.preparing_predictors/climate_data/CHELSA_Global/future/GFDL-ESM4/2050/ssp126/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/CHELSA_Global/future/GFDL-ESM4/2050/ssp370/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/CHELSA_Global/future/GFDL-ESM4/2080/ssp126/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/CHELSA_Global/future/GFDL-ESM4/2080/ssp370/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/CHELSA_Global/future/IPSL-CM6A-LR/2050/ssp126/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/CHELSA_Global/future/IPSL-CM6A-LR/2050/ssp370/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/CHELSA_Global/future/IPSL-CM6A-LR/2080/ssp126/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/CHELSA_Global/future/IPSL-CM6A-LR/2080/ssp370/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/CHELSA_Global/future/MPI-ESM1-2-HR/2050/ssp126/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/CHELSA_Global/future/MPI-ESM1-2-HR/2050/ssp370/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/CHELSA_Global/future/MPI-ESM1-2-HR/2080/ssp126/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/CHELSA_Global/future/MPI-ESM1-2-HR/2080/ssp370/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/CHELSA_Global/future/MRI-ESM2-0/2050/ssp126/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/CHELSA_Global/future/MRI-ESM2-0/2050/ssp370/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/CHELSA_Global/future/MRI-ESM2-0/2080/ssp126/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/CHELSA_Global/future/MRI-ESM2-0/2080/ssp370/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/CHELSA_Global/future/UKESM1-0-LL/2050/ssp126/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/CHELSA_Global/future/UKESM1-0-LL/2050/ssp370/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/CHELSA_Global/future/UKESM1-0-LL/2080/ssp126/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/CHELSA_Global/future/UKESM1-0-LL/2080/ssp370/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/CHELSA_Global/historical_1981-2010/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/ClimateEU/2050/ssp126/Ensemble8_ssp126_2041-2070_bioclim_tif_1km/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/ClimateEU/2050/ssp126/Ensemble8_ssp126_2041-2070_monthly_tif_1km/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/ClimateEU/2050/ssp245/Ensemble8_ssp245_2041-2070_bioclim_tif_1km/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/ClimateEU/2050/ssp245/Ensemble8_ssp245_2041-2070_monthly_tif_1km/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/ClimateEU/2050/ssp370/Ensemble8_ssp370_2041-2070_bioclim_tif_1km/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/ClimateEU/2050/ssp370/Ensemble8_ssp370_2041-2070_monthly_tif_1km/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/ClimateEU/2080/ssp126/Ensemble8_ssp126_2071-2100_bioclim_tif_1km/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/ClimateEU/2080/ssp126/Ensemble8_ssp126_2071-2100_monthly_tif_1km/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/ClimateEU/2080/ssp245/Ensemble8_ssp245_2071-2100_bioclim_tif_1km/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/ClimateEU/2080/ssp245/Ensemble8_ssp245_2071-2100_monthly_tif_1km/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/ClimateEU/2080/ssp370/Ensemble8_ssp370_2071-2100_bioclim_tif_1km/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/ClimateEU/2080/ssp370/Ensemble8_ssp370_2071-2100_monthly_tif_1km/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/ClimateEU/historical_1981-2010/Normal_1981-2010_bioclim_tif_1km/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/ClimateEU/historical_1981-2010/Normal_1981_2010_monthly_tif_1km/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/climate_data/WorldClim/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/elevation_data/most_of_europe/ASTGTM_003-20250925_122655/placeholder.txt: 100% of columns are free text, not variables; 1.preparing_predictors/elevation_data/oceanic_islands/ASTGTM_003-20250925_123437/placeholder.txt: 100% of columns are free text, not variables; 1.preparing_predictors/lgm_data/placeholder.txt: the file has no data rows or columns; 1.preparing_predictors/lithology_data/originals/placeholder.txt: 100% of columns are free text, not variables; 1.preparing_predictors/soil_data/coarse_fragments100-200/placeholder.txt: 100% of columns are free text, not variables; 1.preparing_predictors/soil_data/soil_organic_carbon100-200/placeholder.txt: 100% of columns are free text, not variables; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/GFDL-ESM4/2050/ssp126/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/GFDL-ESM4/2050/ssp370/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/GFDL-ESM4/2080/ssp126/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/GFDL-ESM4/2080/ssp370/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/IPSL-CM6A-LR/2050/ssp126/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/IPSL-CM6A-LR/2050/ssp370/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/IPSL-CM6A-LR/2080/ssp126/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/IPSL-CM6A-LR/2080/ssp370/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/MPI-ESM1-2-HR/2050/ssp126/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/MPI-ESM1-2-HR/2050/ssp370/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/MPI-ESM1-2-HR/2080/ssp126/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/MPI-ESM1-2-HR/2080/ssp370/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/MRI-ESM2-0/2050/ssp126/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/MRI-ESM2-0/2050/ssp370/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/MRI-ESM2-0/2080/ssp126/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/MRI-ESM2-0/2080/ssp370/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/UKESM1-0-LL/2050/ssp126/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/UKESM1-0-LL/2050/ssp370/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/UKESM1-0-LL/2080/ssp126/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/UKESM1-0-LL/2080/ssp370/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/historical_1981-2010/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/2050/ssp126/Ensemble8_ssp126_2041-2070_bioclim_tif_1km/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/2050/ssp126/Ensemble8_ssp126_2041-2070_monthly_tif_1km/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/2050/ssp245/Ensemble8_ssp245_2041-2070_bioclim_tif_1km/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/2050/ssp245/Ensemble8_ssp245_2041-2070_monthly_tif_1km/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/2050/ssp370/Ensemble8_ssp370_2041-2070_bioclim_tif_1km/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/2050/ssp370/Ensemble8_ssp370_2041-2070_monthly_tif_1km/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/2080/ssp126/Ensemble8_ssp126_2071-2100_bioclim_tif_1km/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/2080/ssp126/Ensemble8_ssp126_2071-2100_monthly_tif_1km/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/2080/ssp245/Ensemble8_ssp245_2071-2100_bioclim_tif_1km/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/2080/ssp245/Ensemble8_ssp245_2071-2100_monthly_tif_1km/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/2080/ssp370/Ensemble8_ssp370_2071-2100_bioclim_tif_1km/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/2080/ssp370/Ensemble8_ssp370_2071-2100_monthly_tif_1km/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/historical_1981-2010/Normal_1981-2010_bioclim_tif_1km/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/historical_1981-2010/Normal_1981_2010_monthly_tif_1km/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/WorldClim/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/elevation_data/most_of_europe/ASTGTM_003-20250925_122655/placeholder.txt: 100% of columns are free text, not variables; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/elevation_data/oceanic_islands/ASTGTM_003-20250925_123437/placeholder.txt: 100% of columns are free text, not variables; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/lgm_data/placeholder.txt: the file has no data rows or columns; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/lithology_data/originals/placeholder.txt: 100% of columns are free text, not variables; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/soil_data/coarse_fragments100-200/placeholder.txt: 100% of columns are free text, not variables; cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/soil_data/soil_organic_carbon100-200/placeholder.txt: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: 1.preparing_predictors/climate_data/CHELSA_Global/future/GFDL-ESM4/2050/ssp126/placeholder.txt, 1.preparing_predictors/climate_data/CHELSA_Global/future/GFDL-ESM4/2050/ssp370/placeholder.txt, 1.preparing_predictors/climate_data/CHELSA_Global/future/GFDL-ESM4/2080/ssp126/placeholder.txt, 1.preparing_predictors/climate_data/CHELSA_Global/future/GFDL-ESM4/2080/ssp370/placeholder.txt, 1.preparing_predictors/climate_data/CHELSA_Global/future/IPSL-CM6A-LR/2050/ssp126/placeholder.txt, 1.preparing_predictors/climate_data/CHELSA_Global/future/IPSL-CM6A-LR/2050/ssp370/placeholder.txt, 1.preparing_predictors/climate_data/CHELSA_Global/future/IPSL-CM6A-LR/2080/ssp126/placeholder.txt, 1.preparing_predictors/climate_data/CHELSA_Global/future/IPSL-CM6A-LR/2080/ssp370/placeholder.txt, 1.preparing_predictors/climate_data/CHELSA_Global/future/MPI-ESM1-2-HR/2050/ssp126/placeholder.txt, 1.preparing_predictors/climate_data/CHELSA_Global/future/MPI-ESM1-2-HR/2050/ssp370/placeholder.txt, 1.preparing_predictors/climate_data/CHELSA_Global/future/MPI-ESM1-2-HR/2080/ssp126/placeholder.txt, 1.preparing_predictors/climate_data/CHELSA_Global/future/MPI-ESM1-2-HR/2080/ssp370/placeholder.txt, 1.preparing_predictors/climate_data/CHELSA_Global/future/MRI-ESM2-0/2050/ssp126/placeholder.txt, 1.preparing_predictors/climate_data/CHELSA_Global/future/MRI-ESM2-0/2050/ssp370/placeholder.txt, 1.preparing_predictors/climate_data/CHELSA_Global/future/MRI-ESM2-0/2080/ssp126/placeholder.txt, 1.preparing_predictors/climate_data/CHELSA_Global/future/MRI-ESM2-0/2080/ssp370/placeholder.txt, 1.preparing_predictors/climate_data/CHELSA_Global/future/UKESM1-0-LL/2050/ssp126/placeholder.txt, 1.preparing_predictors/climate_data/CHELSA_Global/future/UKESM1-0-LL/2050/ssp370/placeholder.txt, 1.preparing_predictors/climate_data/CHELSA_Global/future/UKESM1-0-LL/2080/ssp126/placeholder.txt, 1.preparing_predictors/climate_data/CHELSA_Global/future/UKESM1-0-LL/2080/ssp370/placeholder.txt, 1.preparing_predictors/climate_data/CHELSA_Global/historical_1981-2010/placeholder.txt, 1.preparing_predictors/climate_data/ClimateEU/2050/ssp126/Ensemble8_ssp126_2041-2070_bioclim_tif_1km/placeholder.txt, 1.preparing_predictors/climate_data/ClimateEU/2050/ssp126/Ensemble8_ssp126_2041-2070_monthly_tif_1km/placeholder.txt, 1.preparing_predictors/climate_data/ClimateEU/2050/ssp245/Ensemble8_ssp245_2041-2070_bioclim_tif_1km/placeholder.txt, 1.preparing_predictors/climate_data/ClimateEU/2050/ssp245/Ensemble8_ssp245_2041-2070_monthly_tif_1km/placeholder.txt, 1.preparing_predictors/climate_data/ClimateEU/2050/ssp370/Ensemble8_ssp370_2041-2070_bioclim_tif_1km/placeholder.txt, 1.preparing_predictors/climate_data/ClimateEU/2050/ssp370/Ensemble8_ssp370_2041-2070_monthly_tif_1km/placeholder.txt, 1.preparing_predictors/climate_data/ClimateEU/2080/ssp126/Ensemble8_ssp126_2071-2100_bioclim_tif_1km/placeholder.txt, 1.preparing_predictors/climate_data/ClimateEU/2080/ssp126/Ensemble8_ssp126_2071-2100_monthly_tif_1km/placeholder.txt, 1.preparing_predictors/climate_data/ClimateEU/2080/ssp245/Ensemble8_ssp245_2071-2100_bioclim_tif_1km/placeholder.txt, 1.preparing_predictors/climate_data/ClimateEU/2080/ssp245/Ensemble8_ssp245_2071-2100_monthly_tif_1km/placeholder.txt, 1.preparing_predictors/climate_data/ClimateEU/2080/ssp370/Ensemble8_ssp370_2071-2100_bioclim_tif_1km/placeholder.txt, 1.preparing_predictors/climate_data/ClimateEU/2080/ssp370/Ensemble8_ssp370_2071-2100_monthly_tif_1km/placeholder.txt, 1.preparing_predictors/climate_data/ClimateEU/historical_1981-2010/Normal_1981-2010_bioclim_tif_1km/placeholder.txt, 1.preparing_predictors/climate_data/ClimateEU/historical_1981-2010/Normal_1981_2010_monthly_tif_1km/placeholder.txt, 1.preparing_predictors/climate_data/WorldClim/placeholder.txt, 1.preparing_predictors/elevation_data/most_of_europe/ASTGTM_003-20250925_122655/placeholder.txt, 1.preparing_predictors/elevation_data/oceanic_islands/ASTGTM_003-20250925_123437/placeholder.txt, 1.preparing_predictors/lgm_data/placeholder.txt, 1.preparing_predictors/lithology_data/originals/placeholder.txt, 1.preparing_predictors/soil_data/coarse_fragments100-200/placeholder.txt, 1.preparing_predictors/soil_data/soil_organic_carbon100-200/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/GFDL-ESM4/2050/ssp126/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/GFDL-ESM4/2050/ssp370/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/GFDL-ESM4/2080/ssp126/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/GFDL-ESM4/2080/ssp370/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/IPSL-CM6A-LR/2050/ssp126/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/IPSL-CM6A-LR/2050/ssp370/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/IPSL-CM6A-LR/2080/ssp126/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/IPSL-CM6A-LR/2080/ssp370/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/MPI-ESM1-2-HR/2050/ssp126/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/MPI-ESM1-2-HR/2050/ssp370/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/MPI-ESM1-2-HR/2080/ssp126/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/MPI-ESM1-2-HR/2080/ssp370/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/MRI-ESM2-0/2050/ssp126/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/MRI-ESM2-0/2050/ssp370/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/MRI-ESM2-0/2080/ssp126/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/MRI-ESM2-0/2080/ssp370/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/UKESM1-0-LL/2050/ssp126/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/UKESM1-0-LL/2050/ssp370/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/UKESM1-0-LL/2080/ssp126/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/future/UKESM1-0-LL/2080/ssp370/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/CHELSA_Global/historical_1981-2010/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/2050/ssp126/Ensemble8_ssp126_2041-2070_bioclim_tif_1km/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/2050/ssp126/Ensemble8_ssp126_2041-2070_monthly_tif_1km/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/2050/ssp245/Ensemble8_ssp245_2041-2070_bioclim_tif_1km/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/2050/ssp245/Ensemble8_ssp245_2041-2070_monthly_tif_1km/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/2050/ssp370/Ensemble8_ssp370_2041-2070_bioclim_tif_1km/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/2050/ssp370/Ensemble8_ssp370_2041-2070_monthly_tif_1km/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/2080/ssp126/Ensemble8_ssp126_2071-2100_bioclim_tif_1km/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/2080/ssp126/Ensemble8_ssp126_2071-2100_monthly_tif_1km/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/2080/ssp245/Ensemble8_ssp245_2071-2100_bioclim_tif_1km/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/2080/ssp245/Ensemble8_ssp245_2071-2100_monthly_tif_1km/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/2080/ssp370/Ensemble8_ssp370_2071-2100_bioclim_tif_1km/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/2080/ssp370/Ensemble8_ssp370_2071-2100_monthly_tif_1km/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/historical_1981-2010/Normal_1981-2010_bioclim_tif_1km/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/ClimateEU/historical_1981-2010/Normal_1981_2010_monthly_tif_1km/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/climate_data/WorldClim/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/elevation_data/most_of_europe/ASTGTM_003-20250925_122655/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/elevation_data/oceanic_islands/ASTGTM_003-20250925_123437/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/lgm_data/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/lithology_data/originals/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/soil_data/coarse_fragments100-200/placeholder.txt, cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/1.preparing_predictors/soil_data/soil_organic_carbon100-200/placeholder.txt. We ran automated data-quality checks on 252 columns; 64 columns have at least one potential issue (52 columns with numeric values stored as text; 12 columns with inconsistent category casing; 4 columns that look like geographic coordinates; 4 columns with leading/trailing whitespace). 4 of 4 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "2.preparing_all_data/Spiders_db_GEB_2025-UPDATE.xlsx",
+     "column": "municipality",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: island Mljet/Island Mljet; island Hvar, village Bogomolje/Island Hvar, village Bogomolje; Pierre-la-Treiche/Pierre-La-Treiche; Caslino D'erba/Caslino d'Erba; Pavullo Nel Frignano/Pavullo nel Frignano; Pertica Alta/Pertica alta; Kočevska Reka/Kočevska reka; Cantabr…"
+    },
+    {
+     "file": "2.preparing_all_data/Spiders_db_GEB_2025-UPDATE.xlsx",
+     "column": "verbatimLocality",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Male ponte/Male Ponte; Špilja kod Zagruda u vinogradu/Špilja kod Zagruda u Vinogradu; unknown cave in Gruž/Unknown cave in Gruž; town Sinj, surroundings/Town Sinj, surroundings; unknown cave in Štirovača/Unknown cave in Štirovača; Jama pod Bojinim Kukom/Jama pod B…"
+    },
+    {
+     "file": "2.preparing_all_data/Spiders_db_GEB_2025-UPDATE.xlsx",
+     "column": "verbatimLocality",
+     "label": "Whitespace",
+     "detail": "4 values with leading/trailing whitespace: \"Cova de Lo Foric \", \"Avenc del Púdol \", \"Pou de la Calella \", \"Cova de la Fou d'en Montané \""
+    },
+    {
+     "file": "2.preparing_all_data/Spiders_db_GEB_2025-UPDATE.xlsx",
+     "column": "decimalLatitude",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "2.preparing_all_data/Spiders_db_GEB_2025-UPDATE.xlsx",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2.preparing_all_data/Spiders_db_GEB_2025-UPDATE.xlsx",
+     "column": "decimalLongitude",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "2.preparing_all_data/Spiders_db_GEB_2025-UPDATE.xlsx",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2.preparing_all_data/Spiders_db_GEB_2025-UPDATE.xlsx",
+     "column": "recordedBy",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Ana Kolarić/Ana kolarić; Roman Ozimec/ROman Ozimec"
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "year",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"Pending formal description\""
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "parentheses",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"Pending formal description\""
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "notes",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Male unknown/male unknown"
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "notes",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Karla measuring; 1f CBSS8102, 1m CBSS8103; eyes are average \""
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Cave_deep",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Cave_entr",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "SSH",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "External",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Pigment",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Depigmented/depigmented"
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Eyeless",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Eyes_regression",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Leg_elongation",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Body_length_avg_f",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Body_length_avg",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Prosoma_length_f",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Prosoma_length_avg",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Prosoma_width_avg",
+     "label": "Numeric as text",
+     "detail": "Column is 81% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "AME_type",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Absent_Adaptation/Absent_adaptation"
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Capture_web",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Sensing_web",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "No_web",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Tube_web",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Sheet_web",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Space_web",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Orb_web",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Ambush_hunter",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Active_hunter",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Food_specialist",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/2.preparing_all_data/Spiders_db_GEB_2025-UPDATE.xlsx",
+     "column": "municipality",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: island Mljet/Island Mljet; island Hvar, village Bogomolje/Island Hvar, village Bogomolje; Pierre-la-Treiche/Pierre-La-Treiche; Caslino D'erba/Caslino d'Erba; Pavullo Nel Frignano/Pavullo nel Frignano; Pertica Alta/Pertica alta; Kočevska Reka/Kočevska reka; Cantabr…"
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/2.preparing_all_data/Spiders_db_GEB_2025-UPDATE.xlsx",
+     "column": "verbatimLocality",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Male ponte/Male Ponte; Špilja kod Zagruda u vinogradu/Špilja kod Zagruda u Vinogradu; unknown cave in Gruž/Unknown cave in Gruž; town Sinj, surroundings/Town Sinj, surroundings; unknown cave in Štirovača/Unknown cave in Štirovača; Jama pod Bojinim Kukom/Jama pod B…"
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/2.preparing_all_data/Spiders_db_GEB_2025-UPDATE.xlsx",
+     "column": "verbatimLocality",
+     "label": "Whitespace",
+     "detail": "4 values with leading/trailing whitespace: \"Cova de Lo Foric \", \"Avenc del Púdol \", \"Pou de la Calella \", \"Cova de la Fou d'en Montané \""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/2.preparing_all_data/Spiders_db_GEB_2025-UPDATE.xlsx",
+     "column": "decimalLatitude",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/2.preparing_all_data/Spiders_db_GEB_2025-UPDATE.xlsx",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/2.preparing_all_data/Spiders_db_GEB_2025-UPDATE.xlsx",
+     "column": "decimalLongitude",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/2.preparing_all_data/Spiders_db_GEB_2025-UPDATE.xlsx",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/2.preparing_all_data/Spiders_db_GEB_2025-UPDATE.xlsx",
+     "column": "recordedBy",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Ana Kolarić/Ana kolarić; Roman Ozimec/ROman Ozimec"
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "year",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"Pending formal description\""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "parentheses",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"Pending formal description\""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "notes",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Male unknown/male unknown"
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "notes",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Karla measuring; 1f CBSS8102, 1m CBSS8103; eyes are average \""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Cave_deep",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Cave_entr",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "SSH",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "External",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Pigment",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Depigmented/depigmented"
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Eyeless",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Eyes_regression",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Leg_elongation",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Body_length_avg_f",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Body_length_avg",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Prosoma_length_f",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Prosoma_length_avg",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Prosoma_width_avg",
+     "label": "Numeric as text",
+     "detail": "Column is 81% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "AME_type",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Absent_Adaptation/Absent_adaptation"
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Capture_web",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Sensing_web",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "No_web",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Tube_web",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Sheet_web",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Space_web",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Orb_web",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Ambush_hunter",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Active_hunter",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx [Traits]",
+     "column": "Food_specialist",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "2.preparing_all_data/Spiders_db_GEB_2025-UPDATE.xlsx",
+     "column": null,
+     "label": "Foglio1",
+     "detail": "144 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx",
+     "column": null,
+     "label": "Explanations",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/2.preparing_all_data/Spiders_db_GEB_2025-UPDATE.xlsx",
+     "column": null,
+     "label": "Foglio1",
+     "detail": "144 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "cave_spiders_SDM_paperVersion.zip/cave_spiders_SDM_paperVersion/4.traits/Database_Mammola_et_al_2022_Figshare_V3.xlsx",
+     "column": null,
+     "label": "Explanations",
+     "detail": "1 column is empty or has a blank header."
+    }
+   ]
   },
   {
    "id": "16623_v1",

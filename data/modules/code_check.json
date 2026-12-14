@@ -136,6 +136,7 @@
   "16623_v1",
   "16627_v1",
   "16634_v1",
+  "16637_v1",
   "16668_v1"
  ],
  "papers": [
@@ -147,6 +148,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 6 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  install.packages() calls were found.\n-  Libraries/imports were loaded in multiple places in 01_simulation_tutorial.qmd.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "16637_v1",
+   "title": "No cool refuge below: European subterranean spiders will suffer large-scale impacts from climate change",
+   "url": "https://ecoevorxiv.org/repository/view/16637/",
+   "published": "2026-12-14T14:43:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 10 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in preparing_predictors.Rmd, preparing_all_data.Rmd, range_bagging_v4.R, results_and_figures.R, preparing_predictors.Rmd, preparing_all_data.Rmd, range_bagging_v4.R, results_and_figures.R.\n-  A pinned R/package environment was found (sessionInfo).",
    "findings": []
   },
   {

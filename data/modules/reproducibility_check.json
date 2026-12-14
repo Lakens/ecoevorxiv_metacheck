@@ -136,6 +136,7 @@
   "16623_v1",
   "16627_v1",
   "16634_v1",
+  "16637_v1",
   "16668_v1"
  ],
  "papers": [
@@ -162,6 +163,51 @@
     }
    ],
    "scripts": 6
+  },
+  {
+   "id": "16637_v1",
+   "title": "No cool refuge below: European subterranean spiders will suffer large-scale impacts from climate change",
+   "url": "https://ecoevorxiv.org/repository/view/16637/",
+   "published": "2026-12-14T14:43:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "preparing_predictors.Rmd",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in if (all(i)) return(x) : missing value where TRUE/FALSE needed",
+     "missing_files": null
+    },
+    {
+     "file": "preparing_all_data.Rmd",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: [rast] cannot open this file as a SpatRaster: /sandbox/1.preparing_predictors/final_predictors_masked/climate/historical/MAT.tif (GDAL) /sandbox/1.preparing_predictors/final_predictors_masked/climate/historical/MAT.tif: No such file or directory",
+     "missing_files": null
+    },
+    {
+     "file": "range_bagging_v4.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: [rast] cannot open this file as a SpatRaster: /sandbox/2.preparing_all_data/predictor_stacks/historical.tif (GDAL) /sandbox/2.preparing_all_data/predictor_stacks/historical.tif: No such file or directory",
+     "missing_files": null
+    },
+    {
+     "file": "traits.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "results_and_figures.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    }
+   ],
+   "scripts": 5
   },
   {
    "id": "16627_v1",
