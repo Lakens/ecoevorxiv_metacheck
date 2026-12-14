@@ -133,9 +133,62 @@
   "16610_v1",
   "16616_v1",
   "16622_v1",
-  "16623_v1"
+  "16623_v1",
+  "16627_v1"
  ],
  "papers": [
+  {
+   "id": "16627_v1",
+   "title": "Evaluating the Accuracy of Age-from-Stage Methods Across Diverse Life Histories",
+   "url": "https://ecoevorxiv.org/repository/view/16627/",
+   "published": "2026-12-14T14:22:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "qsd_diagnostic.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "stage_sensitivity_analysis.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "demographic_metrics.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "abc_normalisation_robustness.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "exclusion_diagnostics.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "render.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "blind_check.r"
+    }
+   ],
+   "scripts": 21
+  },
   {
    "id": "16623_v1",
    "title": "Climatic drivers of amniote diversification dynamics across Earth’s greatest faunal turnover on land",
