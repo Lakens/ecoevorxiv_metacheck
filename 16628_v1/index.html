@@ -1,0 +1,1919 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: No single model fits all: Benchmarking Deep
+Learning architectures across diverse bioacoustic classification
+problems running headline: Benchmarking Deep Learning in Bioacoustics
+author full names</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: No single model fits all: Benchmarking Deep Learning Architectures across diverse bioacoustic classification problems">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/ecoevorxiv_metacheck/16628_v1/">
+<meta property="og:image" content="https://lakens.github.io/ecoevorxiv_metacheck/16628_v1/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: No single model fits all: Benchmarking Deep Learning Architectures across diverse bioacoustic classification problems">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+No single model fits all: Benchmarking Deep Learning architectures
+across diverse bioacoustic classification problems running headline:
+Benchmarking Deep Learning in Bioacoustics author full names
+</p>
+<p class="meta">
+2026-12-15 · Metacheck 0.6.0.9
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to
+fix</span></span><a class="count improve" href="#improve"><b>1</b><span>to
+check</span></a><span class="count decide zero"><b>0</b><span>to decide
+by
+hand</span></span><a class="count fine" href="#fine"><b>1</b><span>fine</span></a><a class="count na" href="#na"><b>15</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="improve">To check <span class="n">(1)</span></h2>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Non-Significant P Value Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We found 1 non-significant p value that should be checked for
+appropriate interpretation.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>Meta-scientific research has shown nonsignificant p values are
+commonly misinterpreted. It is incorrect to infer that there is ‘no
+effect’, ‘no difference’, or that groups are ‘the same’ after p &gt;
+0.05.</p>
+<p>It is possible that there is a true non-zero effect, but that the
+study did not detect it. Make sure your inference acknowledges that it
+is possible that there is a non-zero effect. It is correct to include
+the effect is ‘not significantly’ different, although this just restates
+that p &gt; 0.05.</p>
+<p>Metacheck does not yet analyze automatically whether sentences which
+include non-significant p-values are correct, but we recommend manually
+checking the sentences below for possible misinterpreted non-significant
+p values.</p>
+<div class="dt-static-wrap"><table class="dt-static"><colgroup><col style="width:10%" /><col style="width:90%" /></colgroup><thead><tr><th>Text</th><th>Sentence</th></tr></thead><tbody><tr><td>p = 0.5</td><td>Furthermore, random gain changes (±6 dB, p = 0.5) and time shift of vocalization were applied using the audiomentations package.</td></tr></tbody></table></div>
+<details>
+<summary>
+Learn More
+</summary>
+<p>For metascientific articles demonstrating the rate of
+misinterpretations of non-significant results is high, see:</p>
+<p>Aczel B, Palfi B, Szollosi A, Kovacs M, Szaszi B, Szecsi P, Zrubka M,
+Gronau Q, van den Bergh D, Wagenmakers E (2018). “Quantifying Support
+for the Null Hypothesis in Psychology: An Empirical Investigation.”
+<em>Advances in Methods and Practices in Psychological Science</em>,
+<b>1</b>(3), 357–366.
+<a href="https://doi.org/10.1177/2515245918773742">doi:10.1177/2515245918773742</a>.</p>
+<p>Murphy S, Merz R, Reimann L, Fernández A (2025). “Nonsignificance
+misinterpreted as an effect’s absence in psychology: Prevalence and
+temporal analyses.” <em>Royal Society Open Science</em>, <b>12</b>(3),
+242167.
+<a href="https://doi.org/10.1098/rsos.242167">doi:10.1098/rsos.242167</a>.</p>
+<p>For educational material on preventing the misinterpretation of p
+values, see <a href="https://lakens.github.io/statistical_inferences/01-pvalue.html#sec-misconception1">Improving
+Your Statistical Inferences</a>.</p>
+</details>
+</div>
+</details>
+</div>
+<h2 id="fine">Fine <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag fine">Fine</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We found no imprecise <em>p</em> values, <em>p</em>-values of exactly
+zero or impossible <em>p</em> values out of 1 detected.</p>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(15)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Scale Check</p>
+</div>
+<div class="d">
+<p>We found no columns in the shared data that could be the items of a
+scale.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-17">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found: theorems or proofs), so we do not expect an ethics
+statement.</p>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 46 references with DOIs. No references with comments in
+PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 46 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-17">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 46 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p><strong>Finding and naming scales: what works.</strong> What authors
+can do so that the scales in their data are found and named
+(<code>extract_scales = TRUE</code>), with how often each worked on
+1,361 scales labelled by hand in 303 shared data files (measured
+2026-12-13 with <code>scale_method = &quot;rule&quot;</code> and no LLM; the
+selection rule’s weights were fitted on these files, so the rates are
+somewhat optimistic; scienceverse-database,
+work/scale_eval/35_best_practices.R):</p>
+<ul>
+<li>Name the item columns of a scale with one shared start and the item
+number (<code>DASS_1</code> to <code>DASS_21</code>, <code>pi1</code> to
+<code>pi7</code>). Such scales were found 84% of the time, other scales
+43%.</li>
+<li>Give the wording of each item: as variable labels in the data file
+(SPSS .sav, Stata .dta, jamovi .omv, JASP .jasp), in a codebook, or in
+the Qualtrics .qsf file. With numbered columns, 94% of the scales were
+found, against 78% without the wording.</li>
+<li>Define the instrument in the paper with its abbreviation (“the
+Depression Anxiety Stress Scales (DASS-21)”), and begin the item columns
+with that same abbreviation. Only then does metacheck name a scale
+without an LLM: 81% of such scales with numbered columns were found and
+named correctly, 25% of those without numbered columns (16 scales), and
+1% or less of the scales the paper gives no abbreviation for. With the
+item wording as well, 10 of 10 scales (in 4 data files) were found and
+named, too few to promise it.</li>
+<li>A subscale’s columns can add its name after the abbreviation
+(<code>DASS_Stress_1</code>): an English word there is added to the
+scale’s name (“Depression Anxiety Stress Scales: Stress”). Not measured
+yet.</li>
+<li>Without the paper’s abbreviation, a scale is named, with low
+confidence, by the English words its column names begin with
+(<code>National_Identification_1</code>: “National Identification”); 9%
+of all scales were found and named correctly that way.</li>
+</ul>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Scale Check works
+</summary>
+<div class="fold">
+<p>This module reports the scales in the shared data: the sets of
+columns that are the items of one questionnaire. It lists the scales it
+recognised, and the columns that could be a scale but that it could not
+recognise as one, with what the authors can do so that they are
+recognised. It says nothing when the data hold no columns that could be
+a scale.</p>
+<p>The scales are found by <code>codebook_check</code> (its
+<code>extract_scales = TRUE</code>), from the columns and files of
+<code>data_check</code>: the names of the columns, their answers, the
+labels of a codebook, the authors’ scripts and stored scores propose
+sets of columns, and a selection rule keeps the likely scales (see
+<code>codebook_check</code> for what makes a scale easy to find and
+name). When <code>codebook_check</code> ran with
+<code>extract_scales = TRUE</code> before this module in the same run
+(<code>report()</code>, <code>report_module_run()</code>), its results
+are used and nothing is read again; give it
+<code>scale_report = FALSE</code> there, so that the scales are reported
+once, by this module. Otherwise this module runs
+<code>codebook_check</code> itself, which reads the data again.</p>
+<p>The result is “na” when no set of columns could be a scale, green
+when every scale found was matched with high confidence to a named
+instrument and no file has rating columns left over, and yellow when
+something could be a scale but was not recognised as one: a set of
+columns without a name or with a name of medium or low confidence, a
+score without its items, or a file with five or more rating columns that
+are in no scale.</p>
+<p>Returns the scales as <code>scales_osd</code> (OpenScales records,
+OSD 1.1.0), which [repo_file_metadata()] writes into the RO-Crate,
+<code>table</code> (one row per scale), <code>scale_unassigned</code>
+(per data file, the rating columns in no scale) and
+<code>scale_groups_dropped</code> (sets of columns proposed and
+rejected).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-scale-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+scale_check module have unknown error rates. Carefully evaluate the
+output of this module.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>1. Although deep learning has become a cornerstone of bioacoustic research, most studies still rely on standard architectures without systematically evaluating their suitability for specific acoustic tasks.</p>
+<p>2. This study presents a comprehensive benchmark of 19 modern deep learning architectures, including classical convolutional neural networks (CNNs), recurrenthybrid networks (CNN-LSTMs), transformer architectures (AST, SwinV2), domainspecific pre-trained models (BirdNET) and object detection frameworks (YOLO, RT-DETR). These are evaluated across four biologically diverse datasets: nocturnal birds, lemurs, callitrichids and manatees.</p>
+<p>3. Our results demonstrate that there is no &#x27;one-size-fits-all&#x27; model. Object detection architectures proved highly effective for classifying discrete calls. YOLO26 achieved the best mean rank (3.25) and the smallest average performance gap to the optimum (mean gap to best: 2%). In contrast, temporal sequence modelling using CNN-LSTMs offered no added value. Furthermore, we document a consistent &#x27;scale penalty&#x27; as model size increases within a family (eg ResNet50 to ResNet101). 4. This shows that larger model capacities do not lead to better generalization on bioacoustic datasets. Technical hurdles limit specialized models. AST filters out highfrequency calls due to its 8 kHz limit, while a bias in global training data reduces BirdNET&#x27;s recognition rate for nocturnal birds.</p>
+<p>Instead of blindly adopting standard models, we recommend that future studies conduct systematic, cross-family pilot benchmarks to optimally align biological target calls with architectural strengths.</p>
+<h3>Introduction</h3>
+<p>The rapid advancement of deep learning (DL) has transformed bioacoustics by enabling automated analysis of large acoustic datasets across taxa (Stowell, 2022). As passive acoustic monitoring (PAM) generates growing data volumes, manual annotation has become a bottleneck, increasing reliance on neural network-based classifiers for ecological research and biodiversity monitoring (Gibb et al., 2019).</p>
+<p>However, many studies frequently use established architectures, including ResNet-based models (Cañas et al., 2023; Eichinski et al., 2022; MacIsaac et al., 2024; Shiu et al., 2020) or tools such as BirdNET (Ferrario et al., 2026; Kahl et al., 2021; Weldy et al., 2026). Their suitability for the temporal and spectral characteristics of target signals is not always systematically evaluated; selection may instead reflect historical popularity or success in avian bioacoustics, rather than comparative evidence across tasks. Two-dimensional convolutional neural networks (CNNs) effectively extract local spectrotemporal features but do not explicitly model spectrograms as a temporal sequence potentially limiting representation of long-range dependencies in patterned songs and vocal sequences (Madhusudhana et al., 2021; Stowell, 2022).</p>
+<p>To overcome this limitation, hybrid architectures combining CNNs with recurrent neural networks (RNNs) have been applied to a range of bioacoustic classification and detection tasks (Gupta et al., 2021; Madhusudhana et al., 2021; Stowell, 2022). Hybrid CNN-recurrent architectures address this by processing convolutional feature maps with recurrent layers such as bidirectional long short-term memory (LSTM) networks, optionally combined with attention (Cheng et al., 2025). Such hybrids have been successfully applied to bird, fin whale, mouse and killer whale vocalizations. (Bonhoeffer et al., 2026; Goussha et al., 2021; Gupta et al., 2021; Madhusudhana et al., 2021). Combining local spectro-temporal feature extraction and explicit temporal modeling may therefore be particularly suitable when call or syllable order carries taxonomic or behavioral information.</p>
+<p>Transformer-based architectures have recently emerged as promising approaches in bioacoustic classification (Gong et al., 2021; Schäfer-Zimmermann et al., 2026; Stowell, 2022). Unlike CNNs, which primarily rely on local convolutional operations to extract hierarchical acoustic features, Transformers use self-attention mechanisms to model relationships between potentially distant temporal and spectral regions. This enables the integration of fine-grained acoustic features, such as short vocalization onsets and rapid frequency modulations, with broader contextual patterns, such as the temporal organization and overall structure of animal calls. Vision transformers (ViTs), such as SwinV2, use hierarchical shifted-window attention to process high-resolution spectrogram images (Makropoulos et al., 2025; Zeng et al., 2023).</p>
+<p>Whereas the Audio Spectrogram Transformer (AST) divides spectrograms into overlapping two-dimensional patches treated as acoustic tokens in a convolution-free, attention-based network (Gong et al., 2021). AST-based models have been applied to tasks, including few-shot sound event detection, wolf-howl detection, marine mammal recognition, and pig vocalization monitoring (Lipari et al., 2026; Makarov et al., 2025; Sharifuzzaman et al., 2026; You et al., 2023).</p>
+<p>Despite these developments, the relative performance of CNN-, recurrent-, and transformerbased architectures in ecological acoustic applications remains incompletely characterized. This is particularly relevant under realistic bioacoustic conditions, where labelled datasets are often small, sparse, and taxonomically heterogeneous (Schäfer-Zimmermann et al., 2026; Stowell, 2022).</p>
+<p>We selected four datasets that represent different biological and computational challenges: 1.</p>
+<p>Nocturnal birds: High taxonomic complexity and overlapping, continuous songs and with sometimes ill-defined boundaries.</p>
+<p>2. &amp; 3. Lemurs and callitrichids: Closely related and acoustically similar calls, requiring fine-grained acoustic discrimination. 4. Manatees: Graded vocal repertoires, shifting the task from species identification to classification of nondiscrete call types.</p>
+<p>To determine whether a universal best model exists, we benchmarked four major families of neural networks, each offering different inductive biases: In addition to these four architecture families, we include BirdNET as a domain-specific reference. Although CNN-based, it differs from the other models not in its architecture but in its avian pre-training and fixed preprocessing, thus representing the common practice of applying an established bioacoustic tool rather than training a generic architecture.</p>
+<p>A central challenge in bioacoustics is limited annotated training data. Rare vocalizations and labor intensive annotation often leave few labeled examples per class (Stowell, 2022; Thakur et al., 2019). Consequently, bioacoustic tasks frequently operate under low-resource or fewshot learning conditions, encouraging the development of data-efficient approaches such as transfer learning, augmentation, active learning, and few-shot learning (McEwen et al., 2024; Schäfer-Zimmermann et al., 2026; Thakur et al., 2019).</p>
+<p>Therefore, we used datasets that reflect such realistic, low-resource conditions. This matters because architectures with strong inductive biases, such as CNNs, may outperform data-hungry models like Transformers when training material is scarce.</p>
+<p>We use rank stability analysis and Spearman correlation heat maps to compare performance across domains. We hypothesize that no single model fits all and that model suitability depends on the acoustic properties of the classification task. Therefore, this systematic benchmark aims to support evidence-based model selection in ecoacoustics.</p>
+<h3>Materials and Methods</h3>
+<h3>2.1 Study Design and Experimental Setup</h3>
+<p>All architectures were evaluated using a standardized preprocessing and data splitting pipeline to ensure that performance differences were not caused by inconsistent data preparation.</p>
+<p>All classification tasks and data processing were performed in Python 3.11 on a NVIDIA RTX 5090 GPU. For each evaluated architecture, we maintained identical splits for training, validation, and testing (scheme 80% / 10% / 10% was followed as a general rule). The number of samples for each dataset is shown in Table 1. Care was taken to ensure that the classes within a dataset were balanced and had approximately the same number of samples. Exact per class counts are provided in Table S2-S5.</p>
+<p>All audio files were 3 seconds long and sampled at 48 kHz or 96 kHz (Table1). The same 123 samples were presented to every architecture within a dataset with a fixed random seed. 124</p>
+<h3>2.1.1 Datasets 125</h3>
+<p>The manatee dataset used in this benchmark builds on the dataset compiled by Schneider et al. 126 (2024), who trained a CNN to detect and classify manatee calls using a four-class taxonomy 127 (squeak, high squeak, squeal and a combined category (&quot;others&quot;) comprising the less common 128 call types of squeak-squeal and chirp (Schneider et al., 2024). 1567 calls were imported from 129 this dataset. 130</p>
+<p>The dataset was expanded with recordings from additional zoological facilities and the 131 AQUASIS rehabilitation center in Icapuí, Ceará, Brazil. We incorporated vocalizations from 132 the open dataset of African (Trichechus senegalensis) and Florida manatees (Trichechus 133 manatus latirostris) described by Rycyk et al. (2025), assigning these calls to the same fourclass taxonomy.</p>
+<p>Since the original clip duration was 0.5 seconds, they were extended to the target segment length of 3 seconds using additional zoo-and field-based background recordings.</p>
+<p>Therefore, the final dataset comprised four call-type classes plus background. Full recording sites, recorder information and recording periods are provided in Table S1, final per-class counts are provided in Table S2.</p>
+<p>The callitrichid dataset comprised recordings of Callimico goeldii, Leontopithecus rosalia, and Saguinus oedipus, plus background, collected in four European zoological facilities (Table S1).</p>
+<p>Three-second segments containing vocalizations were manually selected from the recordings.</p>
+<p>Because recordings were unevenly distributed between species and facilities, light augmentation was applied to increase variability without changing the taxonomically diagnostic spectral structure. In total, 300 Leontopithecus rosalia audio samples and 100 Saguinus oedipus samples were augmented by adding background noise manually extracted from recordings collected in one of the other zoos, while maintaining a controlled signal-to-noise ratio (SNR) of ± 5dB. Furthermore, random gain changes (±6 dB, p = 0.5) and time shift of vocalization were applied using the audiomentations package. Recording devices, recording locations and time periods are provided in Table S1, complete per-class counts are provided in Table S3.</p>
+<p>The lemur dataset combines ex situ recordings collected in 11 zoological institutions with in situ recordings from Madagascar and represented seven taxonomic groups: Avahi, Cheirogaleus, Daubentonia, Hapalemur, Lemur catta, Microcebus, and Eulemur collaris, plus background.</p>
+<p>The vocalizations were manually identified, subsequently segmented into three-second audio clips and assigned to their respective taxonomic class. Approximately 1,000 audio samples were collected for each class. To reduce potential model bias caused by the different recording environments, one-third of the vocalizations for each species were embedded in background recordings from Madagascar. Avahi vocalizations were provided by Rindrahatsarana Ramanankirahina (Ramanankirahina et al., 2016). As there was insufficient data available for Avahi, the dataset was expanded by augmenting the vocalizations through compression, stretching and/or time shifting. Full institution-level provenance, recording equipment and taxon-specific counts are provided in Tables S1 and S6. Complete per-class counts are provided in Table S4 The nocturnal bird dataset comprised vocalizations of eleven nocturnal species breeding in Germany (plus background) obtained from the xeno-canto database (xeno-canto Foundation, 2025). Only recordings from Germany were used, and each recording was manually checked to verify its species label. The three-second segments were extracted in Audacity (version 3.1.3) and converted to mono. For each species, 300 segments were used for training and validation complemented by an independent test set. Per-class counts are provided in Table S5.</p>
+<h3>2.2 Acoustic Preprocessing and Feature Extraction</h3>
+<p>All clips were converted to Mel spectrograms with 512 Mel bins and 703 time bins, using an FFT size of 8192 (96 kHz) or 4096 (48 kHz) and 95% overlap (hop length48kHz: 205 samples; hop length96kHz: 410 samples) to capture fine-grained transient structures.</p>
+<p>Each audio segment was converted into a three-channel RGB spectrogram image by stacking differently normalized versions of the same spectrogram, a common approach that allows the network to exploit complementary time-frequency information (Schneider et al., 2024; Stowell, 2022; White et al., 2022).</p>
+<p>The red channel contained a logarithmically compressed spectrogram of dB, the green channel contained a representation of per-channel energy normalization (PCEN) (gain 0.98, exponent 0.5), which combines adaptive gain control with nonlinear dynamic range compression, 182 suppressing stationary or slowly varying background energy while increasing the contrast of 183 transient foreground signals (Lostanlen, Salamon, Cartwright, et al., 2019; Lostanlen, Salamon, 184 Farnsworth, et al., 2019). The blue channel contained a second PCEN representation with a 185 lower gain parameter (0.6), preserving more of the original energy profile and a lower 186 compression exponent (0.3), producing stronger dynamic range compression. Together, these 187 parameter settings potentially improve the visibility of weaker spectro-temporal structures. 188</p>
+<p>The resulting images were resized according to the specific requirements of the architecture 189 backbones (Table2). 190</p>
+<h3>2.3 Model Architectures and Training 194</h3>
+<p>We benchmarked four distinct families of neural networks (CNNs, 195 Transformers and object detectors), complemented by the domain-specific tool BirdNET as a 196 bioacoustic reference. For all CNN, CNN-LSTM and SwinV2 models, we used the torchvision implementations, trained with PyTorch Lightning.</p>
+<h3>2.3.1 Convolutional neural networks (CNNs)</h3>
+<p>We selected six widely utilized CNN backbones: ResNet (50, 101), EfficientNet (B1, B3) and VGG (16, 19). These models were initialized with ImageNet-pretrained weights. The final classification head was modified to match the number of target classes for each specific dataset (Table1).</p>
+<h3>2.3.2 Hybrid CNN-LSTM with Attention</h3>
+<p>Hybrid models combined a CNN backbone (ResNet, EfficientNet or VGG) with a two-layer bidirectional LSTM (hidden size 128) applied to the frequency-averaged feature maps. A linear attention mechanism was applied to the LSTM outputs before final classification.</p>
+<h3>2.3.3 Transformer Architectures</h3>
+<p>We evaluated the SwinV2-S vision-based Transformer and the AST audio-specific Transformer.</p>
+<p>Whereas CNNs mainly learn local patterns, Transformers can also relate distant regions of the spectrogram, which helps when, for example, parts of a call are masked by noise (Liu et al., 2021).</p>
+<p>SwinV2 uses hierarchical shifted window attention, with local self-attention and shifted windows in successive layers enabling information exchange between neighboring regions (Liu et al., 2021; Liu et al., 2022). This provides local processing while progressively integrating a broader spectrotemporal context (Liu et al., 2022; Liu et al., 2021).</p>
+<p>AST was evaluated as an audio-specific Transformer (Gong et al., 2021). It uses raw audio as input, resampling it to 16 kHz, and computes its own spectrogram (Table 2). We used the MIT/ast-finetuned-audioset-10-10-0.4593 checkpoint, which is pretrained on AudioSet.</p>
+<h3>2.3.4 Object Detection Frameworks</h3>
+<p>Object detectors treat vocalizations as spatially localized objects within the spectrogram and predict both class labels and bounding boxes. We used the YOLO (v11-l, v12-l, v26-l) and RT-DETRv2-l (real-time detection transformer) frameworks.</p>
+<p>YOLO11 and YOLO26 are convolution dominated with C2PSA attention modules, while YOLO12 is an attention-centric design in which attention mechanisms play a more central role (Tian et al., 2025). In contrast RT-DETRv2 is a true detection transformer (DETR) with deformable multi-scale attention (Zhao et al., 2023).</p>
+<h3>2.3.5 Domain-Specific Baseline (BirdNET)</h3>
+<p>As a benchmark for specialized bioacoustic software, we included BirdNET (V2.4). We evaluated a custom-trained BirdNET model on the nonavian dataset. For the nocturnal birds dataset, we also evaluated the off-the-shelf BirdNET model.</p>
+<h3>2.3.6 Standardized Training Protocols</h3>
+<p>All models except BirdNET and AST were trained with a standardized protocol. Rather than enforcing one global optimizer, which could penalize architectures through poor hyperparameter alignment, we used the native or recommended optimizer of each family. All CNN and hybrid architectures as well as the SwinV2 models used a learning rate of 1e-4 and the AdamW optimizer. The AST also uses the AdamW optimizer, but was trained using a more conservative learning rate of 5e-5 as suggested by the authors (Gong et al., 2021). For the object detectors the default training configuration was retained, with the optimizer set to auto and the learning rate selected automatically. We maintained a fixed batch size of 16 and trained all models for 100 epochs, using validation loss for best-model checkpointing. Besides time shifting and background noise mixing, no additional data augmentation was applied to the primary benchmark.</p>
+<p>2.4 Performance evaluation and statistical analysis 2.4.1 Classification Metrics For every model and dataset, we calculated four primary metrics based on the test set predictions: Precision, recall, macro-F1 Score, and weighted-F1 Score.</p>
+<p>To compare object detectors with standard classifiers, detector outputs were converted to image-level predictions (YOLO and RT-DETR). Each test spectrogram contained either one target class or background, whereas object detectors can predict multiple bounding boxes of different classes within a single 3-second frame, the evaluation was formulated as a multilabel classification task. For each spectrogram, predicted bounding boxes were aggregated into a binary multilabel vector based on a confidence threshold of 0.25. If a detector predicted bounding boxes for multiple classes in a single image, all of these classes were considered active. Consequently, incorrect extra detections were mathematically penalized as false positives (FP) for the respective false classes, and a failure to detect the true target class was recorded as a false negative (FN). These aggregated image-level predictions were then evaluated using identical metrics via scikit-learn, ensuring that the object detection models were subjected to the same strict classification constraints as the standard classification-only models.</p>
+<h3>2.4.2 Rank-Stability Analysis Ranking and Relative Performance Analysis</h3>
+<p>To evaluate reliability of the architectures across all biological domains, we combined two metrics in a scatter plot (Mean Rank vs. Mean Gap to Best).</p>
+<p>Mean Rank: For each of the four datasets, models were ranked from 1 (best) to N based on their weighted F1 scores. The mean rank represents the average position of an architecture across all classification tasks.</p>
+<p>Mean Gap to Best (Relative Performance): To quantify the performance loss associated with each architecture, we calculated the relative distance to the best performing model for every dataset. First, for each dataset, the performance was normalized by setting the best-performing model&#x27;s score to 100%. All other models were expressed as a percentage of this. The Gap to Best for each model per dataset was then defined as the difference between 100% and its relative performance. Finally, we calculated the Mean Gap to Best across all four datasets to represent the average &quot;performance penalty&quot; of choosing a specific architecture over the optimal one.</p>
+<p>Mean rank and mean gap to best were visualized together in a scatter plot.</p>
+<h3>2.4.3 Combined Efficiency Score (CES)</h3>
+<p>To combine both dimensions (rank-based stability and absolute performance efficiency), we defined a combined efficiency score (CES) as the Euclidean distance of an architecture to the ideal performance point (Mean Rank 1; Mean Gap 0%): 𝐶𝐸𝑆 = (𝑀𝑒𝑎𝑛𝑅𝑎𝑛𝑘 -1) 2 + 𝑀𝑒𝑎𝑛𝐺𝑎𝑝(%)² A lower CES indicates a higher overall utility, reflecting an architecture that is both consistently high-ranking and has minimal performance distance from the top-performing model across all datasets.</p>
+<h3>2.4.4 Dataset correlation analysis</h3>
+<p>We conducted a Spearman&#x27;s rank correlation analysis to quantify similarity among bioacoustic classification problems. By correlating the model rankings of one dataset with another, we can determine whether success in one taxonomic group is a reliable predictor of success in another.</p>
+<p>This analysis is presented as a Spearman Heatmap.</p>
+<h3>Results</h3>
+<h3>3.1 Overall classification performance</h3>
+<p>Performance differed widely between datasets (Fig. 1). The Lemur dataset yielded the highest overall performance, with ResNet101 achieving a peak weighted F1 score of 0.97. In contrast, the Manatee dataset proved to be the most challenging, with the best performing models (YOLO12, YOLO26, and RT-DETR) reaching a maximum weighted F1 score of 0.78. A key finding is that the &quot;best&quot; model varied depending on the dataset (Figure 1): Nocturnal Birds: ResNet50 achieved the highest score (weighted F1: 0.91), closely followed by the custom-trained BirdNET model (0.90).</p>
+<p>Lemurs: Traditional CNNs (ResNet101) and object detectors (YOLO12/26) dominated with F1 scores between 0.96 and 0.97. Apart from AST and custom-trained BirdNet, all architectures performed very well on this dataset, achieving an F1 score of over 0.9.</p>
+<p>Callitrichids: The custom-trained BirdNET model outperformed all other architectures (weighted F1 = 0.90), followed by the object detectors Yolo12 (0.87) and RT-DETR (0.87).</p>
+<p>Manatees: Object detection frameworks YOLO12, YOLO26 and RT-DETR (all with a weighted F1 of 0.78) and the SwinV2 transformer (0.75) showed superior performance compared to standard CNNs like ResNet50 (0.64). This Dataset was the most challenging overall, with the lowest F1 scores.</p>
+<h3>3.2 Underperforming Architectures and Taxonomic Limitations</h3>
+<p>Although several architectures demonstrated high versatility, specific models showed significant performance drops in certain taxonomic groups.</p>
+<p>Lemur Dataset: Despite the high overall performance in this group, BirdNET_Custom (weighted F1: 0.82) and AST (0.85) performed notably worse than the top-tier CNN and detector models (0.95-0.97) (Fig. 1). The confusion matrices show that this is primarily due to the two genera Microcebus and Cheirogaleus (Figs. S1 and S2), whose vocalizations frequently exceed 15 kHz. Both platforms have limitations in this regard (AST: maximum 8 kHz; Birdnet: maximum 15 kHz).</p>
+<p>Nocturnal Birds and specialized models: We evaluated the standard BirdNET (V2.4) exclusively on the nocturnal bird datasets, as it is specifically pretrained for avian vocalizations.</p>
+<p>Interestingly, despite this specialization, the standard BirdNET model achieved a weighted F1 score of only 0.83, which is considerably lower than the achieved weighted F1 scores by CNN models from the ResNet (50 = 0.91,101 = 0.86) and EfficientNet (B1 = 0.88, B3 = 0.86) families as well as transformer models (AST = 0.87, SwinV2 = 0.86) trained on a relatively small dataset.</p>
+<p>Extreme Outliers: The LSTM_VGG19 hybrid architecture proved to be highly unstable on the Manatee dataset, yielding the lowest overall performance of the benchmark with a weighted F1 score of 0.28. Furthermore, the costume-trained BirdNet model underperforms considerably compared to other architectures, achieving a weighted F1 score of just 0.51 on the manatee dataset.</p>
+<h3>3.3 Rank-stability and efficiency (gap to best)</h3>
+<p>The analysis of model reliability across all domains, as visualized in the mean rank vs. mean gap to best scatter plot, identifies a clear performance hierarchy (Fig. 2). Top-Performing Reliability: The object detection family showed the highest overall utility.</p>
+<p>YOLO26 emerged as the most effective architecture with the lowest mean rank (3.25) and the smallest mean gap to best (2%), indicating that it is consistently close to optimal performance regardless of the dataset. RT-DETR (Gap2Best = 2.71%; MeanRank = 5.5) and YOLO12 (Gap2Best = 3.42%; MeanRank = 5.75) followed as the next models most reliable.</p>
+<p>Among the classification-only architectures, the SwinV2 Transformer demonstrated high stability with a mean rank of 8.75 and a mean gap to best of 3.86%. Traditional CNN standard backbones such as ResNet50 and EfficientNet B1 maintained moderate ranks, but showed a higher average performance penalty (Gap2Best &gt; 6%) compared to the top detectors.</p>
+<p>Hybrid Models: Integration of LSTM layers did not consistently improve performance.</p>
+<p>Although LSTM_RN50 performed relatively well (MeanRank = 8.25), LSTM_VGG19 was a significant outlier with the worst mean rank (15.5) and the highest mean performance gap (18.85%).</p>
+<h3>3.4 Dataset Correlation and Task Diversity</h3>
+<p>Spearman rank correlation analysis confirms the high heterogeneity of bioacoustic tasks. A strong negative correlation (-0.46) was observed between the model rankings of nocturnal birds and manatees (Fig. 3). On the contrary, callitrichids and manatees showed the highest positive correlation (0.56). Apart from comparisons involving the manatees dataset, Spearman rank correlation coefficients between all other dataset pairs are remarkably close to zero, ranging from -0.12 to 0.04 (Fig. 3).</p>
+<h3>3.5 Impact of Model Scale</h3>
+<p>Within the ResNet, EfficientNet and VGG families, increasing the model depth and parameter count did not lead to consistent performance gains. A qualitative trend suggests that smaller architectures often provide superior or equal results; for instance, ResNet50 achieved a higher weighted F1 score than ResNet101 in three out of four primary datasets. Most notably, in the nocturnal birds dataset, where ResNet50 (F1: 0.91) outperformed ResNet101 (F1: 0.86), and VGG16 (0.79) exceeded VGG19 (0.73). Across all other datasets, the performance of larger models either stagnated or showed marginal fluctuations (Fig. 2). Given the inherent data constraints of 300 -1000 samples per class, the additional parameters of deeper models appear to offer no discriminative benefit and may instead increase the risk of overfitting. The comparison of the Combined Efficiency Score (CES) across model families reveals a consistent 374 &quot;scale penalty&quot; or stagnation associated with increasing architectural complexity (Table 3). 375 The most substantial efficiency loss was observed in the ResNet family, where scaling from 50 379 to 101 layers resulted in a Δ CES of +3.91, driven by both a deterioration in average rank and 380 an increased performance gap. Similarly, EfficientNet B3 showed no utility gain over the 381 smaller B1 variant (+1.60 penalty), while the VGG family showed nearly stagnant efficiency (-382 0.01). 383 Discussion 384 4.1 &quot;No single model fits all&quot;. 385</p>
+<p>The results of this benchmark study strongly support the central hypothesis: There is no single, 386 universally best deep learning architecture for bioacoustic classification tasks. The performance 387 of individual architectures appears to be influenced far more by the specific acoustic and 388 biological characteristics of the dataset than by the mere type or complexity of the model. 389 This task dependence can also be inferred from the Spearman rank correlation matrix of the model performances. The correlation coefficients between most pairs of datasets are remarkably close to zero (Fig. 3). In a scenario with similar model rankings across datasets, these correlations would approach values near +1.0, indicating a stable model hierarchy. Instead, the correlations close to zero show that the model rankings are largely independent and task specific.</p>
+<p>The strong negative correlation between nocturnal birds and manatees (-0.46) further highlights this conflict of objectives. Architectures optimized for the complex, high-frequency, sequential structures of bird calls do not appear to be successfully transferable to the classification of the graded signals produced by manatees. Consequently, selecting a deep learning model based solely on its success in a different taxonomic domain carries a risk of suboptimal performance.</p>
+<h3>4.2 The advantages of object detectors</h3>
+<p>A standout finding of the study is the strong performance of the object detection frameworks (YOLO12, YOLO26, and RT-DETR), which consistently deliver good results across all datasets (Fig. 2).</p>
+<p>The key advantage of these detectors lies in their ability to treat calls as spatially localized objects within the spectrogram. While CNN classifiers analyze the entire 3-second spectrogram globally and are thus sensitive to widespread background noise (eg wind, anthropogenic noise, or untrained species), detectors learn to explicitly isolate the signal from the noise. This also enables multiple objects of different classes to be detected in a spectrogram or overlapping calls to be identified as two distinct calls. This makes an object detector even more appealing, particularly when different species of interest call simultaneously.</p>
+<p>Despite their strengths, detectors (particularly YOLO11 and YOLO12) exhibited a slight weakness in the nocturnal bird dataset compared to optimized CNNs such as ResNet50. This can be explained biologically by the structure of the songs: Species such as the nightingale (Luscinia megarhynchos) do not produce isolated, clearly distinguishable acoustic units, but rather continuous song sequences with extremely rapid syllable changes. It is methodologically extremely difficult for detectors to define precise bounding boxes or label vocal units for such fluid sequences, which can lead to an increased error rate in localization.</p>
+<h3>4.3 Frequency and sample rate limitations</h3>
+<p>The clear decline in the performance of both the Audio Spectrogram Transformer (AST) (weighted F1 score of 0.85) and BirdNET_Custom (weighted F1 score of 0.82), particularly in the lemur dataset, compared to ResNet101 (weighted F1 score of 0.97), highlights a significant technical limitation. Both architectures face a frequency barrier imposed by the Nyquist frequency due to the limited sampling rate. The AST preprocessing pipeline uses a sampling rate of 16 kHz. According to the Nyquist theorem, this means that the model can only process frequencies up to 8 kHz at most. Similarly, BirdNet can only process frequencies up to 15 kHz (Kahl et al., 2021). However, the lemur dataset contains small nocturnal primates, such as mouse lemurs (Microcebus) and fat-tailed lemurs (Cheirogaleus), which communicate in extremely high frequency ranges, some of which exceed 15 kHz. While our standard preprocessing pipeline operates at sample rates of 48 or 96 kHz, displaying frequencies up to 48 kHz in the RGB spectrogram, the AST truncates all frequency components above 8 kHz when loading the audio files. Consequently, essential acoustic features for species identification are lost. This is evident in the confusion matrix, with most misclassifications occurring between the Microcebus and Cheirogaleus classes (see Figs. S1 + S2). This result highlights the fact that even highly developed audio-specific Transformer models are not suitable for bioacoustics when the target species use ultrasonic or high-frequency vocalizations. 4.4 Limitations of the specialized BirdNET 2.4 model It is common practice to use the established BirdNET model as the main tool for acoustic bird detection (Fairbairn et al., 2025; Kahl et al., 2021; Pérez-Granados et al., 2026). Surprisingly, however, BirdNETv2.4 (weighted F1: 0.83) was outperformed by most standard CNNs like ResNet (50 = 0.91,101 = 0.86) and EfficientNet (B1 = 0.88, B3 = 0.86) in the nocturnal birds dataset. This phenomenon points to a potential underrepresentation bias in BirdNET&#x27;s training data. Although BirdNET was trained on millions of bird calls, diurnal songbirds typically dominate these global citizen science databases. As a result, nocturnal species (such as owls) are likely severely underrepresented in the training data. Therefore, local training of a more flexible &#x27;generalist model&#x27; such as ResNet50 on the specific target species achieves substantially higher accuracy than a highly specialized but biased pre-trained system.</p>
+<h3>4.5 Why Temporal Sequence Modeling (CNN-LSTM) Fails</h3>
+<p>Our results show that integrating a bidirectional LSTM layer based on a CNN feature extractor (CNN-LSTM hybrid) yielded virtually no systematic performance improvements. For most model families and datasets, the hybrid models performed similarly or slightly worse than their pure CNN counterparts (see Table3).</p>
+<p>Since a 2D spectrogram already maps time onto the horizontal axis, 2D convolutions with sufficiently large receptive fields can capture time-frequency transitions themselves. Furthermore, recurrent layers add parameters and training complexity, increasing the risk of overfitting with small datasets. Recurrent architectures can also be more challenging to train, with their performance being influenced by factors such as weight initialization and training dynamics (Jarne &amp; Laje, 2023; Johnston et al., 2025), which may explain the extreme outliers of the VGG19-LSTM on the Manatee dataset.</p>
+<p>However, this finding should be interpreted in the context of the types of vocalizations represented in our datasets. Although the nocturnal bird, lemur and callitrichid datasets also contain some long and complex vocal units, discrete vocalizations with relatively limited within call frequency modulation predominate in all datasets. In particular, the bird dataset consisted exclusively of nocturnal species, for which the recorded vocalizations were predominantly short and relatively discrete, although some species, such as the nightingale, produce more complex and longer songs. Consequently, the information relevant to species classification may often be contained in individual vocalizations rather than in the temporal relationships between successive calls or song elements. This could partly explain why adding recurrent layers did not yield a consistent advantage in our experiments. In contrast, recurrent architectures might be more advantageous for species or vocalization types where temporal order and dependencies between multiple calls, notes, or syllables are important. For example, Gupta et al. (2021) found that CNN-RNN models outperformed standalone CNNs in classifying bird species based on recordings containing multiple and potentially overlapping vocalizations, highlighting the potential value of explicitly modelling temporal dependencies across successive acoustic segments (Gupta et al., 2021). Additionally CNN-LSTM models have been shown to improve the detection of patterned fin whale songs by explicitly modelling temporal relationships between successive calls (Madhusudhana et al., 2021). Therefore, the absence of a clear advantage for recurrent layers in the present study should not be interpreted as evidence that sequential modeling is generally unnecessary for bioacoustic classification. Rather, its usefulness may depend on the temporal structure of the target vocalizations and on the timescale over which the discriminative acoustic information is distributed.</p>
+<h3>4.6 Limitations</h3>
+<p>Although this benchmark provides critical guidelines for bioacoustic deep learning, several methodological limitations must be acknowledged. First, acoustic preprocessing was restricted to a single three-channel representation derived from the same Mel spectrogram using dB scaling, standard PCEN, and low-gain PCEN. This multichannel configuration was specifically designed to leverage computer vision backbones pre-trained on three-channel ImageNet data, while also maximizing the amount of complementary acoustic information fed into the network.</p>
+<p>While this multichannel mapping successfully captures diverse amplitude dynamics and temporal onsets in a single feedforward pass, the bioacoustic literature often combine, for example linear-frequency spectrograms, with log-scale Mel spectrograms, or multiple interpolated and stacked spectrograms with different STFT parameters (Schneider et al., 2024; Thomas et al., 2020). Because no consensus exists on the optimal RGB stacking strategy (Stowell, 2022), focusing on our single, albeit highly advanced, multichannel mapping limits the generalizability of our findings regarding alternative input representations.</p>
+<p>Second, time-frequency resolution was limited by a fixed STFT window of 85.3 ms. To mitigate temporal undersampling and ensure that highly transient signals were not omitted between successive frames, we implemented an exceptionally high overlap of 95%. This yielded a dense temporal grid spacing (hop length) of approximately 4.3 ms. However, while this high overlap ensures an excellent temporal sampling density, it does not bypass the fundamental physical limits of the Gabor uncertainty principle (Beecher, 1988). Transient acoustic events shorter than the analysis window may be temporally smeared, making this configuration less suitable for millisecond-scale clicks or very rapid frequency modulations.</p>
+<p>Third, the dataset sizes used in this study (300-1000 samples per class) reflect the typical datascarce constraints of real-world ecological field studies. They may pose a particular challenge for models with many parameters. Convolutional networks have a strong ability to learn local patterns, such as characteristic frequency structures or brief changes in vocalization, while their architecture also provides useful prior assumptions about the spatial organization of the input data (Khan et al., 2022). Transformer-based models rely less on such built-in assumptions and may therefore require more training data to effectively learn comparable patterns (Khan et al., 2022). This issue is particularly relevant for Vision Transformers, where large-scale pretraining has been shown to be important for achieving strong performance on smaller downstream datasets (Beal et al., 2022). The observed performance of SwinV2 and AST may underestimate their potential with larger datasets or more extensive domain-specific pretraining.</p>
+<p>Finally, to maintain a computationally feasible and standardized comparison, all models were trained using the recommended default hyperparameters and optimizers. While this ensures a fair baseline evaluation, individual dataset-architecture pairings could achieve higher performance through customized hyperparameter tuning, such as learning rate schedules, weight decay regularization and data augmentations specific to the task. Furthermore, this study focused exclusively on 2D visual spectrogram-based networks, leaving 1D raw waveformbased architectures (Bravo Sanchez et al., 2021; Kim et al., 2026; Stowell, 2022) and emerging self-supervised audio representation models (Shams et al., 2024) outside the scope of this evaluation.</p>
+<h3>4.7 Practical recommendations for bioacoustic practice</h3>
+<p>Based on our benchmark analysis, we have formulated the following guidelines for future deep learning applications in bioacoustics: 1) Conducting systematic pilot benchmarks: Instead of adopting a popular architecture, researchers should compare models from different families (e.g.</p>
+<p>CNNs, Object Detectors and Transformers) on a representative subset of their data.</p>
+<p>2) Avoiding complexity overhead: Larger models, such as ResNet101 or EfficientNet B3, seem to offer no added value for typical bioacoustic dataset sizes of 300-1000 samples and result in a measurable scale penalty (see Table3). In such cases, smaller models, such as ResNet50 or EfficientNet B1, can be more efficient and robust against overfitting.</p>
+<p>3) Check the frequency ranges in advance. When using audio for deep learning purposes, it is crucial to ensure that the model&#x27;s native sampling rate aligns with the biological frequencies of all target vocalizations. 4) Object Detection: For datasets in which vocalizations occur as discrete acoustic events, object detectors (e.g., YOLO or RT-DETR) should be considered first, as they performed consistently well across all datasets. 5) Do not place blind trust in domain-specific models: Specialized tools such as BirdNET should always be validated against locally trained standard CNNs to avoid bias issues.</p>
+<h3>Conclusions</h3>
+<p>This benchmark study provides a systematic evaluation of modern deep learning architectures across various bioacoustic challenges, demonstrating that &#x27;no single model fits all&#x27;. The performance of an architecture is determined far more by the biological and acoustic properties of the dataset than by the mere architecture and complexity of the model.</p>
+<p>Object detectors (particularly YOLO26 and RT-DETR) were the most reliable architectures for classifying discrete calls, whereas increasing the model size within classical CNN families provides no performance benefit for moderate dataset sizes but instead leads to a measurable scale penalty. Furthermore, specialized models such as BirdNET and the Audio Spectrogram Transformer (AST) have clear limitations when their technical constraints (such as frequency limitations) or inherent training biases do not align with the biological calls of the target species.</p>
+<p>Therefore, we recommend that future studies replace the uncritical adoption of standard architectures with systematic pilot benchmarks across model families. Supplements 1. Tables Table S1: Recording locations, recording devices and time periods of the four datasets.</p>
+<h3>Dataset Recording Location / Source</h3>
+<p>Recording devices Time period &quot;Nocturnal Birds&quot; https://xeno-canto.org/ --</p>
+<h3>&quot;Lemurs&quot;</h3>
+<p>See Table S6 AudioMoth, version 1.2.0; Tascam DR-680MK II See Table S6 &quot;Callitrichids&quot;</p>
+<p>Zoo, Zurich Zoo, Mulhouse Zoo, Chemnitz Zoo AudioMoth, version 1.2.0; Tascam DR-680MK II February 2025-June 2025 &quot;Manatees&quot; Nuremberg Zoo, Wroclaw Zoo, Duisburg Zoo, Burgers&#x27; Zoo Arnhem, ZooParc de Beauval, Pairi Daiza, AQUASIS Rehabilitation Center (Icapuí, Brazil), Bioacoustic dataset of African and florida manatee vocalizations for machine learning application (Rycyk et al., 2025) SoundTrap ST300 HF Compact Recorder, HTI 96 MIN hydrophone (High Tech Inc., MS, USA), HydroMoth, version 1.0.1, 2019 -2025 Table S2: Distribution of the training, validation, and test samples in the &quot;Manatee&quot; dataset. Class name Train Validation Test Background 429 54 54 Squeak 770 96 96 High Squeak 709 88 88 Squeal 565 71 71 Others 588 73 73 Total samples 3061 382 382 Table S3: Distribution of the training, validation, and test samples in the &quot;Callitrichids&quot; dataset. Class name Train Validation Test Background 900 100 205 Callimico goeldii 900 112 190 Leontopithecus rosalia 1000 100 200 Saguinus oedipus 899 100 200 Total samples 3699 412 795 Table S4: Distribution of the training, validation, and test samples in the &quot;Lemurs&quot; dataset. Class name Train Validation Test Background 880 110 110 Avahi 815 101 103 Cheirogaleus 754 94 94 Daubentonia 807 100 100 Eulemur 813 101 101 Hapalemur 922 115 115 Lemur 848 105 105 Microcebus 900 112 112 Total samples 6739 838 840 Table S5: Distribution of the training, validation, and test samples in the &quot;Nocturnal Birds&quot; dataset. Class name Train Validation Test Background 270 30 50 Grasshopper-Warbler 270 30 50 Nightingale 270 30 45 Boreal-Owl 270 30 27 Barn-Owl 270 30 35 Pygmy-Owl 270 30 45 Little-Owl 270 30 29 Eagle-Owl 270 30 24 Tawny-Owl 270 30 36 Long-eared-Owl 270 30 33 Nightjar 270 30 39 Scops-Owl 248 27 38 Total samples 3218 357 451 Table S6: Recording locations and dates of the lemur dataset including ex situ recordings collected at eleven zoological institutions with in situ recordings from Madagascar. Source Location Recording date Recor ding Type Taxa Opel Zoo Germany February 2023 Ex situ Lemur catta Cologne Zoological Garden Germany June 2023 Ex situ Microcebus lehilahytsara Animal Park Berlin Germany August 2023 Ex situ Eulemur collaris Zoo Plzeň Tschech Republic Januar 2025 Ex situ Hapalemur alaotrensis, Microcebus</p>
+<h3>Acknowledgements:</h3>
+<p>We thank the AQUASIS Rehabilitation Center (Icapuí, Brazil) for providing recordings of manatees, and Tropical Biodiversity &amp; Social Enterprise (TBSE) for enabling and authorising our recordings in protected areas in Madagascar. We are grateful to Rindrahatsarana Ramanankirahina and Marina Scheumann for sharing their recordings of Avahi occidentalis (Ramanankirahina et al., 2016), and to lehilahytsara, Cheirogaleus medius Frankfurt Zoo Germany February 2025 Ex situ Microcebus murinus, Daubentonia madagascariensis Chester Zoo United Kingdom March 2025 Ex situ Hapalemur alaotrensis, Daubentonia madagascariensis Mulhouse Zoo France April 2025 Ex situ Hapalemur alaotrensis Siegelbach Zoo Germany Germany May 2025 Ex situ Lemur catta Duke Lemur Center USA June 2025 Ex situ Daubentonia madagascariensis, Microcebus murinus, Cheirogaleus medius Landau Zoo Germany July 2025 Ex situ Lemur catta Zoopark Zájezd Tschech Republic August 2025 Ex situ Eulemur collaris Lavasoa-Ambatotsirongoron go Mountains Madagascar April 2024 In situ Hapalemur meridionalis, Microcebus manitatra, Lemur catta, Eulemur collaris Ankarafantsika National Park Madagascar May to November 2008 In situ Avahi occidentalis</p>
+<h3>References</h3>
+<p>Beal, J., Wu, H.-Y., Park, D. H., Zhai, A., &amp; Kislyuk, D. (2022). Billion-scale pretraining with vision transformers for multi-task visual representations. In 2022 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) (pp. 1431-1440). IEEE. https://doi.org/10.1109/WACV51458.2022.00150</p>
+<p>Beecher, M. D. (1988). Spectrographic analysis of animal vocalizations: Implications of the &quot;uncertainty principle&quot;. Bioacoustics, 1(2-3), 187-208. https://doi.org/10.1080/09524622.1988.9753091</p>
+<p>Bonhoeffer, S., Selbmann, A., Angst, D. C., Ochsner, N., Miller, P. J. O., Samarra, F. I. P., &amp; Baumgartner, C. D. (2026). orcAI : A machine learning tool to detect and classify acoustic signals of killer whales in audio recordings. Marine Mammal Science, 42(1), Article e70083. https://doi.org/10.1111/mms.70083</p>
+<p>Bravo Sanchez, F. J., Hossain, M. R., English, N. B., &amp; Moore, S. T. (2021). Bioacoustic classification of avian calls from raw sound waveforms with an open-source deep learning architecture. Scientific Reports, 11(1), 15733. https://doi.org/10.1038/s41598-021-95076-6</p>
+<p>Cañas, J. S., Toro-Gómez, M. P., Sugai, L. S. M., Benítez Restrepo, H. D., Rudas, J., Posso Bautista, B., Toledo, L. F., Dena, S., Domingos, A. H. R., Souza, F. L. de, Neckel- Oliveira, S., Da Rosa, A., Carvalho-Rocha, V., Bernardy, J. V., Sugai, J. L. M. M., Dos Santos, C. E., Bastos, R. P., Llusia, D., &amp; Ulloa, J. S. (2023). A dataset for benchmarking Neotropical anuran calls identification in passive acoustic monitoring. Scientific Data, 10(1), 771. https://doi.org/10.1038/s41597-023-02666-2</p>
+<p>Cheng, W., Chen, H., Jiang, J., Li, S., Wang, J., &amp; Zhou, Y. (2025). Recognition and classification techniques of marine mammal calls based on LSTM and expanded causal convolution. Frontiers in Marine Science, 12, Article 1603090. https://doi.org/10.3389/fmars.2025.1603090</p>
+<p>Eichinski, P., Alexander, C., Roe, P., Parsons, S., &amp; Fuller, S. (2022). A convolutional neural network bird species recognizer built from little data by iteratively training, detecting, and labeling. Frontiers in Ecology and Evolution, 10, Article 810330. https://doi.org/10.3389/fevo.2022.810330</p>
+<p>Fairbairn, A. J., Burmeister, J.-S., Weisser, W. W., &amp; Meyer, S. T. (2025). Birdnet can be as good as experts for acoustic bird monitoring in a European city. PloS One, 20(9), e0330836. https://doi.org/10.1371/journal.pone.0330836</p>
+<p>Ferrario, V., Versaci, G., Dall&#x27;Ava, G., Gregorio, C. de, Carugati, F., Cristiano, W., Torti, V., Ratsimbazafy, J., Giacoma, C., Gamba, M., &amp; Valente, D. (2026). Birdnet: Automated detection for monitoring critically endangered lemurs from the maromizaha forest. Integrative Zoology. Advance online publication. https://doi.org/10.1111/1749-4877.70094</p>
+<p>Gibb, R., Browning, E., Glover-Kapfer, P., &amp; Jones, K. E. (2019). Emerging opportunities and challenges for passive acoustics in ecological assessment and monitoring. Methods in Ecology and Evolution, 10(2), 169-185. https://doi.org/10.1111/2041-210X.13101</p>
+<p>Gong, Y., Chung, Y.-A., &amp; Glass, J. (2021). AST: Audio Spectrogram Transformer. In Interspeech 2021 (pp. 571-575). ISCA. https://doi.org/10.21437/Interspeech.2021-698</p>
+<p>Goussha, Y., Bar, K., Netser, S., Cohen, L., Hel-Or, Y., &amp; Wagner, S. (2021). Hybridmouse: A hybrid convolutional-recurrent neural network-based model for identification of mouse ultrasonic vocalizations. Frontiers in Behavioral Neuroscience, 15, 810590. https://doi.org/10.3389/fnbeh.2021.810590</p>
+<p>Gupta, G., Kshirsagar, M., Zhong, M., Gholami, S., &amp; Ferres, J. L. (2021). Comparing recurrent convolutional neural networks for large scale bird species classification. Scientific Reports, 11(1), 17085. https://doi.org/10.1038/s41598-021-96446-w</p>
+<p>Jarne, C., &amp; Laje, R. (2023). Exploring weight initialization, diversity of solutions, and degradation in recurrent neural networks trained for temporal and decision-making tasks. Journal of Computational Neuroscience, 51(4), 407-431. https://doi.org/10.1007/s10827-023-00857-9</p>
+<p>Johnston, L., Patel, V., Cui, Y., &amp; Balaprakash, P. (2025). Revisiting the problem of learning long-term dependencies in recurrent neural networks. Neural Networks : The Official Journal of the International Neural Network Society, 183, 106887. https://doi.org/10.1016/j.neunet.2024.106887</p>
+<p>Kahl, S., Wood, C. M., Eibl, M., &amp; Klinck, H. (2021). BirdNET: A deep learning solution for avian diversity monitoring. Ecological Informatics, 61, 101236. https://doi.org/10.1016/j.ecoinf.2021.101236</p>
+<p>Khan, S., Naseer, M., Hayat, M., Zamir, S. W., Khan, F. S., &amp; Shah, M. (2022). Transformers in vision: A survey. ACM Computing Surveys, 54(10s), 1-41. https://doi.org/10.1145/3505244</p>
+<p>Kim, W.-K., Lee, D., &amp; Bae, H. S. (2026). A methodological study of 1D CNN classification of marine mammal vocalizations with variable signal durations. Journal of Marine Science and Engineering, 14(7), 639. https://doi.org/10.3390/jmse14070639</p>
+<p>Lipari, V., Brancatelli, G., &amp; Forlin, E. (2026). Marine mammal acoustic species recognition via metric embedding learning with audio spectrogram transformer. IEEE Access, 14, 109452-109465. https://doi.org/10.1109/ACCESS.2026.3714099</p>
+<p>Liu, Z., Hu, H., Lin, Y., Yao, Z., Xie, Z., Wei, Y., Ning, J., Cao, Y., Zhang, Z., Dong, L., Wei, F., &amp; Guo, B. (2022). Swin Transformer V2: Scaling up capacity and resolution. In 2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) (pp. 11999-12009). IEEE. https://doi.org/10.1109/CVPR52688.2022.01170</p>
+<p>Liu, Z., Lin, Y., Cao, Y., Hu, H., Wei, Y., Zhang, Z., Lin, S., &amp; Guo, B. (2021). Swin Transformer: Hierarchical vision transformer using shifted windows. In 2021 IEEE/CVF International Conference on Computer Vision (ICCV) (pp. 9992-10002). IEEE. https://doi.org/10.1109/ICCV48922.2021.00986</p>
+<p>Lostanlen, V., Salamon, J., Cartwright, M., McFee, B., Farnsworth, A., Kelling, S., &amp; Bello, J. P. (2019). Per-Channel Energy Normalization: Why and how. IEEE Signal Processing Letters, 26(1), 39-43. https://doi.org/10.1109/LSP.2018.2878620</p>
+<p>Lostanlen, V., Salamon, J., Farnsworth, A., Kelling, S., &amp; Bello, J. P. (2019). Robust sound event detection in bioacoustic sensor networks. PloS One, 14(10), e0214168. https://doi.org/10.1371/journal.pone.0214168</p>
+<p>MacIsaac, J., Newson, S., Ashton-Butt, A., Pearce, H., &amp; Milner, B. (2024). Improving acoustic species identification using data augmentation within a deep learning framework. Ecological Informatics, 83, 102851. https://doi.org/10.1016/j.ecoinf.2024.102851</p>
+<p>Madhusudhana, S., Shiu, Y., Klinck, H., Fleishman, E., Liu, X., Nosal, E.-M., Helble, T., Cholewiak, D., Gillespie, D., Širović, A., &amp; Roch, M. A. (2021). Improve automatic detection of animal call sequences with temporal context. Journal of the Royal Society, Interface, 18(180), 20210297. https://doi.org/10.1098/rsif.2021.0297</p>
+<p>Makarov, N., Savchenko, A., Zemtsova, I., Novopoltsev, M., Poyarkov, A., Viricheva, A., Chistopolova, M., Nikol&#x27;skii, A., &amp; Hernandez-Blanco, J. A. (2025). Automated detection of wolf howls using audio spectrogram transformers. Scientific Reports, 15(1), 26641. https://doi.org/10.1038/s41598-025-11413-z</p>
+<p>Makropoulos, D. N., Filntisis, P. P., Prospathopoulos, A., Kassis, D., Tsiami, A., &amp; Maragos, P. (2025). Improving classification of marine mammal vocalizations using vision transformers and phase-related features. In 2025 25th International Conference on Digital Signal Processing (DSP) (pp. 1-5). IEEE. https://doi.org/10.1109/DSP65409.2025.11075076</p>
+<p>McEwen, B., Soltero, K., Gutschmidt, S., Bainbridge-Smith, A., Atlas, J., &amp; Green, R. (2024). Active few-shot learning for rare bioacoustic feature annotation. Ecological Informatics, 82, 102734. https://doi.org/10.1016/j.ecoinf.2024.102734</p>
+<p>Pérez-Granados, C., Funosas, D., Morant, J., Marín Gómez, O. H., Mendoza, I., Mohedano- Munoz, M. A., Santamaría, E., Bastianelli, G., Márquez-Rodríguez, A., Budka, M., Bota, G., La Peña-Rubio, J. M. de, La García De Morena, E., Santa-Cruz, M., La Nava, P. de, Fernández-Tizón, M., Sánchez-Mateos, H., Barrero, A., Traba, J., . ..</p>
+<p>Sebastián-González, E. (2026). Optimization of passive acoustic bird surveys: A global assessment of BirdNET settings. Ibis, 168(2), 785-798. https://doi.org/10.1111/ibi.70013</p>
+<p>Ramanankirahina, R., Joly, M., Scheumann, M., &amp; Zimmermann, E. (2016). The role of acoustic signaling for spacing and group coordination in a nocturnal, pair-living primate, the western woolly lemur (Avahi occidentalis). American Journal of Physical Anthropology, 159(3), 466-477. https://doi.org/10.1002/ajpa.22898</p>
+<p>Rycyk, A., Cargille, V., Bojali, D., Factheu, C., Ejimadu, U., Berchem, C., &amp; Takoukam Kamla, A. (2025). Bioacoustic dataset of african and florida manatee vocalizations for machine learning applications, 2020-2022. https://doi.org/10.6073/pasta/f6b14cae6916da998808a8395cf38ae0</p>
+<p>Schäfer-Zimmermann, J. C., Demartsev, V., Averly, B., Dhanjal-Adams, K. L., Duteil, M., Gall, G., Faiß, M., Johnson-Ulrich, L., Stowell, D., Manser, M. B., Roch, M. A., &amp; Strandburg-Peshkin, A. (2026). animal2vec and MeerKAT: A self-supervised transformer for rare-event raw audio input and a large-scale reference dataset for bioacoustics. Methods in Ecology and Evolution, 17(3), 875-888. https://doi.org/10.1111/2041-210x.70218</p>
+<p>Schneider, S., Fersen, L. von, &amp; Dierkes, P. W. (2024). Acoustic estimation of the manatee population and classification of call categories using artificial intelligence. Frontiers in Conservation Science, 5, Article 1405243. https://doi.org/10.3389/fcosc.2024.1405243</p>
+<p>Shams, S., Dindar, S. S., Jiang, X., &amp; Mesgarani, N. (2024). SSAMBA: Self-Supervised Audio Representation Learning With Mamba State Space Model. In 2024 IEEE Spoken Language Technology Workshop (SLT) (pp. 1053-1059). IEEE. https://doi.org/10.1109/SLT61566.2024.10832304</p>
+<p>Sharifuzzaman, M., Mun, H.-S., Hasan, M. K., Kang, J.-G., Lagua, E. B., Park, H.-R., Ampode, K. M. B., Kim, Y.-H., Mehtab, A., &amp; Yang, C.-J. (2026). Exploratory room- level acoustic soundscape monitoring of cough-like events under standard and ventilation-restricted pig-housing conditions using audio spectrogram transformer. Animals : An Open Access Journal from MDPI, 16(14). https://doi.org/10.3390/ani16142275</p>
+<p>Shiu, Y., Palmer, K. J., Roch, M. A., Fleishman, E., Liu, X., Nosal, E.-M., Helble, T., Cholewiak, D., Gillespie, D., &amp; Klinck, H. (2020). Deep neural networks for automated detection of marine mammal species. Scientific Reports, 10(1), 607. https://doi.org/10.1038/s41598-020-57549-y</p>
+<p>Stowell, D. (2022). Computational bioacoustics with deep learning: A review and roadmap. PeerJ, 10, e13152. https://doi.org/10.7717/peerj.13152</p>
+<p>Thakur, A., Thapar, D., Rajan, P., &amp; Nigam, A. (2019). Deep metric learning for bioacoustic classification: Overcoming training data scarcity using dynamic triplet loss. The Journal of the Acoustical Society of America, 146(1), 534. https://doi.org/10.1121/1.5118245</p>
+<p>Thomas, M., Martin, B., Kowarski, K., Gaudet, B., &amp; Matwin, S. (2020). Marine mammal species classification using convolutional neural networks and a novel acoustic representation. In U. Brefeld, E. Fromont, A. Hotho, A. Knobbe, M. Maathuis, &amp; C. Robardet (Eds.), Lecture Notes in Computer Science. Machine Learning and Knowledge Discovery in Databases (Vol. 11908, pp. 290-305). Springer International Publishing. https://doi.org/10.1007/978-3-030-46133-1_18</p>
+<p>Tian, Y., Ye, Q., &amp; DOERMANN, D. (2025). YOLOv12: Attention-centric real-time object detectors. In D. Belgrave, C. Zhang, H. Lin, R. Pascanu, P. Koniusz, M. Ghassemi, &amp; N. Chen (Eds.), Advances in Neural Information Processing Systems 38 (pp. 87151- 87175). Neural Information Processing Systems Foundation, Inc. (NeurIPS). https://doi.org/10.52202/085713-2627</p>
+<p>Weldy, M. J., Lesmeister, D. B., Denton, T., Duarte, A., Vernasco, B. J., Gasc, A., Rowe, J. C., Adams, M. J., &amp; Betts, M. G. (2026). Simulated soundscapes and transfer learning boost the performance of acoustic classifiers under data scarcity. Methods in Ecology and Evolution, 17(2), 322-338. https://doi.org/10.1111/2041-210x.70089</p>
+<p>White, E. L., White, P. R., Bull, J. M., Risch, D., Beck, S., &amp; Edwards, E. W. J. (2022). More than a whistle: Automated detection of marine sound sources with a convolutional neural network. Frontiers in Marine Science, 9, Article 879145. https://doi.org/10.3389/fmars.2022.879145</p>
+<p>You, L., Coyotl, E. P., Gunturu, S., &amp; van Segbroeck, M. (2023). Transformer-Based Bioacoustic Sound Event Detection on Few-Shot Learning Tasks. In ICASSP 2023 - 2023 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP) (pp. 1-5). IEEE. https://doi.org/10.1109/ICASSP49357.2023.10097081</p>
+<p>Zeng, Y., Yang, X., Pan, L., Zhu, W., Wang, D., Zhao, Z., Liu, J., Sun, C., &amp; Zhou, C. (2023). Fish school feeding behavior quantification using acoustic signal and improved Swin Transformer. Computers and Electronics in Agriculture, 204, 107580. https://doi.org/10.1016/j.compag.2022.107580</p>
+<p>Zhao, Y., Lv, W., Xu, S., Wei, J., Wang, G., Dang, Q., Liu, Y., &amp; Chen, J. (2023). DETRs beat YOLOs on real-time object detection. https://arxiv.org/pdf/2304.08069</p>
+<p>1. Convolutional neural networks (CNNs): industry standard (e.g., EfficientNet, ResNet and VGG) to provide a baseline for spectrogram-based pattern recognition. 2. Hybrid CNN-LSTMs: Testing whether explicit temporal sequence modeling improves the classification of long-duration signals, such as bird songs. 3. Transformers (vision and audio): Including SwinV2 and the Audio Spectrogram Transformer (AST) testing whether explicit temporal modeling benefits sequential signals, such as bird songs. 4. Object Detection (YOLO and RT-DETR): testing whether attention-based modeling improves performance in complex acoustic scenes.</p>
+<p>Figure 1 Comparison of model performance across four bioacoustic datasets. Heatmap showing the weighted F1 scores of 19 deep learning models evaluated using nocturnal bird, lemur, callitrichid and manatee vocalization datasets.</p>
+<p>Figure 2 Cross-dataset ranking and performance stability of deep learning architectures. Scatter plot showing the mean performance rank (x axis) and the mean gap to the best-performing model (y axis) across four datasets.</p>
+<p>Figure 3 Cross-dataset correlations of model performance rankings. Heatmap showing pairwise Spearman rank correlation coefficients (ρ) between model performance rankings across four bioacoustic datasets). Correlations were calculated using the weighted F1 score rankings of 19 deep learning models within each dataset.</p>
+<p>Table 1: Number of classes and samples per dataset, as well as the respective split into training, 119 validation, and test data. Each dataset also contained a &quot;Background&quot; class; values including 120 this class are shown in parentheses. 121</p>
+<p>Table 2: Input and internal processing resolutions used for the evaluated deep learning 191 architectures. Three-channel RGB spectrograms were resized according to the input 192 requirements of each architecture. All resolutions are given in pixels (width × height). 193</p>
+<p>Table 3: Comparison of overall efficiency within model families based on the weighted F1 376</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
