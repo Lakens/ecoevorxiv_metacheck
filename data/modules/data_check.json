@@ -139,9 +139,57 @@
   "16629_v2",
   "16634_v1",
   "16637_v1",
+  "16642_v1",
   "16668_v1"
  ],
  "papers": [
+  {
+   "id": "16642_v1",
+   "title": "Four decades of multi-host pathogen transmission models",
+   "url": "https://ecoevorxiv.org/repository/view/16642/",
+   "published": "2026-12-15T09:06:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We classified 2 files: 1 data, 1 code.\n-  We found 1 tabular data file and extracted 22 columns from 1 of them.\n-  We grouped the files into 1 study group (ex1). We ran automated data-quality checks on 22 columns; 6 columns have at least one potential issue (5 columns with inconsistent category casing; 1 column whose name contains file-illegal characters or is excessively long).",
+   "findings": [
+    {
+     "file": "Supplementary_Data_2.xlsx",
+     "column": "Paper Category",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Theoretical & computational modeling/Theoretical & Computational Modeling"
+    },
+    {
+     "file": "Supplementary_Data_2.xlsx",
+     "column": "Pathogen Type Analyzed",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Generalist Pathogen/Generalist pathogen"
+    },
+    {
+     "file": "Supplementary_Data_2.xlsx",
+     "column": "Pathogen Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Schistosoma Japonicum/Schistosoma japonicum; Avian influenza/Avian Influenza; Generic pathogen/Generic Pathogen; Generic Multi-host Pathogen/Generic multi-host pathogen"
+    },
+    {
+     "file": "Supplementary_Data_2.xlsx",
+     "column": "Host Species",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Birds, humans/Birds, Humans; Birds, pigs, humans/Birds, Pigs, Humans"
+    },
+    {
+     "file": "Supplementary_Data_2.xlsx",
+     "column": "Host Species details",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Multiple hosts/Multiple Hosts"
+    },
+    {
+     "file": "Supplementary_Data_2.xlsx",
+     "column": "Involves Domestic Animal (Yes/No)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    }
+   ]
+  },
   {
    "id": "16634_v1",
    "title": "The Biodiversity Outcomes Index: combining complementary dimensions of biodiversity into one interpretable, decomposable metric",
