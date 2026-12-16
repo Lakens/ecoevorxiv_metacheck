@@ -84,6 +84,7 @@
   "16348_v1",
   "16349_v1",
   "16356_v4",
+  "16375_v1",
   "16384_v2",
   "16394_v2",
   "16398_v1",
@@ -315,6 +316,51 @@
     }
    ],
    "scripts": 2
+  },
+  {
+   "id": "16375_v1",
+   "title": "Bleaching as Colony-Scale Self-Cooling: Surface Optics, Thermal Microenvironments, and Post-Mortality Darkening on Shallow Reefs",
+   "url": "https://ecoevorxiv.org/repository/view/16375/",
+   "published": "2026-12-16T09:32:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "run_all.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "refusing to overwrite existing results/, figures/; pass --force to regenerate",
+     "missing_files": null
+    },
+    {
+     "file": "digitise_jimenez2012a_par_v6.py",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'pdftoppm'",
+     "missing_files": null
+    },
+    {
+     "file": "fig1_v17.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "StopIteration",
+     "missing_files": null
+    },
+    {
+     "file": "fig_ancient_sea_v7.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "StopIteration",
+     "missing_files": null
+    },
+    {
+     "file": "compare_outputs.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    }
+   ],
+   "scripts": 15
   },
   {
    "id": "16642_v1",
