@@ -149,6 +149,7 @@
   "16692_v1",
   "16697_v1",
   "16699_v1",
+  "16701_v1",
   "16702_v1",
   "16711_v1",
   "16733_v1"
@@ -162,6 +163,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 36 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  install.packages() calls were found.\n-  Libraries/imports were loaded in multiple places in 1a_CatFoodExp2021_analysis_fitness.R, 1a_CatFoodExp2021_analysis_fitness.Rmd, script_template_specific.R, 1a_CatFoodExp2021_analysis_fitness.R, 1a_CatFoodExp2021_analysis_fitness.Rmd, script_template_specific.R.\n-  A pinned R/package environment was found (renv.lock, sessionInfo).",
+   "findings": []
+  },
+  {
+   "id": "16701_v1",
+   "title": "santeria: System for Annotating Node calibraTions in Evolutionary tRees usIng temporAl information",
+   "url": "https://ecoevorxiv.org/repository/view/16701/",
+   "published": "2026-12-16T13:00:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 3 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   },
   {

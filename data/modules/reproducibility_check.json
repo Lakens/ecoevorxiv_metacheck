@@ -149,6 +149,7 @@
   "16692_v1",
   "16697_v1",
   "16699_v1",
+  "16701_v1",
   "16702_v1",
   "16711_v1",
   "16733_v1"
@@ -219,6 +220,30 @@
     }
    ],
    "scripts": 18
+  },
+  {
+   "id": "16701_v1",
+   "title": "santeria: System for Annotating Node calibraTions in Evolutionary tRees usIng temporAl information",
+   "url": "https://ecoevorxiv.org/repository/view/16701/",
+   "published": "2026-12-16T13:00:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "calibrate_trees.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(santeria) : there is no package called ‘santeria’",
+     "missing_files": "br_94.tree, br_94_calibrations.xlsx"
+    },
+    {
+     "file": "calibrate_trees_cli.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: Usage: Rscript calibrate_trees_cli.R <input.tree> <calibrations.xlsx|csv|tsv> <output.tree>",
+     "missing_files": null
+    }
+   ],
+   "scripts": 3
   },
   {
    "id": "16697_v1",
