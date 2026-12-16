@@ -144,9 +144,55 @@
   "16675_v1",
   "16684_v1",
   "16685_v1",
-  "16692_v1"
+  "16692_v1",
+  "16697_v1"
  ],
  "papers": [
+  {
+   "id": "16697_v1",
+   "title": "Deserts within deserts: harsher environments favor gypsum specialist plants",
+   "url": "https://ecoevorxiv.org/repository/view/16697/",
+   "published": "2026-12-16T10:01:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "phylo structure.env.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(V.PhyloMaker2) : there is no package called ‘V.PhyloMaker2’",
+     "missing_files": null
+    },
+    {
+     "file": "taxonomic div.env.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(predvars, data, env) : object 'Altitude' not found",
+     "missing_files": null
+    },
+    {
+     "file": "fourthcorner.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in fourthcorner(tabR, tabL, tabQ, modeltype = 2, nrepet = nrepet, : 'tabR' must contain only numeric values or factors (see the 'pH' variable in 'tabR').",
+     "missing_files": null
+    },
+    {
+     "file": "gypsophily.env.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in `mutate()`: ℹ In argument: `across(c(Precipitation, Tmean, pH, EC, Gypsum, CaCo3, P), scale)`. Caused by error in `across()`: ! Can't compute column `pH`. Caused by error in `colMeans()`: ! 'x' must be numeric or complex",
+     "missing_files": null
+    },
+    {
+     "file": "PCPS.RDA.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error: object 'site_scores_df' not found",
+     "missing_files": null
+    }
+   ],
+   "scripts": 5
+  },
   {
    "id": "16642_v1",
    "title": "Four decades of multi-host pathogen transmission models",
