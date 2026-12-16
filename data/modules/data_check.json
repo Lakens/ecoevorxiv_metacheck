@@ -149,10 +149,286 @@
   "16692_v1",
   "16697_v1",
   "16699_v1",
+  "16702_v1",
   "16711_v1",
   "16733_v1"
  ],
  "papers": [
+  {
+   "id": "16702_v1",
+   "title": "A Code Standard for Ecology and Evolution",
+   "url": "https://ecoevorxiv.org/repository/view/16702/",
+   "published": "2026-12-16T13:05:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 303 files: 30 data, 89 code, 114 documentation, 42 materials, 12 output, 16 unknown.\n-  We found 14 tabular data files and extracted 136 columns from 12 of them.\n-  We grouped the files into 2 study groups (ex1, ex2), plus 46 collection-level files (README/ro-crate metadata).\n-  2 files read as a table but are not a usable rectangular dataset (Hackathon/Supporting_material_for_hackathon/Hackathon_participant_sign-up_sheet.csv: the file has no data rows or columns; SORTEE/CodeStandard-v1.0.0.zip/SORTEE-CodeStandard-85c4acf/Hackathon/Supporting_material_for_hackathon/Hackathon_participant_sign-up_sheet.csv: the file has no data rows or columns). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: Hackathon/Supporting_material_for_hackathon/Hackathon_participant_sign-up_sheet.csv, SORTEE/CodeStandard-v1.0.0.zip/SORTEE-CodeStandard-85c4acf/Hackathon/Supporting_material_for_hackathon/Hackathon_participant_sign-up_sheet.csv. We ran automated data-quality checks on 136 columns; 26 columns have at least one potential issue (18 columns with no observed values (entirely empty); 4 columns whose name contains file-illegal characters or is excessively long; 2 columns of free text that may contain personal detail; 2 columns with leading/trailing whitespace). We detected demographic column for Gender. 2 of 2 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "Hackathon/05_Organization_Structure/Outputs/Output_PupaWeight_anova.csv",
+     "column": "Pr(>F)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Hackathon/05_Organization_Structure/Outputs/Output_PupaWeight_lmer.csv",
+     "column": "Pr(>|t|)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\", \"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx [1.Reported]",
+     "column": "Other comments",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"y~photoperiod.treatment*mismatch.treatment+photoperiod.treatment*mismatch.treatment.squared+(1|MotherID) vs. y~(MismTreat1+MismTreat2)*PhotoTreat+(1|MotherID) give slightly different estimates (3-4 decimal point differences) \""
+    },
+    {
+     "file": "Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx [1.Reported]",
+     "column": "Agree (yes or no)",
+     "label": "Empty column",
+     "detail": "Column is empty: all 10 values are missing."
+    },
+    {
+     "file": "Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx [1.Reported]",
+     "column": "Rank",
+     "label": "Empty column",
+     "detail": "Column is empty: all 10 values are missing."
+    },
+    {
+     "file": "Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx [1.Reported]",
+     "column": "Your Remarks",
+     "label": "Empty column",
+     "detail": "Column is empty: all 10 values are missing."
+    },
+    {
+     "file": "Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx [2.Run]",
+     "column": "Agree (yes or no)",
+     "label": "Empty column",
+     "detail": "Column is empty: all 10 values are missing."
+    },
+    {
+     "file": "Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx [2.Run]",
+     "column": "Rank",
+     "label": "Empty column",
+     "detail": "Column is empty: all 10 values are missing."
+    },
+    {
+     "file": "Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx [2.Run]",
+     "column": "Your Remarks",
+     "label": "Empty column",
+     "detail": "Column is empty: all 10 values are missing."
+    },
+    {
+     "file": "Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx [3.Reliable]",
+     "column": "Other comments",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 228 characters, 100% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx [3.Reliable]",
+     "column": "Agree (yes or no)",
+     "label": "Empty column",
+     "detail": "Column is empty: all 9 values are missing."
+    },
+    {
+     "file": "Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx [3.Reliable]",
+     "column": "Rank",
+     "label": "Empty column",
+     "detail": "Column is empty: all 9 values are missing."
+    },
+    {
+     "file": "Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx [3.Reliable]",
+     "column": "Your Remarks",
+     "label": "Empty column",
+     "detail": "Column is empty: all 9 values are missing."
+    },
+    {
+     "file": "SORTEE/CodeStandard-v1.0.0.zip/SORTEE-CodeStandard-85c4acf/Hackathon/05_Organization_Structure/Outputs/Output_PupaWeight_anova.csv",
+     "column": "Pr(>F)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "SORTEE/CodeStandard-v1.0.0.zip/SORTEE-CodeStandard-85c4acf/Hackathon/05_Organization_Structure/Outputs/Output_PupaWeight_lmer.csv",
+     "column": "Pr(>|t|)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\", \"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "SORTEE/CodeStandard-v1.0.0.zip/SORTEE-CodeStandard-85c4acf/Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx [1.Reported]",
+     "column": "Other comments",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"y~photoperiod.treatment*mismatch.treatment+photoperiod.treatment*mismatch.treatment.squared+(1|MotherID) vs. y~(MismTreat1+MismTreat2)*PhotoTreat+(1|MotherID) give slightly different estimates (3-4 decimal point differences) \""
+    },
+    {
+     "file": "SORTEE/CodeStandard-v1.0.0.zip/SORTEE-CodeStandard-85c4acf/Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx [1.Reported]",
+     "column": "Agree (yes or no)",
+     "label": "Empty column",
+     "detail": "Column is empty: all 10 values are missing."
+    },
+    {
+     "file": "SORTEE/CodeStandard-v1.0.0.zip/SORTEE-CodeStandard-85c4acf/Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx [1.Reported]",
+     "column": "Rank",
+     "label": "Empty column",
+     "detail": "Column is empty: all 10 values are missing."
+    },
+    {
+     "file": "SORTEE/CodeStandard-v1.0.0.zip/SORTEE-CodeStandard-85c4acf/Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx [1.Reported]",
+     "column": "Your Remarks",
+     "label": "Empty column",
+     "detail": "Column is empty: all 10 values are missing."
+    },
+    {
+     "file": "SORTEE/CodeStandard-v1.0.0.zip/SORTEE-CodeStandard-85c4acf/Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx [2.Run]",
+     "column": "Agree (yes or no)",
+     "label": "Empty column",
+     "detail": "Column is empty: all 10 values are missing."
+    },
+    {
+     "file": "SORTEE/CodeStandard-v1.0.0.zip/SORTEE-CodeStandard-85c4acf/Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx [2.Run]",
+     "column": "Rank",
+     "label": "Empty column",
+     "detail": "Column is empty: all 10 values are missing."
+    },
+    {
+     "file": "SORTEE/CodeStandard-v1.0.0.zip/SORTEE-CodeStandard-85c4acf/Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx [2.Run]",
+     "column": "Your Remarks",
+     "label": "Empty column",
+     "detail": "Column is empty: all 10 values are missing."
+    },
+    {
+     "file": "SORTEE/CodeStandard-v1.0.0.zip/SORTEE-CodeStandard-85c4acf/Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx [3.Reliable]",
+     "column": "Other comments",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 228 characters, 100% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "SORTEE/CodeStandard-v1.0.0.zip/SORTEE-CodeStandard-85c4acf/Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx [3.Reliable]",
+     "column": "Agree (yes or no)",
+     "label": "Empty column",
+     "detail": "Column is empty: all 9 values are missing."
+    },
+    {
+     "file": "SORTEE/CodeStandard-v1.0.0.zip/SORTEE-CodeStandard-85c4acf/Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx [3.Reliable]",
+     "column": "Rank",
+     "label": "Empty column",
+     "detail": "Column is empty: all 9 values are missing."
+    },
+    {
+     "file": "SORTEE/CodeStandard-v1.0.0.zip/SORTEE-CodeStandard-85c4acf/Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx [3.Reliable]",
+     "column": "Your Remarks",
+     "label": "Empty column",
+     "detail": "Column is empty: all 9 values are missing."
+    },
+    {
+     "file": "Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx",
+     "column": null,
+     "label": "Instuctions",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx",
+     "column": null,
+     "label": "Instuctions",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx",
+     "column": null,
+     "label": "1.Reported",
+     "detail": "9 columns are empty or have a blank header."
+    },
+    {
+     "file": "Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx",
+     "column": null,
+     "label": "2.Run",
+     "detail": "9 columns are empty or have a blank header."
+    },
+    {
+     "file": "Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx",
+     "column": null,
+     "label": "3.Reliable",
+     "detail": "9 columns are empty or have a blank header."
+    },
+    {
+     "file": "Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx",
+     "column": null,
+     "label": "4.Reproducible",
+     "detail": "9 columns are empty or have a blank header."
+    },
+    {
+     "file": "Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx",
+     "column": null,
+     "label": "5.Organisation&Structure",
+     "detail": "9 columns are empty or have a blank header."
+    },
+    {
+     "file": "Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx",
+     "column": null,
+     "label": "6.Other",
+     "detail": "9 columns are empty or have a blank header."
+    },
+    {
+     "file": "Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx",
+     "column": null,
+     "label": "Your Top 10 list",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "SORTEE/CodeStandard-v1.0.0.zip/SORTEE-CodeStandard-85c4acf/Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx",
+     "column": null,
+     "label": "Instuctions",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "SORTEE/CodeStandard-v1.0.0.zip/SORTEE-CodeStandard-85c4acf/Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx",
+     "column": null,
+     "label": "Instuctions",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "SORTEE/CodeStandard-v1.0.0.zip/SORTEE-CodeStandard-85c4acf/Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx",
+     "column": null,
+     "label": "1.Reported",
+     "detail": "9 columns are empty or have a blank header."
+    },
+    {
+     "file": "SORTEE/CodeStandard-v1.0.0.zip/SORTEE-CodeStandard-85c4acf/Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx",
+     "column": null,
+     "label": "2.Run",
+     "detail": "9 columns are empty or have a blank header."
+    },
+    {
+     "file": "SORTEE/CodeStandard-v1.0.0.zip/SORTEE-CodeStandard-85c4acf/Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx",
+     "column": null,
+     "label": "3.Reliable",
+     "detail": "9 columns are empty or have a blank header."
+    },
+    {
+     "file": "SORTEE/CodeStandard-v1.0.0.zip/SORTEE-CodeStandard-85c4acf/Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx",
+     "column": null,
+     "label": "4.Reproducible",
+     "detail": "9 columns are empty or have a blank header."
+    },
+    {
+     "file": "SORTEE/CodeStandard-v1.0.0.zip/SORTEE-CodeStandard-85c4acf/Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx",
+     "column": null,
+     "label": "5.Organisation&Structure",
+     "detail": "9 columns are empty or have a blank header."
+    },
+    {
+     "file": "SORTEE/CodeStandard-v1.0.0.zip/SORTEE-CodeStandard-85c4acf/Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx",
+     "column": null,
+     "label": "6.Other",
+     "detail": "9 columns are empty or have a blank header."
+    },
+    {
+     "file": "SORTEE/CodeStandard-v1.0.0.zip/SORTEE-CodeStandard-85c4acf/Hackathon/Supporting_material_for_hackathon/ORT PRACTICES RANKING FORM.xlsx",
+     "column": null,
+     "label": "Your Top 10 list",
+     "detail": "3 columns are empty or have a blank header."
+    }
+   ]
+  },
   {
    "id": "16697_v1",
    "title": "Deserts within deserts: harsher environments favor gypsum specialist plants",

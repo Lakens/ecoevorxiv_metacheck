@@ -149,10 +149,77 @@
   "16692_v1",
   "16697_v1",
   "16699_v1",
+  "16702_v1",
   "16711_v1",
   "16733_v1"
  ],
  "papers": [
+  {
+   "id": "16702_v1",
+   "title": "A Code Standard for Ecology and Evolution",
+   "url": "https://ecoevorxiv.org/repository/view/16702/",
+   "published": "2026-12-16T13:05:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "CodeStandard/scripts/1a_CatFoodExp2021_analysis_fitness.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in curl::curl_fetch_disk(x$url$url, x$disk, handle = x$url$handle) : Couldn't resolve host name [datadryad.org]: Could not resolve host: datadryad.org (http://conflicted.r-lib.org/)",
+     "missing_files": null
+    },
+    {
+     "file": "1a_CatFoodExp2021_analysis_fitness.Rmd",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in curl::curl_fetch_disk(x$url$url, x$disk, handle = x$url$handle) : Couldn't resolve host name [datadryad.org]: Could not resolve host: datadryad.org (http://conflicted.r-lib.org/)",
+     "missing_files": null
+    },
+    {
+     "file": "Hackathon/02_Run/2_scripts/1a_CatFoodExp2021_analysis_fitness.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in curl::curl_fetch_disk(x$url$url, x$disk, handle = x$url$handle) : Couldn't resolve host name [datadryad.org]: Could not resolve host: datadryad.org (http://conflicted.r-lib.org/)",
+     "missing_files": null
+    },
+    {
+     "file": "Hackathon/04_Reproducible/2_scripts/1a_CatFoodExp2021_analysis_fitness.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in curl::curl_fetch_disk(x$url$url, x$disk, handle = x$url$handle) : Couldn't resolve host name [datadryad.org]: Could not resolve host: datadryad.org (http://conflicted.r-lib.org/)",
+     "missing_files": null
+    },
+    {
+     "file": "analysis_fitness.Rmd",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in curl::curl_fetch_disk(x$url$url, x$disk, handle = x$url$handle) : Couldn't resolve host name [datadryad.org]: Could not resolve host: datadryad.org (http://conflicted.r-lib.org/)",
+     "missing_files": null
+    },
+    {
+     "file": "Hackathon/06_Other_considerations/2_scripts/1a_CatFoodExp2021_analysis_fitness.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in curl::curl_fetch_disk(x$url$url, x$disk, handle = x$url$handle) : Couldn't resolve host name [datadryad.org]: Could not resolve host: datadryad.org (http://conflicted.r-lib.org/)",
+     "missing_files": null
+    },
+    {
+     "file": "script_template_generic.R",
+     "outcome": "not_parsed",
+     "reason": "syntax",
+     "message": null,
+     "missing_files": null
+    },
+    {
+     "file": "script_template_specific.R",
+     "outcome": "not_parsed",
+     "reason": "syntax",
+     "message": null,
+     "missing_files": null
+    }
+   ],
+   "scripts": 18
+  },
   {
    "id": "16697_v1",
    "title": "Deserts within deserts: harsher environments favor gypsum specialist plants",
