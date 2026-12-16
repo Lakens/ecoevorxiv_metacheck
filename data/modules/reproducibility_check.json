@@ -812,7 +812,7 @@
      "missing_files": null
     },
     {
-     "file": "abc_cv.R",
+     "file": "data-raw/abc_cv.R",
      "outcome": "errored",
      "reason": "file",
      "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
@@ -896,7 +896,7 @@
      "missing_files": null
     },
     {
-     "file": "abc_sequential.R",
+     "file": "data-raw/abc_sequential.R",
      "outcome": "errored",
      "reason": "file",
      "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
@@ -939,10 +939,10 @@
     },
     {
      "file": "animation_livingston2017.R",
-     "outcome": "errored",
-     "reason": "file",
-     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
-     "missing_files": "livingston2017.rda"
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in loadNamespace(x) : there is no package called ‘comdynamite’",
+     "missing_files": null
     },
     {
      "file": "animation_quantgen.R",
@@ -983,36 +983,36 @@
      "file": "01_ecoregions.R",
      "outcome": "errored",
      "reason": "file",
-     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
-     "missing_files": "anurans.rda"
+     "message": "Error: Cannot open \"/private/tmp/claude-501/ecopool/downloads/ecoregions/cg.geojson\"; The file doesn't seem to exist.",
+     "missing_files": null
     },
     {
      "file": "02_gbif.R",
      "outcome": "errored",
      "reason": "file",
-     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
-     "missing_files": "anurans.rda"
+     "message": "Error: Cannot open \"out/ecoregions_full.gpkg\"; The file doesn't seem to exist.",
+     "missing_files": null
     },
     {
      "file": "03_explore.R",
      "outcome": "errored",
      "reason": "file",
-     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
-     "missing_files": "anurans.rda, treepl-rooted_anura_besttree.tre, nunes-de-almeida_supplementarytable.xlsx"
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "treepl-rooted_anura_besttree.tre, nunes-de-almeida_supplementarytable.xlsx"
     },
     {
      "file": "04_synonyms.R",
      "outcome": "errored",
      "reason": "file",
      "message": "Error in file(file, \"rt\") : cannot open the connection",
-     "missing_files": "anurans.rda"
+     "missing_files": null
     },
     {
      "file": "05_build.R",
      "outcome": "errored",
      "reason": "file",
-     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
-     "missing_files": "anurans.rda, treepl-rooted_anura_besttree.tre, nunes-de-almeida_supplementarytable.xlsx, data_amphibian.xls"
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "treepl-rooted_anura_besttree.tre, nunes-de-almeida_supplementarytable.xlsx, data_amphibian.xls"
     },
     {
      "file": "06_download.R",
@@ -1491,7 +1491,7 @@
      "missing_files": null
     },
     {
-     "file": "trait_change.R",
+     "file": "data-raw/trait_change.R",
      "outcome": "errored",
      "reason": "file",
      "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox/data-raw'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
@@ -1834,21 +1834,21 @@
      "missing_files": null
     },
     {
-     "file": "phylogenetic-structure.Rmd",
-     "outcome": "errored",
-     "reason": "file",
-     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
-     "missing_files": null
-    },
-    {
-     "file": "figures.R",
+     "file": "paper/figures.R",
      "outcome": "errored",
      "reason": "file",
      "message": "Error in `value[[3L]]()`: ! Could not find a root 'DESCRIPTION' file that starts with '^Package' in '/sandbox'. ℹ Are you in your project directory and does your project have a 'DESCRIPTION' file?",
      "missing_files": null
+    },
+    {
+     "file": "analysing-clades.Rmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(comdynamite) : there is no package called ‘comdynamite’",
+     "missing_files": null
     }
    ],
-   "scripts": 258
+   "scripts": 497
   },
   {
    "id": "16556_v2",
