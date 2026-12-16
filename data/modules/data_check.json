@@ -1224,8 +1224,20 @@
    "published": "2026-12-14T10:53:00Z",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We could not list every file of 1 repository, so the checks did not see all its files: https://github.com/tiago-simoes/PTB_PyRate_simul (could not be listed: invalid or inaccessible GitHub repository).\n-  We classified 64 files: 39 data, 9 code, 13 documentation, 3 unknown.\n-  We found 12 tabular data files and extracted 174 columns from 12 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 174 columns; 4 columns have at least one potential issue (3 columns with numeric values stored as text; 1 column with inconsistent category casing).",
+   "summary": "-  We classified 1064 files: 137 data, 106 code, 785 documentation, 2 materials, 31 output, 3 unknown.\n-  We found 108 tabular data files and extracted 1002 columns from 108 of them.\n-  We grouped the files into 2 study groups (ex1, ex2), plus 2 collection-level files (README/ro-crate metadata).\n-  Repository https://github.com/tiago-simoes/PTB_PyRate_simul exceeds the 500 MB per-repository budget: downloaded the smallest files up to the cap, 163 files omitted. Raise `max_download_size` to include more. We ran automated data-quality checks on 1002 columns; 6 columns have at least one potential issue (5 columns with numeric values stored as text; 1 column with inconsistent category casing). We detected demographic column for Age.",
    "findings": [
+    {
+     "file": "pt_synapsida_cleaned.csv",
+     "column": "occurrence_no",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 315 values cannot be parsed: \"N367\", \"N11\", \"N324\", \"N410\", \"N411\", \"N504\", \"N505\", \"N506\", \"N51\", \"N205\""
+    },
+    {
+     "file": "pt_synapsida_cleaned.csv",
+     "column": "occurrence_no_AF",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 315 values cannot be parsed: \"N367\", \"N11\", \"N324\", \"N410\", \"N411\", \"N504\", \"N505\", \"N506\", \"N51\", \"N205\""
+    },
     {
      "file": "rep_all_dd_final.csv",
      "column": "occurrence_no",
