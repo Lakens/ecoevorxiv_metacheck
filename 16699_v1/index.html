@@ -1,0 +1,1903 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Reliability of ecosystem multistability
+indicators: a critical review, a simulation test and a decision rule for
+management</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: Reliability of ecosystem multistability indicators: a critical review, a simulation test and a decision rule for management">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/ecoevorxiv_metacheck/16699_v1/">
+<meta property="og:image" content="https://lakens.github.io/ecoevorxiv_metacheck/16699_v1/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: Reliability of ecosystem multistability indicators: a critical review, a simulation test and a decision rule for management">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Reliability of ecosystem multistability indicators: a critical review, a
+simulation test and a decision rule for management
+</p>
+<p class="meta">
+2026-12-16 · Metacheck 0.6.0.19
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to
+fix</span></span><a class="count improve" href="#improve"><b>2</b><span>to
+check</span></a><span class="count decide zero"><b>0</b><span>to decide
+by
+hand</span></span><a class="count fine" href="#fine"><b>1</b><span>fine</span></a><a class="count na" href="#na"><b>13</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="improve">To check <span class="n">(2)</span></h2>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Ethics Approval Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>1 of 1 paper appeared to report data about people or animals that
+need an ethics statement, and lacked one.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>The paper appears to analyse data about people, but we could not tell
+where the data came from. If the authors collected them, or obtained
+records for this study, an ethics statement is needed. If they come from
+an open resource such as UK Biobank or NHANES, it is not. We found no
+ethics statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>Three fundamental limitations of indicator-based approaches are
+examined: the effect of stochastic regimes on detecting attractor
+structure, transitions without warning, and the prosecutor’s fallacy in
+retrospective analysis.</p>
+</blockquote>
+<blockquote>
+<p>Both parameters took the values 0, 0.5 and 0.9, and also 0.25 and
+0.75 in the retrospective analysis.</p>
+</blockquote>
+<blockquote>
+<p>For the retrospective analysis I repeated the approach of Section 5.3
+(c from 1 to 2.4 over 200 units).</p>
+</blockquote>
+</div>
+</details>
+</div>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Non-Significant P Value Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We found 3 non-significant p values that should be checked for
+appropriate interpretation.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>Meta-scientific research has shown nonsignificant p values are
+commonly misinterpreted. It is incorrect to infer that there is ‘no
+effect’, ‘no difference’, or that groups are ‘the same’ after p &gt;
+0.05.</p>
+<p>It is possible that there is a true non-zero effect, but that the
+study did not detect it. Make sure your inference acknowledges that it
+is possible that there is a non-zero effect. It is correct to include
+the effect is ‘not significantly’ different, although this just restates
+that p &gt; 0.05.</p>
+<p>Metacheck does not yet analyze automatically whether sentences which
+include non-significant p-values are correct, but we recommend manually
+checking the sentences below for possible misinterpreted non-significant
+p values.</p>
+<div class="dt-static-wrap"><table class="dt-static"><colgroup><col style="width:10%" /><col style="width:90%" /></colgroup><thead><tr><th>Text</th><th>Sentence</th></tr></thead><tbody><tr><td>p = 0.2 </td><td>At p0 = 0.2 the AUC fell to 0.61-0.63, the same as under random reporting with p = 0.2 (0.61).</td></tr><tr><td>p = 0.5 </td><td>Random reporting with p = 0.5 retained almost all of the benefit (0.19), and with p = 0.2 about half (0.29).</td></tr><tr><td>p = 0.2 </td><td>Random reporting with p = 0.5 retained almost all of the benefit (0.19), and with p = 0.2 about half (0.29).</td></tr></tbody></table></div>
+<details>
+<summary>
+Learn More
+</summary>
+<p>For metascientific articles demonstrating the rate of
+misinterpretations of non-significant results is high, see:</p>
+<p>Aczel B, Palfi B, Szollosi A, Kovacs M, Szaszi B, Szecsi P, Zrubka M,
+Gronau Q, van den Bergh D, Wagenmakers E (2018). “Quantifying Support
+for the Null Hypothesis in Psychology: An Empirical Investigation.”
+<em>Advances in Methods and Practices in Psychological Science</em>,
+<b>1</b>(3), 357–366.
+<a href="https://doi.org/10.1177/2515245918773742">doi:10.1177/2515245918773742</a>.</p>
+<p>Murphy S, Merz R, Reimann L, Fernández A (2025). “Nonsignificance
+misinterpreted as an effect’s absence in psychology: Prevalence and
+temporal analyses.” <em>Royal Society Open Science</em>, <b>12</b>(3),
+242167.
+<a href="https://doi.org/10.1098/rsos.242167">doi:10.1098/rsos.242167</a>.</p>
+<p>For educational material on preventing the misinterpretation of p
+values, see <a href="https://lakens.github.io/statistical_inferences/01-pvalue.html#sec-misconception1">Improving
+Your Statistical Inferences</a>.</p>
+</details>
+</div>
+</details>
+</div>
+<h2 id="info">For information <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag info">Info</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-17">Replication Check</a></p>
+</div>
+<div class="d">
+<p>We found 3 replications for 1 original you cited.</p>
+</div>
+</div>
+</div>
+<h2 id="fine">Fine <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag fine">Fine</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We found no imprecise <em>p</em> values, <em>p</em>-values of exactly
+zero or impossible <em>p</em> values out of 3 detected.</p>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(13)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Scale Check</p>
+</div>
+<div class="d">
+<p>We found no columns in the shared data that could be the items of a
+scale.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 39 references with DOIs. No references with comments in
+PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 39 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-17">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 39 references with DOIs. We found 3 replications for 1
+original you cited.</p>
+<p>Check if you are aware of the replication studies, and cite them
+where appropriate.</p>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:8em;overflow:auto;"><table class="dt-static"><colgroup><col style="width:50%" /><col style="width:50%" /></colgroup><thead><tr><th>Reference</th><th>Replication</th></tr></thead><tbody><tr><td>Fischhoff, B. (1975). Hindsight ̸ = foresight: The effect of outcome knowledge on judgment under uncertainty. Journal of Experimental Psychology: Human Perception and Performance, 1(3), 288-299. https://doi.org/10.1037/0096-1523.1.3.288</td><td>Seda, L., Fatori, D., &amp; Batistuzzo, M. C. (2025). Hindsight Bias: A Preregistered Replication Study Of Fischhoff (1975) With An Extension On Depressive Symptoms As Moderation. <a href="https://doi.org/10.31219/osf.io/x394e_v3" target="_blank">doi:10.31219/osf.io/x394e_v3</a></td></tr><tr><td>Fischhoff, B. (1975). Hindsight ̸ = foresight: The effect of outcome knowledge on judgment under uncertainty. Journal of Experimental Psychology: Human Perception and Performance, 1(3), 288-299. https://doi.org/10.1037/0096-1523.1.3.288</td><td>Chen, J., Kwan, L. C., Ma, L. Y., Choi, H. Y., Lo, Y. C., Au, S. Y., Tsang, C. H., Cheng, B. L., &amp; Feldman, G. (2021). Retrospective and prospective hindsight bias: Replications and extensions of Fischhoff (1975) and Slovic and Fischhoff (1977). Journal of Experimental Social Psychology, 96, 104154. <a href="https://doi.org/10.1016/j.jesp.2021.104154" target="_blank">doi:10.1016/j.jesp.2021.104154</a></td></tr><tr><td>Fischhoff, B. (1975). Hindsight ̸ = foresight: The effect of outcome knowledge on judgment under uncertainty. Journal of Experimental Psychology: Human Perception and Performance, 1(3), 288-299. https://doi.org/10.1037/0096-1523.1.3.288</td><td>Pinto, L. R. S. (2024). Replication and extension of Fischhoff (1975): hindsight bias with clinical mediators of depressive symptoms. Digital Library of Theses and Dissertations (Universidade de São Paulo). <a href="https://openalex.org/W7120759706" target="_blank">openalex.org/W7120759706</a></td></tr></tbody></table></div></div>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p><strong>Finding and naming scales: what works.</strong> What authors
+can do so that the scales in their data are found and named
+(<code>extract_scales = TRUE</code>), with how often each worked on
+1,361 scales labelled by hand in 303 shared data files (measured
+2026-12-13 with <code>scale_method = &quot;rule&quot;</code> and no LLM; the
+selection rule’s weights were fitted on these files, so the rates are
+somewhat optimistic; scienceverse-database,
+work/scale_eval/35_best_practices.R):</p>
+<ul>
+<li>Name the item columns of a scale with one shared start and the item
+number (<code>DASS_1</code> to <code>DASS_21</code>, <code>pi1</code> to
+<code>pi7</code>). Such scales were found 84% of the time, other scales
+43%.</li>
+<li>Give the wording of each item: as variable labels in the data file
+(SPSS .sav, Stata .dta, jamovi .omv, JASP .jasp), in a codebook, or in
+the Qualtrics .qsf file. With numbered columns, 94% of the scales were
+found, against 78% without the wording.</li>
+<li>Define the instrument in the paper with its abbreviation (“the
+Depression Anxiety Stress Scales (DASS-21)”), and begin the item columns
+with that same abbreviation. Only then does metacheck name a scale
+without an LLM: 81% of such scales with numbered columns were found and
+named correctly, 25% of those without numbered columns (16 scales), and
+1% or less of the scales the paper gives no abbreviation for. With the
+item wording as well, 10 of 10 scales (in 4 data files) were found and
+named, too few to promise it.</li>
+<li>A subscale’s columns can add its name after the abbreviation
+(<code>DASS_Stress_1</code>): an English word there is added to the
+scale’s name (“Depression Anxiety Stress Scales: Stress”). Not measured
+yet.</li>
+<li>Without the paper’s abbreviation, a scale is named, with low
+confidence, by the English words its column names begin with
+(<code>National_Identification_1</code>: “National Identification”); 9%
+of all scales were found and named correctly that way.</li>
+</ul>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Scale Check works
+</summary>
+<div class="fold">
+<p>This module reports the scales in the shared data: the sets of
+columns that are the items of one questionnaire. It lists the scales it
+recognised, and the columns that could be a scale but that it could not
+recognise as one, with what the authors can do so that they are
+recognised. It says nothing when the data hold no columns that could be
+a scale.</p>
+<p>The scales are found by <code>codebook_check</code> (its
+<code>extract_scales = TRUE</code>), from the columns and files of
+<code>data_check</code>: the names of the columns, their answers, the
+labels of a codebook, the authors’ scripts and stored scores propose
+sets of columns, and a selection rule keeps the likely scales (see
+<code>codebook_check</code> for what makes a scale easy to find and
+name). When <code>codebook_check</code> ran with
+<code>extract_scales = TRUE</code> before this module in the same run
+(<code>report()</code>, <code>report_module_run()</code>), its results
+are used and nothing is read again; give it
+<code>scale_report = FALSE</code> there, so that the scales are reported
+once, by this module. Otherwise this module runs
+<code>codebook_check</code> itself, which reads the data again.</p>
+<p>The result is “na” when no set of columns could be a scale, green
+when every scale found was matched with high confidence to a named
+instrument and no file has rating columns left over, and yellow when
+something could be a scale but was not recognised as one: a set of
+columns without a name or with a name of medium or low confidence, a set
+named after what the paper says it measures and not after an instrument
+(scale_source “topic”), a score without its items, or a file with five
+or more rating columns that are in no scale.</p>
+<p>Returns the scales as <code>scales_osd</code> (OpenScales records,
+OSD 1.1.0), which [repo_file_metadata()] writes into the RO-Crate,
+<code>table</code> (one row per scale), <code>scale_unassigned</code>
+(per data file, the rating columns in no scale) and
+<code>scale_groups_dropped</code> (sets of columns proposed and
+rejected).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-scale-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+scale_check module have unknown error rates. Carefully evaluate the
+output of this module.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Early warning signals (EWS) have become an important tool in ecosystem management and conservation policy. Their use rests on the assumption that detecting statistical precursors of regime shifts makes timely intervention possible. Yet after decades of theoretical work, a gap remains between what the indicators can do and how they are applied in practice. This paper synthesises the evidence on the reliability of ecosystem multistability indicators in five areas: distribution modality and bimodality; critical slowing down indicators (variance, autocorrelation and skewness); spatial early warning signals; parameter identifiability and modelling; and indirect indicators (the Koopman operator, deep learning). Three fundamental limitations of indicator-based approaches are examined: the effect of stochastic regimes on detecting attractor structure, transitions without warning, and the prosecutor&#x27;s fallacy in retrospective analysis. The main claims of the review are tested on a stochastic grazing model with a fold bifurcation (16,000 time series and 2,400 lattice simulations). Constant red noise kept the false-positive rate of a detector calibrated at 5% within 3-7%, whereas non-stationary forcing raised it to 89% for autocorrelation (as noise memory increased) and almost to 100% for variance (as noise amplitude increased). Requiring variance and autocorrelation to rise together kept this rate at 3-17%; averaging the two indicators did not. At a 5% base rate of transitions and a 5% false-alarm rate, the estimated positive predictive value of an alarm under white noise was 32-40%. This estimate rests on sensitivity to the approach to a bifurcation, not on direct forecasting of transitions. Skewness carried no information, and the trend of raw spatial variance reversed its direction under strong coupling between heterogeneous patches; comparing each patch with its own baseline removed this flaw. Separately, the consequences of Perrow&#x27;s normal accident theory are tested in the same lattice model: tight coupling, interactive complexity and under-reporting of incidents. Tighter coupling shortened the interval between the first local failure and system collapse from 58 to 3 time units. With a high share of indirect information, an alarm of the aggregated indicator preceded 11-34% of collapses in the model. Strategic under-reporting preserved alarm detection but removed 75-87% of the benefit of corrective action. The conclusions are extrapolated to management: early warning systems in organisations and projects share the same limitations, plus one morepeople&#x27;s reflexive response to the indicators themselves. On this basis a decision rule is formulated (preventive intervention is justified when the probability of transition given a signal exceeds the ratio of the cost of prevention to the loss from collapse), together with ten practical principles for ecosystem managers. The overall conclusion is that no single indicator is universal and reliable enough to serve on its own as the basis for a management decision. Indicators are better treated as components of an integrated approach that combines statistical signals, mechanistic understanding, spatial context and adaptive management. Effective early warning systems should account for uncertainty rather than try to eliminate it.</p>
+<h3>1. Introduction</h3>
+<p>Catastrophic shifts in ecosystems -transitions between alternative stable states -are among the most important and least predictable phenomena facing conservation policy and ecosystem management. A lake turning from clear to turbid, grassland turning into shrubland, or coral reefs degrading into algal dominance can have serious ecological and economic consequences. Such shifts are often irreversible or hard to anticipate (Scheffer et al., 2001). The recognition that ecosystems can have several stable equilibria, separated by thresholds and maintained by positive feedbacks, fundamentally changed how resilience, tipping points and the limits of recovery are understood (Folke et al., 2004).</p>
+<p>Since the early 2000s a large body of theoretical and empirical work has accumulated on early warning signals (EWS) -statistical properties of time series or spatial patterns that are assumed to change as a system approaches a bifurcation point (Scheffer et al., 2009; Dakos et al., 2012). The intuition is simple and appealing: detecting subtle statistical changes in ecosystem dynamics before a critical transition may make it possible to intervene and prevent collapse. The most widely used signals are associated with critical slowing down: near a fold bifurcation a system recovers more slowly from small perturbations, so the variance and lag-1 autocorrelation of its fluctuations increase (Carpenter &amp; Brock, 2006; Dakos et al., 2008). Variance, autocorrelation, skewness and other time-series metrics have become standard tools in the early warning literature. Spatial analogues are proposed as an alternative or a complement, and model-based approaches, including parameter identifiability analysis, as a way to detect genuine bistability.</p>
+<p>Despite decades of theoretical work and growing methodological sophistication, an important question remains open: under what conditions are these indicators reliable, and when do they lose their information content? The question is practical as well as academic. Management decisions on lake restoration, fisheries regulation, fire regimes and conservation measures increasingly rely on early warning signals detected in empirical data. If these signals are unreliable, the scientific basis of such decisions is in doubt. Statistical features that arise as a system approaches a bifurcation can also result from stochastic forcing, model misspecification, measurement error or biased data selection (Boettiger et al., 2013; Dakos et al., 2015). For example, if the memory or amplitude of environmental noise changes over time, variance and autocorrelation can increase without any approach to a bifurcation (Morr &amp; Boers, 2024). Coloured or state-dependent noise can hide the true number and location of stable states in the distribution of observations (Arani et al., 2024). Retrospective selection of only those series in which a transition occurred can inflate the estimated predictive power of early warning signals (Boettiger &amp; Hastings, 2012). Empirical tests on long ecological series have produced more modest results (Burthe et al., 2016; O&#x27;Brien et al., 2023).</p>
+<p>In this paper the critical review is extended in three steps. First, the key claims are tested in a controlled simulation, so that the numerical estimates in the practical recommendations rest either on cited studies or on the results of the experiment. Second, the recommendations on false alarms and costs are formalised as a decision rule. Third, the analysis is extended beyond ecology to early warning systems in management, and the consequences of Perrow&#x27;s normal accident theory (Perrow, 1984) are tested in a lattice model. The paper therefore answers four questions: what the literature shows about the reliability of each group of indicators; how large the effects of noise, data selection, spatial coupling and data quality are under controlled conditions; when, given these limitations, a signal should prompt action; and which conclusions can be extended to organisations and projects.</p>
+<h3>2. Scope and approach of the review</h3>
+<p>This is a critical review, not a systematic review: I did not use a registered search protocol and did not code studies against predefined criteria. I selected theoretical, simulation and empirical work from 2001-2026 that bears directly on the reliability of multistability indicators, giving preference to studies that describe failure modes, false-alarm rates or empirical tests. I checked all sources against their published records in December 2026. Where the literature gives no numbers or studies contradict each other, I treat the claim as a hypothesis for the simulation in Section 5 rather than as an established fact.</p>
+<h3>3. Groups of multistability indicators</h3>
+<p>&gt;Groups of multistability indicators</p>
+<h3>3.1. Distribution modality and bimodality.</h3>
+<p>The simplest and most intuitive sign of multistability is taken to be the presence of several modes (peaks) in the probability distribution of a state variable. If an ecosystem has two alternative stable states, the empirical distribution of observed values can be expected to be bimodal, with two clusters around the corresponding equilibria. Arani et al. (2024) analysed systematically when this assumption holds. Under idealised conditions -additive Gaussian white noise and a quasi-stationary regime -the modes of the distribution can correspond to the main stable states. Under more realistic conditions, however, this link can break down: coloured (red) noise and non-linear state dependence of noise can make the modes of the observed distribution diverge from the actual locations of the attractors. As a result, a system with two attractors can have a unimodal distribution. Bimodality may also merely reflect bimodality in external conditions.</p>
+<p>The practical implication is simple: bimodality in ecosystem time series is not yet evidence of multistability. Nor does its absence give grounds to rule multistability out. Mode analysis is best combined with mechanistic reconstruction methods (for example, algorithms that reconstruct stochastic dynamics) or checked against a fitted dynamical model. Such approaches require much longer and denser series and considerable computing resources compared with a simple look at the distribution. Direct experimental evidence for alternative stable states is still scarce: in the review by Schröder et al. (2005), 13 experiments confirmed alternative states and 8 showed their absence.</p>
+<h3>3.2. Critical slowing down: variance, autocorrelation, skewness.</h3>
+<p>Variance and lag-1 autocorrelation are the most widely used indicators because they can be computed from raw data (Dakos et al., 2012). Their weakness is sensitivity to the structure of external forcing. Morr and Boers (2024) showed analytically that under temporally correlated (red) noise an increase in its autocorrelation causes false alarms for both indicators, whereas a decrease masks genuine signals. The authors proposed estimators of the recovery rate that are robust to red noise. A second problem is dimensionality: if the observed variable does not coincide with the critical direction of a multidimensional system, stable dynamics in other directions can mask the signal almost until the bifurcation (Ditlevsen &amp; Ditlevsen, 2026). Skewness should change near a fold, but its direction depends on the location of the alternative state, and on heterogeneous networks its sign is not universal (Masuda, 2026). The general recommendation is to use variance and autocorrelation together, to account for the noise structure, and to complement these indicators with spatial or mechanistic information (Dakos et al., 2015).</p>
+<h3>3.3. Spatial indicators.</h3>
+<p>Spatial indicators (spatial variance, skewness, correlation, patch-size distributions) use a single snapshot of many patches instead of a long time series (Kéfi et al., 2014). Clarke et al. (2026), in a spatially coupled model with a fold, found that spatial indicators are most useful when coupling between patches is relatively weak and external forcing changes quickly. On networks the picture is mixed: in a comparison of six spatial indicators the best one depended on the transition scenario, with the coefficient of variation and spatial skewness often performing best (MacLaren et al., 2025). On heterogeneous networks spatial variance contains, besides the fluctuation component that grows near the bifurcation, a structural component caused by differences between the equilibrium states of nodes (Masuda, 2026). Comparing each node with its own baseline, measured far from the transition, reduces the structural component (Bandara et al., 2026). Finally, stochasticity and spatial heterogeneity narrow the parameter range in which alternative stable states exist and make the remaining transitions less abrupt (Das et al., 2026). Heterogeneous systems are therefore not necessarily easier to forecast.</p>
+<h3>3.4. Model-based detection and parameter identifiability.</h3>
+<p>Instead of summary statistics, one can fit a mechanistic model and ask whether its parameters indicate bistability (Boettiger et al., 2013). Identifiability, however, deteriorates precisely in the bistable regime: in a probabilistic version of the Klausmeier vegetation model, data from the bistable range gave strongly correlated and poorly determined parameters (Beer et al., 2026). Model-based detection therefore requires the right model structure, informative data (transients are more informative than stationary fluctuations) and substantial computation -conditions that field programmes rarely provide.</p>
+<h3>3.5. Indirect indicators and data-driven methods. Newer methods go beyond critical slowing down.</h3>
+<p>Approaches based on the Koopman operator estimate generalised stability from the spectrum of the operator that propagates observables in time (Miyauchi et al., 2025). Deep learning classifiers trained on a large library of models proved more sensitive and more specific than generic indicators on 268 empirical and model series (Bury et al., 2021), and a similar approach gave warnings of rate-induced transitions, for which critical slowing down indicators are not designed (Huang et al., 2024). In systems with periodic forcing, indicators based on the phase of the seasonal cycle outperformed conventional ones (Suerhoff et al., 2026). These methods are promising but require dense data and careful validation, and their false-alarm behaviour under field conditions is largely unknown.</p>
+<h3>4. Limitations common to all indicators</h3>
+<p>4.1. Noise can hide attractor structure. Under realistic forcing the distribution of observed states reflects not only the stability landscape but also the memory and amplitude of the noise (Arani et al., 2024). Timeseries statistics alone therefore cannot reliably determine the number, position or shape of attractors.</p>
+<h3>4.2. Transitions without warning.</h3>
+<p>Critical slowing down precedes only some types of transitions. Hastings and Wysham (2010) showed that in a certain class of ecological models the regime changes without any preceding indicators. Noise-induced transitions between already existing states are not preceded by a systematic change in stability: after analysing a high-resolution ice core, Ditlevsen and Johnsen (2010) concluded that abrupt glacial climate shifts were most likely noise-induced and are therefore very hard to forecast.</p>
+<h3>4.3. The prosecutor&#x27;s fallacy.</h3>
+<p>Testing indicators on historical transitions makes the analysis conditional on an already known outcome. Boettiger and Hastings (2012) showed that when series are selected because they ended in a transition, purely stochastic escapes from a state can look as if they were preceded by warning signals. What matters for management is the probability of a transition given a signal, P (T | S) = P (S | T )P (T )/P (S), not the probability of a signal given a transition, and the two differ greatly when transitions are rare. 4.4. Empirical evidence. Lindegren et al. (2012) applied several indicators to Baltic Sea zooplankton: some clearly warned of the regime shift, others gave no signal at all. Burthe et al. (2016) tested 126 longterm data sets for 55 taxa: true detections were rare (9% of cases for variance and 13% for autocorrelation), and false alarms were more frequent than misses. O&#x27;Brien et al. (2023) found few genuine critical transitions in multitrophic lake data, and most indicators performed no better than chance. These studies are consistent with theory: the problem is not a lack of methods but the conditions under which they are applied.</p>
+<h3>5. Simulation test</h3>
+<p>&gt;Simulation test</p>
+<h3>5.1. Questions.</h3>
+<p>The review leaves five quantitative questions open, which I formulate as hypotheses. H1: red noise raises the false-alarm rate of variance and autocorrelation. H2: retrospective selection of transitions creates spurious warning signals, and the share of correct alarms depends on the base rate of transitions. H3: combining indicators lowers the false-alarm rate at the cost of sensitivity. H4: stronger coupling between patches weakens spatial indicators. H5: there is a minimum data length and quality below which the indicators are uninformative. 5.2. Model. I used the standard grazing model with a fold bifurcation (Noy-Meir, 1975; May, 1977; Dakos et al., 2012): where r = 1, K = 10, h = 1.</p>
+<p>The upper (vegetated) state disappears at c * ≈ 2.604. Environmental forcing ξ is constant within each unit observation interval and follows an AR(1) process between intervals, with lag-1 autocorrelation ρ and unit variance; ρ therefore changes the memory of the forcing but not its variance. The equation was integrated with the Euler method with a step of 0.05 after a burn-in of 100 time units, and the state was recorded once per time unit. Baseline settings: σ = 0.2, 400 observations per series, 1,000 replicates per scenario.</p>
+<h3>5.3. Scenarios.</h3>
+<p>In the approach scenario, grazing pressure increases linearly from c = 1 to c = 2.5, close to but below the fold; replicates that dropped to the lower state (x &lt; 3) during the series were removed and their share recorded. In the null scenario c = 1 is constant. Two further null scenarios have non-stationary forcing but no approach to a bifurcation: noise memory increases from ρ = 0.1 to 0.8, or noise amplitude increases from σ = 0.1 to 0.3. For H2 I simulated 2,000 series of 1,500 observations in the bistable regime (c = 2.5, σ = 0.25), where noise alone occasionally pushes the system across the saddle. For H4 I used a 16 × 16 lattice of patches with diffusive coupling of strength D between neighbours, independent forcing of each patch and heterogeneous carrying capacity (K i with a 5% coefficient of variation), 100 replicates per scenario, 200 observations and c increasing from 1 to 2.4. For H5 I thinned series from the ρ = 0.4 scenario to 25-400 observations and added observation error with a standard deviation of 0.1-0.4 (the stationary standard deviation of the state is about 0.19).</p>
+<h3>5.4. Indicators and performance measures.</h3>
+<p>Following Dakos et al. (2012), I detrended each series with a Gaussian kernel (bandwidth 10% of the series length) and computed variance, lag-1 autocorrelation and skewness in a rolling window of half the series length. The trend of each indicator was measured by Kendall&#x27;s τ . A signal was recorded when τ exceeded the 95th percentile of its distribution in the whitenoise null scenario, so the nominal false-alarm rate is 5%. I also used two combined rules: an AND rule (both variance and autocorrelation exceed their thresholds) and a composite score (the mean of the two standardised τ values, calibrated in the same way). Performance is reported as sensitivity (the share of approach series with a signal), false-alarm rate (the share of null series with a signal), the area under the ROC curve (AUC; Fawcett, 2006) and positive predictive value (PPV). For the lattice I computed spatial variance, spatial skewness and baseline-referenced spatial variance, in which the state of each patch was first compared with its own mean over the first 40 observations. For the lattice I simulated the approach scenario and a null scenario (c = 1) for both heterogeneous and homogeneous lattices. In total I simulated 16,000 time series and 2,400 lattice runs with 256 patches.</p>
+<h3>5.5. H1: noise colour and non-stationary forcing.</h3>
+<p>Under white noise the detector performed well: AUC was 0.91 for variance and 0.86 for autocorrelation, and sensitivity at the 5% threshold was 59% and 44% (Fig. 1b). Constant red noise changed the false-alarm rate little (Fig. 2a): at ρ = 0.9 it rose to 7.4% for variance but fell to 2.8% for autocorrelation. It therefore did not create a noticeable spurious autocorrelation trend. It mainly reduced the sensitivity of autocorrelation (from 44% to 12%; AUC from 0.86 to 0.74), while the sensitivity of variance hardly changed (59%; AUC 0.89), and it more often caused premature transitions. At ρ = 0.9, 16% of approach series crossed the threshold before the end of the record, compared with none under white noise. Non-stationary forcing proved far more damaging (Fig. 2b, Table 1). When noise memory increased, autocorrelation gave a false alarm in 89% of null series and variance in 17%. When noise amplitude increased, variance gave a false alarm in every series (100%), while autocorrelation stayed near the nominal level (3.3%). Skewness carried no information in this model (AUC 0.47-0.49). H1 is therefore supported with a qualification: what matters is not the redness of the noise as such but changes in forcing during the record, in line with Morr and Boers (2024).</p>
+<p>0.0 0.2 0.4 0.6 0.8 noise autocorrelation ρ 0.0 0.2 0.4 0.6 0.8 1.0 false-alarm rate / sensitivity (a) constant red noise variance: false-alarm rate variance: sensitivity lag-1 autocorrelation: false-alarm rate lag-1 autocorrelation: sensitivity variance lag-1 autocorr. AND rule composite 0.0 0.2 0.4 0.6 0.8 1.0 false-alarm rate 0.17 0.89 0.17 0.52 1.00 0.03 0.03 0.27 (b) non-stationary forcing rising noise memory rising noise amplitude 5.6. H2: retrospective selection and base rate. In the bistable regime 669 of 2,000 series moved to the lower state under noise alone, and 534 of them had at least 200 observations before the transition. Although there was no approach to a bifurcation, the windows before the transition showed an upward trend, if a moderate one. The median τ was 0.16 for variance and 0.14 for autocorrelation, against -0.04 and -0.03 in random windows of series that never shifted (Fig. 3a). With the threshold at the 95th percentile of the control windows, it was exceeded by 7.5% of pre-transition windows for variance and 8.2% for autocorrelation, 1.5-1.6 times the chance level of 5%. Retrospective selection therefore creates spurious warnings even where there are none, although in this model the effect is moderate. The base rate matters just as much (Fig. 3b). With white-noise sensitivity and 5% false alarms, a 5% base rate of transitions gives a PPV of 0.38 for variance, 0.32 for autocorrelation and 0.40 for the composite score: most alarms are false. At a 10% base rate PPV is 0.49-0.59, and at 1% 0.08-0.12. Under red noise (ρ = 0.8) the PPV of autocorrelation at a 5% base rate falls to 0.15. These PPV values are computed for a given base rate of transitions, using sensitivity to the approach to a bifurcation as an approximation of sensitivity to the transition itself. They illustrate how the base rate affects the value of an alarm but are not a prospective estimate of transition forecasting. H2 is supported.</p>
+<p>-1.0 -0.5 0.0 0.5 1.0 Kendall τ of rolling variance 0.0 0.2 0.4 0.6 0.8 1.0 1.2 density (a) control windows pre-transition windows 0.01 0.02 0.05 0.10 0.20 0.30 0.50 base rate of transitions 0.0 0.2 0.4 0.6 0.8 1.0 positive predictive value (b) variance, white noise lag-1 autocorrelation, white noise lag-1 autocorrelation, ρ = 0.8 composite, white noise</p>
+<h3>5.7. H3: combining indicators.</h3>
+<p>The AND rule reduced the false-alarm rate under white noise to 1.2%, but sensitivity also fell to 35% (Table 1). Its main advantage appeared under non-stationary forcing: increasing noise amplitude inflates variance but not autocorrelation, and increasing noise memory inflates autocorrelation more than variance, so requiring both to rise reduced false alarms to 3.3% and 17.2%. Averaging the two indicators did the opposite: the composite score had the highest sensitivity and AUC under white noise (64%; 0.92) but inherited the artefacts of both components (51.5% and 26.9% false alarms). H3 is supported for conjunction but not for averaging: indicators should be combined so that each corroborates the other. 5.8. H4: spatial indicators. In a homogeneous lattice raw spatial variance rose reliably before the fold at any coupling strength (AUC 1.00), although its trend weakened as coupling increased (median τ from 0.78 at D = 0.05 to 0.54 at D = 2; Fig. 4). With heterogeneous patches raw spatial variance behaved quite differently: its trend fell from 0.81 without coupling to 0.49 at D = 0.2, became negative already at D = 0.5 (-0.13; AUC 0.18) and reached -0.49 at D = 2 (AUC 0.00), so the approach to the transition looked like increasing stability. Baseline-referenced variance remained informative at any coupling strength (median τ 0.69-0.85 in the heterogeneous and 0.59-0.81 in the homogeneous lattice, AUC 1.00). Spatial skewness changed sign with coupling (AUC from 0.00 to 0.68), consistent with the absence of a universal direction (Masuda, 2026). Without coupling, in 66% of heterogeneous lattices at least one patch dropped to the lower state before the end of the record (a fragmented transition); I removed these runs. The perfect separation for baseline-referenced variance is partly a product of the design: 256 patches average out the noise, and heterogeneous patches diverge deterministically as the fold approaches. H4 is supported for raw spatial variance in heterogeneous systems, and the remedy proposed by Bandara et al. (2026) also works.</p>
+<h3>5.9. H5: data quantity and quality.</h3>
+<p>Variance reached AUC 0.8 with 50 observations without observation error and needed about 200 observations when the error was comparable to natural variability (standard deviation 0.2; AUC 0.81; Fig. 5). Autocorrelation with 25-50 observations was close to chance (AUC 0.50-0.56): with 200 observations its AUC was 0.77-0.80, and only with 400 observations did it exceed 0.8 consistently (0.83-0.85 with error up to 0.2). With large error (0.4, about twice the natural variability) no indicator reached 0.8 even with 400 observations: 0.72 for variance, 0.73 for autocorrelation and 0.78 for the composite score. H5 is supported: short or noisy series make the most popular indicatorautocorrelation -uninformative. 25 50 100 200 400 observations per series 0.4 0.5 0.6 0.7 0.8 0.9 1.0 AUC (a) variance 25 50 100 200 400 observations per series (b) lag-1 autocorrelation obs. error 0.0 obs. error 0.1 obs. error 0.2 obs. error 0.4 Figure 5: AUC of (a) variance and (b) lag-1 autocorrelation as a function of the number of observations covering the same approach, for four levels of observation error (noise autocorrelation ρ = 0.4). Dotted line: AUC = 0.8; solid line: chance level.</p>
+<h3>6. A decision rule for warning signals</h3>
+<p>The simulation shows that false alarms and misses cannot be eliminated at the same time; they can only be traded against each other by choosing a threshold. Which trade-off is right depends on the consequences. Let L be the loss from a transition that was not prevented, C the cost of preventive intervention, π the base rate of transitions, and TPR and FPR the sensitivity and false-alarm rate of the detector at a given threshold. If intervention prevents the transition, the expected loss per monitored system, as a fraction of L, is</p>
+<p>Without information, a manager either never acts (loss π) or always acts (loss C/L). Applying the rule requires a forecast horizon set in advance and an estimate of the probability of a transition within that horizon. If intervention is certain to prevent the transition, it is justified when this probability given a signal exceeds the ratio of the cost of intervention to the loss from the transition: (3) I evaluated equation ( 2) along the ROC curve of the composite score under red noise (ρ = 0.4) and took the threshold with the lowest loss.</p>
+<p>The relative value of information, that is, the share of the no-information loss removed by the indicator, varied widely (Fig. 6). When prevention was cheap (C/L = 0.05), the indicator removed 30% of the loss at a 1% base rate and 62% at 5%, and the optimal threshold produced many false alarms (3-77%). When prevention was expensive (C/L = 0.5), the indicator removed only 7% of the loss at a 1% base rate and 8% at 5%, and the optimal threshold allowed few false alarms (0-19%). The value of an indicator therefore depends on the cost ratio and the base rate at least as much as on its statistical quality, and the same signal can justify action in one system and not in another. This rule links the paper to a broader argument about evaluation (Koreiba, 2026). An early warning indicator is an evaluator with limited variety: it sees a few summary statistics of a system whose behaviour has more dimensions than the indicator can distinguish. The gap between what the system does and what the indicator records therefore cannot be closed by cleverer processing of the same data. It can be narrowed with additional resources (more patches, longer series, mechanistic knowledge), and the residual error can be priced: the threshold decides whether the error falls on false alarms or on misses, and the cost ratio decides which of the two is cheaper. Nature does not deceive the observer, so the analogy concerns the structure of the evaluation problem, not intent. 7. Beyond ecology: early warning in management 7.1. Transferring the mechanisms. The early warning problem is not purely ecological. Organisations, projects and markets also have states maintained by feedback that can change abruptly. A project slides into chronic delay, a team loses key people one after another, a company moves from growth into crisis. Scheffer et al. (2012) showed that approaches to anticipating critical transitions developed for ecosystems and climate can be combined with research on other complex systems, including financial and social ones. Management has its own tradition of early warning. Ansoff (1975) proposed that a firm in a turbulent environment should manage strategic surprise by responding to weak signals. He noted that most firms caught unprepared by the oil crisis of the 1970s already had forecasting and planning systems. In project management, Kappelman et al. (2006) identified twelve early warning signs of IT project failure from the ratings of a panel of 19 experts and a survey of 55 project managers. Only signs that appear in the first 20% of a project were counted as early. Williams et al. (2012) found that project management professionals recognise early warning signs of problems poorly and respond to them poorly. As complexity grows, formal project assessments help less, and recognition depends increasingly on informal judgement. The results of this paper transfer to management as mechanisms, not as numerical estimates (Table 2). Four conclusions appear most important. First, rising variability in a key performance indicator does not necessarily signal internal fragility: a change in market turbulence, seasonality or customer mix acts as the non-stationary forcing of Section 5.5 and can increase variance without any deterioration of the organisation. Second, lists of failure signs are usually compiled from analyses of projects that have already failed, which is the management form of the prosecutor&#x27;s fallacy. Hindsight bias reinforces it: knowing the outcome, people consider it more predictable than it was, and mostly do not realise this (Fischhoff, 1975). A sign is informative only if it is rare in projects that did not fail; this is exactly what an analysis of failed projects cannot establish. Third, crises in a single organisation are rare, so most signals of a sensitive dashboard will be false. The threshold should be chosen with the cost ratio of Section 6 in mind; otherwise frequent false alarms will lead managers to ignore the system. Fourth, composite &quot;health&quot; indices that average several indicators inherit the artefacts of each component (Section 5.7), and comparing units by the spread of their indicators can mislead in a tightly coupled organisation with heterogeneous units (Section 5.8). It is safer to require independent indicators to corroborate each other and to compare each unit with its own baseline. 7.2. Perrow&#x27;s grid in the lattice model. Perrow&#x27;s normal accident theory (Perrow, 1984) explains accidents in organisational systems by two properties. The first is tight coupling: delays are not possible, the sequence of operations is invariant, the goal can be reached in only one way, and there is little slack in resources. The second is interactive complexity. Among its features Perrow (2001) lists commonmode connections between formally independent subsystems and indirect, rather than direct, information about their state. According to the theory, the combination of both properties is dangerous: a failure spreads quickly, while operators see it late or in distorted form. Because the transfer in Section 7.1 rests on analogy, I tested the consequences of this theory in the same lattice as H4 (Section 5.3): 16 × 16 patches, equation (1), a 5% coefficient of variation in carrying capacity and periodic boundaries. I wrote the coupling as D times the difference between the mean state of the four neighbours and the state of the patch; this form reproduces the results of Section 5.8. Tight coupling is represented by the coupling strength D (0, 0.05, 0.2, 0.5, 1, 2). I represented complexity by two separate parameters. Common mode γ is the share of noise variance that is identical for all patches, with the total noise variance of each patch unchanged. Indirect information κ is the share of the baseline variance of instrument readings that comes from a hidden stable component (an Ornstein-Uhlenbeck process with the same time scale) rather than from the state of the patches. Both parameters took the values 0, 0.5 and 0.9, and also 0.25 and 0.75 in the retrospective analysis. Both describe the structure of noise rather than a graph of hidden connections between subsystems; Section 9 returns to this limitation. I compared three instruments: the panel (rolling variance and lag-1 autocorrelation of the mean lattice state), baseline-referenced spatial variance, and the first local failure, that is, the drop below x = 3 of any patch that was in the upper state at baseline.</p>
+<p>I used two scenarios with 200 replicates for each parameter combination. In the first, grazing pressure increases from c = 1 to c = 2.9 over 300 time units, that is, past the fold (σ = 0.2). I calibrated the threshold of each instrument separately for each combination so that the probability of at least one false alarm over the whole record was 10%; the chance level of warning is therefore about 10%. For the retrospective analysis I repeated the approach of Section 5.3 (c from 1 to 2.4 over 200 units). In the second scenario the load is constant (c = 2.45, σ = 0.4, 600 units), and only noise pushes the system into the lower state; I counted an accident when at least half of the patches were in the lower state. I chose these values of c and σ in a pilot run so that accidents would occur. I checked the robustness of the conclusions by changing one parameter at a time: c (2.40 and 2.50), σ (0.15 and 0.30 in the first scenario; 0.35 and 0.45 in the second) and the coefficient of variation of carrying capacity (3% and 8%).</p>
+<p>I formulate two hypotheses. H6: tighter coupling shortens the time between the first local failure and system collapse. H7: indirect information and common mode reduce the ability of the panel to warn of collapse. The third question -how under-reporting of incidents changes detection and prevention -I examined without a predefined hypothesis, so the results of Section 7.5 are exploratory.</p>
+<h3>7.3. H6: tight coupling takes away time.</h3>
+<p>In the first scenario all systems collapsed at c ≈ 2.73-2.75, that is, already past the fold, because of inertia. The first local failure warned of collapse in almost all replicates. However, the interval between it and system collapse shortened as coupling increased: from 58 time units at D = 0 to 9 at D = 0.5 and 3 at D = 2 (Fig. 7a). This interval hardly depended on common mode or indirect information: at γ = 0.9 it shortened from 55 to 2 units. Its scale was set by patch heterogeneity: at a 3% coefficient of variation it shortened from 38 to 2 units, at 8% from 90 to 4, while it hardly depended on σ. Under weak coupling, then, the time reserve comes from the spread of thresholds of individual patches, and strong coupling compresses it.</p>
+<p>Under constant load coupling had a mixed effect. With independent noise (γ = 0) and D ≥ 1 there were no accidents: neighbours supported a weakening patch. As common mode increased, the probability of an accident at D = 2 rose from 0 to 0.50 (γ from 0 to 0.9). This result held in all seven parameter variants, although the level depended on c and σ (from 0.12 at c = 2.40 to 0.78 at c = 2.50 for D = 2, γ = 0.9). Escalation from onset to accident took 1-11 units at D = 2 and 88-491 at D = 0.05. The trend of panel variance before the onset of escalation gave no warning of an accident (AUC 0.36-0.70 in all variants), consistent with Hastings and Wysham (2010) and Ditlevsen and Johnsen (2010). This behaviour resembles the conclusion of Haldane and May (2011) about banking networks: high connectivity distributes and attenuates some shocks but amplifies the spread of others.</p>
+<p>H6 is supported: tight coupling primarily takes away time for intervention. At the same time, tight coupling alone does not weaken the system in this model. What is dangerous is its combination with common mode, as Perrow&#x27;s theory predicts. Hence a practical rule: in a tightly coupled system the first local failure should be treated as a signal to act, not as a reason for further checking.</p>
+<h3>7.4. H7: complexity degrades the instruments.</h3>
+<p>During the slow approach to the fold, coupling strength hardly affected the panel (at γ = 0 and κ = 0, AUC 0.71-0.81 for variance and 0.67-0.75 for autocorrelation), whereas indirect information destroyed it: the AUC of variance fell from a mean of 0.78 to 0.63-0.73 at κ = 0.5 and to 0.48-0.60 at κ = 0.9. Common mode did not affect the retrospective AUC.</p>
+<p>In the prospective scenario the picture differs (Fig. 7b). At γ = 0 and κ = 0, a panel variance alarm preceded 74-91% of collapses for D ≥ 0.05 (46% at D = 0). Under common mode (γ = 0.5-0.9) this share was 34-61%, and at κ = 0.9 it was 11-34%, approaching chance level. The mechanism in the model is as follows: independent noise turns 256 patches into 256 independent sensors of the same loss of stability, and averaging them smooths the indicator; common noise reduces them to a single sensor.</p>
+<p>Baseline-referenced variance warned of all collapses almost from the start of the drift. It failed only where tight coupling, strong common mode and strong indirect information coincide: at γ = 0.9 and κ = 0.9 the share of collapses warned fell from 1.00 at D = 0 to 0.23 at D = 2. As in Section 5.8, the near-perfect performance of this instrument is partly a product of the design. H7 is supported: complexity primarily degrades the instruments, not the dynamics. For practice this means that an aggregated dashboard is least reliable precisely where units share sources of disturbance or report their state indirectly, and under such conditions each unit should be compared with its own baseline. 7.5. Under-reporting: detection versus prevention. One difference makes early warning harder in management than in ecology. Ecosystems do not respond to being measured; people do. As soon as an indicator is used to evaluate performance or allocate resources, those being measured adapt their behaviour to it. Strathern (1997), analysing audit in British universities, described how evaluation takes on a life of its own that threatens the activity it is meant to check. Put in the terms of Section 6, the gap between what the system does and what the indicator records then becomes strategic: it is deliberately widened by those who benefit from it (Koreiba, 2026). An organisational early warning system therefore has all the limitations described for ecosystems and, in addition, the adaptation of the monitored people to the monitoring itself. This argues for indicators that are hard to manipulate (for example, recovery time after disturbances), for combining indicators with direct observation, and for revising the indicator set as soon as indicators start being used as targets.</p>
+<p>I examined the consequences of such adaptation in the constant-load scenario. I counted as an incident any transition of a patch to the lower state, including those after which it recovered. I applied a reporting scheme to the true incidents. Under the random scheme each incident is reported with probability p. Under the feedback scheme this probability is p 0 /(1 + βn), where n is the number of incidents already reported over the last 20 time units. Under the pressure scheme it is p 0 exp(-βm), where m is the number of true incidents over the same period: the worse things really are, the stronger the suppression. Under the cap scheme no more than k incidents are reported per 20-unit reporting period. Here p 0 is the probability of reporting the first incident after a quiet period. The analysis covers the coupled combinations (D ≥ 0.5, γ ≥ 0.5): under weak coupling failures accumulate gradually, without a quiet phase, so comparing preaccident windows with control windows is not meaningful there.</p>
+<p>The ability of the frequency of reported incidents over the 100 units before the onset of escalation to separate pre-accident windows from control windows was determined mainly by p 0 , not by the strength of later suppression. Without under-reporting the AUC was 0.70; with a cap of k = 1 it was 0.71, although only 6-12% of incidents were reported; under feedback and pressure with p0 = 1 it was 0.70-0.71. At p0 = 0.2 the AUC fell to 0.61-0.63, the same as under random reporting with p = 0.2 (0.61). The explanation within the model is that incidents come in bursts, and the information lies in the fact of at least one incident (it occurred in 56% of pre-accident windows and in 13% of control windows), not in their number. Strategic suppression cuts the tail of a burst but leaves the first incident. The estimate of the level of fragility survived none of the schemes: report completeness was 4-48%, and under strategic schemes it was lower in quiet windows than before accidents.</p>
+<p>To test whether this matters for prevention, I moved reporting inside the simulation. A reported incident triggers a correction after d = 5 units: the patch is returned to the upper state, and its carrying capacity increases by 0.2 (local learning). An unreported incident triggers nothing. The dynamical noise was identical for all schemes within a parameter combination, so the comparisons are paired. Without reporting this version reproduced the base model within the spread between random-number streams (about ±0.05). Full reporting reduced the probability of an accident in the coupled combinations (D ≥ 0.2, 1,400 runs) from 0.40 to 0.16; with faster correction (d = 1) to 0.04, and with slower correction (d = 20) to 0.23. Learning added almost nothing (0.17 without it): most of the work was done by returning the patch.</p>
+<p>Schemes with p0 = 1, which preserved detection, retained only 13-25% of this benefit: the probability of an accident was 0.34 under feedback, 0.36 under pressure and 0.37 under a cap of k = 1 (Fig. 8a). Random reporting with p = 0.5 retained almost all of the benefit (0.19), and with p = 0.2 about half (0.29). In paired comparisons in the main variant no scheme outperformed full reporting in any of the 1,400 runs; in the other three correction variants there was at most one such run. The probability of an accident increased monotonically as report completeness fell (Fig. 8b). The benefit of correction weakened with tighter coupling: at γ = 0.9 full reporting reduced the probability of an accident from 0.80 to 0.24 at D = 0.2 but only from 0.43 to 0.38 at D = 2, because escalation took 1-2 time units and correction did not arrive in time (with d = 1, from 0.43 to 0.18).</p>
+<p>Detection therefore depends on whether the first incident after a quiet spell is reported, and prevention on what share of incidents is reported. Strategic suppression preserves the former and destroys the latter. A reporting system judged by whether alarms fire looks functional under strategic suppression, even though most incidents go uncorrected. For practice this implies the following: within this model, the priority is to protect the first report after a quiet period, to base the alarm on the occurrence of an incident rather than on the count, and to judge the reporting system by report completeness and actual prevention.</p>
+<h3>8. Practical principles for managers</h3>
+<p>The principles below summarise the review and the simulation; for each, the main source of evidence is given. Subject to the caveats of Section 7, they also apply to early warning in organisations and projects.</p>
+<h3>First: corroborate signals, do not average them.</h3>
+<p>A rise in a single indicator should not trigger action. Requiring variance and autocorrelation to rise together gave 3.3% false alarms as noise amplitude increased and 17.2% as its memory increased. For the composite score the corresponding rates were 26.9% and 51.5% (Table 1).</p>
+<p>Second: check whether the forcing itself is changing. Before attributing a trend to critical slowing down, check whether the amplitude or memory of environmental drivers changed during the record; such changes alone produced 89-100% false alarms (Section 5.5; Morr &amp; Boers, 2024).</p>
+<p>Third: use control systems. Parallel monitoring of similar systems that are not expected to change provides a null distribution against which a signal can be compared. This is the field equivalent of the calibration used in Section 5.</p>
+<p>Fourth: value transients. The response to a drought, a heatwave, a nutrient pulse or a planned intervention contains more information about stability than years of small fluctuations (Boettiger et al., 2013; Beer et al., 2026).</p>
+<p>Fifth: reference spatial indicators to each patch&#x27;s baseline. In heterogeneous coupled landscapes raw spatial variance can fall as a transition approaches; comparing each patch with its own baseline removes this artefact (Section 5.8; Bandara et al., 2026).</p>
+<p>Sixth: demand a mechanism. Signals deserve trust only where a known positive feedback can generate alternative states (Scheffer et al., 2001; Schröder et al., 2005); some transitions occur with no warning at all (Hastings &amp; Wysham, 2010).</p>
+<p>Seventh: test prospectively. Retrospective selection of transitions raised the share of spurious warnings from the expected 5% to 7.5-8.2% of windows where there were none (Section 5.6; Boettiger &amp; Hastings, 2012). A test should follow systems regardless of how they ended.</p>
+<h3>Eighth: decide with the cost ratio in mind.</h3>
+<p>Act when the probability of a transition given a signal exceeds C/L (Section 6). Cheap prevention justifies action on weak signals, expensive prevention only on strong ones.</p>
+<p>Ninth: invest in data where they affect decisions. Autocorrelation needs several hundred observations of the approach (about 400 in the simulation) to become informative, and large observation error defeats both indicators (Section 5.9). Monitoring frequency and precision should be set to meet these requirements.</p>
+<p>Tenth: report four quantities separately. The statistical signal, the probability of multistability, the probability of a transition and the confidence in the recommended action are different quantities and should not be conflated when communicating with decision-makers.</p>
+<h3>9. Limitations</h3>
+<p>The simulation uses a single canonical model with a fold bifurcation; other types of transition, such as rate-induced transitions or those occurring without warning, are covered only in the review. Calibrating thresholds against a known null scenario is an idealisation: in the field the null distribution has to be estimated from control systems or surrogate data. The spatial experiment uses a regular lattice with a single type of heterogeneity, so the near-perfect separation should not be read as a measure of field performance. The decision analysis assumes that intervention always prevents the transition and that costs and losses are known. Real ecosystems are multidimensional, and their management can change the stability structure that the indicators are meant to track.</p>
+<p>The extrapolation to management in Section 7 is only partly tested. Section 7.1 transfers mechanisms established for ecosystems without testing them on data from organisations or projects. Sections 7.3-7.5 test the consequences of Perrow&#x27;s theory in the same model as Section 5, so their results characterise the model under its assumptions, not real teams. Common mode and indirect information describe complexity as a structure of noise rather than as a graph of hidden connections between subsystems; a test on such a graph remains a task for the future. The parameters of the constant-load scenario were chosen in a pilot run, the result for incidents depends on how the onset of escalation is defined, and robustness was checked only one parameter at a time. Correction in the feedback model is instantaneous after a delay, free and local; the model has no limited resources, no wrong corrections and no effect of reports on people&#x27;s behaviour, and the reporting schemes are set a priori without calibration on real data. Finally, the review is not systematic; a systematic review under a registered protocol remains a task for the future.</p>
+<h3>10. Conclusions</h3>
+<p>Early warning signals remain useful, but their reliability is limited and depends on conditions that can be checked. The literature and the simulation agree on four points. First, the main source of false alarms is not red noise as such but changes in environmental forcing during the record. Second, retrospective testing and a low base rate make most alarms false even when the indicator itself is good. Third, indicators should be combined by requiring corroboration, and spatial indicators in heterogeneous landscapes should be compared with each patch&#x27;s baseline. Fourth, whether a signal justifies action depends on the ratio of the cost of prevention to the loss from collapse. The same limitations apply to early warning in organisations and projects, where people&#x27;s reflexive response to indicators reinforces them. In the lattice model, tighter coupling primarily shortened the time for intervention, indirect information and common mode destroyed aggregated indicators, and strategic under-reporting preserved alarm detection but deprived the system of most of the prevention. No single indicator is universal or robust enough to be the sole basis for a management decision; an indicator is only one component of an approach that also draws on mechanistic understanding, spatial context and adaptive management. No indicator eliminates false alarms and misses at the same time; a good early warning system makes the residual error explicit and decides deliberately where it should fall.</p>
+<h3>Data and code availability</h3>
+<p>The simulation code (Python and C), the simulated results and the scripts that reproduce all figures and numbers in this paper are deposited in Zenodo (DOI: 10.5281/zenodo.XXXXXXX). The script run_section5.py reproduces Sections 5-6 with fixed random seeds.</p>
+<h3>Use of AI tools</h3>
+<p>The simulation code and analysis scripts were prepared with the help of an AI system (Claude, Anthropic), which was also used to check sources and edit the manuscript. The author checked the code, results and sources and takes full responsibility for their content.</p>
+<h3>References</h3>
+<p>Ansoff, H. I. (1975). Managing strategic surprise by response to weak signals. California Management Review, 18(2).</p>
+<p>Arani, B. M. S., Carpenter, S. R., van Nes, E. H., van de Leemput, I. A., Xu, C., Lind, P. G., &amp; Scheffer, M. (2024). Stochastic regimes can hide the attractors in data, reconstruction algorithms can reveal them. bioRxiv. https://doi.org/10.1101/2024.02.17.580797</p>
+<p>Bandara, T., Yu, S., &amp; Masuda, N. (2026). Baseline-referenced spatial early warning signals for tipping points on heterogeneous networks. arXiv:2608.06608.</p>
+<p>Beer, L., Kuehn, C., &amp; Piazzola, C. (2026). The role of bifurcations in parameter estimation: A UQ analysis of the non-spatial Klausmeier model. arXiv:2609.18231.</p>
+<p>Boettiger, C., &amp; Hastings, A. (2012). Early warning signals and the prosecutor&#x27;s fallacy. Proceedings of the Royal Society B, 279(1748), 4734-4739. https://doi.org/10.1098/rspb.2012.2085</p>
+<p>Boettiger, C., Ross, N., &amp; Hastings, A. (2013). Early warning signals: The charted and uncharted territories. Theoretical Ecology, 6(3), 255-264. https://doi.org/10.1007/s12080-013-0192-6</p>
+<p>Burthe, S. J., Henrys, P. A., Mackay, E. B., Spears, B. M., Campbell, R., Carvalho, L., Dudley, B., Gunn, I. D. M., Johns, D. G., Maberly, S. C., May, L., Newell, M. A., Wanless, S., Winfield, I. J., Thackeray, S. J., &amp; Daunt, F. (2016). Do early warning indicators consistently predict nonlinear change in long-term ecological data? Journal of Applied Ecology, 53(3), 666-676. https://doi.org/10.1111/1365-2664.12519</p>
+<p>Bury, T. M., Sujith, R. I., Pavithran, I., Scheffer, M., Lenton, T. M., Anand, M., &amp; Bauch, C. T. (2021). Deep learning for early warning signals of tipping points. Proceedings of the National Academy of Sciences, 118(39), e2106140118.</p>
+<p>Carpenter, S. R., &amp; Brock, W. A. (2006). Rising variance: A leading indicator of ecological transition. Ecology Letters, 9(3), 311-318.</p>
+<p>Clarke, J. J., Huntingford, C., Ritchie, P. D. L., &amp; Cox, P. (2026). Conditions for skilful spatial and temporal tipping point early warning signals. Journal of Physics: Complexity, 7, 025007. https://doi.org/10.1088/2632-072X/ae6217</p>
+<p>Dakos, V., Carpenter, S. R., Brock, W. A., Ellison, A. M., Guttal, V., Ives, A. R., Kéfi, S., Livina, V., Seekell, D. A., van Nes, E. H., &amp; Scheffer, M. (2012). Methods for detecting early warnings of critical transitions in time series illustrated using simulated ecological data. PLOS ONE, 7(7), e41010.</p>
+<p>Dakos, V., Carpenter, S. R., van Nes, E. H., &amp; Scheffer, M. (2015). Resilience indicators: Prospects and limitations for early warnings of regime shifts. Philosophical Transactions of the Royal Society B, 370(1659), 20130263.</p>
+<p>Dakos, V., Scheffer, M., van Nes, E. H., Brovkin, V., Petoukhov, V., &amp; Held, H. (2008). Slowing down as an early warning signal for abrupt climate change. Proceedings of the National Academy of Sciences, 105(38), 14308-14312.</p>
+<p>Das, S., Shnerb, N., &amp; DeMalach, N. (2026). Stochasticity and heterogeneity restrict tipping points and alternative stable states. bioRxiv. https://doi.org/10.64898/2026.06.15.732263</p>
+<p>Ditlevsen, P. D., &amp; Johnsen, S. J. (2010). Tipping points: Early warning and wishful thinking. Geophysical Research Letters, 37, L19703. https://doi.org/10.1029/2010GL044486</p>
+<p>Ditlevsen, S., &amp; Ditlevsen, P. (2026). Early warning signals can vanish or amplify: Dimensionality in complex systems. arXiv:2609.01164.</p>
+<p>Fawcett, T. (2006). An introduction to ROC analysis. Pattern Recognition Letters, 27(8), 861-874.</p>
+<p>Fischhoff, B. (1975). Hindsight ̸ = foresight: The effect of outcome knowledge on judgment under uncertainty. Journal of Experimental Psychology: Human Perception and Performance, 1(3), 288-299. https://doi.org/10.1037/0096-1523.1.3.288</p>
+<p>Folke, C., Carpenter, S., Walker, B., Scheffer, M., Elmqvist, T., Gunderson, L., &amp; Holling, C. S. (2004). Regime shifts, resilience, and biodiversity in ecosystem management. Annual Review of Ecology, Evolution, and Systematics, 35, 557-581.</p>
+<p>Haldane, A. G., &amp; May, R. M. (2011). Systemic risk in banking ecosystems. Nature, 469(7330), 351-355. https://doi.org/10.1038/nature09659</p>
+<p>Hastings, A., &amp; Wysham, D. B. (2010). Regime shifts in ecological systems can occur with no warning. Ecology Letters, 13(4), 464-472. https://doi.org/10.1111/j.1461-0248.2010.01439.x</p>
+<p>Huang, Y., Bathiany, S., Ashwin, P., &amp; Boers, N. (2024). Deep learning for predicting rate-induced tipping. Nature Machine Intelligence, 6, 1556-1565. https://doi.org/10.1038/s42256-024-00937-0</p>
+<p>Kappelman, L. A., McKeeman, R., &amp; Zhang, L. (2006). Early warning signs of IT project failure: The dominant dozen. Information Systems Management, 23(4), 31-36.</p>
+<p>Kéfi, S., Guttal, V., Brock, W. A., Carpenter, S. R., Ellison, A. M., Livina, V. N., Seekell, D. A., Scheffer, M., van Nes, E. H., &amp; Dakos, V. (2014). Early warning signals of ecological transitions: Methods for spatial patterns. PLOS ONE, 9(3), e92097.</p>
+<p>Koreiba, A. (2026). Deception as a structural property of evaluation: Five impossibility results as projections of a single gap, with an agent-based test (Version 2) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.22918232</p>
+<p>Lindegren, M., Dakos, V., Gröger, J. P., Gårdmark, A., Kornilovs, G., Otto, S. A., &amp; Möllmann, C. (2012). Early detection of ecosystem regime shifts: A multiple method evaluation for management application. PLOS ONE, 7(7), e38410.</p>
+<p>MacLaren, N. G., Aihara, K., &amp; Masuda, N. (2025). Applicability of spatial early warning signals to complex network dynamics. Journal of the Royal Society Interface, 22(226), 20240696.</p>
+<p>Masuda, N. (2026). A theory of spatial early warning signals for tipping points on complex networks. arXiv:2608.15476.</p>
+<p>May, R. M. (1977). Thresholds and breakpoints in ecosystems with a multiplicity of stable states. Nature, 269, 471-477.</p>
+<p>Miyauchi, Y., Ikeda, M., &amp; Kawahara, Y. (2025). Generalized stochastic resilience for early warning signals based on Koopman operator. arXiv:2508.19655.</p>
+<p>Morr, A., &amp; Boers, N. (2024). Detection of approaching critical transitions in natural systems driven by red noise. Physical Review X, 14, 021037. https://doi.org/10.1103/PhysRevX.14.021037</p>
+<p>Noy-Meir, I. (1975). Stability of grazing systems: An application of predator-prey graphs. Journal of Ecology, 63(2), 459-481.</p>
+<p>O&#x27;Brien, D. A., Deb, S., Gal, G., Thackeray, S. J., Dutta, P. S., Matsuzaki, S. S., May, L., &amp; Clements, C. F. (2023). Early warning signals have limited applicability to empirical lake data. Nature Communications, 14, 7942.</p>
+<p>Perrow, C. (1984). Normal accidents: Living with high-risk technologies. Basic Books.</p>
+<p>Perrow, C. (2001). Accidents, normal. In N. J. Smelser &amp; P. B. Baltes (Eds.), International encyclopedia of the social &amp; behavioral sciences (pp. 33-38). Pergamon.</p>
+<p>Scheffer, M., Bascompte, J., Brock, W. A., Brovkin, V., Carpenter, S. R., Dakos, V., Held, H., van Nes, E. H., Rietkerk, M., &amp; Sugihara, G. (2009). Early-warning signals for critical transitions. Nature, 461, 53-59.</p>
+<p>Scheffer, M., Carpenter, S. R., Lenton, T. M., Bascompte, J., Brock, W., Dakos, V., van de Koppel, J., van de Leemput, I. A., Levin, S. A., van Nes, E. H., Pascual, M., &amp; Vandermeer, J. (2012). Anticipating critical transitions. Science, 338(6105), 344-348. https://doi.org/10.1126/science.1225244</p>
+<p>Scheffer, M., Carpenter, S., Foley, J. A., Folke, C., &amp; Walker, B. (2001). Catastrophic shifts in ecosystems. Nature, 413, 591-596.</p>
+<p>Schröder, A., Persson, L., &amp; De Roos, A. M. (2005). Direct experimental evidence for alternative stable states: A review. Oikos, 110(1), 3-19.</p>
+<p>Strathern, M. (1997). &#x27;Improving ratings&#x27;: Audit in the British University system. European Review, 5(3), 305-321. https://doi.org/10.1017/S1062798700002660</p>
+<p>Suerhoff, F., Morr, A., Bathiany, S., Boers, N., &amp; Kuehn, C. (2026). Statistical warning indicators for abrupt transitions in dynamical systems with slow periodic forcing. arXiv:2603.26537.</p>
+<p>Williams, T., Klakegg, O. J., Walker, D. H. T., Andersen, B., &amp; Magnussen, O. M. (2012). Identifying and acting on early warning signs in complex projects. Project Management Journal, 43(2), 37-53. https://doi.org/10.1002/pmj.21259</p>
+<p>Figure 1: (a) Example series in the approach and null (white noise) scenarios. (b) Distribution of Kendall&#x27;s τ for rolling variance in 1,000 series of each scenario; the dashed line is the detection threshold calibrated to 5% false alarms under white noise.</p>
+<p>Figure 2: (a) False-alarm rate (solid lines) and sensitivity (dashed) of variance and lag-1 autocorrelation under constant red noise; the dotted line marks the nominal 5%. (b) False-alarm rate in the two null scenarios with nonstationary forcing and no approach to a bifurcation.</p>
+<p>Figure 3: (a) Kendall&#x27;s τ for rolling variance in windows preceding a purely noise-induced transition and in control windows of series without a transition (bistable regime, no approach to a bifurcation). (b) Positive predictive value of an alarm as a function of the base rate of transitions.</p>
+<p>Figure 4: Median trend (Kendall&#x27;s τ ) of spatial indicators before the fold as a function of coupling strength between patches: raw spatial variance in the heterogeneous lattice, baseline-referenced variance in the same lattice, and raw spatial variance in the homogeneous lattice.</p>
+<p>Figure 6: Relative value of information of the composite indicator (ρ = 0.4) as a function of the base rate of transitions, for three values of the ratio of the cost of prevention to the loss from collapse.</p>
+<p>Figure7: (a) Median interval from the first local failure to system collapse as a function of coupling strength D for three levels of patch heterogeneity (band: 10th-90th percentiles at a 5% coefficient of variation). (b) Share of collapses preceded by a panel variance alarm as a function of indirect information κ at three levels of common mode γ (D = 0.5); dotted line: 10%, the target probability of at least one false alarm over the whole record.</p>
+<p>Figure 8: (a) Probability of an accident under different reporting schemes in the model with the &quot;reportcorrection&quot; feedback (coupled combinations D ≥ 0.2, γ ∈ {0.5, 0.9}, 1,400 runs, d = 5). (b) Probability of an accident as a function of report completeness for all schemes; strategic schemes with p0 = 1 and p0 = 0.2 are shown separately.</p>
+<p>Table 1: Sensitivity</p>
+<p>Table 2: Transfer of ecological and model findings to early warning in management.</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
