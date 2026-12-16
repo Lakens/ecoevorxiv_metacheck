@@ -1,0 +1,2030 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Microalgae and cyanobacteria on living leaves
+in mangrove and terrestrial forests</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: Microalgae and cyanobacteria on living leaves in mangrove and terrestrial forests">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/ecoevorxiv_metacheck/16700_v1/">
+<meta property="og:image" content="https://lakens.github.io/ecoevorxiv_metacheck/16700_v1/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: Microalgae and cyanobacteria on living leaves in mangrove and terrestrial forests">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Microalgae and cyanobacteria on living leaves in mangrove and
+terrestrial forests
+</p>
+<p class="meta">
+2026-12-16 · Metacheck 0.6.0.19
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to
+fix</span></span><a class="count improve" href="#improve"><b>2</b><span>to
+check</span></a><span class="count decide zero"><b>0</b><span>to decide
+by
+hand</span></span><a class="count fine" href="#fine"><b>1</b><span>fine</span></a><a class="count na" href="#na"><b>14</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="improve">To check <span class="n">(2)</span></h2>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Ethics Approval Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>1 of 1 paper appeared to report data about people or animals that
+need an ethics statement, and lacked one.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>The paper appears to analyse data about people, but we could not tell
+where the data came from. If the authors collected them, or obtained
+records for this study, an ethics statement is needed. If they come from
+an open resource such as UK Biobank or NHANES, it is not. We found no
+ethics statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>Reanalysis could first assess which phototrophs are recoverable after
+host-read removal.</p>
+</blockquote>
+</div>
+</details>
+</div>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Non-Significant P Value Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We found 1 non-significant p value that should be checked for
+appropriate interpretation.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>Meta-scientific research has shown nonsignificant p values are
+commonly misinterpreted. It is incorrect to infer that there is ‘no
+effect’, ‘no difference’, or that groups are ‘the same’ after p &gt;
+0.05.</p>
+<p>It is possible that there is a true non-zero effect, but that the
+study did not detect it. Make sure your inference acknowledges that it
+is possible that there is a non-zero effect. It is correct to include
+the effect is ‘not significantly’ different, although this just restates
+that p &gt; 0.05.</p>
+<p>Metacheck does not yet analyze automatically whether sentences which
+include non-significant p-values are correct, but we recommend manually
+checking the sentences below for possible misinterpreted non-significant
+p values.</p>
+<div class="dt-static-wrap"><table class="dt-static"><colgroup><col style="width:10%" /><col style="width:90%" /></colgroup><thead><tr><th>Text</th><th>Sentence</th></tr></thead><tbody><tr><td>p = 0.85</td><td>Comparisons among the three transect sites therefore involved Laguncularia racemosa and Rhizophora mangle: community structure differed among sites (ANOSIM R = 0.828; p &lt; 0.001), whereas no separation was detected between those two hosts (R = 0; p = 0.85).</td></tr></tbody></table></div>
+<details>
+<summary>
+Learn More
+</summary>
+<p>For metascientific articles demonstrating the rate of
+misinterpretations of non-significant results is high, see:</p>
+<p>Aczel B, Palfi B, Szollosi A, Kovacs M, Szaszi B, Szecsi P, Zrubka M,
+Gronau Q, van den Bergh D, Wagenmakers E (2018). “Quantifying Support
+for the Null Hypothesis in Psychology: An Empirical Investigation.”
+<em>Advances in Methods and Practices in Psychological Science</em>,
+<b>1</b>(3), 357–366.
+<a href="https://doi.org/10.1177/2515245918773742">doi:10.1177/2515245918773742</a>.</p>
+<p>Murphy S, Merz R, Reimann L, Fernández A (2025). “Nonsignificance
+misinterpreted as an effect’s absence in psychology: Prevalence and
+temporal analyses.” <em>Royal Society Open Science</em>, <b>12</b>(3),
+242167.
+<a href="https://doi.org/10.1098/rsos.242167">doi:10.1098/rsos.242167</a>.</p>
+<p>For educational material on preventing the misinterpretation of p
+values, see <a href="https://lakens.github.io/statistical_inferences/01-pvalue.html#sec-misconception1">Improving
+Your Statistical Inferences</a>.</p>
+</details>
+</div>
+</details>
+</div>
+<h2 id="fine">Fine <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag fine">Fine</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We found no imprecise <em>p</em> values, <em>p</em>-values of exactly
+zero or impossible <em>p</em> values out of 5 detected.</p>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(14)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Scale Check</p>
+</div>
+<div class="d">
+<p>We found no columns in the shared data that could be the items of a
+scale.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-17">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 75 references with DOIs. No references with comments in
+PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 75 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-17">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 75 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p><strong>Finding and naming scales: what works.</strong> What authors
+can do so that the scales in their data are found and named
+(<code>extract_scales = TRUE</code>), with how often each worked on
+1,361 scales labelled by hand in 303 shared data files (measured
+2026-12-13 with <code>scale_method = &quot;rule&quot;</code> and no LLM; the
+selection rule’s weights were fitted on these files, so the rates are
+somewhat optimistic; scienceverse-database,
+work/scale_eval/35_best_practices.R):</p>
+<ul>
+<li>Name the item columns of a scale with one shared start and the item
+number (<code>DASS_1</code> to <code>DASS_21</code>, <code>pi1</code> to
+<code>pi7</code>). Such scales were found 84% of the time, other scales
+43%.</li>
+<li>Give the wording of each item: as variable labels in the data file
+(SPSS .sav, Stata .dta, jamovi .omv, JASP .jasp), in a codebook, or in
+the Qualtrics .qsf file. With numbered columns, 94% of the scales were
+found, against 78% without the wording.</li>
+<li>Define the instrument in the paper with its abbreviation (“the
+Depression Anxiety Stress Scales (DASS-21)”), and begin the item columns
+with that same abbreviation. Only then does metacheck name a scale
+without an LLM: 81% of such scales with numbered columns were found and
+named correctly, 25% of those without numbered columns (16 scales), and
+1% or less of the scales the paper gives no abbreviation for. With the
+item wording as well, 10 of 10 scales (in 4 data files) were found and
+named, too few to promise it.</li>
+<li>A subscale’s columns can add its name after the abbreviation
+(<code>DASS_Stress_1</code>): an English word there is added to the
+scale’s name (“Depression Anxiety Stress Scales: Stress”). Not measured
+yet.</li>
+<li>Without the paper’s abbreviation, a scale is named, with low
+confidence, by the English words its column names begin with
+(<code>National_Identification_1</code>: “National Identification”); 9%
+of all scales were found and named correctly that way.</li>
+</ul>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Scale Check works
+</summary>
+<div class="fold">
+<p>This module reports the scales in the shared data: the sets of
+columns that are the items of one questionnaire. It lists the scales it
+recognised, and the columns that could be a scale but that it could not
+recognise as one, with what the authors can do so that they are
+recognised. It says nothing when the data hold no columns that could be
+a scale.</p>
+<p>The scales are found by <code>codebook_check</code> (its
+<code>extract_scales = TRUE</code>), from the columns and files of
+<code>data_check</code>: the names of the columns, their answers, the
+labels of a codebook, the authors’ scripts and stored scores propose
+sets of columns, and a selection rule keeps the likely scales (see
+<code>codebook_check</code> for what makes a scale easy to find and
+name). When <code>codebook_check</code> ran with
+<code>extract_scales = TRUE</code> before this module in the same run
+(<code>report()</code>, <code>report_module_run()</code>), its results
+are used and nothing is read again; give it
+<code>scale_report = FALSE</code> there, so that the scales are reported
+once, by this module. Otherwise this module runs
+<code>codebook_check</code> itself, which reads the data again.</p>
+<p>The result is “na” when no set of columns could be a scale, green
+when every scale found was matched with high confidence to a named
+instrument and no file has rating columns left over, and yellow when
+something could be a scale but was not recognised as one: a set of
+columns without a name or with a name of medium or low confidence, a set
+named after what the paper says it measures and not after an instrument
+(scale_source “topic”), a score without its items, or a file with five
+or more rating columns that are in no scale.</p>
+<p>Returns the scales as <code>scales_osd</code> (OpenScales records,
+OSD 1.1.0), which [repo_file_metadata()] writes into the RO-Crate,
+<code>table</code> (one row per scale), <code>scale_unassigned</code>
+(per data file, the rating columns in no scale) and
+<code>scale_groups_dropped</code> (sets of columns proposed and
+rejected).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-scale-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+scale_check module have unknown error rates. Carefully evaluate the
+output of this module.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Microalgae and cyanobacteria occur on living leaves as surface populations, tissue-associated organisms and lichen photobionts, but their ecological roles remain unevenly resolved. We compare taxonomic surveys, cultures, physiological experiments and sequencing studies through structured literature searches and narrative synthesis, with emphasis on mangrove forests. In one rainforest survey, Trebouxiophyceae comprised 78% of algal operational taxonomic units (OTUs) and 36% of reads, whereas Ulvophyceae comprised 18% and 63%, respectively. The reversal shows why sequence richness and read share yield different accounts of community composition. Cultivation from three Avicennia trees recovered 29 cyanobacterial isolates in five historically reported orders; Rhizophora is represented chiefly by community surveys. Drying-rewetting experiments show that hydration history affects photochemical recovery and nitrogen fixation. Host responses also differ by scale: altered local pigment balance can accompany increased whole-plant growth. These findings support a distinction between environmental effects on the activity of established populations and effects on lineage composition. Repeated spatial observations, paired with cultures and community sequencing, could distinguish persistence from recurrent deposition on mangrove leaves. Isolate genomes and taxonomically assigned community genes identify candidate traits; their contribution to leaf processes requires physiological measurements.</p>
+<h3>Introduction</h3>
+<p>Phototrophs on living leaves include recently deposited cells, growing surface populations, tissueassociated organisms and partners in foliicolous lichens. Each association raises a different question about arrival, persistence or activity. Intermittent wetness and limited nutrients constrain leaf colonisation; mangroves also encounter salts and material exchanged among seawater, soil and canopy. Phyllosphere research has concentrated on bacteria and fungi, leaving phototrophic establishment on this short-lived substrate less well characterised (Lindow &amp; Brandl, 2003; Vorholt, 2012; Vacher et al., 2016).</p>
+<p>Accounts also differ because they measure different properties. A lineage rich in sequencedefined taxa need not dominate read counts. Recovery after rewetting measures returning activity, while local pigment changes need not predict whole-plant growth (Bentley &amp; Carpenter, 1980; Alvarenga et al., 2020; Liu et al., 2023). These findings describe different aspects of an association, not interchangeable estimates of ecological dominance.</p>
+<p>Mangrove studies illustrate this mismatch. Cyanobacterial surveys cover Rhizophora mangle, Avicennia schaueriana and Laguncularia racemosa, whereas recent multi-omics studies analyse surface-treated tissue from R. mangle and A. germinans (Rigonato et al., 2012; Cárdenas-Hernández et al., 2025; Lemos-Lucumi et al., 2025). Cultured strains permit physiological tests but represent recovery under chosen conditions. Community detection, treated-tissue gene content and culture viability therefore describe overlapping aspects of leaf associations.</p>
+<p>We compare taxonomic surveys and cultures with physiological experiments, metabarcoding and genome resources to examine how diversity on living leaves relates to persistence, activity and host response. For mangroves, the question is whether wetness and surface salt change activity within established lineages or favour lineages with different traits.</p>
+<h3>Methods</h3>
+<h3>Review scope</h3>
+<p>The main targets were eukaryotic microalgae and cyanobacteria associated with living, unsubmerged leaves of vascular plants. Here, leaf-associated microalgae include microscopic filamentous or disc-forming aerial algae, consistent with usage in the phyllosphere literature.</p>
+<p>Evidence was classified as free-living epiphylls, organisms within or beneath leaf tissues, algal partners in foliicolous lichens, or material detected only as DNA. Fallen leaves, roots, sediment, water, bark, rock and lichens on non-leaf substrates were excluded from the inventory of organisms on living leaves. Anoxygenic phototrophic bacteria were outside the target group.</p>
+<p>Studies of physiology, genomes and methods on other substrates were analysed as comparators when they informed leaf-associated lineages. Leaf occurrence and activity were derived from studies of living leaves. Broad 16S surveys contributed cyanobacterial information when plastid sequences could be separated, while reports of leaf spots were interpreted alongside their causal identification.</p>
+<h3>Literature searches</h3>
+<p>This critical narrative review used structured literature searches, documented with reference to PRISMA 2020 and PRISMA-S (Page et al., 2021; Rethlefsen et al., 2021) Executed on 9 October 2026 with the publication cutoff applied, the six Europe PMC queries returned 229 record occurrences and 200 identifier-merged records. Supplementary Data S1 contains queries, records and their assignments. Citation tracking, taxon-name searches and genome queries supplied additional sources within the same cutoff. These counts describe the six-query subset, not selection across all information sources.</p>
+<h3>Source grouping and data extraction</h3>
+<p>Two authors reviewed the literature. Detailed comparisons emphasised studies linking organisms to defined leaf compartments or source substrates, original taxonomic descriptions, and quantitative findings with identifiable sampling units and denominators. Reports were grouped by sampling campaign, dataset and strain collection to avoid treating successive descriptions of a strain as independent ecological observations. Extracted fields included host, substrate, compartment, site, biological sampling unit, isolate count, molecular marker, analytical procedure, denominator and quantitative result. Source passages were checked where text, tables or captions differed. The evidence matrix records sampling units and outcomes for each comparison.</p>
+<h3>Spatial relationships with leaves</h3>
+<p>Spatial observations distinguish deposition, surface residence, tissue association and lichen photobiosis (Fig. 1; Table S3). Cultivation establishes viability under recovery conditions; imaging locates organisms. Repeated DNA detection or recovery after surface treatment does not resolve location by itself. For a foliicolous photobiont, the thallus defines the alga&#x27;s association with both leaf and fungal partner.</p>
+<h3>Taxonomic diversity of leaf-associated phototrophs Morphology and phylogeny of Trentepohliales</h3>
+<p>Trentepohliales include carotenoid-rich filaments and plaques in Trentepohlia, surface discs in Phycopeltis and tissue-associated Cephaleuros. The order comprised 1,790 of 2,922 algal OTUs in Zhu et al. (2018). Morphological surveys recorded eight Trentepohlia species on 14 host plants and six Phycopeltis species on ten hosts (Binoy et al., 2019; Mohd Kamaruddin &amp; Nagao, 2019).</p>
+<p>Different sampling and identification procedures preclude equating these OTU and species counts.</p>
+<p>Phylogeny can separate morphologically similar organisms. Zhu et al. (2015) placed Phycopeltis prostrata outside the clade containing P. aurea, P. epiphyton and P. flabellata. Zhu et al. (2017) analysed 291 specimens from several substrates and generated 232 sequences, including leaf material. Substrate-linked specimens are needed to distinguish leaf occurrences from broader aerial distributions in these revisions (López-Bautista et al., 2006). Tissue position differentiates Cephaleuros lineages. Huang et al. (2023) recognised two complexes associated with subcuticular and intercellular growth; one leaf or lesion may contain several lineages. A lesion is therefore not necessarily one taxonomic unit, and sequences must be linked to the dissected region.</p>
+<h3>Diversity of Watanabeales and coccoid Trebouxiophyceae</h3>
+<p>The 18S survey of Zhu et al. (2018) recovered many coccoid or nearly coccoid Trebouxiophyceae, including Mysteriochloris, Parachloroidium, Apatococcus, Heveochlorella, Elliptochloris, Coccomyxa and Symbiochloris. Similar cell forms conceal considerable phylogenetic diversity.</p>
+<p>Phyllosiphon illustrates a different growth form within Trebouxiophyceae: its siphonous vegetative stage penetrates leaf tissue (Aboal &amp; Werner, 2011). Liu et al. (2023) retained 29,042 algal reads and delineated 304 OTUs at 99% identity.</p>
+<p>Trebouxiophyceae accounted for 78% of OTUs and 36% of reads, versus 18% and 63% for Ulvophyceae (Fig. 2a). Molecular richness and read share thus ranked these classes differently; neither directly measures cell abundance. Host species were sampled in different months, so host associations also incorporate temporal variation.</p>
+<p>Cultures and multiple loci refine the identification of coccoid strains. Nine leaf-derived strains in Li et al. (2020), analysed separately from an air-derived strain, contributed to the descriptions of Polulichloris yunnanensis, P. ovale, Massjukichlorella orientale and M. minus and to records of M. epiphytica and Mysteriochloris nanningensis. The combined use of 18S, ITS, rbcL and tufA helped resolve lineages that are difficult to distinguish by cell shape alone.</p>
+<p>Foliicolous lichens reveal a further role for coccoid algae. Molecular and ultrastructural work assigned many formerly &#x27;Trebouxia-like&#x27; photobionts to Heveochlorella, and later identified Chloroidium in leaf-associated lichen communities (Sanders et al., 2016 (Sanders et al., , 2024)). The fungal partner may influence which algal lineages persist within the thallus, creating a community distinct from free-living algae on the same leaf.</p>
+<h3>Other green algal lineages on leaves</h3>
+<p>On five Solanaceae species, Taerum et al. (2023) recorded 397 protist amplicon sequence variants (ASVs); 82 were absent from sampled bulk and rhizosphere soils. Six of ten leaf-enriched ASVs belonged to Chlorophyta, including Chlamydomonadales and Apatococcus. This distribution differentiates leaf and soil assemblages at sampling, but enrichment does not establish how long a lineage remained on the leaf. Lin et al. (2012) identified seven cultured strains using morphology and the 23S rDNA domain V. The reported names Chloroidium saccharophilum, Ettlia pseudoalveolaris, Klebsormidium flaccidum, Prasiococcus calcarius and Rosenvingiella radicans had nearest-sequence identities of 99%, 93%, 99%, 95% and 96%, respectively; Trebouxia sp. and Leptolyngbya sp. had identities of 91% and 93%. For the eukaryotic algae, 18S-ITS, rbcL or multilocus analysis would refine placement beyond the short marker, taking account of subsequent phylogenetic revisions (Rindi et al., 2011). Leptolyngbya belongs to the cyanobacteria, for which polyphasic identification uses a different set of markers.</p>
+<h3>Cyanobacterial diversity and culture selectivity</h3>
+<p>Outside mangroves, Rigonato et al. (2016) found distinct cyanobacterial communities among four host trees in two Atlantic forest regions. In a laurel-forest campaign, Rancel-Rodríguez et al. (2024) divided material from 179 leaves among 537 enrichments, alongside samples from other substrates.</p>
+<p>Thirty-eight leaf samples yielded isolates. Across the mixed-substrate collection, 102 initial isolates became 96 maintained strains, of which 95 were sequenced and assigned to 42 genotypes.</p>
+<p>Brasilonema strains were linked to Laurus leaves and Nodularia-affiliated strains to Ocotea leaves.</p>
+<p>The enrichment, maintained-strain and genotype counts describe successive stages of recovery, rather than independent samples or a leaf-specific isolation rate.</p>
+<h3>Mangrove hosts and habitats</h3>
+<p>In Rigonato et al. (2012), Avicennia schaueriana was sampled only at the near-shore site.</p>
+<p>Comparisons among the three transect sites therefore involved Laguncularia racemosa and Rhizophora mangle: community structure differed among sites (ANOSIM R = 0.828; p &lt; 0.001), whereas no separation was detected between those two hosts (R = 0; p = 0.85). At the near-shore site, the three-host comparison yielded R = 0.914 (p = 0.004). Together, these patterns suggest strong spatial structuring, with host differences evaluated within the near-shore subset.</p>
+<p>Three Avicennia schaueriana trees yielded 29 cyanobacterial isolates, assigned to 13 Synechococcales, seven Nostocales, seven Pleurocapsales, one Chroococcales and one Oscillatoriales in the source classification (Alvarenga et al., 2016; Fig. 2b). Eleven isolates came from upper leaf surfaces, eight from lower surfaces and ten from unspecified surfaces; 25 were recovered in liquid medium and four on solid medium. Phyllonema aviceniicola comprised six isolates and Foliisarcina bertiogensis four. These counts describe viable recovery, without estimating field abundance.</p>
+<p>Five of six Kryptousia strains described by Alvarenga et al. (2017) came from Avicennia leaves, extending the taxonomy of leaf-derived cultures without independently estimating host richness. Host salt physiology provides a basis for comparison. Avicennia combines root salt exclusion with secretion through leaf glands, whereas Rhizophora mainly restricts salt entry at the roots.</p>
+<p>Leaves of both genera also encounter aerosol and splash-deposited salts. Salinity affects root barriers, leaf water status and hydraulic conductance in Avicennia (Suárez &amp; Sobrado, 2000; Krishnamurthy et al., 2014). Broad microbiome surveys of A. marina also examine community variation along salinity gradients (Yang et al., 2023). Measurements of surface salt and wetness, paired with isolate traits, could clarify how host properties shape phototrophic colonisation.</p>
+<h3>Physiology at the leaf surface Desiccation tolerance and recovery after rewetting</h3>
+<p>Loss of photosynthetic activity during drying can be similar among taxa even when recovery differs. In Holzinger et al. (2023), effective photosystem II yield approached zero at approximately 10% relative humidity. Across three drying-rewetting cycles, T. umbrina and T. jolithus recovered close to their initial yield, whereas T. aurea recovered to approximately half. Total polyols were 38.43, 46.28 and 28.17 µg mg⁻¹ dry mass, respectively. The material came from bark, concrete walls and limestone, not living leaves (Fig. S3). These results identify recovery as a distinct physiological comparison; they do not establish the response of populations on leaves.</p>
+<p>In the lichen photobiont Coccomyxa simplex, four cycles of drying at 55% RH and rewetting altered 1,833 transcripts and 2,332 proteins; only 315 transcript-protein pairs changed in the same direction (del Campo et al., 2023). Transcripts and proteins associated with antioxidant defence, polyol metabolism and autophagy increased during dehydration, while many involved in metabolism declined. Their partial correspondence limits inference of physiological performance from either molecular level alone.</p>
+<h3>Salt, osmotic pressure and compatible solutes</h3>
+<p>Desiccation and salinity both lower water potential, but their effects on performance are not interchangeable. Among Stichococcus-related lineages, salt tolerance varied more strongly than desiccation recovery, and the most salt-tolerant strains were not consistently those that best restored photosynthesis. Sorbitol, sucrose and trehalose occurred across taxa and treatments, although solute abundance did not fully predict performance (Van et al., 2021). For mangrove-leaf isolates, separate measurements of salt response and drying-rewetting recovery would distinguish tolerance to surface salts from tolerance to interrupted hydration.</p>
+<p>Cyanobacterial osmotic adjustment involves sucrose, trehalose, glucosylglycerol and glycine betaine, with profiles varying among lineages and levels of salt tolerance. Extracellular polysaccharide sheaths together with trehalose also contribute to desiccation protection (Klähn &amp; Hagemann, 2011). These mechanisms suggest traits to compare in Phyllonema, Foliisarcina and other leaf isolates, but their presence and contribution in each isolate require measurement.</p>
+<h3>Microclimate and nutrient supply</h3>
+<p>Atmospheric humidity and water availability at the leaf surface describe different aspects of microclimate. Veins, trichomes, epidermal folds and biofilms create microsites with different waterretention times. Following 60 leaves for 12 months, Mežaka et al. (2022) observed both random and clustered spatial patterns, with no consistent open-versus-closed forest contrast. Dispersal, shared sources, previous occupancy and biological interactions could each contribute to clustering.</p>
+<p>Leaf age and species-specific leaf lifespan describe different comparisons. Cerón-Carpio et al.</p>
+<p>(2023) found approximately 0.3-2.2% green-algal cover on the oldest leaves of Mexican ferns.</p>
+<p>Epiphyll colonisation was faster on species with shorter leaf lifespans and increased with leaf age. These between-species and within-leaf patterns are compatible. In Liu et al. (2023), nutrientcommunity associations combine host differences with sampling in different months, leaving temporal exposure entangled with host properties (Table S9).</p>
+<h3>Biogeochemical function and host responses Water and community control of nitrogen fixation</h3>
+<p>Nitrogen-fixation studies resolve different levels of attribution. Bentley and Carpenter (1984) traced newly fixed nitrogen from epiphylls into Welfia leaves; their extrapolation suggested an amount equivalent to 10-25% of leaf nitrogen under the study conditions. Fürnkranz et al. (2008) combined ¹⁵N₂ incorporation, nifH and 16S data. Cyanobacterial nifH profiles predominated on two hosts, while gamma-proteobacteria were prominent alongside cyanobacteria on a third, despite few cyanobacteria in broader 16S profiles. These markers therefore represent different community fractions. On artificial substrates outside mangroves, phosphorus increased total fixation; molybdenum improved per-heterocyst efficiency with added phosphorus (Stanton et al., 2019). These measurements do not assign community flux to every detected lineage. Bentley and Carpenter (1980) reported nitrogen fixation of 0.66 ng N per 10 cm² h⁻¹ after 12 hours of drying, versus 18.69 under continuous wetness, a descriptive decrease of 96.5%. Rewetting raised rates to 4.26 after two hours and 9.76 after four hours; the latter reached 52.2% of the wet rate. These rates show partial recovery of measured fixation after rewetting; they do not quantify cell survival. Freiberg (1998) likewise recorded acetylene-reduction activity below detection after several rainless days. Hydration history is therefore essential to interpreting activity measurements.</p>
+<h3>Biological cover and host responses</h3>
+<p>Biological cover changes the light reaching the host, but effects depend on cover type and endpoint.</p>
+<p>Lichens intercepted 47.8% of incident light on average and nearly 70% for some species; palm leaves acclimated to shade (Anthony et al., 2002). In Zhou et al. (2014), the light compensation point was 11.6 µmol photons m⁻² s⁻¹ at complete lichen cover versus 7.6 on uncovered leaves.</p>
+<p>Responses at intermediate cover were not uniformly monotonic. Maximum net photosynthesis generally did not differ, except for a higher value at 50% lichen cover before removal (p = 0.042).</p>
+<p>Liverwort cover produced a different light-response pattern. Cover extent alone does not determine the direction of host physiological change.</p>
+<p>Brasilonema cover on Eucalyptus separated local pigment balance from whole-plant growth. The chlorophyll a/chlorophyll b ratio was 1.95 in inoculated plants versus 2.32 in controls; root and stem dry mass increased by 19% and 23%, and stem height by 7% (Alvarenga et al., 2020).</p>
+<p>Individual pigment concentrations, leaf dry mass and area did not differ significantly. A general beneficial or harmful designation would obscure these tissue-and process-specific responses (Table S10).</p>
+<h3>Trait-guided isolation and polyphasic identification</h3>
+<p>Culture recovery reflects both community composition and cultivation conditions. Alvarenga et al. (2016) Cephaleuros morphology can differ between leaves and culture, while aerial algae can recover on moist, air-exposed substrates (Vasconcelos et al., 2018; Aburai et al., 2025; Teodoro Pereira et al., 2026). Recovery conditions therefore need not match trait-testing conditions. Clonal cultures originate from one unit, unialgal cultures contain one algal taxon, and axenic cultures lack accompanying organisms. These properties affect attribution of traits and genome annotations.</p>
+<p>Identification benefits from living-cell images, morphology across development and lineageappropriate markers. In green algae, 18S places broad lineages, while ITS2, rbcL and tufA can improve resolution in particular groups. In cyanobacteria, 16S-23S ITS, morphology and ultrastructure are combined in polyphasic classification. Phylogenetic analysis with relevant references places sequence similarity in evolutionary context.</p>
+<p>Fig. S8 shows a proposed workflow separating viability recovery from comparisons of light and water status. Light can favour phototrophs during recovery, while subsequent PPFD and wetness comparisons would measure traits of an identified isolate. Relative humidity alone does not specify water available to a surface population; temperature, wetness duration and substrate water status also matter. Table S6 lists specimen and culture observations relevant to identification, tissue location and provenance.</p>
+<h3>Metabarcoding of leaf phototrophs Detection of eukaryotic algae with 18S</h3>
+<p>Near-full-length 18S surveys differ in both diversity and design. Zhu et al. (2018) Studies of 18S primer performance, green-algal barcoding and comparative metabarcoding address different aspects of detection and identification (Bradley et al., 2016; Hadi et al., 2016; Luo et al., 2026). Applying their findings to leaves requires coverage tests against leaf-associated Trentepohliales, Trebouxiophyceae and Chlorophyceae, with cyanobacterial references assessed separately for cyanobacterial assays.</p>
+<h3>Detection of cyanobacteria with 16S</h3>
+<p>A 16S survey of leaves encounters cyanobacterial, plastid and unassigned sequences. Phylogenetic placement against both cyanobacterial and plastid references improves their separation. ASV proportions then describe the sequence composition of the sample, while microscopy, pigments and cultured isolates add cell-level information (Beckers et al., 2016; Jackrel et al., 2017). Amplicon proportions also reflect rDNA copy number and within-genome variation. Taxonomic assignments and ASV summaries are therefore most informative when interpreted alongside the underlying sequences.</p>
+<h3>Complementary markers for algae and cyanobacteria</h3>
+<p>A complementary marker design pairs 18S surveys of eukaryotic algae with 16S and phylogenetic analysis of cyanobacteria. ITS2, rbcL, tufA or 16S-23S ITS can then target the lineages recovered in culture. Cell-based mock communities and negative controls carried through collection and processing characterise the performance of this combined approach.</p>
+<h3>Mangrove leaf metagenomes and transcriptomes</h3>
+<p>Two studies published in 2025 applied shotgun sequencing and RNA-seq to surface-treated mangrove tissue. In R. mangle, three trees provided three leaf and three root samples. Across these tissues, the dataset contained 481,358,005 raw DNA reads, 54,391,543 processed DNA reads, 405,134,926 raw RNA reads and 5,466,396 clean RNA reads. The pooled leaf assembly comprised 3,362 contigs totalling 6.57 Mb, with an N50 of 6,552 bp, and the sequence data were dominated by host DNA (Cárdenas-Hernández et al., 2025). Six DNA and five RNA libraries were analysed after one root RNA library failed. Bowtie2 v2.5.4 removed host reads using an unpublished R. mangle genome. Kraken2 v2.1.3 used NCBI bacterial, fungal, protist, archaeal and viral databases.</p>
+<p>The Rhizophora study reported expression of 5,404 genes across leaves and roots, a communitywide set rather than leaf-phototroph expression. Attributing a function to those phototrophs requires locating the relevant genes and transcripts within taxonomically resolved sequences.</p>
+<p>In Avicennia germinans, three trees were analysed by shotgun sequencing and RNA-seq. The leaf assembly comprised approximately 7.08 Mb in 3,769 contigs, compared with 426.97 Mb in 321,025 contigs from pneumatophores (Lemos-Lucumi et al., 2025). Annotations included genes related to ion homeostasis, antioxidant protection and nitrogen metabolism. Clean DNA read counts also differed: 1.1-1.8 million per leaf library and 2.0-16.5 million per pneumatophore library (Lemos-Lucumi et al., 2025, Table 1).</p>
+<p>Neither study resolved phototroph activity at strain level. Similar leaf-assembly lengths cannot establish similar biomass, because sequence depth and host-read removal affect recovery. Larger root-associated assemblies likewise combine biological differences with differences in recoverable sequence data. Table S7 compares the study designs.</p>
+<h3>Genomes of leaf and aerial phototrophs</h3>
+<p>Genomes of leaf-derived cyanobacteria support comparative studies of physiology and plant association, although mangrove isolates remain sparsely represented. Alvarenga et al. (2020)compared four leaf-derived Brasilonema isolates with one water-pipe isolate. Assemblies ranged from 6.28 to 8.32 Mb, with 90.48-100% completeness and 1.20-3.01% contamination. Accession groups CP030118-CP030123, QMEA00000000, QMEB00000000 and QMEC00000000 provide the sequence resources for these comparisons.</p>
+<p>Atlanticothrix silvestris CENA357 from a Garcinia leaf is represented by GCA_016056295.1 (147 contigs, 113 scaffolds, scaffold N50 113,136 bp, 99.31% completeness and 1.35% contamination). Dendronalium phyllosphericum CENA369 from an Euterpe leaf is represented by GCA_016056275.1 (416 contigs, 338 scaffolds, scaffold N50 49,880 bp, 99.44% completeness and 2.25% contamination). These genomes link identified cyanobacterial strains to forest-leaf habitats (Alvarenga et al., 2021; NCBI Datasets, 2026).</p>
+<p>The nuclear genome of Trentepohlia odorata derives from strain DZ1317 collected on Fagus bark. It spans 111.78 Mb in 58 contigs (N50 4.3 Mb); reads are deposited as CRA029036, with assembly and annotation in Figshare item 29917160 (Li et al., 2026). As a genome of an aerial alga, it offers a reference for examining gene families and evolutionary history alongside phenotypes of leaf-derived strains (Table S11).</p>
+<p>Six plastomes published in 2021 ranged from 216 to 409 kb; three Cephaleuros plastomes published in 2024 ranged from 383,846 to 480,613 bp, each with 94 annotated genes. Expansion largely involved intergenic regions and introns (Fang et al., 2021 (Fang et al., , 2024)). Larger plastomes therefore need not contain more genes, and their size cannot be equated with the repertoire addressed by nuclear-genome WGS.</p>
+<p>Genomes of Coccomyxa, Diplosphaera and Tetratostichococcus from soil, lichens and peatlands broaden the evolutionary comparison (Blanc et al., 2012; Gueidan et al., 2023; Tagirdzhanova et al., 2023; Maeda et al., 2024). Closely related lineages from different habitats, combined with measured traits, could reveal which genomic features accompany growth on leaves.</p>
+<h3>Discussion</h3>
+<p>The literature documents substantial phototroph diversity on living leaves, but persistence and function remain less well resolved. Taxonomic, physiological and host-response studies become ecologically comparable when they concern the same population and setting. In mangroves, viable identified cyanobacteria are documented chiefly from Avicennia, whereas Rhizophora is represented mainly by community surveys and treated-tissue datasets. These resources illuminate different parts of colonisation, without yet connecting a lineage&#x27;s residence to its activity.</p>
+<h3>Wetness, activity and community composition</h3>
+<p>Intermittent wetness can alter activity without replacing a population. Nitrogen fixation remained below the continuously wet rate four hours after rewetting, while Trentepohlia species differed in photochemical recovery (Bentley &amp; Carpenter, 1980; Holzinger et al., 2023). However, the latter came from bark, limestone and concrete, and neither study tracked mangrove-leaf composition.</p>
+<p>Distinguishing physiological regulation from population replacement requires identity and activity to be followed through the same wetting-drying sequence.</p>
+<p>Across 96 previously unpublished tree-leaf datasets from 16 Chinese sites, Li et al. (2025) found a stronger role for evolutionary origins than contemporary environmental filtering in terrestrial algal diversity. This concerns lineage distributions among communities; drying-rewetting experiments concern activity within sampled material. The findings can coexist: broad distributions may reflect evolutionary history while leaf processes remain sensitive to hydration. Their relationship on mangrove leaves requires composition and activity to be measured together.</p>
+<h3>Dispersal, retention and establishment on leaves</h3>
+<p>Repeated arrival makes persistence difficult to infer. Air, rain, soil, water and neighbouring foliage supply cells; surface structure and wash-off influence retention. Some foliicolous lichen ascospores disperse with attached algae, so partners need not arrive independently (Sanders &amp; Brisky, 2022).</p>
+<p>Deposition-dominated detections should track source exposure and decline after wash-off.</p>
+<p>Persistence predicts recurrence in the same compartment, with local growth or activity during favourable wet periods. Imaging patches alongside viable recovery and incoming material could separate these explanations (Mežaka et al., 2022; Fig. 3); neither recurrence alone nor one positive culture establishes persistence.</p>
+<p>Host preferences can also reflect sampling in space and time. Rigonato et al. (2012) found pronounced site differences, with the three-host comparison confined to the coast. Liu et al. (2023) sampled each host in a different month. These contrasts cannot be assigned wholly to host identity.</p>
+<p>Comparing Avicennia and Rhizophora within shared sites and periods would allow surface salt, wetness duration and leaf age to be examined alongside host identity.</p>
+<h3>Connecting cultures, communities and genomes</h3>
+<p>Culture-community comparisons depend on the sampling unit. Trees can supply independent units within a site; leaves are nested within trees, and aliquots remain subsamples. The 537 enrichments from 179 leaves in Rancel-Rodríguez et al. (2024) increased recovery opportunities, not the number of independent leaves. Relating cultures to profiles from the same leaves would separate cultivation effects from variation among trees and leaves (Knight et al., 2018; Regalado et al., 2020).</p>
+<p>Leaf compartments can respond differently to environmental variation. Across six wild Arabidopsis populations followed for five years, radiation-and humidity-related associations were stronger for surface communities than within tissues (Mahmoudi et al., 2024). This broader microbiome comparison supports analysing compartments separately. For phototrophs, PPFD, light-dark cycle, temperature, relative humidity or vapour-pressure deficit, wetness duration and surface salt describe the sampled environment. Cell-based mock communities and controls spanning collection, washing, extraction and amplification address a different issue: which organisms the assay recovers.</p>
+<p>A shared clade links cultures and communities broadly; marker identity narrows the relationship but need not identify the same population. Genome-wide comparisons become informative where reads distinguish an isolate from close relatives. Coverage breadth, depth and nucleotide divergence should therefore be assessed against competing references, especially when genomes derive from bark or soil rather than the sampled leaves (Fig. 4). Reference origin and resolution determine the ecological inference that mapping can support.</p>
+<h3>From genomic potential to measured function</h3>
+<p>Gene origin precedes functional interpretation. Photosynthesis genes may derive from cyanobacteria, algae or host plastids, while osmotic and oxidative-protection genes occur beyond phototrophs. Contig context, phylogenetic placement and isolate references can narrow attribution.</p>
+<p>The 2025 mangrove datasets contain community genes and transcripts; assigning a leaf process to a phototrophic strain also requires a measured phenotype under relevant conditions.</p>
+<p>Expression describes the state of a gene repertoire, not a direct rate of ecological activity.</p>
+<p>Transcripts, proteins and flux can respond differently to biomass, timing and hydration, as illustrated by transcript-protein discordance in Coccomyxa and partial recovery of nitrogen fixation after rewetting (Bentley &amp; Carpenter, 1980; del Campo et al., 2023). Likewise, pigment responses cannot substitute for whole-plant growth. Table S8 distinguishes sequence-based questions from those requiring physiological or host-response experiments.</p>
+<p>Reanalysis could first assess which phototrophs are recoverable after host-read removal.</p>
+<p>EukDetect identified oomycetes and fungi in Arabidopsis leaves missed by existing gene or protein databases, demonstrating a reference-coverage effect rather than algal detection in mangroves (Lind &amp; Pollard, 2021). Reads spanning discriminating genomic regions could relate leaf isolates to sampled populations. Taxonomically assigned photosynthesis or stress-response genes could then be compared at that resolution, retaining tree-level sampling. Low depth or uncertain assignment would limit interpretation before physiological function was considered.</p>
+<p>Co-occurrence can result from shared responses to moisture, place or season without direct interaction. Source attribution is also constrained by unsampled habitats. Sampling leaves and potential sources within the same trees, sites and periods would make a dispersal interpretation testable; repeated observations would distinguish shared exposure from persistent local association.</p>
+<h3>Testing wetness and salt effects on mangrove leaves</h3>
+<p>A comparison of Avicennia and Rhizophora within shared sites and seasons could distinguish physiological regulation from environmental sorting. If wetness chiefly regulates activity, the same lineages should recur while activity and recovery change. Sorting predicts changes in composition associated with isolate traits. Salt tolerance and drying recovery need not coincide, so both are needed to interpret responses to surface salt and wetness. Repeated spatial observations would establish whether the lineages remain on the sampled leaves rather than recurring through deposition. This design tests competing explanations for community patterns without inferring persistence from sequence detection.</p>
+<h3>Geographic and methodological coverage</h3>
+<p>Studies are concentrated in a few tropical regions and favour conspicuous or readily cultured lineages. Historical names and poorly indexed regional reports may leave records underrepresented.</p>
+<p>Repeated strain descriptions cannot provide independent prevalence estimates; mixed-substrate collections require specimen-level records to describe leaf diversity. Work on bark, rock, soil and lichens supplies physiological and evolutionary hypotheses for mangrove-leaf populations, rather than measurements of those populations.</p>
+<p>Measurement heterogeneity also prevents pooled estimates of richness or function. OTU totals, maintained cultures and expressed-gene inventories differ in denominator and biological meaning.</p>
+<p>Within-study contrasts are therefore more interpretable than rankings across endpoints. The taxonomic record supports ecological explanation where identity is accompanied by observations of prevalence, location and activity.</p>
+<p>Living leaves host diverse phototrophs whose ecological roles depend on location and physiological state as well as identity. Hydration affects measured activity, while read share, viable recovery and host response describe different properties. For mangroves, the decisive comparison is whether wetness and surface salt alter activity within persistent populations or change which populations occupy the leaf. Repeated spatial observations linked to cultures, community sequences and physiological measurements can resolve that distinction.</p>
+<p>Tables Table 1. Comparative findings across leaf-associated phototroph systems Study system Quantitative observation Comparison Ecological interpretation Mangrove leaves; Rigonato et al. (2012) 21 tree-pooled samples; 590 clones; 19 genera Site structure was stronger in the two-host, three-site comparison Host comparisons depend on the spatial distribution of the sampled trees Avicennia leaves; Alvarenga et al. (2016) 29 isolates; five orders in the source classification; three trees 25 isolates recovered in liquid and four on solid medium Viable diversity is conditioned by the culture procedure Tropical leaves; Zhu et al. (2018); Liu et al. (2023) 2,922 OTUs at 98%; 304 at 99% Richness and read share rank algal groups differently; host patterns vary by resolution Thresholds, processing and sampling time affect comparisons among surveys Laurel forest; Rancel-Rodríguez et al. (2024) 179 leaves; 537 enrichments; 38 leaf samples yielding isolates Mixed-substrate collection: 96 maintained strains, 95 sequenced, 42 genotypes Enrichment counts, isolate counts and genotype counts describe different units Solanaceae leaves; Taerum et al. (2023) Six Chlorophyta ASVs among ten leaf-enriched ASVs Leaf enrichment relative to sampled soil compartments Compartment preference can be tested separately from long-term persistence Forest leaves; Bentley &amp; Carpenter (1980); Fürnkranz et al. (2008) Nitrogen fixation and isotopic incorporation Rates respond to hydration; detected groups differ by host These measures do not directly assign fixation to a group Eucalyptus leaves; Alvarenga et al. (2020) Local Chl a/b: 1.95 inoculated vs 2.32 control Local pigment balance and whole-plant growth respond differently Host effects require the scale and physiological endpoint to be specified Rhizophora and Avicennia tissue; Cárdenas-Hernández et al. (2025); Lemos-Lucumi et al. (2025) Shotgun and RNA-seq; three trees per study Leaf assemblies of 6.57 and 7.08 Mb, respectively Community gene recovery precedes attribution of activity to phototrophic lineages</p>
+<p>Fig 1. Spatial relationships between phototrophs and living leaves. Deposited material, surface populations, tissue-associated organisms and lichen photobionts occupy different biological contexts. Imaging locates organisms; cultivation tests recovery under the conditions used; molecular methods identify detected lineages. Conceptual illustration; not to scale.</p>
+<h3>&#x27;Other&#x27; represents the remainder after rounding. (b) Twenty-nine cyanobacterial isolates from</h3>
+<p>Avicennia schaueriana leaves in Alvarenga et al. (2016). Order labels follow the classification reported in 2016. Each panel retains the denominator of its source study.</p>
+<p>Fig 3. Dispersal and establishment on a living leaf. Propagule arrival, retention and subsequent survival or growth influence the organisms detected. Repeated spatial observations, interpreted with culture and sequence data, can distinguish local persistence from recurrent deposition. Conceptual illustration; not to scale. Taxonomic unit or group Host or substrate Identification and source Reference images and culture context T34 • Foliisarcina bertiogensis Avicennia schaueriana Culture + morphology + 16S. Alvarenga et al. (2016) PL07; colonial growth and reproduction T35 • Kryptousia macronema / K. microlepis Five strains from Avicennia leaves and one from bamboo 16S-23S ITS; morphology/TEM. Alvarenga et al. (2017) PL06; Figs. S5-S6: filament and sheath forms T36 • Atlanticothrix silvestris Garcinia leaves (CENA357) Culture; molecular markers; draft genome. Alvarenga et al. (2021) PL08; Figs. S5-S6: Nostocales morphology T37 • Dendronalium phyllosphericum Euterpe leaves (CENA369) Culture; molecular markers; draft genome. Alvarenga et al. (2021) PL08; Figs. S5-S6: Nostocales morphology T38 • Brasilonema octagenarum / B. bromeliae / Brasilonema sp. Eucalyptus leaves, orchids, bromeliads, Ligustrum Culture; genome. Alvarenga et al. (2020) PL10; leaf colonisation and host responses T39 • Brasilonema-affiliated Laurus novocanariensis Strain L058/059; 16S. Rancel-Rodríguez et al. (2024) PL10; leaf-associated filament context T40 • Nodularia-affiliated Ocotea foetens Strain L097/098; 16S. Rancel-Rodríguez et al. (2024) PL08; Figs. S5-S6: Nostocales morphology T41 • Scytonema or Nostoc-affiliated morphology Costa Rican forest leaves Microscopy/molecular markers; measured nitrogen fixation. Freiberg (1998); Fürnkranz et al. (2008) PL08; Figs. S5-S6: Nostocales morphology T42 • Leptolyngbya-affiliated strain (source name; nearest 23S identity 93%) Taiwanese forest leaves Culture and molecular marker; cyanobacterial affiliation with unresolved species identity. Lin et al. (2012) PL04; microscopy and markers T43 • Symphyonemopsis or Brasilonema-affiliated lineage Rhizophora / Avicennia / Laguncularia 16S clone library and DGGE. Rigonato et al. (2012) PL11; sequence-guided culture</p>
+<p>Table S2. Source materials and published approaches to isolation Code and target group Materials and approaches Published precedent Application to new leaf isolates PL01 • Epiphyllous Trentepohlia Green-orange filamentous patches; imaged filaments linked to the source leaf Binoy et al. (2019) cultured leaf material on MBBM Field and culture morphology, 18S-ITS or other suitable markers, and culture response of mangrove-leaf isolates PL02 • Discoid Phycopeltis Thin thalli appressed to the epidermis; stereomicroscopy of margins, branches and reproductive structures Zhu et al. (2015) linked microdissected material to microscopy and sequencing Parallel microscopy and viability recovery from separate portions of the same specimen PL03 • Polulichloris / Massjukichlorella / Mysteriochloris Thin green films with spherical or oval cells; chloroplast structure and autospore development Li et al. (2020) reported leaf-derived isolates and multilocus data Comparison of media and light conditions for identified specimens PL04 • Chloroidium / Ettlia and coccoid algae grown from leaves Microcolonies or cells from identified leaf samples; colony morphotypes examined separately Lin et al. (2012) used NC and BG11 with leaf fragments; Gontcharov et al. (2021) used micropipettes and Waris-H for non-leaf Chloroidium Media comparisons, separate assessment of unialgal and axenic status, and identification from morphology and markers PL05 • Klebsormidium and other filamentous aerial algae Filament segments from green patches linked to images and host plants Lin et al. (2012) used NC/BG11 for leaf material; Aburai et al. (2025) used air-exposed moist filter paper Comparison of liquid media, agar and moist air-exposed substrates under defined light, humidity and rewetting conditions PL06 • Phyllonema / Kryptousia Cyanobacterial filaments on Avicennia leaves; leaf side, sheaths, heterocytes and branching Alvarenga et al. (2016, 2017) used liquid and solid BG11 variants differing in nitrogen supply and salinity Comparison of morphology, 16S-23S ITS and salt-response traits among host-associated isolates PL07 • Foliisarcina and colonial cyanobacteria Cell clusters, sheaths and daughter-cell formation Foliisarcina bertiogensis was grown from Avicennia leaves in the BG11/variant collection of Alvarenga et al. (2016). Developmental morphology, 16S and reproductive traits distinguish colonial lineages from heterocytous filamentous forms Table S3. Spatial relationships and observations State Observed material Complementary observation Biological interpretation External deposition Molecular signal or cell detected at one time point Source tracking, absolute load and dynamics after rainfall External material detected on the leaf Surface residence Localised patches or cells, repeated detection or viable isolation Same-patch or cell tracking, local growth and propagule inputs, with absolute load and viability Consistent with surface residence; persistence or growth requires longitudinal and spatially matched evidence Tissue association Tissue fraction after surface treatment, with final-wash control Microdissection, FISH, culture or markers from the same region Organisms associated with leaf tissue; cellular position resolved by imaging Lichen photobiosis Molecular or ultrastructural evidence for algae within the thallus Algal-fungal pairing and evidence of co-dispersal Algal partner within a foliicolous lichen Table S6. Specimens, observations and analyses during isolation Material or target Specimen and culture observations Research application Biological distinction Algal filaments or discs on leaves In situ images, voucher material and markers from the same specimen Link morphology to taxonomic lineage One patch may contain several taxa Coccoid algae Cell images, leaf-derived isolates and multiple loci Distinguish morphologically convergent lineages Additional loci resolve closely related coccoid lineages Cyanobacteria Morphology, 16S-23S ITS and isolate records Polyphasic identification and sourcelinked culture collection Isolate count reflects recovery under culture conditions Algae in lichens Position within the thallus and photobiont markers Identify algal-fungal partners Algae associated with a foliicolous lichen thallus Leaf tissue after surface treatment Treatment controls and histological or molecular localisation Connect processed tissue fractions to biological location Histology and molecular localisation resolve tissue position Isolate prepared for WGS Isolate identifier, tree-leaf source, and clonal, unialgal or axenic status Connect genome, organism and source environment Bacterial associates influence attribution of genome annotations</p>
+<p>Table S7. Mangrove leaf communities and comparative genomic datasets Study and biological unit Compartment or material Analysis, denominators and controls Principal result and interpretation Rigonato et al. (2012) 21 tree-pooled samples; mangrove leaf surfaces 16S clone libraries and DGGE; 590 clones; 31 bands Community structure differs among comparison sets; host and hydrology are partly confounded Alvarenga et al. (2016) Three A. schaueriana trees; upper and lower leaf surfaces BG11 and variants; 29 isolates; morphology and 16S Several viable lineages; isolate counts reflect the culture procedure Liu et al. (2023) Host species sampled in different months Near-full-length 18S; 29,042 normalised algal reads; DNA mock community detected 42/43 components OTU and read composition; host and month effects are confounded Cárdenas-Hernández et al. (2025) Three R. mangle trees; surface-treated leaf and root tissue Six DNA and five RNA libraries; one root RNA library failed; Bowtie2 v2.5.4; Kraken2 v2.1.3 Microbial gene content and expression recovered from treated tissue Lemos-Lucumi et al. (2025) Three A. germinans trees; leaves and pneumatophores Leaf assembly: 7.08 Mb/3,769 contigs; pneumatophores: 426.97 Mb/321,025 contigs; functional gene annotations Gene repertoires differ among tissue fractions; host-read content influences comparison Alvarenga et al. (2020) Four leaf-derived isolates and one water-pipe isolate Cyanobacterial WGS; 6.28-8.32 Mb; source-specific completeness and contamination metrics Isolate genomic potential and comparative genomics Li et al. (2026) T. odorata from Fagus bark Nuclear WGS; 111.78 Mb; 58 contigs; N50 4.3 Mb Reference for aerial algae and comparisons with leaf-derived isolates Cárdenas-Hernández et al. (2025) report six DNA libraries in Methods, but describe 12 when giving the 8.19-24.7% classified-read range in Results. The denominator of that range is therefore unresolved, so it is not used here as a six-library Rhizophora estimate.</p>
+<p>Table S8. Questions and analytical approaches for leaf metagenomes Biological question Analysis or data Information obtained Experimental extension Which lineages are recovered by shotgun sequencing but missed by a selected amplicon assay? Matched shotgun and amplicon profiles, reference-based primer coverage and known-composition mock controls Assay-specific detection differences and taxonomic assignment confidence Microscopy and culture of discrepant lineages; tests of extraction and sequencing-depth effects How closely are cultured isolates related to natural populations? Phylogenetic placement, marker haplotypes and genome-wide comparison over callable regions Relationship assessed from breadth, depth, divergence and competitive mapping Close-relative references and lineagespecific genomic comparisons Is there potential for photosynthesis or carbon use? Functional gene groups assigned to taxa Genetic capacity RNA, proteins and direct flux measurements Which lineages are associated with desiccation and salinity? Compare stress-response gene groups among compartments or environments Gene-environment association and trait hypothesis Isolate phenotypes, leaf microclimate and phylogenetic comparison Is there potential for nitrogen fixation or assimilation? Source-assigned nitrogen-metabolism genes Nitrogen-metabolism potential in identified lineages Activity and isotope measurements of nitrogen flux Which lineages are transcribing? RNA paired with community genomes Expression at sampling Biomass, time and compartmentspecific normalisation Is there nutrient exchange with the host? Localisation combined with molecular analysis Source-specific exchange hypothesis Nutrient flux and host-response measurements Are genomic lineages underrepresented by references? Assembly, contig binning and isolate comparison Draft assembly or MAG with quality metrics Assembly completeness, contamination and validation with independent data</p>
+<p>Table S9. Physiological responses and ecological conditions relevant to leaf colonisation Process Key data Type of measurement Relevance to leaves Source Drying and rewetting PSII recovery near baseline in T. umbrina/T. jolithus; approximately half in T. aurea Photochemical recovery across three drying cycles Bark, wall and limestone field material as comparators Holzinger et al. (2023) Metabolic adjustment 1,833 transcripts; 2,332 proteins; 315 concordant transcript-protein pairs Multi-omics in Coccomyxa Lichen photobiont response during dehydration and recovery del Campo et al. (2023) Osmotic stress Salt tolerance and desiccation recovery are not fully correlated Comparison of isolate traits Trait comparison in Stichococcusrelated lineages from other habitats Van et al. (2021) Water availability Fixation: 0.66 after drying versus 18.69 continuously wet; 9.76 after 4 h rewetting, in ng N per 10 cm² h⁻¹ Epiphyll N₂ fixation rate Drying reduces activity; recovery remains incomplete at the measured time Bentley &amp; Carpenter (1980) Microsite structure Random and clustered spatial patterns change over time Spatial dynamics Clustering can reflect dispersal, microclimate or biological interactions Mežaka et al. (2022) Leaf age and surface Epiphyll colonisation was faster in shorter-lived fern species and increased with leaf age Longitudinal survey of fern leaves Leaf age and longevity as candidates for mangrove comparison Cerón-Carpio et al. (2023)</p>
+<p>Table S10. Measured functions and host responses in leaf-associated systems Source Measured outcome Main results Ecological context Bentley &amp; Carpenter (1984) Transfer of newly fixed nitrogen to leaves Transfer detected; extrapolation equivalent to 10-25% of leaf nitrogen Welfia leaves; study-specific extrapolation Fürnkranz et al. (2008) ¹⁵N₂ incorporation, nifH and 16S Fixation differed among hosts and by site for G. cauliflora; no significant light-dark difference; nifH profiles differed among hosts Host-dependent nifH profiles; cyanobacteria scarce in broader 16S profiles Freiberg (1998) Field nitrogen-fixation activity Depends on liquid water and season Acetylene reduction measures relative activity Anthony et al. (2002) Light beneath lichen cover and host photosynthesis Mean interception of incident light 47.8%; shade acclimation Studied palm-lichen association Zhou et al. (2014) Host light response under contrasting cover Light compensation point 11.6 under full lichen cover versus 7.6 uncovered, in µmol photons m⁻² s⁻¹ Cover responses differed; Pmax usually similar except at 50% lichen cover before removal (p = 0.042) Alvarenga et al. (2020) Pigment balance and whole-plant growth Local leaf chlorophyll a/b: 1.95 inoculated vs 2.32 control; root/stem dry mass +19%/+23%; stem height +7% Leaf dry mass and area did not differ significantly; local and whole-plant outcomes differ A-C, Phycopeltis aurea; D-F, P. epiphyton; G, P. flabellata. Radial filaments, branch spacing and expanding margins are visible. Original scale bars are retained: A-F, 50 µm; no separate value is given for G in the source caption. Habitat and specimens: The tropical Chinese collection includes material from leaves of Sansevieria, Caryota and Mitrephora, as well as plastic labels. Host and substrate are recorded for each specimen in the source study. Isolation context: The source study linked morphology and molecular markers in material removed from its substrate. Cultivation requires a fresh portion reserved before clearing or fixation; this portion remains linked to the imaged specimen. Source: Zhu et al. (2015), Figure 1. doi:10.1371/journal.pone.0114936 • CC BY 4.0 • Original image retained. A-C, Phycopeltis flabellata; D-H, P. prostrata, following the source nomenclature. Fan-shaped branches, creeping filaments, hairs and reproductive structures are visible. P. prostrata lies outside the principal Phycopeltis clade. Scale bars: A-D, 50 µm; E-H, 20 µm. Habitat and specimens: Leaves were sampled in Chinese botanical gardens and tropical forests; P. prostrata occurred on shade-growing plants. Host and site records accompany the illustrated material. Isolation context: Thallus margins, branching and reproductive structures guide patch selection for microdissection. Images taken before isolation allow the resulting culture to be compared with the original specimen. Source: Zhu et al. (2015), Figure 2. doi:10.1371/journal.pone.0114936 • CC BY 4.0 • Original image retained. a-c, Trentepohlia aurea; d-f, T. umbrina; g-i, T. jolithus. Each row combines a habitat photograph with stereomicroscope and light-microscope views. Orange-to-red colour reflects carotenoid accumulation. Original scale bars are retained; reported values are 2 cm for a, d and g, 400 µm for b, e and h, and 20 µm for c and f.</p>
+<p>Habitat and specimens: T. aurea came from limestone, T. umbrina from Tilia cordata bark and T.</p>
+<p>jolithus from concrete walls. These aerial specimens provide physiological comparisons for algae isolated from leaves.</p>
+<p>Isolation context: Filament form and branching provide characters for comparison with new leaf isolates. The illustrated specimens originated from non-leaf substrates; they do not establish the identity of a morphologically similar organism on a leaf. Chloroidium orientalis is shown as young and mature cells, chloroplasts and autospore stages, with the original scale bars retained. The series illustrates developmental characters useful for comparing coccoid algae. Scale bars: A, D, G, I, K, L and O, 10 µm; remaining fluorescence panels, 5 µm. Habitat and specimens: The three isolates came from forest soils and biofilms on concrete walls in East Asia. Their morphology provides a comparison for coccoid algae recovered from leaves. Isolation context: The source study used micropipette isolation and Waris-H medium. Lin et al. (2012) provide an NC/BG11 culture precedent for leaf-derived Chloroidium. Developmental images and 18S-ITS sequences complement identification. Source: Gontcharov et al. (2021), Figure 1. doi:10.3390/plants10122560 • CC BY 4.0 • Original image retained. Strain L066/CCAC 7008B/BEA 1768B was described as a Nostoc morphotype. Filaments, heterocytes and mucilaginous sheaths vary across developmental stages. All scale bars are 10 µm.</p>
+<p>Habitat and specimens: The Macaronesian laurel-forest collection includes leaves and other substrates; the source of the illustrated isolate is listed in the original Table S3. Strain L088/CCAC 7034B/BEA 1790B was described as a Tolypothrix morphotype. Filament polarity, sheaths and heterocytes are illustrated across developmental stages. Scale bar G, 20 µm; other panels, 10 µm. Habitat and specimens: As in Fig S5, the images show a cultured isolate from the laurel-forest collection. They provide a morphological comparison for cyanobacterial filaments from mangrove leaves. Isolation context: Morphology varies during development of the same isolate. Images, 16S sequences and specimen identity support comparison with Phyllonema, Kryptousia and related filaments. Source: Rancel-Rodríguez et al. (2024), Figure 5. doi:10.3390/microorganisms12122625 • CC BY 4.0 • Original image retained. A, laurel forest; B, Laurus novocanariensis leaves bearing attached organisms; C-D, leaf material and the enrichment system. The sequence of images links habitat, leaf specimen and culture material. Habitat and specimens: Material from laurel forest on La Gomera, Canary Islands, links the ecological setting to a leaf sample and subsequent enrichment. Isolation context: For a Rhizophora comparison, recording host, site, leaf side, relative age, wetness and visible cover before dividing the leaf relates culture recovery to community measurements from the same specimen. Source: Rancel-Rodríguez et al. (2024), Figure 2. doi:10.3390/microorganisms12122625 • CC BY 4.0 • Original image retained. reference for aerial algae (Fang et al., 2024; Li et al., 2026).</p>
+<p>File Bytes All_recorded_search_queries.csv 27,149 Comparative_evidence.csv 10,054 Figure_attribution_and_reuse.csv 2,017 Figure_values.csv 2,165 Readme.txt 4,049 Reference_publication_dates.csv 21,573 References.csv 19,460 Search_cutoff_exclusions.csv 270 Search_occurrences.csv 18,759 Search_records.csv 61,003 Search_strategy.csv 2,186</p>
+<p>Table_1.csv 2,007</p>
+<p>Table_S1.csv 7,563</p>
+<p>Table_S10.csv 1,359</p>
+<p>Table_S11.csv 1,392</p>
+<p>Table_S2.csv 3,783</p>
+<p>Table_S3.csv 957</p>
+<p>Table_S4.csv 2,543</p>
+<p>Table_S5.csv 1,534</p>
+<p>Table_S6.csv 1,226</p>
+<p>Table_S7.csv 1,685</p>
+<p>Table_S8.csv 1,913</p>
+<p>Table_S9.csv 1,402</p>
+<p>Within_study_rate_comparisons.csv 687</p>
+<p>Tables S1-S11 and Figures S1-S9 appear in the preceding supplementary information.</p>
+<h3>Acknowledgements</h3>
+<p>The authors thank Ho Chi Minh City University of Industry and Trade (HUIT) for supporting this work.</p>
+<h3>Funding</h3>
+<p>This work received no external funding.</p>
+<h3>Data availability statement</h3>
+<p>This review synthesises findings from the cited literature. Taxonomic records, comparative observations and genome accessions are provided in Tables S1-S11. Supplementary Data S1 contains search strategies, bibliographic records, numerical values, publication dates and source attributions. The underlying published datasets are identified in the corresponding references.</p>
+<h3>Disclosure statement</h3>
+<p>The authors declare no competing interests.</p>
+<h3>Author contributions</h3>
+<p>Thanh-Luan Nguyen: Investigation, Validation, Writing -original draft, Writing -review &amp; editing. Hoang-Dung Tran: Conceptualization, Methodology, Supervision, Writing -review &amp; editing.</p>
+<h3>Supplementary information</h3>
+<p>Tables S1-S11 and Figs S1-S9 provide taxonomic and habitat profiles, published isolation approaches, reference micrographs, spatial evidence, community datasets, physiological comparisons and genomic resources. Supplementary Data S1 contains the corresponding tables, search documentation, source-linked observations and figure values.</p>
+<h3>Declaration of generative AI and AI-assisted technologies</h3>
+<p>During preparation of this review, ChatGPT/Codex (OpenAI) was used to assist with literature searching, extraction and organisation of source information, drafting, translation between Vietnamese and English, English-language editing, and preparation of figure code and layouts.</p>
+<p>The image-generation tool provided through ChatGPT/Codex (OpenAI image_gen) was used to create conceptual illustration elements in Figures 1, 3 and 4 and Supplementary Figure S8. These elements illustrate biological concepts and proposed workflows; they do not represent microscopy, photographs of sampled material or experimental observations.</p>
+<p>The numerical values presented in Figure 2 and Supplementary Figure S9 were drawn from the cited publications and are documented in Supplementary Data S1. The scientific images reproduced in Supplementary Figures S1-S7 were obtained from the credited publications and were not generated using generative AI.</p>
+<p>The authors take responsibility for the final text, figures, source verification and scientific interpretation.</p>
+<h3>Supplementary information</h3>
+<p>The catalogue contains 43 taxonomic entries at different ranks, with host, habitat, culture and image references for recognising candidate leaf phototrophs. The entries are not a count of species: identifications retain the resolution of the cited studies. Table S2 summarises published isolation approaches, and Tables S3-S11 compare spatial associations, taxonomic records, physiology and genomic resources. Figs S8-S9 illustrate the proposed isolation design and the genomic comparison. Sources were published by 30 August 2026.</p>
+<p>Figs S1-S7 show published images with authorship, scale bars and CC BY 4.0 licence information. Captions identify the taxonomic and habitat context. Codes PL01-PL11 link the catalogue to the isolation approaches summarised in Table S2. Licence: https://creativecommons.org/licenses/by/4.0/.</p>
+<h3>Specimen linkage</h3>
+<p>Each specimen is described by its tree and leaf identifiers, host, site, leaf side, relative age, wetness, visible cover and a scaled image. For comparisons within a site, trees provide biological units; pieces from one leaf remain related subsamples.</p>
+<p>The culture record links starting material and treatments to transfers, colony phenotypes, cell images and accompanying organisms. Retaining the specimen identifier throughout cultivation connects the recovered strain to its source leaf.</p>
+<p>Developmental morphology and molecular markers are compared under the same isolate identifier. Clonal origin, the presence of a single algal taxon and axenic status describe different culture properties and should be recorded separately.</p>
+<p>Tree-leaf-compartment-aliquot identifiers relate culture material to samples for metabarcoding and whole-genome sequencing. Recovery under different conditions describes cultivation selectivity. Comparison of marker haplotypes or discriminating genomic regions then tests how closely the isolates are related to the sampled communities.</p>
+<p>Morphotypes observed on identified Rhizophora leaves provide initial targets for isolation. Records from Avicennia and other habitats supply comparisons, but the identity of new material rests on its own specimen, images and molecular markers.</p>
+<p>Table S1. Taxonomic and habitat profiles for sampling design Taxonomic unit or group Host or substrate Identification and source Reference images and culture context T01 • Trentepohlia abietina T09 • Phycopeltis amboinensis Royal Belum leaves, Malaysia Morphology. Mohd Kamaruddin &amp; Nagao (2019) PL02; Figs. S1-S2: thallus forms T10 • Phycopeltis arundinacea Royal Belum leaves, Malaysia Morphology. Mohd Kamaruddin &amp; Nagao (2019) PL02; Figs. S1-S2: thallus forms Taxonomic unit or group Host or substrate Identification and source Reference images and culture context T11 • Phycopeltis epiphyton Royal Belum leaves, Malaysia Morphology. Mohd Kamaruddin &amp; Nagao (2019) PL02; Figs. S1-S2: thallus forms T12 • Phycopeltis irregularis Royal Belum leaves, Malaysia Morphology. Mohd Kamaruddin &amp; Nagao (2019) PL02; Figs. S1-S2: thallus forms T13 • Phycopeltis flabellata Royal Belum leaves, Malaysia Morphology. Mohd Kamaruddin &amp; Nagao (2019) PL02; Figs. S1-S2: thallus forms T14 • Phycopeltis treubii Royal Belum leaves, Malaysia Morphology. Mohd Kamaruddin &amp; Nagao (2019) PL02; Figs. S1-S2: thallus forms T15 • Phycopeltis aurea Sansevieria spp. leaves; tropical China Morphology and SSU/ITS for collection material. Zhu et al. (2015) PL02; Figs. S1-S2: thallus forms T16 • Phycopeltis prostrata Leaves of shade-growing plants, tropical China Morphology and SSU/ITS for collection material. Zhu et al. (2015) PL02; Figs. S1-S2: thallus forms T17 • Cephaleuros virescens complex / C. parasiticus complex Leaf tissue of many host plants Microdissection and rRNA. Huang et al. (2023) PL10; tissue position in source study T18 • Stomatochroon Tropical leaves 18S. Zhu et al. (2018) PL11; sequence-guided culture T19 • Polulichloris yunnanensis / P. ovale Leaf-derived isolates, China Culture; 18S/ITS/rbcL/tufA. Li et al. (2020) PL03; Fig S4: related coccoid alga T20 • Massjukichlorella orientale / M. minus / M. epiphytica Leaf-derived isolates, China Culture and multilocus data. Li et al. (2020) PL03; Fig S4: related coccoid alga T21 • Mysteriochloris Tropical leaves 18S and strain-level evidence in the source studies. Zhu et al. (2018); Li et al. (2020) PL03; Fig S4: related coccoid alga T22 • Parachloroidium / Watanabea Tropical leaves 18S. Zhu et al. (2018) PL11; sequence-guided culture T23 • Apatococcus Tropical leaves and Solanaceae 18S; enriched in the leaf compartment. Taerum et al. (2023) PL11; sequence-guided culture Taxonomic unit or group Host or substrate Identification and source Reference images and culture context T24 • Heveochlorella Lichens on leaves; leaf data Molecular markers, microscopy and some culture evidence. Sanders et al. (2016) PL09; lichen photobiont context T25 • Chloroidium saccharophilum / Chloroidium spp. Forest leaves; lichen on leaves Culture or molecular markers; some records are lichen photobionts. Lin et al. (2012); Sanders et al. (2024) PL04; Fig S4: non-leaf Chloroidium T26 • Elliptochloris / Phyllosiphon / Coccomyxa / Symbiochloris Tropical leaves 18S. Zhu et al. (2018) PL11; sequence-guided culture T27 • Jenufa Tropical leaves 18S. Zhu et al. (2018); Němcová et al. (2011) PL11; sequence-guided culture T28 • Chlamydomonas / Protosiphon Solanaceae leaves 18S; leaf-enriched ASV. Taerum et al. (2023) PL11; sequence-guided culture T29 • Desmodesmus Vegetable leaves in a soil-plant continuum 18S. Lin et al. (2023) PL11; sequence-guided culture T30 • Ettlia cf. pseudoalveolaris (Lin et al., 2012; nearest 23S identity 93%) Chamaecyparis leaves and broadleaved plants; Yuan-Yang Forest, Taiwan Culture; morphology/molecular markers. Lin et al. (2012) PL04; Fig S4: non-leaf Chloroidium T31 • Prasiococcus-affiliated / Rosenvingiella-affiliated / Trebouxiaaffiliated Leaves in a Chamaecyparis-dominated forest; host identity differs by isolate Names follow Lin et al. (2012); nearest 23S identities 95%, 96% and 91%, respectively; multilocus resolution remains open PL04; Fig S4: non-leaf Chloroidium T32 • Klebsormidium cf. flaccidum (source name; nearest 23S identity 99%) Broadleaf tree leaves in Yuan-Yang forest, Taiwan Culture and 23S marker; phylogenetic context reviewed in Lin et al. (2012) PL05; filament and marker comparison T33 • Phyllonema aviceniicola Avicennia schaueriana Culture + morphology + 16S. Alvarenga et al. (2016) PL06; Figs. S5-S6: filament and sheath forms Code and target group Materials and approaches Published precedent Application to new leaf isolates PL08 • Nostoc, Tolypothrix and unidentified Nostocales Developmental variation in sheaths, heterocytes and branching during culture Rancel-Rodríguez et al. (2024) recovered isolates from leaves and other substrates; enrichment conditions altered the recovered composition Morphotype comparison using Figs S5-S6, followed by identification and isolate-specific physiological measurements PL09 • Algal partners in lichens Location of algal cells within a foliicolous lichen thallus before separation Heveochlorella and Chloroidium have been identified as photobionts in foliicolous lichens Thallus-derived isolates interpreted in their lichen context alongside freeliving surface algae PL10 • Cephaleuros and leafassociated Brasilonema Algal growth and position relative to the epidermis, linked to organism and host identity Studies provide precedents for culture, microdissection, taxonomy and genomics in these distinct leaf associations Culture and molecular identification combined with imaging to resolve surface or tissue association PL11 • Molecularly detected lineages Corresponding cells or patches located by imaging for targeted isolation 18S or 16S provides taxonomic targets for primer choice, culture conditions and microscopy Relationships among ASVs, cultured strains and morphology assessed with discriminating markers</p>
+<p>Table S2 summarises published recovery conditions, rather than conditions optimised for a new host or site. Their performance can be compared for identified isolates while retaining the source leaf compartment and observed growth response.</p>
+<p>Table S4. Eukaryotic algal lineages recorded on living leaves Taxa reported Host plant/leaf system Identification and ecological context Source Trentepohlia abietina, T. rigidula, T. annulata, T. aurea, T. chapmanii, T. dialepta, T. arborum, T. gaviensis Leaves of 14 host plants in the Western Ghats Morphology; part of the collection cultured; molecular comparison would refine species placement Binoy et al. (2019) Phycopeltis amboinensis, P. arundinacea, P. epiphyton, P. irregularis, P. flabellata, P. treubii Leaves of ten host plants in Malaysia Morphology; no molecular marker data in this survey Mohd Kamaruddin &amp; Nagao (2019) Phycopeltis aurea, P. prostrata; Stomatochroon Tropical material, including leafderived samples Phycopeltis: morphology and molecular markers; Stomatochroon: 18S; substrate recorded for each specimen Zhu et al. (2015, 2018) Cephaleuros virescens complex / C. parasiticus complex Leaf tissue of many host plants Microdissection and rRNA; two tissue growth forms; identification at speciescomplex level Huang et al. (2023) Polulichloris yunnanensis / P. ovale; Massjukichlorella orientale / M. minus / M. epiphytica Leaf-derived isolates from China Culture + multiple loci; Trebouxiophyceae Li et al. (2020) Mysteriochloris, Parachloroidium, Watanabea, Apatococcus Tropical leaves/Solanaceae 18S assignments and some cultured lineages; proportions describe sequence composition Zhu et al. (2018); Taerum et al. (2023) Heveochlorella; Chloroidium spp. Lichens on leaves; forest leaves Molecular markers, microscopy and some cultures; photobionts and freeliving algae represent different associations Sanders et al. (2016, 2024); Lin et al. (2012) Elliptochloris, Coccomyxa, Symbiochloris; Phyllosiphon considered separately Tropical leaves Coccoid lineages chiefly detected by 18S; Phyllosiphon has a tissuepenetrating vegetative stage Zhu et al. (2018) Taxa reported Host plant/leaf system Identification and ecological context Source Jenufa; Chlamydomonas / Protosiphon; Desmodesmus Tropical leaves, Solanaceae or vegetables Chlorophyceae detected by molecular markers; temporal persistence remains unresolved Zhu et al. (2018); Taerum et al. (2023); Lin et al. (2023) Chloroidium and lineages affiliated with Ettlia, Klebsormidium, Prasiococcus, Rosenvingiella and Trebouxia Leaves in a Chamaecyparis-dominated forest; host identity differs by isolate Names follow Lin et al. (2012); morphology and the 23S domain V; 91-99% identity to nearest sequences Lin et al. (2012) Klebsormidium cf. flaccidum Forest leaves Culture and molecular marker; source name retained at affiliated-lineage level Lin et al. (2012)</p>
+<p>Table S5. Leaf-associated cyanobacteria with emphasis on mangroves Taxon/lineage Host plant/leaf system Identification and habitat context Source Phyllonema aviceniicola Avicennia schaueriana Nostocales in the source classification; 6 strains; morphology/16S Alvarenga et al. (2016) Foliisarcina bertiogensis Avicennia schaueriana Pleurocapsales in the source classification; 4 strains; morphology/16S Alvarenga et al. (2016) Kryptousia macronema / K. microlepis Five strains from Avicennia leaves and one from bamboo Morphology and 16S-23S ITS; host origin recorded by strain Alvarenga et al. (2017) Atlanticothrix silvestris; Dendronalium phyllosphericum Garcinia and Euterpe leaves Molecular markers and genomes; leaves from forests outside mangroves Alvarenga et al. (2021) Brasilonema octagenarum / B. bromeliae / Brasilonema sp. Eucalyptus; orchids; bromeliads; Ligustrum Cultured isolates and genomes; one water-pipe isolate serves as a comparator Alvarenga et al. (2020) Brasilonema-affiliated and Nodulariaaffiliated lineages Laurus; Ocotea Culture and 16S; individual strain sources are recorded in the study&#x27;s Table S3 Rancel-Rodríguez et al. (2024) Scytonema/Nostoc morphotypes; Leptolyngbya-affiliated strain Forest leaves Microscopy, culture or molecular markers; closest 23S match of the Leptolyngbya-affiliated isolate is 93% Freiberg (1998); Fürnkranz et al. (2008); Lin et al. (2012) Symphyonemopsis and Brasilonemaaffiliated lineages Leaves of Rhizophora, Avicennia, Laguncularia 16S clone libraries and DGGE; molecular-lineage assignments Rigonato et al. (2012)</p>
+<p>Table S11. Genome assemblies of leaf-derived and related aerial phototrophs</p>
+<p>Taxon or isolate Source and genome compartment Assembly and quality metrics Accession Brasilonema: UFV-E1, UFV-OR1, SPC951, UFV-L1; CENA114 Leaves of Eucalyptus, orchids, bromeliads and Ligustrum; CENA114 from a water pipe 6.28-8.32 Mb; completeness 90.48-100%; contamination 1.20-3.01% CP030118-CP030123; QMEA00000000; QMEB00000000; QMEC00000000; isolate assignments in the source tables Atlanticothrix silvestris CENA357 Garcinia leaves; draft cyanobacterial genome 6.527 Mb; 147 contigs; 113 scaffolds; scaffold N50 113,136 bp; completeness / contamination 99.31%/1.35% GCA_016056295.1 Dendronalium phyllosphericum CENA369 Euterpe leaves; draft cyanobacterial genome 8.382 Mb; 416 contigs; 338 scaffolds; scaffold N50 49,880 bp; completeness / contamination 99.44%/2.25% GCA_016056275.1 Trentepohlia odorata Fagus bark; nuclear genome 111.78 Mb; 58 contigs; N50 4.3 Mb CRA029036; Figshare 29917160 Trentepohlia odorata DZ1317 Fagus bark; plastome (Zhu et al., 2019) 399,372 bp; 97 genes MK580484 Cephaleuros and Trentepohlia, 2021 Plastid genomes; provenance of individual isolates follows the source report 216,308-408,697 bp; 93-98 genes MW822747-MW822748; MZ334625-MZ334628 C. lagerheimii / C. diffusus / C. virescens FJ1315 Cultured material; plastid genomes 480,613, 383,846 and 472,444 bp; 94 genes per genome OQ848500 / OQ848501 / OQ848499</p>
+<h3>Supplementary Data S1</h3>
+<p>The publication cutoff was 30 August 2026. Six Europe PMC title-and-abstract verification queries were executed on 9 October 2026 within that scope, returning 229 record occurrences and 200 identifier-merged records. These counts describe the six-query subset, not selection across all information sources.</p>
+<p>Search_strategy.csv contains the six verbatim queries and their recorded counts.</p>
+<p>All_recorded_search_queries.csv preserves those queries together with 17 historical queries, including recorded execution dates and export completeness. Search_records.csv and Search_occurrences.csv link exported records to the six verification queries. Publication-availability dates and cutoff exclusions are retained separately.</p>
+<h3>Supplementary Data S1</h3>
+<p>The data files listed below are embedded in this PDF in their original formats. Download the PDF and open the Attachments panel in a PDF reader to access the files. The paperclip icons beside the filenames also provide access in compatible readers.</p>
+<h3>References</h3>
+<p>Aboal, M. &amp; Werner, O. (2011). Morphology, fine structure, life cycle and phylogenetic analysis of Phyllosiphon arisari, a siphonous parasitic green alga. European Journal of Phycology, 46: 181-192. https://doi.org/10.1080/09670262.2011.590902</p>
+<p>Aburai, N., Ishikura, Y. &amp; Fujii, K. (2025). A novel culture method with filter paper for isolating aerial microalgae under aerial-phase conditions. Algal Research, 88: 104019. https://doi.org/10.1016/j.algal.2025.104019</p>
+<p>Alvarenga, D.O., Rigonato, J., Branco, L.H.Z., Melo, I.S. &amp; Fiore, M.F. (2016). Phyllonema aviceniicola gen. nov., sp. nov. and Foliisarcina bertiogensis gen. nov., sp. nov., epiphyllic cyanobacteria associated with Avicennia schaueriana leaves. International Journal of Systematic and Evolutionary Microbiology, 66: 689-700. https://doi.org/10.1099/ijsem.0.000774</p>
+<p>Alvarenga, D.O., Andreote, A.P.D., Branco, L.H.Z. &amp; Fiore, M.F. (2017). Kryptousia macronema gen. nov., sp. nov. and Kryptousia microlepis sp. nov., nostocalean cyanobacteria isolated from phyllospheres. International Journal of Systematic and Evolutionary Microbiology, 67: 3301- 3309. https://doi.org/10.1099/ijsem.0.002109</p>
+<p>Alvarenga, D.O., Franco, M.W., Sivonen, K., Fiore, M.F. &amp; Varani, A.M. (2020). Evaluating Eucalyptus leaf colonization by Brasilonema octagenarum (Cyanobacteria, Scytonemataceae) using in planta experiments and genomics. PeerJ, 8: e9158. https://doi.org/10.7717/peerj.9158</p>
+<p>Alvarenga, D.O., Andreote, A.P.D., Branco, L.H.Z., Delbaje, E., Cruz, R.B., Varani, A.d.M. &amp; Fiore, M.F. (2021). Amazonocrinis nigriterrae gen. nov., sp. nov., Atlanticothrix silvestris gen. nov., sp. nov. and Dendronalium phyllosphericum gen. nov., sp. nov., nostocacean cyanobacteria from Brazilian environments. International Journal of Systematic and Evolutionary Microbiology, 71: 004811. https://doi.org/10.1099/ijsem.0.004811</p>
+<p>Anthony, P.A., Holtum, J.A.M. &amp; Jackes, B.R. (2002). Shade acclimation of rainforest leaves to colonization by lichens. Functional Ecology, 16: 808-816. https://doi.org/10.1046/j.1365-2435.2002.00688.x</p>
+<p>Beckers, B., Op De Beeck, M., Thijs, S., Truyens, S., Weyens, N., Boerjan, W. &amp; Vangronsveld, J. (2016). Performance of 16S rDNA primer pairs in the study of rhizosphere and endosphere bacterial microbiomes in metabarcoding studies. Frontiers in Microbiology, 7: 650. https://doi.org/10.3389/fmicb.2016.00650</p>
+<p>Bentley, B.L. &amp; Carpenter, E.J. (1980). Effects of desiccation and rehydration on nitrogen fixation by epiphylls in a tropical rainforest. Microbial Ecology, 6: 109-113. https://doi.org/10.1007/BF02010549</p>
+<p>Bentley, B.L. &amp; Carpenter, E.J. (1984). Direct transfer of newly-fixed nitrogen from free-living epiphyllous microorganisms to their host plant. Oecologia, 63: 52-56. https://doi.org/10.1007/BF00379784</p>
+<p>Binoy, T.T., Bhagya, M.V. &amp; Thomas, V.P. (2019). Epiphyllous algae of Trentepohlia Martius in Southwestern Ghats, India, including one new species and three new records. Taiwania, 64: 103-110. https://doi.org/10.6165/tai.2019.64.103</p>
+<p>Blanc, G., Agarkova, I., Grimwood, J., Kuo, A., Brueggeman, A., Dunigan, D.D., Gurnon, J., Ladunga, I., Lindquist, E., Lucas, S., Pangilinan, J., Pröschold, T., Salamov, A., Schmutz, J., Weeks, D., Yamada, T., Lomsadze, A., Borodovsky, M., Claverie, J.-M., Grigoriev, I.V. &amp; Van Etten, J.L. (2012). The genome of the polar eukaryotic microalga Coccomyxa subellipsoidea reveals traits of cold adaptation. Genome Biology, 13: R39. https://doi.org/10.1186/gb-2012-13-5-r39</p>
+<p>Bradley, I.M., Pinto, A.J. &amp; Guest, J.S. (2016). Design and evaluation of Illumina MiSeq- compatible, 18S rRNA gene-specific primers for improved characterization of mixed phototrophic communities. Applied and Environmental Microbiology, 82: 5878-5891. https://doi.org/10.1128/AEM.01630-16</p>
+<p>Campbell, M., McKenzie, J.E., Sowden, A., Katikireddi, S.V., Brennan, S.E., Ellis, S., Hartmann- Boyce, J., Ryan, R., Shepperd, S., Thomas, J., Welch, V. &amp; Thomson, H. (2020). Synthesis without meta-analysis (SWiM) in systematic reviews: Reporting guideline. BMJ, 368: l6890. https://doi.org/10.1136/bmj.l6890</p>
+<p>Cárdenas-Hernández, V., Lemos-Lucumi, C. &amp; Toro-Perea, N. (2025). Uncovering tissue-specific endophytic microbiota composition and activity in Rhizophora mangle L.: A metagenomic and metatranscriptomic approach. PeerJ, 13: e19728. https://doi.org/10.7717/peerj.19728</p>
+<p>Cerón-Carpio, A.B., Pérez-García, B., Guerrero-Analco, J.A., Pérez-Pérez, R.E., Sánchez- Coronado, M.E., Colín, P.M. &amp; Mehltreter, K. (2023). Impact of longevity and wettability of fern leaves on epiphyll colonization in a Mexican lowland rainforest. Journal of Vegetation Science, 34: e13192. https://doi.org/10.1111/jvs.13192</p>
+<p>del Campo, E.M., Gasulla, F., Hell, A.F., González-Hourcade, M. &amp; Casano, L.M. (2023). Comparative transcriptomic and proteomic analyses provide new insights into the tolerance to cyclic dehydration in a lichen phycobiont. Microbial Ecology, 86: 1725-1739. https://doi.org/10.1007/s00248-023-02213-x</p>
+<p>Fang, J., Liu, B., Liu, G., Verbruggen, H. &amp; Zhu, H. (2021). Six newly sequenced chloroplast genomes from Trentepohliales: The inflated genomes, alternative genetic code and dynamic evolution. Frontiers in Plant Science, 12: 780054. https://doi.org/10.3389/fpls.2021.780054</p>
+<p>Fang, J., Zheng, L., Liu, G. &amp; Zhu, H. (2024). Comparative analysis of chloroplast genomes in Cephaleuros and its related genus (Trentepohlia): Insights into adaptive evolution. Genes, 15: 839. https://doi.org/10.3390/genes15070839</p>
+<p>Freiberg, E. (1998). Microclimatic parameters influencing nitrogen fixation in the phyllosphere in a Costa Rican premontane rain forest. Oecologia, 117: 9-18. https://doi.org/10.1007/s004420050625</p>
+<p>Fürnkranz, M., Wanek, W., Richter, A., Abell, G., Rasche, F. &amp; Sessitsch, A. (2008). Nitrogen fixation by phyllosphere bacteria associated with higher plants and their colonizing epiphytes of a tropical lowland rainforest of Costa Rica. The ISME Journal, 2: 561-570. https://doi.org/10.1038/ismej.2008.14</p>
+<p>Gloor, G.B., Macklaim, J.M., Pawlowsky-Glahn, V. &amp; Egozcue, J.J. (2017). Microbiome datasets are compositional: And this is not optional. Frontiers in Microbiology, 8: 2224. https://doi.org/10.3389/fmicb.2017.02224</p>
+<p>Gontcharov, A.A., Nikulin, A.Y., Nikulin, V.Y., Bagmet, V.B., Allaguvatova, R.Z. &amp; Abdullin, S.R. (2021). New species of Chloroidium (Trebouxiophyceae, Chlorophyta) from East Asia. Plants, 10: 2560. https://doi.org/10.3390/plants10122560</p>
+<p>Gueidan, C., Mead, O.L., Nazem-Bokaee, H. &amp; Mathews, S. (2023). First draft of an annotated genome for a lichenised strain of the green alga Diplosphaera chodatii (Prasiolales, Trebouxiophyceae). European Journal of Phycology, 58: 427-437. https://doi.org/10.1080/09670262.2023.2165711</p>
+<p>Hadi, S.I.I.A., Santana, H., Brunale, P.P.M., Gomes, T.G., Oliveira, M.D., Matthiensen, A., Oliveira, M.E.C., Silva, F.C.P. &amp; Brasil, B.S.A.F. (2016). DNA barcoding green microalgae isolated from Neotropical inland waters. PLOS ONE, 11: e0149284. https://doi.org/10.1371/journal.pone.0149284</p>
+<p>Holzinger, A., Plag, N., Karsten, U. &amp; Glaser, K. (2023). Terrestrial Trentepohlia sp. (Ulvophyceae) from alpine and coastal collection sites show strong desiccation tolerance and broad light and temperature adaptation. Protoplasma, 260: 1539-1553. https://doi.org/10.1007/s00709-023-01866-2</p>
+<p>Huang, Y.-C., Tsai, C.-Y. &amp; Wang, C.-L. (2023). Host invasion type is a phylogenetically conserved characteristic of Cephaleuros. Plant Disease, 107: 3222-3229. https://doi.org/10.1094/PDIS-10-22-2338-RE</p>
+<p>Jackrel, S.L., Owens, S.M., Gilbert, J.A. &amp; Pfister, C.A. (2017). Identifying the plant-associated microbiome across aquatic and terrestrial environments: The effects of amplification method on taxa discovery. Molecular Ecology Resources, 17: 931-942. https://doi.org/10.1111/1755-0998.12645</p>
+<p>Klähn, S. &amp; Hagemann, M. (2011). Compatible solute biosynthesis in cyanobacteria. Environmental Microbiology, 13: 551-562. https://doi.org/10.1111/j.1462-2920.2010.02366.x</p>
+<p>Knight, R., Vrbanac, A., Taylor, B.C., Aksenov, A., Callewaert, C., Debelius, J., Gonzalez, A., Kosciolek, T., McCall, L.-I., McDonald, D., Melnik, A.V., Morton, J.T., Navas, J., Quinn, R.A., Sanders, J.G., Swafford, A.D., Thompson, L.R., Tripathi, A., Xu, Z.Z., Zaneveld, J.R., Zhu, Q., Caporaso, J.G. &amp; Dorrestein, P.C. (2018). Best practices for analysing microbiomes. Nature Reviews Microbiology, 16: 410-422. https://doi.org/10.1038/s41579-018-0029-9</p>
+<p>Krishnamurthy, P., Jyothi-Prakash, P.A., Qin, L., He, J., Lin, Q., Loh, C.-S. &amp; Kumar, P.P. (2014). Role of root hydrophobic barriers in salt exclusion of a mangrove plant Avicennia officinalis. Plant, Cell &amp; Environment, 37: 1656-1671. https://doi.org/10.1111/pce.12272</p>
+<p>Lemos-Lucumi, C.A., Cárdenas-Hernández, V. &amp; Toro-Perea, N. (2025). Metagenomic and metatranscriptomic exploration of Avicennia germinans L.: Endophytic microbiome of leaves and roots. Microbiological Research, 300: 128287. https://doi.org/10.1016/j.micres.2025.128287</p>
+<p>Li, S., Sun, H., Hu, Y., Liu, B., Zhu, H., Hu, Z. &amp; Liu, G. (2020). Four new members of foliicolous green algae within the Watanabea clade (Trebouxiophyceae, Chlorophyta) from China. Journal of Eukaryotic Microbiology, 67: 369-382. https://doi.org/10.1111/jeu.12787</p>
+<p>Li, S., Luo, Q., Cai, Q., Chiu, M.-C. &amp; Resh, V.H. (2025). Evolutionary origins override contemporary environmental filtering in shaping terrestrial algae diversity. Ecology, 106: e70122. https://doi.org/10.1002/ecy.70122</p>
+<p>Li, Y., Fang, J., Ma, X., Wang, H., Zhang, S., Peng, Y., Chen, L., Liu, G., Zhu, H., Zhang, Z. &amp; Zhong, B. (2026). Genome of aerial alga Trentepohlia odorata reveals insights into the evolution of terrestrial lifestyle in green algae. Journal of Genetics and Genomics, 53: 433-446. https://doi.org/10.1016/j.jgg.2025.09.004</p>
+<p>Lin, C.-S., Lin, Y.-H. &amp; Wu, J.-T. (2012). Biodiversity of the epiphyllous algae in a Chamaecyparis forest of northern Taiwan. Botanical Studies, 53: 489-499.</p>
+<p>Lin, C., Li, W.-J., Li, L.-J., Neilson, R., An, X.-L. &amp; Zhu, Y.-G. (2023). Movement of protistan trophic groups in soil-plant continuums. Environmental Microbiology, 25: 2641-2652. https://doi.org/10.1111/1462-2920.16477</p>
+<p>Lind, A.L. &amp; Pollard, K.S. (2021). Accurate and sensitive detection of microbial eukaryotes from whole metagenome shotgun sequencing. Microbiome, 9: 58. https://doi.org/10.1186/s40168-021-01015-y</p>
+<p>Lindow, S.E. &amp; Brandl, M.T. (2003). Microbiology of the phyllosphere. Applied and Environmental Microbiology, 69: 1875-1883. https://doi.org/10.1128/AEM.69.4.1875-1883.2003</p>
+<p>Liu, B.-W., Li, S.-Y., Zhu, H. &amp; Liu, G.-X. (2023). Phyllosphere eukaryotic microalgal communities in rainforests: Drivers and diversity. Plant Diversity, 45: 45-53. https://doi.org/10.1016/j.pld.2022.08.006</p>
+<p>López-Bautista, J.M., Rindi, F. &amp; Guiry, M.D. (2006). Molecular systematics of the subaerial green algal order Trentepohliales: An assessment based on morphological and molecular data. International Journal of Systematic and Evolutionary Microbiology, 56: 1709-1715. https://doi.org/10.1099/ijs.0.63990-0</p>
+<p>Luo, Y., Yan, Z., Zhang, S.-Y., Liu, K. &amp; Yao, M. (2026). A large-scale comparative evaluation of DNA metabarcoding primers for profiling freshwater eukaryotic microalgal biodiversity. Journal of Environmental Management, 409: 130006. https://doi.org/10.1016/j.jenvman.2026.130006</p>
+<p>Maeda, Y., Hirakawa, T., Suzuki, S., Suhaimi, N., Shamsol Anuar, N.S., Yoneda, K., Shintani, M., Suzuki, K., Sunagawa, N., Kawachi, M., Suzuki, I. &amp; Hara, H. (2024). Chromosome-scale genome assembly of an acidophilic microalga Tetratostichococcus sp. P1 isolated from a tropical peatland in Malaysia. Microbiology Resource Announcements, 13: e00816-23. https://doi.org/10.1128/MRA.00816-23</p>
+<p>Mahmoudi, M., Almario, J., Lutap, K., Nieselt, K. &amp; Kemen, E. (2024). Microbial communities living inside plant leaves or on the leaf surface are differently shaped by environmental cues. ISME Communications, 4: ycae103. https://doi.org/10.1093/ismeco/ycae103</p>
+<p>McLaren, M.R., Willis, A.D. &amp; Callahan, B.J. (2019). Consistent and correctable bias in metagenomic sequencing experiments. eLife, 8: e46923. https://doi.org/10.7554/eLife.46923</p>
+<p>Mežaka, A., Salazar Allen, N., Mendieta-Leiva, G. &amp; Bader, M.Y. (2022). Life on a leaf: The development of spatial structure in epiphyll communities. Journal of Ecology, 110: 619-630. https://doi.org/10.1111/1365-2745.13824</p>
+<p>Mohd Kamaruddin, F.F. &amp; Nagao, H. (2019). Six species of epiphytic algae Phycopeltis Millardet (Trentepohliaceae, Chlorophyta) collected from Royal Belum Rainforest, Perak, Malaysia. Tropical Life Sciences Research, 30: 145-155. https://doi.org/10.21315/tlsr2019.30.3.10</p>
+<p>NCBI Datasets (2026). Genome reports for Atlanticothrix silvestris CENA357 (GCA_016056295.1) and Dendronalium phyllosphericum CENA369 (GCA_016056275.1). Retrieved October 7, 2026, from https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_016056295.1/ and https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_016056275.1/</p>
+<p>Němcová, Y., Eliáš, M., Škaloud, P., Hodač, L. &amp; Neustupa, J. (2011). Jenufa gen. nov.: A new genus of coccoid green algae (Chlorophyceae, incertae sedis) previously recorded by environmental sequencing. Journal of Phycology, 47: 928-938. https://doi.org/10.1111/j.1529-8817.2011.01009.x</p>
+<p>Page, M.J., McKenzie, J.E., Bossuyt, P.M., Boutron, I., Hoffmann, T.C., Mulrow, C.D., Shamseer, L., Tetzlaff, J.M., Akl, E.A., Brennan, S.E., Chou, R., Glanville, J., Grimshaw, J.M., Hróbjartsson, A., Lalu, M.M., Li, T., Loder, E.W., Mayo-Wilson, E., McDonald, S., McGuinness, L.A., Stewart, L.A., Thomas, J., Tricco, A.C., Welch, V.A., Whiting, P. &amp; Moher, D. (2021). The PRISMA 2020 statement: An updated guideline for reporting systematic reviews. BMJ, 372: n71. https://doi.org/10.1136/bmj.n71</p>
+<p>Rancel-Rodríguez, N.M., Sausen, N., Reyes, C.P., Quintana, A.M., Melkonian, B. &amp; Melkonian, M. (2024). Unexpected genetic diversity of Nostocales (Cyanobacteria) isolated from the phyllosphere of the laurel forests in the Canary Islands (Spain). Microorganisms, 12: 2625. https://doi.org/10.3390/microorganisms12122625</p>
+<p>Regalado, J., Lundberg, D.S., Deusch, O., Kersten, S., Karasov, T., Poersch, K., Shirsekar, G. &amp; Weigel, D. (2020). Combining whole-genome shotgun sequencing and rRNA gene amplicon analyses to improve detection of microbe-microbe interaction networks in plant leaves. The ISME Journal, 14: 2116-2130. https://doi.org/10.1038/s41396-020-0665-8</p>
+<p>Rethlefsen, M.L., Kirtley, S., Waffenschmidt, S., Ayala, A.P., Moher, D., Page, M.J., Koffel, J.B. &amp; PRISMA-S Group (2021). PRISMA-S: An extension to the PRISMA statement for reporting literature searches in systematic reviews. Systematic Reviews, 10: 39. https://doi.org/10.1186/s13643-020-01542-z</p>
+<p>Rigonato, J., Alvarenga, D.O., Andreote, F.D., Dias, A.C.F., Melo, I.S., Kent, A. &amp; Fiore, M.F. (2012). Cyanobacterial diversity in the phyllosphere of a mangrove forest. FEMS Microbiology Ecology, 80: 312-322. https://doi.org/10.1111/j.1574-6941.2012.01299.x</p>
+<p>Rigonato, J., Gonçalves, N., Andreote, A.P.D., Lambais, M.R. &amp; Fiore, M.F. (2016). Estimating genetic structure and diversity of cyanobacterial communities in Atlantic forest phyllosphere. Canadian Journal of Microbiology, 62: 953-960. https://doi.org/10.1139/cjm-2016-0229</p>
+<p>Rindi, F., Mikhailyuk, T.I., Sluiman, H.J., Friedl, T. &amp; López-Bautista, J.M. (2011). Phylogenetic relationships in Interfilum and Klebsormidium (Klebsormidiophyceae, Streptophyta). Molecular Phylogenetics and Evolution, 58: 218-231. https://doi.org/10.1016/j.ympev.2010.11.030</p>
+<p>Sanders, W.B. &amp; Brisky, B.J. (2022). Airborne ascospore discharge with co-dispersal of attached epihymenial algae in some foliicolous lichens. American Journal of Botany, 109: 58-66. https://doi.org/10.1002/ajb2.1778</p>
+<p>Sanders, W.B., Pérez-Ortega, S., Nelsen, M.P., Lücking, R. &amp; de los Ríos, A. (2016). Heveochlorella (Trebouxiophyceae): A little-known genus of unicellular green algae outside the Trebouxiales emerges unexpectedly as a major clade of lichen photobionts in foliicolous communities. Journal of Phycology, 52: 840-853. https://doi.org/10.1111/jpy.12446</p>
+<p>Sanders, W.B., de los Ríos, A. &amp; Pérez-Ortega, S. (2024). Chloroidium phycobionts (Watanabeales, Trebouxiophyceae) partner with lecanoralean mycobionts in foliicolous lichen communities of Tenerife (Canary Islands) and Navarra (Iberian Peninsula), Spain. The Lichenologist, 56: 107- 119. https://doi.org/10.1017/S0024282924000069</p>
+<p>Stanton, D.E., Batterman, S.A., Von Fischer, J.C. &amp; Hedin, L.O. (2019). Rapid nitrogen fixation by canopy microbiome in tropical forest determined by both phosphorus and molybdenum. Ecology, 100: e02795. https://doi.org/10.1002/ecy.2795</p>
+<p>Strunecký, O., Ivanova, A.P. &amp; Mareš, J. (2023). An updated classification of cyanobacterial orders and families based on phylogenomic and polyphasic analysis. Journal of Phycology, 59: 12-51. https://doi.org/10.1111/jpy.13304</p>
+<p>Suarez, N. &amp; Sobrado, M.A. (2000). Adjustments in leaf water relations of mangrove (Avicennia germinans) seedlings grown in a salinity gradient. Tree Physiology, 20: 277-282. https://doi.org/10.1093/treephys/20.4.277</p>
+<p>Taerum, S.J., Steven, B., Gage, D. &amp; Triplett, L.R. (2023). Dominance of Ciliophora and Chlorophyta among phyllosphere protists of solanaceous plants. Phytobiomes Journal, 7: 270- 280. https://doi.org/10.1094/PBIOMES-04-22-0021-FI</p>
+<p>Tagirdzhanova, G., Scharnagl, K., Yan, X. &amp; Talbot, N.J. (2023). Genomic analysis of Coccomyxa viridis, a common low-abundance alga associated with lichen symbioses. Scientific Reports, 13: 21285. https://doi.org/10.1038/s41598-023-48637-w</p>
+<p>Teodoro Pereira, F., de Faria Ferreira, N.C., da Silva Fuzzo, Â.M., Santos de Oliveira, T.A., Duarte, E.A.A. &amp; Costa Carvalho, D.D. (2026). Overcoming isolation barriers: In vitro cultivation and molecular identification of Cephaleuros virescens associated with African mahogany. Frontiers in Plant Science, 17: 1794889. https://doi.org/10.3389/fpls.2026.1794889</p>
+<p>Vacher, C., Hampe, A., Porté, A.J., Sauer, U., Compant, S. &amp; Morris, C.E. (2016). The phyllosphere: Microbial jungle at the plant-climate interface. Annual Review of Ecology, Evolution, and Systematics, 47: 1-24. https://doi.org/10.1146/annurev-ecolsys-121415-032238</p>
+<p>Van, A.T., Sommer, V. &amp; Glaser, K. (2021). The ecophysiological performance and traits of genera within the Stichococcus-like clade (Trebouxiophyceae) under matric and osmotic stress. Microorganisms, 9: 1816. https://doi.org/10.3390/microorganisms9091816</p>
+<p>Vasconcelos, C.V., Pereira, F.T., Duarte, E.A.A., de Oliveira, T.A.S., Peixoto, N. &amp; Carvalho, D.D.C. (2018). Physiological and molecular characterization of Cephaleuros virescens occurring in mango trees. The Plant Pathology Journal, 34: 157-162. https://doi.org/10.5423/PPJ.OA.09.2017.0194</p>
+<p>Vigneron, M., Halary, S., Crochemore, S., Plaisance, L., Parthuisot, N. &amp; Bettarel, Y. (2026). Uncovering leaf and root microbiomes of mangrove trees in French Guiana. Frontiers in Microbiomes, 5: 1782119. https://doi.org/10.3389/frmbi.2026.1782119</p>
+<p>Vorholt, J.A. (2012). Microbial life in the phyllosphere. Nature Reviews Microbiology, 10: 828- 840. https://doi.org/10.1038/nrmicro2910</p>
+<p>Yang, X., Dai, Z., Yuan, R., Guo, Z., Xi, H., He, Z. &amp; Wei, M. (2023). Effects of salinity on assembly characteristics and function of microbial communities in the phyllosphere and rhizosphere of salt-tolerant Avicennia marina mangrove species. Microbiology Spectrum, 11: e03000-22. https://doi.org/10.1128/spectrum.03000-22</p>
+<p>Zhou, L., Liu, F., Yang, W., Liu, H., Shao, H., Wang, Z. &amp; An, S. (2014). Differential effects of lichens versus liverworts epiphylls on host leaf traits in the tropical montane Rainforest, Hainan Island, China. The Scientific World Journal, 2014: 1-10. https://doi.org/10.1155/2014/681369</p>
+<p>Zhu, H., Zhao, Z., Xia, S., Hu, Z. &amp; Liu, G. (2015). Morphological examination and phylogenetic analyses of Phycopeltis spp. (Trentepohliales, Ulvophyceae) from tropical China. PLOS ONE, 10: e0114936. https://doi.org/10.1371/journal.pone.0114936</p>
+<p>Zhu, H., Hu, Z. &amp; Liu, G. (2017). Morphology and molecular phylogeny of Trentepohliales (Chlorophyta) from China. European Journal of Phycology, 52: 330-341. https://doi.org/10.1080/09670262.2017.1309574</p>
+<p>Zhu, H., Li, S., Hu, Z. &amp; Liu, G. (2018). Molecular characterization of eukaryotic algal communities in the tropical phyllosphere based on real-time sequencing of the 18S rDNA gene. BMC Plant Biology, 18: 365. https://doi.org/10.1186/s12870-018-1588-7</p>
+<p>Zhu, H., Hu, Y., Liu, F., Hu, Z. &amp; Liu, G. (2019). Characterization of the chloroplast genome of Trentepohlia odorata (Trentepohliales, Chlorophyta), and discussion of its taxonomy. International Journal of Molecular Sciences, 20: 1774. https://doi.org/10.3390/ijms20071774</p>
+<p>Sources comprised PubMed, Europe PMC and OpenAlex, with citation tracking, taxon-name searches and genomedatabase queries. The literature cutoff was 30 August 2026; data extraction, synthesis and manuscript preparation proceeded from 1 September 2026. Six Europe PMC title-and-abstract queries combined phyllosphere, epiphyllous or foliicolous with algae, cyanobacteria or phototrophs; target genera; mangrove, Rhizophora or Avicennia; nitrogen fixation; and genome, plastome or physiology. Eligible publications dated from 1 January 1900 to the cutoff, without language restrictions.</p>
+<p>From a separate, non-mangrove collection,Alvarenga et al. (2021) combined polyphasic taxonomy with genomes of Atlanticothrix silvestris CENA357 and Dendronalium phyllosphericum CENA369. These records link identified strains to forest-leaf habitats, with host origin retained for comparison.Strain-resolved studies of Rhizophora leaf phototrophs are sparse relative to community surveys.In the 16S survey of A. germinans and R. mangle byVigneron et al. (2026), cyanobacteria contributed approximately 1.8% on leaves and 15.4% on roots in a summary of dominant taxonomic classes. The percentages refer to a filtered display of dominant bacterial classes. Leaves and roots also came from different trees. The contrast therefore describes sequence representation in the displayed communities, without estimating a paired organ effect or phototrophic biomass.</p>
+<p>obtained 25 of 29 Avicennia isolates in liquid medium and four on solid medium. Rancel-Rodríguez et al. (2024) favoured heterocyte-forming cyanobacteria, with some recoveries requiring prolonged enrichment. Comparing these selected viable collections with microscopy and community sequences from the same leaves distinguishes readily cultured lineages from those detected through other methods.</p>
+<p>recovered 106,118 algal reads and 2,922 OTUs at 98% identity from 40 leaf samples; Liu et al. (2023) retained 29,042 reads and 304 OTUs at 99% after normalisation across 48 samples. Threshold, depth, processing and hosts differed. Zhu et al. found no significant host or site difference in overall OTU diversity, although genus-level composition differed among hosts. Liu et al. reported hostassociated composition with hosts sampled in different months. The findings need not conflict: taxonomic resolution changes the comparison, and the latter design combines host and temporal effects. Liu et al. (2023) recovered 42 of 43 components in a DNA mock community, missing Carteria H-2, but several read proportions differed from the mixture. Detection coverage thus coexisted with proportional distortion. Starting with extracted DNA tested amplification and sequencing, excluding collection and lysis; cell-based mixtures and controls processed with leaves would address these earlier stages.</p>
+<p>Fig 1. Spatial relationships between phototrophs and living leaves. Deposited material, surface populations, tissue-associated organisms and lichen photobionts occupy different biological contexts. Imaging locates organisms; cultivation tests recovery under the conditions used; molecular methods identify detected lineages. Conceptual illustration; not to scale.</p>
+<p>Fig 2. Two complementary views of diversity. (a) Algal-class OTUs and reads in Liu et al. (2023).</p>
+<p>Fig 3. Dispersal and establishment on a living leaf. Propagule arrival, retention and subsequent survival or growth influence the organisms detected. Repeated spatial observations, interpreted with culture and sequence data, can distinguish local persistence from recurrent deposition. Conceptual illustration; not to scale.</p>
+<p>Fig 4. Sampling design for comparing isolates with leaf communities. Tree, leaf, compartment and aliquot identifiers relate microscopy and cultivation to metabarcoding and community shotgun sequencing. Community assays use matched portions of a leaf; isolate WGS uses material from the identified strain. Their correspondence permits comparisons at the lineage resolution supported by the data. Conceptual illustration; not to scale.</p>
+<p>Figure1</p>
+<p>Figure2</p>
+<p>Fig 2. Two complementary views of diversity. (a) Algal-class OTUs and reads in Liu et al. (2023). &#x27;Other&#x27; represents the remainder after rounding. (b) Twenty-nine cyanobacterial isolates from Avicennia schaueriana leaves in Alvarenga et al. (2016). Order labels follow the classification reported in 2016. Each panel retains the denominator of its source study.</p>
+<p>Figure3</p>
+<p>Figure4</p>
+<p>Fig 4. Sampling design for comparing isolates with leaf communities. Tree, leaf, compartment and aliquot identifiers relate microscopy and cultivation to metabarcoding and community shotgun sequencing. Community assays use matched portions of a leaf; isolate WGS uses material from the identified strain. Their correspondence permits comparisons at the lineage resolution supported by the data. Conceptual illustration; not to scale.</p>
+<p>Fig.S1Phycopeltis discs and branching patterns</p>
+<p>Fig.S2Phycopeltis thalli and surface filaments</p>
+<p>Fig.S3Trentepohlia habitats and filament morphology</p>
+<p>Fig.S4Coccoid algal development and autospores</p>
+<p>Fig.S5Nostoc morphology across development</p>
+<p>Isolation context: Heterocytes, sheaths and branching are compared across development, together with molecular markers. A culture containing one algal taxon may still contain accompanying microorganisms; unialgal and axenic status are therefore assessed separately. Source: Rancel-Rodríguez et al. (2024), Figure 4. doi:10.3390/microorganisms12122625 • CC BY 4.0 • Original image retained.</p>
+<p>Fig S6 Tolypothrix sheaths and false branching</p>
+<p>Fig S7 Habitat leaf specimen and culture</p>
+<p>Fig S8. Proposed recovery and trait-testing design for phototrophs from living leaves. (a) Surface washings (S), surface-treated tissue (T) and the final-wash control retain separate identities. (b) Moist recovery precedes (c) strain establishment and identification. Identified isolates are compared for (d) light responses and (e) surface-water responses. Tree-leaf-compartment identifiers link the material across stages. WGS uses the identified strain with its culture status documented. Conceptual illustration; not to scale; the sequence is a proposed design, not a completed experiment.</p>
+<p>Fig S9. Plastid genomes of three Cephaleuros species published in 2024 and the nuclear genome of Trentepohlia odorata. The plastomes each contain 94 annotated genes; size differences largely involve non-coding structure. The bark-derived nuclear assembly is shown separately as a genomic</p>
+<p>Trentepohlia rigidula Leaves of Mangifera indica, Drynaria quercifolia, Hydnocarpus wightianus; Kerala Morphology; part of the collection cultured. Binoy et al. (2019) PL01; Fig S3: aerial morphology T03 • Trentepohlia annulata Myristica malabarica leaves; Kerala Morphology; part of the collection cultured. Binoy et al. (2019) PL01; Fig S3: aerial morphology T04 • Trentepohlia aurea Helicteres isora leaves, Kerala; Fig S3 uses limestone material from another source Morphology; part of the collection cultured. Binoy et al. (2019) PL01; Fig S3: aerial morphology T05 • Trentepohlia chapmanii Vateria indica, Xanthophyllum flavescens, Madhuca neriifolia and Clusia; Kerala leaf collection Morphology; part of the collection cultured. Binoy et al. (2019) PL01; Fig S3: aerial morphology T06 • Trentepohlia dialepta Madhuca neriifolia leaves; Ranni forest, Kerala Morphology; part of the collection cultured. Binoy et al. (2019) PL01; Fig S3: aerial morphology T07 • Trentepohlia arborum Artocarpus spp. leaves; Kerala Morphology; part of the collection cultured. Binoy et al. (2019) PL01; Fig S3: aerial morphology T08 • Trentepohlia gaviensis Pavetta indica leaves; Gavi forest, Kerala Morphology; part of the collection cultured. Binoy et al. (2019) PL01; Fig S3: aerial morphology</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
