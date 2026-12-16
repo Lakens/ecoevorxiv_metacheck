@@ -102,6 +102,7 @@
   "16443_v1",
   "16444_v1",
   "16445_v1",
+  "16455_v1",
   "16457_v1",
   "16464_v1",
   "16466_v1",
@@ -481,6 +482,95 @@
      "column": null,
      "label": "Sheet 1",
      "detail": "1 column is empty or has a blank header."
+    }
+   ]
+  },
+  {
+   "id": "16455_v1",
+   "title": "Leaf secondary chemistry and other host genetic factors affect phyllosphere fungal communities in a sagebrush common garden experiment",
+   "url": "https://ecoevorxiv.org/repository/view/16455/",
+   "published": "2026-12-16T09:36:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 23 files: 18 data, 3 code, 2 documentation.\n-  We found 8 tabular data files and extracted 2525 columns from 7 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 2525 columns; 13 columns have at least one potential issue (6 columns with numeric values stored as text; 4 columns with no observed values (entirely empty); 2 columns that look like geographic coordinates; 1 column whose name contains file-illegal characters or is excessively long).",
+   "findings": [
+    {
+     "file": "Orch_vol_cal9-14.csv",
+     "column": "Height10-10",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"dead\""
+    },
+    {
+     "file": "Orch_vol_cal9-14.csv",
+     "column": "Crown10-10",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"dead\""
+    },
+    {
+     "file": "Orch_vol_cal9-14.csv",
+     "column": "Height 6-11",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"dead\""
+    },
+    {
+     "file": "Orch_vol_cal9-14.csv",
+     "column": "Crown4-12",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"na\""
+    },
+    {
+     "file": "Orch_vol_cal9-14.csv",
+     "column": "Height4-12",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"dead\""
+    },
+    {
+     "file": "metadata_OCG.csv",
+     "column": "Year",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NEG\""
+    },
+    {
+     "file": "metadata_OCG.csv",
+     "column": "Patch",
+     "label": "Empty column",
+     "detail": "Column is empty: all 238 values are missing."
+    },
+    {
+     "file": "metadata_OCG.csv",
+     "column": "Date",
+     "label": "Empty column",
+     "detail": "Column is empty: all 238 values are missing."
+    },
+    {
+     "file": "metadata_OCG.csv",
+     "column": "Veg_Type",
+     "label": "Empty column",
+     "detail": "Column is empty: all 238 values are missing."
+    },
+    {
+     "file": "metadata_OCG.csv",
+     "column": "Collection",
+     "label": "Empty column",
+     "detail": "Column is empty: all 238 values are missing."
+    },
+    {
+     "file": "metadata_OCG.csv",
+     "column": "DNA Concentration (ng/uL)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "metadata_OCG.csv",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "metadata_OCG.csv",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
     }
    ]
   },
