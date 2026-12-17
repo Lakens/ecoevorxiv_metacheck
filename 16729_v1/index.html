@@ -1,0 +1,1964 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Experimental evolution of plant
+growth-promoting rhizobacteria: insights into adaptation and development
+of bioinoculants</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: Experimental evolution of plant growth-promoting rhizobacteria: insights into adaptation and development of bioinoculants">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/ecoevorxiv_metacheck/16729_v1/">
+<meta property="og:image" content="https://lakens.github.io/ecoevorxiv_metacheck/16729_v1/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: Experimental evolution of plant growth-promoting rhizobacteria: insights into adaptation and development of bioinoculants">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Experimental evolution of plant growth-promoting rhizobacteria: insights
+into adaptation and development of bioinoculants
+</p>
+<p class="meta">
+2026-12-17 · Metacheck 0.6.0.23
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to
+fix</span></span><a class="count improve" href="#improve"><b>1</b><span>to
+check</span></a><span class="count decide zero"><b>0</b><span>to decide
+by hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>16</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="improve">To check <span class="n">(1)</span></h2>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Ethics Approval Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>For 1 of 1 paper we could not tell whether it reports data about
+people or animals, and found no ethics statement.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>We could not tell whether this paper reports data about people or
+animals: the signs we look for were missing or pointed both ways. If it
+does, it needs an ethics statement, and we found none.</p>
+</div>
+</details>
+</div>
+<h2 id="na">Not applicable <span class="n">(16)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Scale Check</p>
+</div>
+<div class="d">
+<p>We found no columns in the shared data that could be the items of a
+scale.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-17">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 107 references with DOIs. No references with comments in
+PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 107 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-17">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 107 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p><strong>Finding and naming scales: what works.</strong> What authors
+can do so that the scales in their data are found and named
+(<code>extract_scales = TRUE</code>), with how often each worked on
+1,361 scales labelled by hand in 303 shared data files (measured
+2026-12-13 with <code>scale_method = &quot;rule&quot;</code> and no LLM; the
+selection rule’s weights were fitted on these files, so the rates are
+somewhat optimistic; scienceverse-database,
+work/scale_eval/35_best_practices.R):</p>
+<ul>
+<li>Name the item columns of a scale with one shared start and the item
+number (<code>DASS_1</code> to <code>DASS_21</code>, <code>pi1</code> to
+<code>pi7</code>). Such scales were found 84% of the time, other scales
+43%.</li>
+<li>Give the wording of each item: as variable labels in the data file
+(SPSS .sav, Stata .dta, jamovi .omv, JASP .jasp), in a codebook, or in
+the Qualtrics .qsf file. With numbered columns, 94% of the scales were
+found, against 78% without the wording.</li>
+<li>Define the instrument in the paper with its abbreviation (“the
+Depression Anxiety Stress Scales (DASS-21)”), and begin the item columns
+with that same abbreviation. Only then does metacheck name a scale
+without an LLM: 81% of such scales with numbered columns were found and
+named correctly, 25% of those without numbered columns (16 scales), and
+1% or less of the scales the paper gives no abbreviation for. With the
+item wording as well, 10 of 10 scales (in 4 data files) were found and
+named, too few to promise it.</li>
+<li>A subscale’s columns can add its name after the abbreviation
+(<code>DASS_Stress_1</code>): an English word there is added to the
+scale’s name (“Depression Anxiety Stress Scales: Stress”). Not measured
+yet.</li>
+<li>Without the paper’s abbreviation, a scale is named, with low
+confidence, by the English words its column names begin with
+(<code>National_Identification_1</code>: “National Identification”); 9%
+of all scales were found and named correctly that way.</li>
+</ul>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Scale Check works
+</summary>
+<div class="fold">
+<p>This module reports the scales in the shared data: the sets of
+columns that are the items of one questionnaire. It lists the scales it
+recognised, and the columns that could be a scale but that it could not
+recognise as one, with what the authors can do so that they are
+recognised. It says nothing when the data hold no columns that could be
+a scale.</p>
+<p>The scales are found by <code>codebook_check</code> (its
+<code>extract_scales = TRUE</code>), from the columns and files of
+<code>data_check</code>: the names of the columns, their answers, the
+labels of a codebook, the authors’ scripts and stored scores propose
+sets of columns, and a selection rule keeps the likely scales (see
+<code>codebook_check</code> for what makes a scale easy to find and
+name). When <code>codebook_check</code> ran with
+<code>extract_scales = TRUE</code> before this module in the same run
+(<code>report()</code>, <code>report_module_run()</code>), its results
+are used and nothing is read again; give it
+<code>scale_report = FALSE</code> there, so that the scales are reported
+once, by this module. Otherwise this module runs
+<code>codebook_check</code> itself, which reads the data again.</p>
+<p>The result is “na” when no set of columns could be a scale, green
+when every scale found was matched with high confidence to a named
+instrument and no file has rating columns left over, and yellow when
+something could be a scale but was not recognised as one: a set of
+columns without a name or with a name of medium or low confidence, a set
+named after what the paper says it measures and not after an instrument
+(scale_source “topic”), a score without its items, or a file with five
+or more rating columns that are in no scale.</p>
+<p>Returns the scales as <code>scales_osd</code> (OpenScales records,
+OSD 1.1.0), which [repo_file_metadata()] writes into the RO-Crate,
+<code>table</code> (one row per scale), <code>scale_unassigned</code>
+(per data file, the rating columns in no scale) and
+<code>scale_groups_dropped</code> (sets of columns proposed and
+rejected).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-scale-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+scale_check module have unknown error rates. Carefully evaluate the
+output of this module.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>We demonstrate why experimental evolution should be further leveraged as a tool for the development of plant growth-promoting rhizobacteria into effective agricultural bioinoculants.</p>
+<h3>INTRODUCTION</h3>
+<p>Crop productivity is heavily influenced by variable environmental factors, yet the mechanisms by which the plant microbiome mediate these dynamics remain poorly understood. Thus far, synthetic fertilizers have played a crucial role in meeting the rising global demand for agricultural crops (Tilman et al., 2011). The invention of the Haber-Bosch process enabled large-scale industrial production of fixed nitrogen for and is used to produce nitrogen fertilizers such as ammonium nitrate and urea. Nitrogen fertilizers, and chemical fertilizers more broadly, have greatly increased agricultural productivity by enhancing crop yields; synthetic nitrogen fertilizer alone is estimated to support nearly half of the global population today (Erisman et al., 2008; Ros et al., 2020).</p>
+<p>However, these fertilizers also have negative ecological impacts; their use contributes to global greenhouse emissions and contamination of waterbodies, thus harming local ecosystems (Tilman et al., 2011). Climate change and the increasing global food demand further puts pressure on the agricultural industry to maintain productivity while reducing environmental impacts (Lobell et al., 2011; Tilman et al., 2011). A promising and sustainable complementary approach to conventional fertilizers is to leverage the long-standing associations between plants and beneficial microbes.</p>
+<p>Plant growth-promoting rhizobacteria (PGPR) have long been studied for their potential to reduce society&#x27;s reliance on synthetic fertilizers as commercial bioinoculants. The development of bioinoculants is a multistep process that starts with the identification of bacteria that promote plant growth and culminates in product formulation, regulatory approval, and commercialization (Backer et al., 2018; Hemara et al., 2026). Numerous studies have indicated that PGPR can increase plant nutrient acquisition, stress tolerance, disease resistance, and ultimately improve yields (Backer et al., 2018). However, many PGPR fail to perform these functions in agricultural fields (Smyth et al., 2011; Bacilio et al., 2017), possibly due to competition from the indigenous microbes, lack of adaptation to local agroclimatic conditions, and/or poor compatibility with the industrial production pipeline (Bashan et al., 2014; Kaminsky et al., 2019; Hemara et al., 2026).</p>
+<p>Although many plant growth-promoting mechanisms have been characterized, the genetic basis governing these traits are not well understood, limiting genetic engineering of effective bioinoculants (Haskett et al., 2021). Non-targeted approaches to improve agriculturally relevant traits of PGPR, such as laboratory-based approaches known as adaptive laboratory evolution or experimental evolution (EE) (Box 1) are therefore needed. EE has demonstrated that bacterial populations rapidly evolve and acquire desired traits under specific selection pressures (Lenski et al., 1991; MacLean et al., 2002; Sandberg et al., 2019). Evolving PGPR under specific environments can improve the complex traits that govern effective inoculants (Hemara et al., 2026). In this review, we introduce the principles and experimental design considerations underlying the application of EE to PGPR (Table 1), synthesize studies highlighting the phenotypic and genomic changes arising during EE of PGPR, discuss the extension of EE to microbial communities, and finally describe EE as a powerful framework for developing nextgeneration PGPR inoculants.</p>
+<h3>BENEFITS OF PGPR IN AGRICULTURE</h3>
+<p>PGPR are soil-dwelling plant-associated bacteria, with some being capable of colonizing root surfaces or host tissues. PGPR have been identified across a wide range of bacterial taxa, although research has focused predominantly on the genera Azotobacter, Azospirillum, Bacillus, Bradyrhizobium, Burkholderia, Mesorhizobium, Pseudomonas, Rhizobium, and Sinorhizobium. As the mechanisms by which PGPR contribute to plant health have been extensively reviewed elsewhere (e.g., Shah et al., 2021), here we provide a brief overview of key PGPR that have been studied using EE: Bacillus, Pseudomonas, and rhizobia (Table 1).</p>
+<p>Bacillus spp. includes broadly distributed soil-dwelling bacteria, with many strains characterized as PGPR. Bacillus cells exist in a vegetative state or form endospores. In the vegetative state, Bacillus are attracted to host root exudates and colonize plant roots in a process dependent on bacterial motility and biofilm production (Singh et al., 2024). Once colonization of root surfaces occurs, Bacillus can impact plant-microbe interactions, promote cell division, regulate plant physiological process, increase metabolite acquisition, and modulate host phytohormone biosynthesis (Singh et al., 2024). Collectively, these effects can improve plant tolerance to disease, nutrient acquisition, and resilience to abiotic stressors. Many of these processes are facilitated in part through the secretion of phytohormones and volatile organic compounds. For example, some Bacillus strains can promote plant resistance against phytopathogens through production of antifungal and antibacterial compounds that induce host systematic resistance (Singh et al., 2024). Likewise, some Bacillus strains confer increased plant tolerance to abiotic stress such as heavy metals, high salinity, and high temperatures via the production of phytohormones (Ilangumaran and Smith, 2017; Singh et al., 2024). Other Bacillus strains enhance plant nutrient uptake by solubilizing phosphate via phosphatases and organic acids (Haas and Défago, 2005), producing siderophores to mobilize iron, and/or increasing metal ion availability (Tsotetsi et al., 2022). As inoculants, Bacillus spp. are valued for their ability to form endospores and produce diverse bioactive metabolites, making them well suited for formulation and long-term storage (Borriss, 2011).</p>
+<p>Pseudomonas exhibit a wide breadth of ecological lifestyles, ranging from opportunistic human pathogens to PGPR. As reviewed elsewhere (Sun et al., 2024), many Pseudomonas strains have been described as PGPR of diverse crop species including tomatoes, potatoes, lettuce, maize, and canola. Several Pseudomonas strains act as biocontrol agents, suppressing plant disease by inducing plant immunity responses, and producing antibiotics and antifungals (Prashar et al., 2013). Many Pseudomonas strains are also involved in promoting plant growth through production of indole-3-acetic acid (IAA), phosphate solubilization, and siderophore production (Sun et al., 2024). Numerous studies have found Pseudomonas strains that promote plant growth under various abiotic stressors, including high salinity (Chatterjee et al., 2017; Chu et al., 2019; Pandey and Gupta, 2020; Kaleh et al., 2023; Dong et al., 2024) and drought conditions (Zahir et al., 2008; Sandhya et al., 2009; Nishu et al., 2022; Carracedo Lorenzo et al., 2026; Song et al., 2026). Collectively, these properties make Pseudomonas particularly well-suited for use as inoculants (Haas and Défago, 2005).</p>
+<p>Rhizobia (singular: rhizobium) are gram-negative bacteria that form facultative mutualisms with members of the plant family Fabaceae, known as legumes. The rhizobiumlegume symbiosis is highly specific and mediated in part by the ability of particular rhizobial species or strains to respond to flavonoids produced by their legume host (Oldroyd, 2013). Legume flavonoids induce compatible rhizobia to produce compounds such as Nod factors, which in turn, trigger cell division in the root cortex of the compatible host, leading to the formation of root organs known as nodules (Roy et al., 2020). Within nodules, rhizobia intra-cellularly infect legume cells via an endocytic-like process that results in rhizobial cells becoming enclosed within plantderived membranes, forming a symbiosome (Roy et al., 2020). Within the nodule, rhizobia fix atmospheric nitrogen into ammonia, which is assimilated by the host; in return, rhizobia receive reduced carbon. A subset of the rhizobial population is eventually released back into the soil during nodule senescence. Rhizobia are one of the most widely developed inoculants because they provide an important source of biologically fixed nitrogen that can substantially reduce fertilizer requirements for legume crops (Backer et al., 2018).</p>
+<h3>KEY DESIGN PRINCIPLES FOR EXPERIMENTAL EVOLUTION OF PGPR</h3>
+<h3>What is experimental evolution?</h3>
+<p>Experimental evolution (EE) provides a powerful framework for observing adaptation in real time while uncovering the genetic basis of adaptive traits. In a typical EE study, populations are repeatedly passaged under defined conditions (i.e., selective environments), allowing beneficial variants to increase in frequency over successive generations. Comparing evolved populations or isolates with their ancestors then enables the identification of genotypic changes underlying adaptive phenotypes (Sandberg et al., 2019). EE has been extensively applied to model microbes such as Escherichia coli, where populations are typically propagated under controlled laboratory conditions to investigate the genetic basis of adaptation (Lenski, 2023). In contrast, EE of PGPR introduces additional complexities because many traits of interest, including rhizosphere colonization, persistence, competition, and symbiotic performance, depend on interactions with the plant hosts and surrounding environment. Consequently, the outcome of EE depends critically on experimental design, including the choice of selective environment and passaging strategy, the genetic composition of the founding population, the approaches used to track evolutionary change, and the criteria used to evaluate inoculant performance.</p>
+<h3>Design of the selective environment</h3>
+<p>The selective environment is arguably one of the most critical design elements to consider in EE studies, due to its influence on which phenotypes are favoured by natural selection. Selective environments range from standard laboratory media to systems incorporating plant hosts, soil, or both (Figure 1). Each environment represents a trade-off between experimental tractability and ecological complexity and favours the evolution of different suites of traits.</p>
+<p>Highly controlled laboratory environments provide the simplest selective regimes for EE, allowing specific abiotic or biotic stresses to be manipulated while minimizing ecological complexity (Figure 1A). However, for many PGPR, growth in standard laboratory media is a poor representation of the natural environment, typically soil (Gómez et al., 2022; Kaminsky et al., 2025). Yet, using soil as a medium introduces its own challenges due to requiring longer generation times and the need to re-isolate the focal strain (Figure 1B).</p>
+<p>Several innovative approaches have been designed to select for agronomically relevant traits in PGPR with EE without the use of soil. For example, passaging bacterial populations in liquid culture using polystyrene-beads allowed for the selection of biofilm-associated traits in Burkholderia cenocepacia (Poltak and Cooper, 2011) and in Bacillus thuringiensis (Lin et al., 2022). Adapting this approach, seedlings colonized by a Bacillus strain were repeatedly transferred to fresh sterile medium containing an uninoculated seed, thereby selecting for traits associated with dispersal, chemotaxis and root colonization (Blake et al., 2021; Lin et al., 2021; Nordgaard et al., 2022; Hu et al., 2023). In another approach, seedlings were sonicated at a low intensity to detach bacterial cells, with the resulting bacterial suspension being used to inoculate new seedlings (Pomerleau et al., 2024). These simplified plant-associated systems enable selection on key hostassociated traits while retaining throughput and experimental control.</p>
+<p>Increasing ecological complexity by evolving PGPR in association with plants grown in solid substrates exposes populations to a broader suite of host-and environment-mediated selective pressures (Figure 1C). Generally, this approach involves planting seedlings in a solid growth medium (e.g., vermiculite or agar) and inoculating the plants with a bacterial population or community of interest. Following growth, plants are uprooted, bacteria are detached from the roots via vortexing, and the recovered bacterial population is used to inoculate the next round of plants (e.g., Li et al., 2021c Li et al., , 2025;; Wang et al., 2025). Such systems therefore capture a broader range of host-associated selective pressures, although they remain less complex than natural agricultural soils.</p>
+<p>Selection can also be imposed indirectly by propagating entire microbial communities according to host phenotypes rather than microbial performance alone (Quides and Atamian, 2021; Bell et al., 2025). In A. thaliana, microbiomes have been selected for differential impacts on plant biomass (Swenson et al., 2000) and flowering time (Panke-Buisse et al., 2015). Since selection is mediated through host performance rather than individual microbial fitness, these approaches provide a powerful framework for evolving specific microbiome functions.</p>
+<p>Rhizobia present a unique case because their life history involves a facultative symbiosis with legumes; the colonization of root nodules creates selective pressures not encountered in most free-living PGPR (Figure 2). Given that the rhizobial population of each nodule is typically founded by one or few rhizobial cells, each nodulation event represents a strong host-imposed population bottleneck. However, the strength and targets of selection during EE depend not only on nodulation itself, but also on the method of rhizobial population transfer between passages (Figure 2).</p>
+<p>Within host-associated EE, different passaging strategies expose rhizobia to distinct selective environments. One approach mimics the natural rhizobial life history by allowing nodules to senesce following shoot removal, thereby releasing rhizobia back into the surrounding soil, which is used to inoculate the next set of plants (Figure 2A; Burghardt et al., 2019; Batstone et al., 2020; Doyle et al., 2026). This strategy allows rhizobia to experience both soil and host-associated phases, capturing a broader range of selective pressures likely encountered under field conditions. Alternatively, rhizobia can be recovered from crushed nodules and either directly inoculated onto the next set of plants, or first cultured in liquid media to increase population size (Quides et al., 2021). While intermediate culturing allows for the control of total population size, it also introduces an additional selective environment that may favour traits associated with liquid medium growth. Another important design consideration is whether all nodules or only a subset of nodules are transferred for the next passage. Random sampling of nodules allows selection to arise primarily through differences in nodulation success, whereas selectively propagating rhizobia from nodules exhibiting desirable characteristics (e.g. nodule size, nodule colour) imposes an additional layer of artificial selection that may accelerate improvement of agronomically important traits, including nitrogen fixation activity.</p>
+<p>Increasing ecological complexity often comes at the cost of experimental throughput.</p>
+<p>When microbes are passaged under laboratory conditions without a host, selective cycles can be completed within days, allowing for thousands of generations over relatively short timeframes. In contrast, EE studies that require repeated passaging through a plant host or use slow growing PGPR are constrained by plant growth and inoculation cycles, which may span weeks or months. As reviewed elsewhere (Declerck et al., 2026), several approaches can help accelerate molecular evolution, including the use of pre-mutagenized founding populations.</p>
+<p>Collectively, these examples illustrate that the selective environment is the primary determinant of which traits evolve during EE. Passaging strategies influence how populations experience these environments and, together with the strength of population bottlenecks, determine the relative contributions of natural selection, artificial selection, and genetic drift. Consequently, the selective environment should be chosen to reflect both the biological question being addressed and the intended application of the evolved strain or community.</p>
+<h3>Choosing the evolutionary substrate</h3>
+<p>The choice of founding population determines the source of genetic variation available for adaptive evolution. The type of founding populations used in EE studies can be broadly classified into two categories: &quot;clonal&quot; populations and &quot;mixed&quot; populations. Clonal populations are generated from single colonies of a purified bacterial isolate; however, such populations are not truly clonal, as the initial grow-up of a colony will generate low levels of genetic diversity through de novo mutation. Nevertheless, adaptation in clonal populations is expected to arise primarily through the accumulation of beneficial mutations over successive generations. Clonal populations are therefore commonly used in EE studies that aim to identify the genetic basis of adaptive traits (e.g., Barrick et al., 2009) or develop strains with improved biotechnologically relevant characteristics (e.g., Gan et al., 2022).</p>
+<p>In contrast, mixed populations are founded from multiple genetically diverse strains and therefore contain substantially higher levels of standing variation than populations founded by a single bacterial colony. Such populations are particularly useful for examining how standing genetic variation contributes to adaptation, identifying beneficial genes or alleles already present within a population, and selecting isolates with desirable traits for further characterization and inoculant development (Lau and Lennon, 2012). Moreover, homologous recombination or horizontal gene transfer provide opportunities for adaptive alleles to spread among lineages independently of clonal expansion in genetically diverse founding populations (Box 2). For example, rhizobia contain many symbiosis genes encoded on plasmids or integrative and conjugative elements capable of horizontal transfer between strains (Cavassim et al., 2020 (Cavassim et al., , 2021)).</p>
+<p>Consequently, the choice of founding population determines both the amount and source of genetic variation available for selection to act upon, shaping whether adaptation draws on de novo mutation, standing variation, recombination, or horizontal gene transfer.</p>
+<h3>Tracking evolutionary change of agronomically relevant traits in PGPR</h3>
+<p>Following passaging, it is necessary to determine whether adaptation to the selective environment has occurred and to characterize the genetic basis of any observed phenotypic changes. Depending on the biological question, this may involve tracking changes in lineage frequencies, measuring relative fitness, and characterizing the phenotypic and genotypic changes associated with adaptation.</p>
+<p>Adaptation is ultimately defined by an increase in relative fitness under the selective environment. Although shifts in lineage frequencies may suggest certain genotypes are becoming more common, demonstrating adaptation requires showing that evolved populations or isolates outperform their ancestors during direct competition. Competition assays, in which ancestral and evolved strains compete directly, are therefore considered the gold standard for measuring bacterial fitness (McDonald, 2019), as strains with higher fitness increase in frequency relative to their competitors. Alternatively, fitness-related traits can be measured independently for ancestral and evolved isolates and then compared. This comparison provides indirect evidence of improved performance but precludes direct quantification of relative fitness. Furthermore, genomic and phenotypic changes observed during EE may not necessarily be adaptive, and instead, result from processes such as genetic drift, hitchhiking, or bottlenecks (Box 2).</p>
+<p>Changes in lineage frequencies can be monitored using either sequenced-based or markerbased approaches. Sequence-based methods allows tracking of individual lineages within genetically diverse communities without genetic engineering (Burghardt et al., 2018). This approach can simultaneously monitor large numbers of strains but are generally more costly and require sufficient genomic variation to resolve lineages accurately. Alternatively, genetic markers such as fluorescent proteins or antibiotic resistance genes can be integrated into founder or evolved isolates to facilitate fitness measurements. Antibiotic resistance markers (Li et al., 2021c (Li et al., ,a, 2025;; Wang et al., 2025) and fluorescent markers (Li et al., 2021c (Li et al., ,a, 2025;; Lin et al., 2021 Lin et al., , 2022;; Nordgaard et al., 2022; Pomerleau et al., 2024; Wang et al., 2025) can be used to distinguish ancestral and evolved isolates during phenotypic assays. Antibiotic resistance markers can also aid recovery of focal bacterial lineages from non-sterile environments (Gómez et al., 2022). Since marker genes can impose fitness costs (Melnyk et al., 2015), however, these effects should be validated prior to use.</p>
+<p>Phenotypic assays can then be used to identify the traits underlying improved fitness. The traits examined depend on the selective environment and the biological question being addressed.</p>
+<p>In studies of PGPR, fitness-associated traits commonly include root colonization, biofilm formation (Leiman et al., 2014; Blake et al., 2021; Lin et al., 2021; Wang et al., 2025), motility (Li et al., 2021c; Lin et al., 2021), and utilization of plant-derived carbon sources (Li et al., 2021a,c). Root colonization is often quantified by measuring the number of colony forming units (CFUs) recovered from plant roots (Blake et al., 2021; Lin et al., 2021; Nordgaard et al., 2022; Hu et al., 2023; Pomerleau et al., 2024). Alternatively, the ancestor and evolved isolates can directly compete for colonization of the rhizosphere (Li et al., 2025). For rhizobia, fitness can also be measured by nodule number or size following inoculation (Granada Agudelo et al., 2023), or by the proportion of nodules occupied during competitive assays (Mendoza-Suárez et al., 2020; Granada Agudelo et al., 2023).</p>
+<h3>Evaluating inoculant performance</h3>
+<p>Plant phenotypic assays provide a means of linking PGPR adaptation to host performance. When the objective is to understand how adaptation alters plant-microbe interactions, traits such as plant biomass, root architecture, nodulation, or nutrient acquisition can be compared between the evolved isolates and their ancestor. In contrast, studies focused on inoculant development are ultimately concerned with improving agriculturally relevant outcomes (Wang et al., 2025). In these cases, the key question is whether evolved isolates outperform existing inoculant strains under relevant field conditions, with crop yield representing the most meaningful endpoint. Likewise, when working with microbial communities, plants can serve as &quot;phytometers&quot; to assess the functional consequences of shifts in microbiome composition resulting from EE or prior evolutionary history (Swenson et al., 2000; Panke-Buisse et al., 2015). In addition, changes in plant performance following inoculation with evolved microbial communities can reveal legacy effects of microbial adaptation on host phenotypes (Burghardt et al., 2019; Ginnan et al., 2025; Ippolito et al., 2026).</p>
+<h3>INSIGHTS FROM EXPERIMENTAL EVOLUTION OF PGPR</h3>
+<p>To date, much of the literature on EE of PGPR has focused on understanding the evolution of traits relevant to rhizosphere colonization and plant growth-promotion, including biofilm formation, motility, abiotic stress tolerance, and host growth-promotion.</p>
+<h3>Biofilm production</h3>
+<p>Biofilm production is essential for root colonization (Ansari and Ahmad, 2019; Bhattacharyya et al., 2023; Liu et al., 2023; Pomerleau et al., 2024). Biofilms are cells encompassed in a selfproduced matrix of extracellular polymeric substances (EPS), generally composed of proteins, polysaccharides, and lipids (Flemming and Wingender, 2010). Biofilms can improve the plant growth-promoting activities of inoculants by facilitating a close interaction with the plant host (Backer et al., 2018). Biofilm production also increases protection against different biotic and abiotic factors (Haque et al., 2020) and competitiveness for root colonization (Pomerleau et al., 2024). EE of PGPR with a plant host has not only improved our understanding of biofilm production and root colonization, but has also enhanced these traits (Lin et al., 2021; Nordgaard et al., 2022; Pomerleau et al., 2024; Wang et al., 2025).</p>
+<p>EE of Bacillus subtilis DK1042 on A. thaliana roots in a hydroponic set-up led to increased biofilm production and superior root colonization capabilities for the majority of evolved isolates compared to the ancestor (Nordgaard et al., 2022). Evolved isolates contained mutations associated with biofilm formation, including mutations in the promoters or coding sequences of sinR (encoding a negative regulator of biofilm formation) and rsiX (encoding an anti-sigma factor impacting biofilm formation). Mutations were also found in gtaB (encoding a UTP-glucose-1phosphate uridylyltransferase essential for EPS production), although these mutations were thought to offset the cost of increased EPS production due to the rsiX mutation. In addition, mutations were identified in the cell wall metabolism genes tagE and walK. Similarly, Pomerleau et al. (2024) repeatedly observed mutations in key regulators of biofilm formation (i.e., sinR and ywcC), after passaging Bacillus subtilis NCIB 3610 on tomato seedlings in liquid medium in the presence and absence of the competing bacterium Pseudomonas fluorescens WCS365. Likewise, the repeated passaging of B. subtilis DK1042 on either A. thaliana (Blake et al., 2021) or alternating between A. thaliana and tomato seedlings every three passages (Hu et al., 2023), repeatedly selected for mutations in sinR.</p>
+<p>In another EE study focusing on Bacillus thuringiensis, a common commercial biopesticide with PGPR traits (Sanchis, 2011; Lin et al., 2021), B. thuringiensis 407 Cry-was passaged on A. thaliana roots in hydroponic conditions (Lin et al., 2021). Evolved isolates displayed improved root colonization phenotypes compared to the ancestor, primarily due to an increase in biofilm production and reduction or delay in sporulation. Sequencing of isolates revealed that three of five lineages had mutations in genes involved in peptidoglycan and cell wall metabolism, consistent with the tagE and walK mutations detected by Nordgaard et al. (2022) in B. subtilis. In contrast, evolved isolates from the other two lineages had mutations in genes involved in transcription and translation, including a nonsense mutation in rho involved in transcription termination.</p>
+<p>Introduction of the rho mutation into the ancestral strain resulted in impaired swimming motility, an increased ability to form aggregates in response to cellobiose (a plant disaccharide), and higher root colonization ability, demonstrating a causal link between this mutation and the observed phenotypes of the evolved isolates.</p>
+<p>EE studies that passaged the PGPR Pseudomonas protegenes CHA0, selected for recurrent mutations within rpoS (Li et al., 2021c,a). Mutations in rpoS were associated with the formation of higher amounts of biofilm in vitro and were hypothesized to allow the evolved isolates to colonize roots more competitively. Interestingly, mutations in rpoS were also associated with increased indole-3-acetic acid (IAA) production, which is associated with plant growth-promotion as well as the inhibition of some fungal phytopathogens (Li et al., 2021c).</p>
+<p>Together, these studies reveal that adaptation to the root environment frequently involves the optimization of traits associated with root colonization, particularly biofilm formation. While the specific genetic routes to adaptation vary among strains and studies, enhanced biofilm production emerged repeatedly as a mechanism contributing to improved attachment, persistence, and competitiveness on roots. The repeated recovery of mutations affecting biofilm regulation across independent lineages is consistent with adaptation to plant-associated environments; however, alternative explanations should always be considered when interpreting parallel evolutionary patterns (Box 2). Overall, these findings highlight root colonization as a major target of selection during host-associated evolution. Engineering or selecting for traits that enhance colonization may represent a promising strategy for developing more effective bacterial inoculants for agricultural applications.</p>
+<h3>Swimming and swarming motility</h3>
+<p>Another critical trait for competitive colonization of plant roots by rhizosphere bacteria is motility, which enables bacteria to move towards plant roots (Barahona et al., 2010; Knights et al., 2021; Alexandre, 2025). The two major modes of motility, swimming through liquid-filled pores and water films and swarming across surfaces as coordinated multicellular groups, are mostly mediated by flagella or type IV pili (Alexandre, 2015). An important component of motility is chemotaxis, the directed movement of bacteria along chemical gradients in response to attractants or repellents. Chemotaxis allows bacteria to sense chemoeffector gradients, facilitating movement towards nutrient-rich areas and plant-derived chemoattractants such as flavonoids. Indeed, the loss of chemotaxis or motility was found to significantly reduce colonization by rhizobacteria (Knights et al., 2021).</p>
+<p>Motility is a frequent target of selection during adaptation to the root environment in EE, although the specific phenotypic outcomes vary among systems. In Pseudomonas bijieensis 2P24 passaged on wheat roots, all four lineages acquired mutations in fleN, a regulator of flagellar number, resulting in increased swarming motility and enhanced root colonization on both wheat and tomato (Li et al., 2025). Enhanced colonization was attributed to increased flagella number compared to the ancestor, although this increase was accompanied by a reduction in biofilm formation, suggesting a trade-off between bacterial dispersal and surface-associated growth. A similar pattern was observed in P. protegens CHA0 evolved on A. thaliana roots, where mutations in the GacS/GacA regulatory system acquired by multiple independent lineages were associated with increased swimming but reduced swarming motility (Li et al., 2021c), as previously found (Song et al., 2016). Together, these findings indicate that adaptation to plant roots can favour increased motility, particularly during the early stages of host association and colonization.</p>
+<p>Interestingly, increased motility was not a universal outcome of root-associated evolution.</p>
+<p>In several Bacillus EE studies, isolates showing enhanced root colonization frequently evolved reduced motility alongside increased biofilm production (Blake et al., 2021; Lin et al., 2021; Nordgaard et al., 2022; Hu et al., 2023). While motility may facilitate movement toward host roots and initial establishment, investment in biofilm formation (during which bacteria are non-motile) appears advantageous for long-term attachment and persistence. Repeated shifts in motility and biofilm production observed across studies could therefore reflect common adaptive responses to root-associated environments, although the ecological context and the applied selective environment remain important when interpreting such parallel phenotypic changes (Box 2).</p>
+<h3>Abiotic stress tolerance</h3>
+<p>Given that abiotic stressors strongly influence both crop productivity and the persistence of bacterial inoculants, understanding how PGPR adapt to these conditions is critical. Although EE studies targeting abiotic stress tolerance are common in non-plant-associated organisms such as E. coli or yeast (Dragosits and Mattanovich, 2013), comparable studies involving PGPR remain relatively scarce.</p>
+<p>Extreme temperature changes due to climate change are a growing agricultural concern.</p>
+<p>Passaging thermotolerant Bacillus cereus and B. subtilis strains under high temperatures led to improved heat tolerance, with many strains showing improved carrying capacity (i.e., maximal population density) at 43˚C compared to their ancestors (Hurtado-Bautista et al., 2024).</p>
+<p>Interestingly, for B. subtilis, the improvement in carrying capacity at 43˚C was observed regardless of whether the lineages were passaged at 37˚C or at 43-47˚C. In contrast, only B. cereus isolates recovered from lineages passaged at 43-47˚C displayed higher carrying capacities at 43˚C compared to the ancestor. These contrasting responses to the same selective environment highlight that distinct species may adapt differently to the same conditions, emphasizing the importance of expanding EE studies beyond a small number of model organisms.</p>
+<p>Another important stressor experienced by many crops is water scarcity. By passaging a multi-strain mixture of rhizobia under drought conditions with a host, evolved isolates were found to confer greater growth benefits to their clover hosts under drought conditions compared to their ancestor (Ricks et al., 2026, Preprint). Interestingly, host benefit under drought did not improve with the rhizobia that were passaged without a host, suggesting that adaptation to drought alone was insufficient to improve host performance, demonstrating the importance of incorporating hostmediated selection in EE of bioinoculants.</p>
+<p>In another example, passaging Bacillus siamensis A72 under increasing salinity (NaCl concentrations) led to the recovery of an evolved isolate with increased saline tolerance compared to the ancestor (Gan et al., 2022). Increased saline tolerance was accompanied by higher production of macrolactins (MLNs), an antimicrobial agent whose production by PGPR may help suppress phytopathogens in the rhizosphere (Yuan et al., 2012 (Yuan et al., , 2016)). Follow-up experiments demonstrated that a mutation in hisD (whose gene product is involved in histidine biosynthesis) was sufficient to improve the production of MLNs and confer osmotolerance, likely because histidine serves as a precursor for MLN synthesis. This study demonstrates that EE can effectively improve a focal phenotype (e.g., MLN production) by leveraging correlated responses to selection on a related trait (e.g., salt tolerance), highlighting the importance of investigating traits that exhibit phenotypic and genetic covariance.</p>
+<p>Many PGPR encode the enzyme 1-aminocyclopropane-1-carboxylate (ACC) deaminase, which may improve plant growth (particularly under stress) by degrading ACC, a precursor of the plant stress hormone ethylene (Orozco-Mosqueda et al., 2020). In an attempt to increase the ACC deaminase activity of Bradyrhizobium sp. SUTN9-2, this strain was passaged in media with increasing concentrations of ACC, which resulted in isolates with improved tolerance to ACC and a trend (albeit not statistically significant) towards higher ACC deaminase activity (Sarapat et al., 2020). While no increased benefit to mung bean plants were detected, this study nevertheless demonstrated the potential of modifying ACC deaminase activity via an EE approach.</p>
+<p>Collectively, these studies demonstrate that EE can improve tolerance of PGPR to agriculturally relevant abiotic stressors, including heat, drought, salinity, antimicrobial production, and plant stress-associated compounds. However, the adaptive responses observed were often strongly dependent on species identity, the presence of a host, and the traits being evaluated. These findings highlight the potential of EE as a tool for developing stress-resilient bacterial inoculants and increasing PGPR activity under abiotic stress. Expanding EE experiments to a greater diversity of PGPR and environmental stressors will be essential for identifying adaptive mechanisms that promote inoculant persistence and efficacy under field conditions.</p>
+<h3>Hosts growth-promotion</h3>
+<p>EE studies that directly assess whether PGPR evolved enhanced host-beneficial functions remain relatively uncommon, despite many experiments incorporating plants as part of the selective environment. Nevertheless, several studies have demonstrated that evolution in association with plant hosts improve microbial traits linked to plant growth-promotion and, in some cases, increased host performance.</p>
+<p>Passaging Bacillus velezensis SQR9 on pepper plants grown in a vermiculite substrate for ~160 bacterial generations resulted in the recovery of isolates with enhanced plant growthpromoting traits, including increased IAA production, siderophore secretion, and increased biofilm formation (Wang et al., 2025). Several evolved isolates also stimulated greater lateral root development than the ancestral strain, with one isolate significantly increasing pepper biomass accumulation. These results show that EE can generate improvements in traits directly associated with host growth-promotion, while also producing measurable benefits to plant performance. Similar outcomes have been observed in P. protegens CHA0 following repeated passaging on A. thaliana roots (Li et al., 2021c,a). Compared with to their pathogenic ancestor, isolates evolved on a plant host showed enhanced plant growth and increased expression of plant-beneficial traits, including proteolytic activity, siderophore production, antimicrobial activity against phytopathogens, and IAA production (Li et al., 2021c). Notably, beneficial phenotypic changes emerged after only six passages, suggesting that plant-associated selection can rapidly alter the functional characteristics of rhizosphere bacteria (Li et al., 2021a). Improvements in root colonization, carbon utilization, and tolerance to plant-derived antimicrobial compounds such as scopoletin were also observed, contributing to the enhanced host benefits displayed by the evolved isolates. Sequencing the evolved isolates revealed that many contained mutations within the GacS/GacA two-component regulatory system, while some contained a mutation in accC (involved in fatty acid biosynthesis) among others (Li et al., 2021a). Similarly, passaging of a strain of the plant pathogen Ralstonia solanacearum carrying a symbiotic plasmid from the rhizobium Cupriavidus taiwanensis selected for adaptation to nodulation (Doin de Moura et al., 2020). These studies demonstrate that EE can directly improve the benefits that bacteria impart on their hosts. Importantly, these plant-beneficial outcomes likely arise through selection for traits that primarily enhance bacterial fitness, such as host colonization, resource acquisition, or competitive ability, rather than through selection acting directly on plant benefit (Klein et al., 2022). Expanding this approach across a broader range of PGPR and target traits could represent a promising strategy for developing more robust and effective bacterial inoculants.</p>
+<p>Results from rhizobial EE studies suggest that improvements in host benefit may be highly context dependent. Passaging Sinorhizobium meliloti with five Medicago truncatula genotypes revealed that evolved isolates generally provided greater benefits to the M. truncatula genotype with which they shared evolutionary history than did their ancestors (Batstone et al., 2020). In contrast, passaging Rhizobium etli CE3 or Sinorhizobium fredii 234 with a wildtype genotype of Lotus japonicus failed to result in increased host benefits (Quides et al., 2021). Similarly, repeated passaging of a 28-strain mixture of Rhizobium leguminosarum with Trifolium hybridum resulted in selection for more beneficial rhizobial populations, but only when those populations were less beneficial to begin with (Doyle et al., 2026). Collectively, these studies suggest that selection for enhanced benefit in rhizobial systems is neither inevitable nor universal, and may depend strongly on host genotype, symbiont genotype, and the environmental context.</p>
+<p>Consequently, these studies have provided valuable insights into the genetic basis of adaptation to plant roots and enabled the identification of regulatory pathways that may serve as targets for future strain improvement. However, improvements in bacterial fitness-related traits do not always translate into increased benefits for host plants, highlighting the importance of assessing both bacterial and host performance when evaluating evolved PGPR. An important limitation in these studies, is the evolution of individual strains in relatively simplified hostassociated environments, despite PGPR typically functioning within diverse and dynamic microbial communities in agricultural soils. As a result, adaptive strategies identified through these experiments may not fully capture the ecological interactions, competitive pressures, and community-level processes that shape evolution in natural systems. Expanding EE studies to include greater ecological complexity represents a logical next step and has begun to reveal how microbial interactions influence evolutionary trajectories and inoculant performance.</p>
+<h3>EXPERIMENTAL EVOLUTION OF COMPLEX MICROBIAL COMMUNITIES</h3>
+<p>While many EE studies of PGPR have focused on individual strains, microbes naturally exist within complex communities where ecological interactions strongly influence evolutionary outcomes (Kennedy and Smith, 1995; Kiprotich et al., 2025). Incorporating microbial community complexity into EE studies therefore provides an opportunity to examine adaptation under conditions that more closely resemble agricultural systems. However, increasing ecological complexity comes at the cost of reduced mechanistic resolution, as adaptive responses may arise through shifts in community composition, genomic evolution within taxa, or both.</p>
+<p>Several studies have successfully used EE to select microbial community assemblages promoting host traits of interest. For instance, serially passaging field soil-derived microbiomes from A. thaliana plants displaying the earliest or latest flowering time at each passage resulted in selecting microbiomes that altered host flowering time (Panke-Buisse et al., 2015). Notably, microbiomes associated with late flowering increased inflorescence biomass in their original host (A. thaliana) and enhanced total biomass in a novel host (canola; Brassica rapa). Similarly, repeated selection and passaging of rhizosphere microbiomes from the largest B. rapa plants under nitrogen limitation resulted in microbiomes that significantly increased seed yield compared with control microbiomes (Garcia et al., 2022). In a separate study, natural soil microbiomes passaged with A. thaliana under repeated infestation by Pseudomonas syringae pv. tomato DC3000 found that evolved microbiomes conferred enhanced disease resistance (Liu et al., 2024). Furthermore, repeatedly passaging soil microbiomes with Brachypodium distachyon under salt stress resulted in microbiomes that significantly improved the plants&#x27; salt tolerance (Mueller et al., 2021). Lastly, microbiomes passaged through the phyllosphere of tomato plants became more resilient and resistant to invasion by external microorganisms (Morella et al., 2020).</p>
+<p>Together, these studies demonstrate that microbial communities can respond to selection imposed through plant phenotypes, resulting in microbiomes that promote host growth, alter development, enhance disease resistance, and improve tolerance to environmental stress. In contrast to EE studies of individual strains, which excel at identifying the genetic basis of adaptation, microbiome EE studies capture the ecological interactions that shape microbial function in natural systems. However, increased ecological realism makes it considerably more difficult to distinguish between adaptation arising through ecological sorting and molecular evolution within taxa (Box 2; Batarseh and Koskella, 2025).</p>
+<p>To date, most studies have used correlations to attribute the enhanced function to the enrichment of specific microbial taxa. For example, significant correlations exist between the abundance of specific microbial taxa (e.g., Burkholderia spp.) and the expression of plant genes involved in photosynthesis and pathogen defense (Liu et al., 2024). Similarly, the ability of evolved microbiomes to delay flowering time in A. thaliana was attributed to altered nitrogen bioavailability resulting from the enrichment of specific, initially rare bacterial taxa (Lu et al., 2018). Both mechanisms (shifts in microbial community and molecular evolution within taxa) are likely involved, with selection potentially first favouring particular microbial taxa through ecological sorting, followed by adaptive molecular evolution within the selected taxa.</p>
+<p>Determining whether adaptation arises through changes in community composition, molecular evolution, or both, requires simultaneously tracking microbial community composition and genomic evolution within individual taxa (Box 2). By reconstructing ancestral and evolved communities using experimentally defined strain combinations, directly testing whether improved host outcomes result primarily from changes in community structure or from adaptive evolution within individual taxa becomes possible. Such approaches may help bridge the gap between the mechanistic resolution afforded by single-strain EE studies and the ecological realism provided by microbiome-level evolution experiments. Despite their potential, these approaches remain largely unexplored and represent an important avenue for future research (Batarseh and Koskella, 2025).</p>
+<h3>USING EXPERIMENTAL EVOLUTION TO DEVELOP EFFECIVE PGPR INNOCULANTS</h3>
+<p>As highlighted in the previous sections, EE is valuable for both elucidating the genetic basis of complex traits and improving agronomically relevant characteristics of PGPR (Figure 3). EE could be directly incorporated into inoculant development pipelines, facilitating the recovery of strains with elite properties including root colonization, stress tolerance, pathogen suppression, or plant growth-promoting capabilities. However, maximizing the utility of EE for inoculant development requires careful consideration of the experimental design, including the selective environment, host context, evolutionary substrate, and potential phenotypic trade-offs, all of which are likely to influence whether evolved strains remain effective under agricultural conditions.</p>
+<h3>The selective environment</h3>
+<p>To develop effective PGPR inoculants using EE, it is important to consider how the selective environment influences the evolution of traits. In many cases, environments that closely reflect conditions experienced in agricultural fields may increase the likelihood that evolved phenotypes will remain beneficial following inoculant application. Several studies have used EE to improve root colonization of Bacillus and Pseudomonas strains in hydroponic systems (Table 1). However, many of these systems were continuously shaken, effectively reducing the importance of motility for reaching new roots and limiting the formation of nutrient gradients. Therefore, adaptation frequently involved increased biofilm and reduced motility. While root colonization often improves within the passaging experiment, the associated reduction in motility may mean the derived isolates do not have an advantage in structured soil environments where bacteria must actively disperse through heterogeneous pore networks to locate roots. More broadly, the biofilmmotility trade-off observed in several studies illustrate that EE reliably selects for traits that increase fitness in the experimental environment, but not necessarily for traits that maximize inoculant performance under field conditions.</p>
+<p>At the same time, indirect responses to selection may also be beneficial. For example, selection for salt tolerance in B. siamensis simultaneously increased production of antimicrobial macrolactins (Gan et al., 2022), demonstrating how EE can exploit genetic and phenotypic correlations to improve traits that were not directly targeted during passaging. Thus, the goal may not necessarily be to replicate field conditions, but rather to design experiments that select for the suite of traits most likely to contribute to inoculant success in the intended application, as summarized in Figure 3. Achieving this goal may involve incorporating ecologically relevant abiotic stressors, host plants, and microbial competitors, while recognizing that some degree of experimental simplification is often necessary to maintain tractability.</p>
+<h3>Host considerations</h3>
+<p>Given that passaging with one host does not necessarily result in improved benefits on other hosts (Batstone et al., 2020; Hu et al., 2023), the choice of host used during EE is crucial for the development of new commercial inoculants. Some hosts may exert particularly strong and/or specific selective pressures. In rhizobial EE studies, only a subset of the bacterial population successfully colonizes nodules and contributes to future generations, allowing the host to directly influence which bacterial lineages are propagated across passages (Figure 2). Consequently, EE studies intended to generate commercial inoculants should extend beyond laboratory model systems and incorporate agriculturally relevant crop species and cultivars.</p>
+<p>An additional consideration is whether passaging should occur with a single host or multiple hosts. Evolution with a single crop species may facilitate the recovery of specialist strains that provide maximal benefits to a focal crop. In contrast, alternating among multiple crop species or cultivars may favour the evolution of generalist strains capable of providing consistent, albeit potentially smaller, benefits across a wider host range. Neither strategy is inherently superior, and the optimal approach will depend on whether the intended inoculant is designed for broad development or for a specific crop-production system. Similar considerations may apply to microbiome-based inoculants, where both host identity and host diversity could influence the communities selected during passaging.</p>
+<h3>Phenotypic trade-offs</h3>
+<p>A limitation of EE for the development of bacterial inoculants is the potential for phenotypic tradeoffs, in which an improvement in one trait important for an inoculant is correlated with a decrease in another trait. EE studies involving passaging with plants often result in the recovery of evolved isolates with increased biofilm formation but decreased motility, and vice versa. A commercial inoculant needs to have both high fitness in rich laboratory medium to produce the high biomass needed for commercial products while also having strong saprophytic competence (i.e., ability to grow/survive in soil). However, Kaminsky et al. (2025) observed that passaging Priestia megaterium in rich laboratory medium resulted in a reduction in saprophytic competence (i.e., ability to grow/survive in soil). Thus, EE studies targeting improvements in biomass accumulation during fermentation could risk producing inoculants that perish once applied to agricultural fields (Hemara et al., 2026).</p>
+<p>Additionally, improvements in a trait of interest may be beneficial at one stage of the inoculant production and application pipeline but harmful at another. One example is sporulating PGPR like many Bacillus strains. Unlike vegetative cells, spores are unlikely to display plant growth-promoting properties (Tao et al., 2025). Mutations that prevent sporulation in the field could improve the plant benefits provided by Bacillus inoculants, but sporulation is important for the commercialization of Bacillus as it extends shelf life. Therefore, EE studies focused on either increasing or decreasing the ability of Bacillus to sporulate are unlikely to lead to an overall improvement in the quality of Bacillus inoculants.</p>
+<p>Overall, we advocate for considering the entire inoculant life cycle and production pipeline when designing EE studies intended to improve commercial PGPR. Selection focused on a single trait may unintentionally reduce performance at other stages of production, storage, or plant growth-promotion. Evolved isolates should therefore be evaluated across a broad range of phenotypes spanning inoculant production, environmental persistence, rhizosphere competence, and host growth-promotion rather than being assessed solely on the focal trait targeted during passaging. By accounting for phenotypic trade-offs, EE can be used not only to maximize individual traits, but to optimize overall inoculant performance under realistic agricultural conditions (Figure 3).</p>
+<h3>CONCLUSIONS</h3>
+<p>The potential for PGPR to support sustainable agricultural practices makes understanding their ecology, evolution, and interactions within the rhizosphere increasingly important. As highlighted throughout this review, EE has emerged as a powerful tool for both illuminating the genetic basis of plant-beneficial traits and improving characteristics relevant to inoculant performance, including root colonization, abiotic stress tolerance, and host growth-promotion. Studies performed to date demonstrate that adaptive outcomes are highly dependent on experimental design, including the selective environment, evolutionary substrate, and methods used to assess evolved phenotypes. Consequently, EE not only provides insights into the mechanisms underlying PGPR adaptation but also offers a framework for developing improved bacterial inoculants.</p>
+<p>While EE has primarily been applied to a relatively small number of model PGPR, we encourage its broader application across the phylogenetically and functionally diverse microbes that inhabit agricultural systems. EE approaches applied to these novel systems may be particularly valuable for understudied organisms for which genetic tools remain limited. Future work should incorporate greater ecological complexity, evaluate both microbial and host performance, and account for potential phenotypic trade-offs to help bridge the gap between laboratory evolution experiments and field applications. With careful experimental design and clearly defined objectives, EE has the potential to become an important component of next-generation inoculant development and advancing more sustainable agriculture. adaptation across different selective environments. The figure summarizes common passaging methods used in plant growth-promoting rhizobacteria (PGPR) experimental evolution studies and illustrates examples of traits that may be targeted by the passaging regime itself. A) Serial passaging under laboratory conditions where bacteria are transferred between media. B) Passaging in soil, where bacteria experience a more complex abiotic environment. C) Hostassociated passaging, where bacteria are repeatedly transferred through a host plant and may experience ecological interactions with other microbes in addition to the host. Selected traits depicted in the diagram are those imposed by the passaging method. Additional experimental selective pressures can be incorporated into any of these methods, or the passaging method itself may serve as the experimental selective pressure of interest (e.g., the host). Alt text. Diagram showing three experimental evolution approaches arranged from simpler to more complex selective environments. The top panel depicts the serial transfer of bacteria through laboratory liquid media (stationary or shaking). The middle panel depicts bacteria being passaged through soil where bacterial cells are passaged as a soil sample or collected, washed, and grown up in liquid media before transfer to a new pot of soil. The bottom panel describes bacteria being passaged through a plant host. The plant host growth media can serve as the material transferred to the next cycle or bacterial cells can be washed off the plant and transferred instead. Arrows indicate repeated transfer of bacterial cells between passages. The figure highlights that different passaging methods expose microbes to different selective pressures and therefore the choice of method could lead to the selection of specific traits. Created with BioRender.com. Unlike most PGPR, rhizobia can be passaged through root nodules, allowing bacterial populations to be transferred via these specialized host organs. A) As plants complete their life cycle, nodules senesce, releasing rhizobial cells back into the soil where they contribute to the next generation of the bacterial population. B) All nodules can be collected or a subset of nodules displaying specific traits of interest can be harvested and the rhizobia within are used to inoculate the next host passage. By allowing the formation of and collection of nodules, the host imposes selection on the bacterial population in addition to any selection imposed by the passaging regime. Created with BioRender.com. Alt text. Two panel diagram illustrating experimental evolution passaging methods in the legumerhizobium symbiosis. In all methods, a legume plant forms root nodules containing rhizobia. In the top panel the plant shoot is cut, and the nodules senesce and release bacteria into the soil, where they contribute to the next generation.</p>
+<p>In the bottom panel, nodules are collected. Either all or a random selection of nodules can be collected (the nodules vary in traits), or nodules are selected with specific characteristics (ex. large and pink nodules). In both cases, rhizobia are extracted from the nodules and are used to inoculate the next passage of plants. Overall, the figure demonstrates how host plants impose selection on rhizobia populations, and how the researcher can impose selection through selective nodule harvesting. promoting rhizobacteria (PGPR) inoculant development. The flowchart outlines a practical Table 1. Summary of experimental evolution (EE) studies involving plant growthpromoting rhizobacteria (PGPR). 753 Evolutionary substrate and organism * Passaging strategy Selective environment Study Azotobacter vinelandii OP Subculturing of liquid culture. Shaking flasks with Burk medium and increasing concentrations of xylose and glucose. Starting with 20% xylose and 80% glucose and ending with 80% xylose and 20% glucose. (Millán et al., 2020) Bacillus subtilis DK1042 Colonized host seedling. A. thaliana Col-0 seedlings grown in static minimal salts nitrogen glycerol medium. (Blake et al., 2021) Mutagenized population of Bacillus siamensis A72 Bacterial cells were maintained in a bioreactor. Shaking Streptomyces Project medium 50 containing a gradient concentration of saline. (Gan et al., 2022) Bacillus subtilis DK1042 Colonized host seedling. A. thaliana Col-0, tomato Col-0, or cycling between both hosts grown in static minimal salts nitrogen glycerol medium. (Hu et al., 2023) Bacillus subtilis (4 strains) or Bacillus cereus (3 strains) Subculturing of liquid culture. Populations were grown in shaking marine medium and exposed to either a constant temperature of 37 °C, or an incremental ramping of temperature from 43 °C to 47 °C. (Hurtado-Bautista et al., 2024) Bacillus subtilis NCIB3610 Subculturing of liquid culture. Shaking lysogeny broth. (Leiman et al., 2014) Bacillus thuringiensis 407 Cry-Colonized host seedling. A. thaliana Col-0 seedlings grown in shaking minimal salts nitrogen glycerol medium. (Lin et al., 2021) Bacillus thuringiensis 407 Cry-Colonized nylon bead. A nylon bead floating in shaking EPS low nutrient medium. (Lin et al., 2022) Bacillus subtilis DK1042 Colonized host seedling. A. thaliana Col-0 seedlings grown in shaking minimal salts nitrogen glycerol medium. (Nordgaard et al., 2022) Bacillus subtilis NCIB 3610 Bacterial suspension obtained from sonicating tomato roots. Tomato seedling in shaking 1/2 Murashige and Skoog + 0.05% [vol/vol] glycerol medium with or without presence of Pseudomonas fluorescens WCS365. (Pomerleau et al., 2024) Mutagenized population of Bacillus boroniphilus A diverse population of Bacillus boroniphilus was subcultured. Shaking microcosms with TSB medium and increasing concentration of boron (from 55 mmol l -1 to 300 mmol l -1 ). (Şen et al., 2011) Bacillus velezensis SQR9 (GFP + CmR, chromosomally integrated) Bacterial cells dissociated from roots via vortexing with glass beads. Part of the suspension was used to inoculate a new host. Capsicum annuum var. conoides in vermiculite. (Wang et al., 2025) Burkholderia cenocepacia HI2424 Polystyrene beads with biofilm adhered cells were Shaking M9+l galactose medium with polystyrene beads. (Poltak and Cooper, 2011) transferred to a new culture tube. Burkholderia cenocepacia HI2424 Subculturing of liquid culture. M9 buffer containing 2% macerated A. cepa tissue (Ellis and Cooper, 2010)</p>
+<h3>Priestia megaterium</h3>
+<p>A subsample of soil was used to make a slurry, the slurry was plated on tryptic soy agar, next, 100 colonies were used to make a suspension to inoculate microcosms for the second passage. The same procedure was followed to create the cell suspension to inoculate the samples for liquid media passaging. In liquid media, cultures were subcultured.</p>
+<p>Microcosms containing sterile soil from one of three sites, each with a different vegetation type (corn crop, soybean crop, and a grassy field). A subset of these populations was subsequently passaged in shaking tryptic soy broth.</p>
+<p>(Kaminsky et al., 2025) Pseudomonas fluorescens SBW25-lacZ Liquid subculturing. Shaking minimal medium supplemented with glucose. (Bailey et al., 2012) Pseudomonas fluorescens SBW25-lacZ As described by Bailey et al. (2012). As described by Bailey et al. (2012). (Bailey et al., 2014) Co-cultures of Pseudomonas fluorescens SBW25 and SBW25ΔpanB Subculturing of liquid culture M9 salt solution supplemented with a high concentration of pantothenate and either one or multiple of the following carbon sources: acetic acid, fructose, glycerol, malic acid, glucose, ribose, serine, succinic acid (Barrett et al., 2005) Pseudomonas fluorescens SBW25 Liquid subculturing. Shaking microcosms with King&#x27;s B medium. (Callahan et al., 2014) Pseudomonas fluorescens SBW25 Liquid subculturing (mixing occurred before every passage). Static microcosms with King&#x27;s B medium. (Ferguson et al., 2013) Pseudomonas fluorescens SBW25 (GenR, chromosomally integrated) No passaging was conducted. Microcosms with commercial potting compost; with or without a potting compost community. (Gómez et al., 2022) Pseudomonas fluorescens SBW25 No passaging occurred. Shaking or static microcosms with King&#x27;s B medium. (Green et al., 2011) Pseudomonas fluorescens SBW25 No passaging occurred. Static microcosms with King&#x27;s B medium and either high or low oxygen conditions. (Koza et al., 2011) Pseudomonas bijieensis 2P24 (GFPuv + TetR, chromosomally integrated) Bacterial cells were dissociated from roots via vortexing. Part of the suspension was used to soak the seeds of a new host. Wheat genotype HST in carbon-free solid Murashige and Skoog medium. (Li et al., 2025) Pseudomonas protegens CHA0 (GFP + KanR, chromosomally integrated) Bacterial cells dissociated from roots using a TissueLyser II with glass beads. Cells were passed A. thaliana Col-0 grown under gnotobiotic conditions inside ECO2 boxes in carbon-free silver sand. (Li et al., 2021a) through a flow cytometer, and part of the suspension was used to inoculate the next host. Pseudomonas protegens CHA0 (GFP + KanR, chromosomally integrated) As described by Li et al. (2021a). As described by Li et al. (2021a). (Li et al., 2021b) Pseudomonas protegens CHA0 (GFP + KanR, chromosomally integrated) As described by Li et al. (2021a). As described by Li et al. (2021a). (Li et al., 2021c) Pseudomonas fluorescens SBW25 Subculturing of liquid culture. 96-well BIOLOG GN2 microplates supplemented with King&#x27;s medium B. 95 of the wells contained one of the following types of carbon sources: polymers (5), carbohydrates (28), esters (2), carboxylic acids (24), brominated chemicals (1), amides (3), amino acids (24), amines (3), alcohols (2), and phosphorylated chemicals (3). (MacLean et al., 2002) Pseudomonas fluorescens SBW25 or SBW25ΔpanB Clonal populations were initially used, and subsequently subcultured (homogenized before passaging). Static microcosms with King&#x27;s B medium. (Rainey and Travisano, 1998) Pseudomonas fluorescens SBW25: lacZ Unspecified Three shaking single-resource environments: minimal salt medium supplemented with glucose, mannose, or xylose. Two shaking multisource environments: minimal salt medium supplemented with glucose, mannose, and xylose or a spatially structured environment where the different carbon sources are separated and the bacterial population is randomly dispersed periodically. (Schick et al., 2015) Pseudomonas protegens Pf-5 Cells from the edge of the plate are collected, resuspended and used to inoculate the center of a new plate. Solid modified King&#x27;s B with 0.6% agar. (Song et al., 2016) Pseudomonas fluorescens SBW25 and/or Pseudomonas fluorescens SM-13 No passaging occurred. A partially saturated glass bead column drip-fed with King&#x27;s B medium. (Udall et al., 2015) Pseudomonas fluorescens SBW25 Liquid subculturing (mixing occurred before every passage).</p>
+<p>Static Biolog GN2 ® 96-well microplates with either constant or fluctuating environments in terms of the carbon substrate present in the microplates. (Venail et al., 2011) Sinorhizobium meliloti 1021 and WSM1022</p>
+<p>The entire pot from the previous passage, Medicago truncatula line 270, 267, 279,313, or 267 in river sand. (Batstone et al., 2020) including the soil and senesced nodules. Synthetic community of 101 Ensifer meliloti strains Diverse rhizobial community were initially added, nodules were left to senesce and remained in the same pot.</p>
+<p>Three consecutive selective environments: pots with sterile lownitrogen peat soil without a host or with one of two Medicago (A17 Jemalong or R108), shoots were cut to induce senescence, and seeds of either host were added to the pots. (Burghardt et al., 2019) Three population mixtures of different Rhizobium strains.</p>
+<p>Shoots were cut to induce senescence in conditions with a host. In the same pot, roots were removed and a new seed was added for conditions with a host. For conditions without a host, rhizobial community was left in the same microcosm.</p>
+<p>Microcosms with sterile soil supplemented with or without nitrogen. For one population, a treatment with or without a host (Trifolium hybridum) was included. For conditions with the host, each passage included time with the host (symbiosis phase) and without the host (free-living phase). (Doyle et al., 2026) Rhizobium etli CE3 or Sinorhizobium fredii NGR234 Rhizobia are extracted from nodules and used to inoculate a liquid culture. The liquid culture is subcultured to inoculate a new host.</p>
+<p>Alternating between Lotus japonicus (MG-20 or mutant har1) in CYG TM germination pouches and shaking modified arabinose gluconate media. (Quides et al., 2021) A population of Rhizobium leguminosarum compose d of 28 strains. Shoots were cut to induce senescence in conditions with a host. In the same pot, a new seed was added for conditions with a host. For conditions without a host, rhizobial community was left in the same microcosm.</p>
+<p>Mesocosm with a local soil mixture and wet or dry soil conditions, addition or no addition of nitrogen, and presence or absence of Trifolium repens L. Shaking minimal medium broth supplemented with 10% (v/v) of HEPES-MES broth and an increasing concentration of ACC deaminase from 0.5 mM ACC to 3.0mM. (Sarapat et al., 2020) Bacterial inoculant slurry made from organic farm soils.</p>
+<p>Pooled slurry of rhizosphere soil from select replicates.</p>
+<p>Microcosms of sterile soil with Brassica rapa. (Garcia et al., 2022) Slurry made from soils collected from a grassland.</p>
+<p>Rhizosphere soil was made into a slurry and mixed in sterile soil for the next passage.</p>
+<p>Microcosms of sterile potting soil with Arabidopsis thaliana Col-O or mutant rps, inoculated with or without Pseudomonas syringae pv tomato DC3000. (Liu et al., 2024) Slurry made from soils collected from a grassland. Slurry of rhizosphere soil.</p>
+<h3>Microcosms of sterile soil with</h3>
+<p>Arabidopsis thaliana Col-O or mutant pgr5.</p>
+<p>(Lu et al., 2018) Suspension made from tomato plant Leaves collected and sonicated to obtain a Microcosms with sterile soil and one of five Solanum lycopersicum genotypes (Morella et al., 2020)</p>
+<h3>BOXES Box 1. Terminology.</h3>
+<p>Adaptation: A heritable trait or genetic change that increases an organism&#x27;s fitness in a specific selective environment.</p>
+<p>Ancestor: The initial strain or population used to start an experimental evolution experiment, this is typically used as the reference for genetic and phenotypic analysis to identify changes in the evolved isolates.</p>
+<h3>Evolved isolate:</h3>
+<p>An isolate sampled from a population post-selection during experimental evolution; a descendant of the ancestral strain.</p>
+<p>Ecological sorting: Changes in community composition resulting from differential growth, survival, or persistence of taxa, without necessarily requiring genetic adaptation within taxa.</p>
+<h3>Evolutionary substrate: The biological entity undergoing evolution during an EE study.</h3>
+<p>Depending on the study, the evolutionary substrate may consist of a clonal strain, a mixed-strain population, a microbial community, or a host-associated microbiome.</p>
+<h3>Experimental evolution (EE) and adaptive laboratory evolution (ALE):</h3>
+<p>The passaging of populations under defined selective conditions across multiple generations to study or direct evolutionary change. Although EE is often associated with basic evolutionary research and ALE with biotechnology applications, the terms are frequently used interchangeably. We use the term experimental evolution to refer to both EE and ALE.</p>
+<h3>Founding population:</h3>
+<p>The initial population used to start the first passage of an experimental evolution experiment.</p>
+<p>Generalist: An organism capable of maintaining relatively high fitness across a broad range of hosts or environmental conditions.</p>
+<p>Isolate: A microbial strain obtained by culturing and isolating a single colony from a mixed sample.</p>
+<h3>Parallel evolution:</h3>
+<p>The independent emergence of similar phenotypic traits or genetic changes in replicate populations exposed to similar selection pressures.</p>
+<p>Phenotypic trade-off: Situations in which improvement in one trait is associated with a reduction in another trait due to physiological, genetic, or ecological constraints.</p>
+<p>Phyllosphere: The aboveground surface of a plant (leaves, stem, flowers, fruits, etc.) which typically includes the microbial community that inhabits it.</p>
+<p>Rhizosphere: The soil zone immediately surrounding a plant&#x27;s roots which is impacted by root activity. This zone is typically characterized by the presence of microbes, root exudates, and nutrients.</p>
+<p>Rhizosphere competence: The ability of a microbe to survive, proliferate, compete, and persist within the rhizosphere.</p>
+<h3>Selection:</h3>
+<p>The process by which selective pressures change the relative frequencies of genetic variants in a population over time.</p>
+<h3>Selective environment:</h3>
+<p>The abiotic and biotic conditions present during experimental evolution that shape which traits confer higher fitness (medium type, carbon source, host presence, salinity, temperature, competing microbes etc.).</p>
+<h3>Selective pressure:</h3>
+<p>An environmental factor (abiotic or biotic) that differentially affects survival or reproduction, driving selection.</p>
+<p>Specialist: An organism adapted to perform particularly well in a narrow range of hosts or environmental conditions, often at the expense of broader applicability.</p>
+<p>FUNDING Research in the GCD and RTD laboratories are funded by the Natural Sciences and Engineering Research Council of Canada (NSERC) through the Discovery Grants program (Grant Nos. RGPIN-2020-0700 and RGPIN-2023-05144). AMN was also supported by NSERC through the Canada Graduate Scholarship -Doctoral (CGS D) program. GCD and RTD also acknowledge funding by the &#x27;Bio-inoculants for the promotion of nutrient use efficiency and crop resiliency in Canadian agriculture&#x27; project funded by the Government of Canada through Genome Canada and Genome Prairie (CSAFS-ICT 19308) and the Government of Ontario through an Ontario Research Fund -Inter-disciplinary Challenge Teams (ORF-ICT) -Climate Action Genomics Initiative grant</p>
+<h3>CONFLICT OF INTEREST</h3>
+<p>No conflict of interest declared.</p>
+<p>AUTHOR CONTRIBUTIONS Conceptualization: AMN, GCd, RTD, TLH; Funding acquisition: GCd, RTD; Investigation: AMN, LJ, GCd, RTD, TLH; Project administration: GCd, RTD; Supervision: GCd, TLH; Visualization: AMN, TLH; Writing -original draft: AMN, LJ, GCd, RTD; Writing -review &amp; editing: AMN, LJ, GCd, RTD, TLH.</p>
+<p>.</p>
+<p>phyllospheres collected from multiple sites and fields.</p>
+<p>suspension of the phyllosphere microbial community. Suspension was then sprayed on new plants each passage (TGRC 2706 , TGRC 3472, TGRC 3343, TGRC 3342, or 2934).</p>
+<p>Bacterial communities from the rhizosphere of three grass species (Bromus sp., Andropogo n sp., and Eragrostis sp.) and from B. distachyon Bd3-1.</p>
+<p>Slurry of rhizosphere soil from select microcosms.</p>
+<p>Microcosms with sterile soil, Brachypodium distachyon Bd3-1, and a salt stress (sodium sulfate, Na 2 SO 4 , or aluminum sulfate, Al 2 (SO 4 ) 3 ). Salt concentrations were increased at every passage. (Mueller et al., 2021) Unsterilized soil from multiple sources, representing different ecosystems.</p>
+<h3>Slurry of loose soil from the host roots.</h3>
+<p>A. thaliana Col in 1:1 mixture of field soil: potting mix soil. (Panke-Buisse et al., 2015; 2024) Unsterilized soil from a single source.</p>
+<p>Soil from the microcosm.</p>
+<p>A. thaliana (Landsberg erecta) in soil microcosms. (Swenson et al., 2000) * Except for rhizobia which are all grouped together, studies are grouped by genus and listed in 754 alphabetical order by author.</p>
+<p>Primarily plant growth-promoting (PGPR) experimental evolution 755 (EE) studies are included; select non-PGPR studies appear when their methods are directly 756 applicable to EE of PGPR. Box 2. Interpreting evidence of adaptation in plant-microbe experimental evolution studies. 803 Traditional experimental evolution (EE) studies have often been conducted in relatively simple 804 environments that help to pinpoint evolutionary mechanisms. By contrast, plant-microbe EE 805 allows evolution to be studied in ecologically realistic settings where microbial populations 806 experience selection imposed by hosts, microbial neighbours, and heterogeneous environments. 807 Many plant-associated microbes transition between host-associated and free-living stages, 808 exposing them to multiple and potentially conflicting selective pressures. Because these systems 809 remain relatively tractable experimentally while capturing key ecological complexities, they 810 provide a useful bridge between simplified laboratory evolution studies and more complex host-811 associated microbiomes. The table below summarizes common observations in EE studies and 812 their potential adaptive and non-adaptive interpretations, as well as examples of follow-up 813 analyses that can strengthen evolutionary inference. In most cases, robust conclusions require 814 convergence of genomic, phenotypic, and ecological evidence rather than reliance on any single 815 observation. 816 817 Common observations and their interpretations: 818 Observation Adaptive interpretation Non-adaptive / alternative interpretation Useful follow-up analyses Unique genetic variant in a single evolved lineage Novel beneficial mutation specific to local selective conditions Neutral mutation; genetic drift; passenger mutation hitchhiking with selected variant; incomplete sampling of other lineages; lack of sequencing depth Measure fitness effects of the mutation; reconstruct the mutation in the ancestor; track allele frequency through time Same genetic variant observed in multiple replicate populations Evidence for parallel adaptation; repeated selection on the same genetic solution Standing genetic variation already present before the experiment; contamination; migration among populations; mutational hotspot Sequence the ancestral inoculum; compare independent replicate populations; assess evidence for contamination or migration Independent mutations affecting the same gene or pathway Selection repeatedly targeting the same function; constrained adaptive landscape Mutational hotspot; elevated local mutation rate; sequencing artefacts concentrated in difficult genomic regions Functional characterization of affected genes; mutation-rate analyses; verification with independent sequencing approaches Rapid increase in frequency or fixation of a variant Positive selection driving a selective sweep Genetic drift under strong bottlenecks; linkage to a beneficial mutation; founder effects Longitudinal allele-frequency tracking; fitness assays; estimate effective population size Same genetic change detected across distinct experimental treatments General adaptation to laboratory or experimental conditions rather than treatment-specific adaptation Shared ancestral polymorphism; crosstreatment contamination or migration; linked selection Include unevolved controls; compare fitness across treatments; sequence ancestral populations Acquisition, retention, or spread of plasmids/mobile genetic elements Horizontally acquired function confers fitness advantage; adaptive innovation Spread of selfish genetic elements; linkage to selected loci; elevated transfer rates independent of fitness effects Plasmid curing or transfer experiments; fitness measurements with and without the element Similar phenotype produced by Selection targets a shared function or Phenotypic plasticity; measurement artefacts; Reciprocal environment experiments; mutation different genetic changes phenotype despite multiple genetic routes environmentally induced convergence reconstruction; transcriptomic or physiological analyses Parallel phenotypic change across replicate populations Repeatable phenotypic response to shared selection Transgenerational effects; ecological sorting; experimental artefacts; environmental acclimation Common-garden assays; genomic sequencing; replication across independent experiments Increased abundance of a taxon in evolved communities Ecological selection favouring traits that improve community or host performance Initial abundance differences, stochastic community assembly, priority effects Time-series community profiling; synthetic community reconstruction; isolate-level fitness assays Improved plant performance following EE Evolution of hostbeneficial traits Changes in microbial abundance, altered community composition, environmental carryover effects Measure microbial fitness and host performance separately; inoculation experiments with ancestral and evolved strains/communities</p>
+<h3>Plant-microbe specific considerations</h3>
+<p>Although the patterns summarized above are broadly relevant across EE systems, several features of plant-microbe interactions can influence both evolutionary trajectories and the interpretation of experimental outcomes.</p>
+<p>• Host-mediated selection. Host specificity and discrimination traits (partner choice, sanctions) can amplify fitness differences among microbial genotypes. However, fitness estimates from a single environment or life-history stage may not reflect overall fitness across the microbial life cycle, for example, when strains that are successful colonizers perform poorly during free-living soil stages, or vice versa.</p>
+<p>• Population bottlenecks. Colonization and transmission bottlenecks reduce effective population size and can increase the influence of drift, particularly when relatively few cells successfully establish within new host tissues or nodules. Smaller population sizes make it difficult to distinguish stochastic from selective processes.</p>
+<p>• Environmental reservoirs. Soil, water, and phyllosphere reservoirs can maintain standing genetic variation, meaning apparently parallel responses may reflect selection on pre-existing variants rather than independently arising mutations during the experiment, particularly when environmental populations contribute to repeated host colonization events.</p>
+<p>• Community interactions. Evolutionary responses may be shaped by microbial competitors, mutualists, or antagonists, for example through competition for plant-derived resources or facilitation by community members, making indirect selection difficult to distinguish from direct host-mediated selection.</p>
+<p>• Horizontal gene transfer. Adaptive traits may spread through plasmids, mobile genetic elements, or recombination without corresponding spread of the original lineage, particularly for traits associated with symbiosis, nutrient acquisition, stress tolerance, or host colonization.</p>
+<p>• Spatial structure. Heterogeneous habitats (from bulk soil and rhizosphere to roots, nodules, and leaves) can promote local adaptation, maintain diversity, and generate evolutionary dynamics distinct from those expected in well-mixed systems.</p>
+<h3>References</h3>
+<p>Alexandre G. 2015. Chemotaxis control of transient cell aggregation. Journal of Bacteriology 197, 3230-3237.</p>
+<p>Alexandre G. 2025. Movement of bacteria in the soil and the rhizosphere. Applied and Environmental Microbiology 91, e0024625.</p>
+<p>Ansari FA, Ahmad I. 2019. Fluorescent Pseudomonas -FAP2 and Bacillus licheniformis interact positively in biofilm mode enhancing plant growth and photosynthetic attributes. Scientific Reports 9, 4547.</p>
+<p>Bacilio M, Moreno M, Lopez-Aguilar DR, Bashan Y. 2017. Scaling from the growth chamber to the greenhouse to the field: demonstration of diminishing effects of mitigation of salinity in peppers inoculated with plant growth-promoting bacterium and humic acids. Applied Soil Ecology 119, 327-338.</p>
+<p>Backer R, Rokem JS, Ilangumaran G, Lamont J, Praslickova D, Ricci E, Subramanian S, Smith DL. 2018. Plant growth-promoting rhizobacteria: context, mechanisms of action, and roadmap to commercialization of biostimulants for sustainable agriculture. Frontiers in Plant Science 9, 1473.</p>
+<p>Bailey SF, Hinz A, Kassen R. 2014. Adaptive synonymous mutations in an experimentally evolved Pseudomonas fluorescens population. Nature Communications 5, 4076.</p>
+<p>Bailey SF, Kassen R. 2012. Spatial structure of ecological opportunity drives adaptation in a bacterium. The American Naturalist 180, 270-283.</p>
+<p>Barahona E, Navazo A, Yousef-Coronado F, Aguirre de Cárcer D, Martínez-Granero F, Espinosa-Urgel M, Martín M, Rivilla R. 2010. Efficient rhizosphere colonization by Pseudomonas fluorescens f113 mutants unable to form biofilms on abiotic surfaces. Environmental Microbiology 12, 3185-3195.</p>
+<p>Barrett RDH, MacLean RC, Bell G. 2005. Experimental evolution of Pseudomonas fluorescens in simple and complex environments. The American Naturalist 166, 470-480.</p>
+<p>Barrick JE, Yu DS, Yoon SH, Jeong H, Oh TK, Schneider D, Lenski RE, Kim JF. 2009. Genome evolution and adaptation in a long-term experiment with Escherichia coli. Nature 461, 1243-1247.</p>
+<p>Bashan Y, de-Bashan LE, Prabhu SR, Hernandez J-P. 2014. Advances in plant growth- promoting bacterial inoculant technology: formulations and practical perspectives (1998-2013). Plant and Soil 378, 1-33.</p>
+<p>Batarseh TN, Koskella B. 2025. Distinguishing among evolutionary and ecological processes shaping microbiome dynamics. The ISME Journal 19, wraf107.</p>
+<p>Batstone RT, O&#x27;Brien AM, Harrison TL, Frederickson ME. 2020. Experimental evolution makes microbes more cooperative with their local host genotype. Science 370, 476-478.</p>
+<p>Bell TH, Percy S, Ahmadpanah H, Ye R, Blakney A, Reardon K, King WL. 2025. Exploring diverse approaches to iterative microbiome passaging in soil and plant systems. Phytobiomes Journal 9, 359-368.</p>
+<p>Bhattacharyya A, Mavrodi O, Bhowmik N, Weller D, Thomashow L, Mavrodi D. 2023. Bacterial biofilms as an essential component of rhizosphere plant-microbe interactions. Methods in Microbiology 53, 3-48.</p>
+<p>Blake C, Nordgaard M, Maróti G, Kovács ÁT. 2021. Diversification of Bacillus subtilis during experimental evolution on Arabidopsis thaliana and the complementarity in root colonization of evolved subpopulations. Environmental Microbiology 23, 6122-6136.</p>
+<p>Borriss R. 2011. Use of plant-associated Bacillus strains as biofertilizers and biocontrol agents in agriculture. In: Maheshwari DK, eds. Bacteria in Agrobiology: Plant Growth Responses. Berlin, Heidelberg: Springer.</p>
+<p>Burghardt LT, Epstein B, Guhlin J, Nelson MS, Taylor MR, Young ND, Sadowsky MJ, Tiffin P. 2018. Select and resequence reveals relative fitness of bacteria in symbiotic and free- living environments. Proceedings of the National Academy of Sciences of the United States of America 115, 2425-2430.</p>
+<p>Burghardt LT, Epstein B, Tiffin P. 2019. Legacy of prior host and soil selection on rhizobial fitness in planta. Evolution 73, 2013-2023.</p>
+<p>Callahan BJ, Fukami T, Fisher DS. 2014. Rapid evolution of adaptive niche construction in experimental microbial populations. Evolution 68, 3307-3316.</p>
+<p>Carracedo Lorenzo Z, Rizaludin MS, Wang J, et al. 2026. Pseudomonas volatiles shape the root transcriptome and microbiome to promote plant growth under drought. New Phytologist 251, 405-423.</p>
+<p>Cavassim MIA, Andersen SU, Bataillon T, Schierup MH. 2021. Recombination facilitates adaptive evolution in rhizobial soil bacteria. Molecular Biology and Evolution 38, 5480-5490.</p>
+<p>Cavassim MIA, Moeskjær S, Moslemi C, Fields B, Bachmann A, Vilhjálmsson BJ, Schierup MH, W. Young JP, Andersen SU. 2020. Symbiosis genes show a unique pattern of introgression and selection within a Rhizobium leguminosarum species complex. Microbial Genomics 6, e000351.</p>
+<p>Chatterjee P, Samaddar S, Anandham R, Kang Y, Kim K, Selvakumar G, Sa T. 2017. Beneficial soil bacterium Pseudomonas frederiksbergensis OS261 augments salt tolerance and promotes red pepper plant growth. Frontiers in Plant Science 8, 705.</p>
+<p>Chu TN, Tran BTH, Van Bui L, Hoang MTT. 2019. Plant growth-promoting rhizobacterium Pseudomonas PS01 induces salt tolerance in Arabidopsis thaliana. BMC Research Notes 12, 11. Declerck L, Bouchon F, Demeester W, Guidi C, De Mey M. 2026. Accelerated adaptive laboratory evolution: a tool for evolutionary biotechnology. Biotechnology Advances 86, 108741. Doin de Moura GG, Remigi P, Masson-Boivin C, Capela D. 2020. Experimental evolution of legume symbionts: what have we learnt? Genes 11, 339.</p>
+<p>Dong H, Wang Y, Di Y, et al. 2024. Plant growth-promoting rhizobacteria Pseudomonas aeruginosa HG28-5 improves salt tolerance by regulating Na+/K+ homeostasis and ABA signaling pathway in tomato. Microbiological Research 283, 127707.</p>
+<p>Doyle RT, Su X, Gallick C, Blaszynski M, Perry E, Griesbaum K, Oyetayo OO, Vereau Gorbitz D, Lau JA, Heath KD. 2026. Negative frequency-dependent selection maintains partner quality variation in a keystone nutritional mutualism. [Prepint]. bioRxiv, doi: 10.64898/2026.02.17.706392.</p>
+<p>Dragosits M, Mattanovich D. 2013. Adaptive laboratory evolution -principles and applications for biotechnology. Microbial Cell Factories 12, 64.</p>
+<p>Ellis CN, Cooper VS. 2010. Experimental adaptation of Burkholderia cenocepacia to onion medium reduces host range. Applied and Environmental Microbiology 76, 2387-2396.</p>
+<p>Erisman JW, Sutton MA, Galloway J, Klimont Z, Winiwarter W. 2008. How a century of ammonia synthesis changed the world. Nature Geoscience 1, 636-639.</p>
+<p>Ferguson GC, Bertels F, Rainey PB. 2013. Adaptive divergence in experimental populations of Pseudomonas fluorescens. V. Insight into the niche specialist fuzzy spreader compels revision of the model Pseudomonas radiation. Genetics 195, 1319-1335.</p>
+<p>Flemming H-C, Wingender J. 2010. The biofilm matrix. Nature Reviews Microbiology 8, 623- 633.</p>
+<p>Gan Y, Bai M, Lin X, Liu K, Huang B, Jiang X, Liu Y, Gao C. 2022. Improvement of macrolactins production by the genetic adaptation of Bacillus siamensis A72 to saline stress via adaptive laboratory evolution. Microbial Cell Factories 21, 147.</p>
+<p>Garcia J, Gannett M, Wei L, Cheng L, Hu S, Sparks J, Giovannoni J, Kao-Kniffin J. 2022. Selection pressure on the rhizosphere microbiome can alter nitrogen use efficiency and seed yield in Brassica rapa. Communications Biology 5, 959.</p>
+<p>Ginnan NA, Custódio V, Gopaulchan D, Ford N, Salas-González I, Jones DH, Wells DM, Moreno Â, Castrillo G, Wagner MR. 2025. Precipitation legacy effects on soil microbiota facilitate adaptive drought responses in plants. Nature Microbiology 10, 2823-2844.</p>
+<p>Gómez P, Hall AR, Paterson S, Buckling A. 2022. Rapid decline of adaptation of Pseudomonas fluorescens to soil biotic environment. Biology Letters 18, 20210593.</p>
+<p>Granada Agudelo M, Ruiz B, Capela D, Remigi P. 2023. The role of microbial interactions on rhizobial fitness. Frontiers in Plant Science 14, 1277262.</p>
+<p>Green JH, Koza A, Moshynets O, Pajor R, Ritchie MR, Spiers AJ. 2011. Evolution in a test tube: rise of the Wrinkly Spreaders. Journal of Biological Education 45, 54-59.</p>
+<p>Haas D, Défago G. 2005. Biological control of soil-borne pathogens by fluorescent pseudomonads. Nature Reviews Microbiology 3, 307-319.</p>
+<p>Haque MM, Mosharaf MK, Khatun M, et al. 2020. Biofilm producing rhizobacteria with multiple plant growth-promoting traits promote growth of tomato under water-deficit stress. Frontiers in Microbiology 11, 542053.</p>
+<p>Haskett TL, Tkacz A, Poole PS. 2021. Engineering rhizobacteria for sustainable agriculture. The ISME Journal 15, 949-964.</p>
+<p>Hemara LM, Doyle RT, diCenzo GC, Bakker MG, Hopkins KR, Lee J, Oresnik IJ, Bell TH. 2026. Fit for purpose: evaluation and evolution of agricultural bioinoculants across production landscapes. ISME Communications, ycag190.</p>
+<p>Hu G, Wang Y, Blake C, Nordgaard M, Liu X, Wang B, Kovács ÁT. 2023. Parallel genetic adaptation of Bacillus subtilis to different plant species. Microbial Genomics 9, 001064. Hurtado-Bautista E, Islas-Robles A, Moreno-Hagelsieb G, Olmedo-Alvarez G. 2024. Thermal plasticity and evolutionary constraints in Bacillus: implications for climate change adaptation. Biology 13, 1088.</p>
+<p>Ilangumaran G, Smith DL. 2017. Plant growth promoting rhizobacteria in amelioration of salinity stress: a systems biology perspective. Frontiers in Plant Science 8, 1768.</p>
+<p>Ippolito I, Sidhu HS, Cacchione E, Colangelo C, Slater GF, Doyle RT. 2026. Crop-specific and amendment-dependent impacts of organic contaminants of concern on plant performance and bacterial microbiomes. Phytobiomes Journal, doi: 10.1094/PBIOMES-01-26-0006-R. Kaleh AM, Singh P, Mazumdar P, Wong GR, Chua KO, Harikrishna JA. 2023. A halotolerant plant growth promoting consortium of Bacillus sp. RB3 and Pseudomonas sp. EB3 primes banana, Musa acuminata cv. Berangan, against salinity and Foc-TR4 stresses. Current Plant Biology 35-36, 100294.</p>
+<p>Kaminsky LM, Burghardt L, Bell TH. 2025. Evolving a plant-beneficial bacterium in soil vs. nutrient-rich liquid culture has contrasting effects on in-soil fitness. Applied and Environmental Microbiology 91, e0208524.</p>
+<p>Kaminsky LM, Trexler RV, Malik RJ, Hockett KL, Bell TH. 2019. The inherent conflicts in developing soil microbial inoculants. Trends in Biotechnology 37, 140-151.</p>
+<p>Kennedy AC, Smith KL. 1995. Soil microbial diversity and the sustainability of agricultural soils. Plant and Soil 170, 75-86.</p>
+<p>Kiprotich K, Muema E, Wekesa C, Ndombi T, Muoma J, Omayio D, Ochieno D, Motsi H, Mncedi S, Tarus J. 2025. Unveiling the roles, mechanisms and prospects of soil microbial communities in sustainable agriculture. Discover Soil 2, 10.</p>
+<p>Knights HE, Jorrin B, Haskett TL, Poole PS. 2021. Deciphering bacterial mechanisms of root colonization. Environmental Microbiology Reports 13, 428-444.</p>
+<p>Koza A, Moshynets O, Otten W, Spiers AJ. 2011. Environmental modification and niche construction: developing O2 gradients drive the evolution of the wrinkly spreader. The ISME Journal 5, 665-673.</p>
+<p>Lau JA, Lennon JT. 2012. Rapid responses of soil microorganisms improve plant fitness in novel environments. Proceedings of the National Academy of Sciences of the United States of America 109, 14058-14062.</p>
+<p>Leiman SA, Arboleda LC, Spina JS, McLoon AL. 2014. SinR is a mutational target for fine- tuning biofilm formation in laboratory-evolved strains of Bacillus subtilis. BMC Microbiology 14, 301.</p>
+<p>Lenski RE. 2023. Revisiting the design of the long-term evolution experiment with Escherichia coli. Journal of Molecular Evolution 91, 241-253.</p>
+<p>Lenski RE, Rose MR, Simpson SC, Tadler SC. 1991. Long-term experimental evolution in Escherichia coli. I. adaptation and divergence during 2,000 generations. The American Naturalist 138, 1315-1341.</p>
+<p>Li E, de Jonge R, Liu C, Jiang H, Friman V-P, Pieterse CMJ, Bakker PAHM, Jousset A. 2021a. Rapid evolution of bacterial mutualism in the plant rhizosphere. Nature Communications 12, 3829.</p>
+<p>Li E, Ryo M, Kowalchuk GA, Bakker PAHM, Jousset A. 2021b. Rapid evolution of trait correlation networks during bacterial adaptation to the rhizosphere. Evolution 75, 1218-1229.</p>
+<p>Li E, Zhang H, Jiang H, Pieterse CMJ, Jousset A, Bakker PAHM, de Jonge R. 2021c. Experimental-evolution-driven identification of Arabidopsis rhizosphere competence genes in Pseudomonas protegens. mBio 12, e0092721.</p>
+<p>Li J, Zhang Y, Jiang W, Zhang L-Q. 2025. Experimental evolution of plant rhizobacteria reveals emerging adaptive mutations. mBio 16, e0102325.</p>
+<p>Lin Y, Alstrup M, Pang JKY, Maróti G, Er-Rafik M, Tourasse N, Økstad OA, Kovács ÁT. 2021. Adaptation of Bacillus thuringiensis to plant colonization affects differentiation and toxicity. mSystems 6, e0086421.</p>
+<p>Lin Y, Xu X, Maróti G, Strube ML, Kovács ÁT. 2022. Adaptation and phenotypic diversification of Bacillus thuringiensis biofilm are accompanied by fuzzy spreader morphotypes. npj Biofilms and Microbiomes 8, 27.</p>
+<p>Liu Y, Xu Z, Chen L, et al. 2023. Root colonization by beneficial rhizobacteria. FEMS Microbiology Reviews 48, fuad066.</p>
+<p>Liu Q, Zhu J, Sun M, Song L, Ke M, Ni Y, Fu Z, Qian H, Lu T. 2024. Multigenerational adaptation can enhance the pathogen resistance of plants via changes in rhizosphere microbial community assembly. Journal of Agricultural and Food Chemistry 72, 14581-14591.</p>
+<p>Lobell DB, Schlenker W, Costa-Roberts J. 2011. Climate trends and global crop production since 1980. Science 333, 616-620.</p>
+<p>Lu T, Ke M, Lavoie M, et al. 2018. Rhizosphere microorganisms can influence the timing of plant flowering. Microbiome 6, 231.</p>
+<p>MacLean RC, and Bell G. 2002. Experimental Adaptive Radiation in Pseudomonas. The American Naturalist 160, 569-581.</p>
+<p>McDonald MJ. 2019. Microbial experimental evolution -a proving ground for evolutionary theory and a tool for discovery. EMBO Reports 20, e46992.</p>
+<p>Melnyk AH, Wong A, Kassen R. 2015. The fitness costs of antibiotic resistance mutations. Evolutionary Applications 8, 273-283.</p>
+<p>Mendoza-Suárez MA, Geddes BA, Sánchez-Cañizares C, Ramírez-González RH, Kirchhelle C, Jorrin B, Poole PS. 2020. Optimizing Rhizobium-legume symbioses by simultaneous measurement of rhizobial competitiveness and N2 fixation in nodules. Proceedings of the National Academy of Sciences of the United States of America 117, 9822-9831.</p>
+<p>Millán C, Peña C, Flores C, Espín G, Galindo E, Castillo T. 2020. Improving glucose and xylose assimilation in Azotobacter vinelandii by adaptive laboratory evolution. World Journal of Microbiology and Biotechnology 36, 46.</p>
+<p>Morella NM, Weng FC-H, Joubert PM, Metcalf CJE, Lindow S, Koskella B. 2020. Successive passaging of a plant-associated microbiome reveals robust habitat and host genotype- dependent selection. Proceedings of the National Academy of Sciences 117, 1148-1159.</p>
+<p>Mueller UG, Juenger TE, Kardish MR, Carlson AL, Burns KM, Edwards JA, Smith CC, Fang C-C, Des Marais DL. 2021. Artificial selection on microbiomes to breed microbiomes that confer salt tolerance to plants. mSystems 6, e0112521.</p>
+<p>Nishu SD, No JH, Lee TK. 2022. Transcriptional response and plant growth promoting activity of Pseudomonas fluorescens DR397 under drought stress conditions. Microbiology Spectrum 10, e0097922.</p>
+<p>Nordgaard M, Blake C, Maróti G, Hu G, Wang Y, Strube ML, Kovács ÁT. 2022. Experimental evolution of Bacillus subtilis on Arabidopsis thaliana roots reveals fast adaptation and improved root colonization. iScience 25, 104406.</p>
+<p>Oldroyd GED. 2013. Speak, friend, and enter: signalling systems that promote beneficial symbiotic associations in plants. Nature Reviews Microbiology 11, 252-263.</p>
+<p>Orozco-Mosqueda Ma del C, Glick BR, Santoyo G. 2020. ACC deaminase in plant growth- promoting bacteria (PGPB): an efficient mechanism to counter salt stress in crops. Microbiological Research 235, 126439.</p>
+<p>Pandey S, Gupta S. 2020. Evaluation of Pseudomonas sp. for its multifarious plant growth promoting potential and its ability to alleviate biotic and abiotic stress in tomato (Solanum lycopersicum) plants. Scientific Reports 10, 20951.</p>
+<p>Panke-Buisse K, Poole AC, Goodrich JK, Ley RE, Kao-Kniffin J. 2015. Selection on soil microbiomes reveals reproducible impacts on plant function. The ISME Journal 9, 980-989.</p>
+<p>Poltak SR, Cooper VS. 2011. Ecological succession in long-term experimentally evolved biofilms produces synergistic communities. The ISME Journal 5, 369-378.</p>
+<p>Pomerleau M, Charron-Lamoureux V, Léonard L, Grenier F, Rodrigue S, Beauregard PB. 2024. Adaptive laboratory evolution reveals regulators involved in repressing biofilm development as key players in Bacillus subtilis root colonization. mSystems 9, e0084323</p>
+<p>Prashar P, Kapoor N, Sachdeva S. 2013. Biocontrol of Plant Pathogens Using Plant Growth Promoting Bacteria. In: Lichtfouse E, eds. Sustainable Agriculture Reviews, vol. 12. Dordrecht: Springer.</p>
+<p>Quides KW, Atamian HS. 2021. A microbiome engineering framework to evaluate rhizobial symbionts of legumes. Plant and Soil 463, 631-642.</p>
+<p>Quides KW, Weisberg AJ, Trinh J, Salaheldine F, Cardenas P, Lee H-H, Jariwala R, Chang JH, Sachs JL. 2021. Experimental evolution can enhance benefits of rhizobia to novel legume hosts. Proceedings. Biological Sciences 288, 20210812.</p>
+<p>Rainey PB, Travisano M. 1998. Adaptive radiation in a heterogeneous environment. Nature 394, 69-72.</p>
+<p>Ricks KD, Schwarz C, Blaszynski M, Gonzalez D, Lau JA, Heath KD, Yannarell AC. 2026. Mutualisms as engines for rapid adaptation: Rhizobium evolution facilitates plant drought resistance. BioRxiv doi: 10.64898/2026.07.14.738479. [Preprint].</p>
+<p>Ros MBH, Koopmans GF, van Groenigen KJ, Abalos D, Oenema O, Vos HMJ, van</p>
+<p>Groenigen JW. 2020. Towards optimal use of phosphorus fertiliser. Scientific Reports 10, 17804. Roy S, Liu W, Nandety RS, Crook A, Mysore KS, Pislariu CI, Frugoli J, Dickstein R, Udvardi MK. 2020. Celebrating 20 years of genetic discoveries in legume nodulation and symbiotic nitrogen fixation. The Plant Cell 32, 15-41.</p>
+<p>Sachs JL, Russell JE, Hollowell AC. 2011. Evolutionary instability of symbiotic function in Bradyrhizobium japonicum. PLoS ONE 6, e26370.</p>
+<p>Sanchis V. 2011. From microbial sprays to insect-resistant transgenic plants: history of the biospesticide Bacillus thuringiensis. A review. Agronomy for Sustainable Development 31, 217- 231. Sandberg TE, Salazar MJ, Weng LL, Palsson BO, Feist AM. 2019. The emergence of adaptive laboratory evolution as an efficient tool for biological discovery and industrial biotechnology. Metabolic Engineering 56, 1-16.</p>
+<p>Sandhya V, SK. Z. A, Grover M, Reddy G, Venkateswarlu B. 2009. Alleviation of drought stress effects in sunflower seedlings by the exopolysaccharides producing Pseudomonas putida strain GAP-P45. Biology and Fertility of Soils 46, 17-26.</p>
+<p>Sarapat S, Songwattana P, Longtonglang A, Umnajkitikorn K, Girdthai T, Tittabutr P, Boonkerd N, Teaumroong N. 2020. Effects of increased 1-aminocyclopropane-1-carboxylate (ACC) deaminase activity in Bradyrhizobium sp. SUTN9-2 on mung bean symbiosis under water deficit conditions. Microbes and environments 35, ME20024.</p>
+<p>Schick A, Bailey SF, Kassen R. 2015. Evolution of fitness trade-offs in locally adapted populations of Pseudomonas fluorescens. The American Naturalist 186, S48-S59.</p>
+<p>Şen M, Yılmaz Ü, Baysal A, Akman S, Çakar ZP. 2011. In vivo evolutionary engineering of a boron-resistant bacterium: Bacillus boroniphilus. Antonie van Leeuwenhoek 99, 825-835.</p>
+<p>Shah A, Nazari M, Antar M, Msimbira LA, Naamala J, Lyu D, Rabileh M, Zajonc J, Smith DL. 2021. PGPR in agriculture: a sustainable approach to increasing climate change resilience. Frontiers in Sustainable Food Systems 5, 667546.</p>
+<p>Singh S, Shyu DJH, Singh S, Shyu DJH. 2024. Perspective on utilization of Bacillus species as plant probiotics for different crops in adverse conditions. AIMS Microbiology 10, 220-238.</p>
+<p>Smyth EM, McCarthy J, Nevin R, Khan MR, Dow JM, O&#x27;Gara F, Doohan FM. 2011. In vitro analyses are not reliable predictors of the plant growth promotion capability of bacteria; a Pseudomonas fluorescens strain that promotes the growth and yield of wheat. Journal of Applied Microbiology 111, 683-692.</p>
+<p>Song C, Kidarsa TA, van de Mortel JE, Loper JE, Raaijmakers JM. 2016. Living on the edge: emergence of spontaneous gac mutations in Pseudomonas protegens during swarming motility. Environmental Microbiology 18, 3453-3465.</p>
+<p>Song Q, Song X, Deng X. 2026. Pseudomonas chlororaphis A54 enhances drought tolerance in Pinus sylvestris var. mongolica through coordinated plant physiological, rhizosphere microbial, and soil functional responses. Plants 15, 1503.</p>
+<p>Sun W, Shahrajabian MH, Soleymani A. 2024. The roles of plant-growth-promoting rhizobacteria (PGPR)-based biostimulants for agricultural production systems. Plants 13, 613.</p>
+<p>Swenson W, Wilson DS, Elias R. 2000. Artificial ecosystem selection. Proceedings of the National Academy of Sciences of the United States of America 97, 9110-9114.</p>
+<p>Tao L, Sun X, Beauregard PB, et al. 2025. Amino acids from root exudates induce Bacillus spore germination to enhance root colonisation and plant growth promotion. Microbial Biotechnology 18, e70172.</p>
+<p>Tilman D, Balzer C, Hill J, Befort BL. 2011. Global food demand and the sustainable intensification of agriculture. Proceedings of the National Academy of Sciences of the United States of America 108, 20260-20264.</p>
+<p>Tsotetsi T, Nephali L, Malebe M, Tugizimana F. 2022. Bacillus for plant growth promotion and stress resilience: what have we learned? Plants 11, 2482.</p>
+<p>Udall YC, Deeni Y, Hapca SM, Raikes D, Spiers AJ. 2015. The evolution of biofilm-forming wrinkly spreaders in static microcosms and drip-fed columns selects for subtle differences in wrinkleality and fitness. FEMS Microbiology Ecology 91, fiv057.</p>
+<p>Venail PA, Kaltz O, Olivieri I, Pommier T, Mouquet N. 2011. Diversification in temporally heterogeneous environments: effect of the grain in experimental bacterial populations. Journal of Evolutionary Biology 24, 2485-2495.</p>
+<p>Wang Z, Zhao Y, Shao J, et al. 2025. Rhizosphere domestication enhances root colonization and plant growth promotion performance of Bacillus velezensis SQR9. Frontiers in Microbiology 16, 1638130.</p>
+<p>Yuan J, Li B, Zhang N, Waseem R, Shen Q, Huang Q. 2012. Production of bacillomycin-and macrolactin-type antibiotics by Bacillus amyloliquefaciens NJN-6 for suppressing soilborne plant pathogens. Journal of Agricultural and Food Chemistry 60, 2976-2981.</p>
+<p>Yuan J, Zhao M, Li R, Huang Q, Rensing C, Raza W, Shen Q. 2016. Antibacterial compounds-macrolactin alters the soil bacterial community and abundance of the gene encoding PKS. Frontiers in Microbiology 7, 1904.</p>
+<p>Zahir ZA, Munir A, Asghar HN, Shaharoona B, Arshad M. 2008. Effectiveness of rhizobacteria containing ACC deaminase for growth promotion of peas (Pisum sativum) under drought conditions. Journal of Microbiology and Biotechnology 18, 958-963.</p>
+<p>Figure 1. Passaging methods used in experimental evolution studies examining microbial</p>
+<p>Figure 2. Experimental evolution passaging methods in the legume-rhizobium symbiosis.</p>
+<p>Figure 3. A framework for incorporating experimental evolution into plant growth-</p>
+<p>Figure 2. Experimental evolution passaging methods in the legume-rhizobium symbiosis. Unlike most PGPR, rhizobia can be passaged through root nodules, allowing bacterial populations to be transferred via these specialized host organs. A) As plants complete their life cycle, nodules senesce, releasing rhizobial cells back into the soil where they contribute to the next generation of the bacterial population. B) All nodules can be collected or a subset of nodules displaying specific traits of interest can be harvested and the rhizobia within are used to inoculate the next host passage. By allowing the formation of and collection of nodules, the host imposes selection on the bacterial population in addition to any selection imposed by the passaging regime. Created with BioRender.com. Alt text. Two panel diagram illustrating experimental evolution passaging methods in the legumerhizobium symbiosis. In all methods, a legume plant forms root nodules containing rhizobia. In</p>
+<p>Figure 3. A framework for incorporating experimental evolution into plant growthpromoting rhizobacteria (PGPR) inoculant development. The flowchart outlines a practical workflow for using experimental evolution to generate, evaluate, and optimize PGPR for agricultural applications. Major steps include: (1) selection of PGPR strain(s); (2) identification of target phenotypes; (3) design of the selective environment; (4) selection of passaging and bottleneck strategies; (5) isolation and archiving of evolved isolates; (6) genomic characterization; (7) phenotypic validation of evolved isolates and candidate mutants; (8) evaluation of potential trade-offs affecting inoculant performance; and (9) incorporation of evolved strains into inoculant development pipelines. Alt text. Flowchart illustrating a proposed workflow for developing plant growth-promoting rhizobacterial (PGPR) inoculants through experimental evolution. Nine major stages are</p>
+<p>Figure 1. Passaging methods used in experimental evolution studies examining microbial adaptation across different selective environments. The figure summarizes common passaging methods used in plant growth-promoting rhizobacteria (PGPR) experimental evolution studies and illustrates examples of traits that may be targeted by the passaging regime itself. A) Serial passaging under laboratory conditions where bacteria are transferred between media. B) Passaging in soil, where bacteria experience a more complex abiotic environment. C) Hostassociated passaging, where bacteria are repeatedly transferred through a host plant and may experience ecological interactions with other microbes in addition to the host. Selected traits depicted in the diagram are those imposed by the passaging method. Additional experimental selective pressures can be incorporated into any of these methods, or the passaging method itself may serve as the experimental selective pressure of interest (e.g., the host).</p>
+<p>Alt text. Diagram showing three experimental evolution approaches arranged from simpler to more complex selective environments. The top panel depicts the serial transfer of bacteria through laboratory liquid media (stationary or shaking). The middle panel depicts bacteria being passaged through soil where bacterial cells are passaged as a soil sample or collected, washed, and grown up in liquid media before transfer to a new pot of soil. The bottom panel describes bacteria being passaged through a plant host. The plant host growth media can serve as the material transferred to the next cycle or bacterial cells can be washed off the plant and transferred instead. Arrows indicate repeated transfer of bacterial cells between passages. The figure highlights that different passaging methods expose microbes to different selective pressures and therefore the choice of method could lead to the selection of specific traits. Created with BioRender.com. connected by arrows sequentially: selection of PGPR strain(s), selection of target phenotypes, design of the selection environment, choice of passaging and bottleneck methods, isolation and archiving of evolved isolates or populations, genomic characterization, phenotypic validation, evaluation of trade-offs affecting inoculant performance, and application of the results to inoculant development. Supplemental boxes provide examples of considerations at each stage.</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
