@@ -1859,30 +1859,30 @@
    "findings": [
     {
      "file": "TraitAssignmentForPrediction.R",
-     "outcome": "errored",
-     "reason": "other",
-     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
      "missing_files": "bhi_trait_database.xlsx, allspecialists.csv, uq_data_150223.csv, all_predicted_communities_06_11_25.csv"
     },
     {
      "file": "TraitAssignment.R",
-     "outcome": "errored",
-     "reason": "other",
-     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
      "missing_files": "bhi_trait_database.xlsx, allspecialists.csv, uq_data_150223.csv, om_chosen_dataset.csv"
     },
     {
      "file": "SEW_old_vs_new_comparison.R",
-     "outcome": "errored",
-     "reason": "other",
-     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
      "missing_files": null
     },
     {
      "file": "Krippendorf_analysis.R",
      "outcome": "errored",
-     "reason": "other",
-     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
+     "reason": "file",
+     "message": "Error: ! 'Inter_Rater_Data/All_kripp_data.csv' does not exist in current working directory: '/sandbox/inter rater reliability/inter-rater analyses'.",
      "missing_files": "all_kripp_data.csv"
     },
     {
@@ -2013,16 +2013,16 @@
     },
     {
      "file": "ECW_ws_Metric.R",
-     "outcome": "errored",
-     "reason": "other",
-     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
      "missing_files": "tree_dummy.csv, nectar_dummy.csv"
     },
     {
      "file": "ECHW_Metric_consistency.R",
-     "outcome": "errored",
-     "reason": "other",
-     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
      "missing_files": null
     },
     {
@@ -2035,15 +2035,15 @@
     {
      "file": "ETSW_Metric.R",
      "outcome": "errored",
-     "reason": "other",
-     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
+     "reason": "file",
+     "message": "Error: ! 'R:/TEAMBCCM-A10940/BCCM_DATA_AND_ANALYSIS/2_Expert_Elicitation/Code/ETSW/consistentised/small_dummy.csv' does not exist.",
      "missing_files": "small_dummy.csv, tree_dummy.csv, shrub_dummy.csv"
     },
     {
      "file": "EWF Metric_round_4.R",
-     "outcome": "timed_out",
-     "reason": "time",
-     "message": "timed out after 300s",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in check_stanfit(stanfit) : Invalid stanfit object produced please report bug Error in rstan::summary(stanfit, probs = probs, digits = 10)$summary : $ operator is invalid for atomic vectors",
      "missing_files": "small_dummy.csv, tree_dummy.csv, shrub_dummy.csv, fruit_dummy.csv"
     },
     {
@@ -2063,15 +2063,15 @@
     {
      "file": "MMH_Metric_29_6_26.R",
      "outcome": "errored",
-     "reason": "other",
-     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
+     "reason": "file",
+     "message": "Error: ! 'R:/TEAMBCCM-A10940/BCCM_DATA_AND_ANALYSIS/2_Expert_Elicitation/Code/MMH/Round_4_analysis/small_dummy.csv' does not exist.",
      "missing_files": "small_dummy.csv"
     },
     {
      "file": "MULGA_analysis.R",
      "outcome": "errored",
-     "reason": "other",
-     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
+     "reason": "file",
+     "message": "Error: ! 'R:/TEAMBCCM-A10940/BCCM_DATA_AND_ANALYSIS/2_Expert_Elicitation/Code/MUL/Round_4_Analysis/GFINT_dummy.csv' does not exist.",
      "missing_files": "gfint_dummy.csv, tint_dummy.csv"
     },
     {
@@ -2083,9 +2083,9 @@
     },
     {
      "file": "NTCFMT_metric.R",
-     "outcome": "errored",
-     "reason": "other",
-     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 51s",
      "missing_files": "dummy_diet.csv"
     },
     {
@@ -2111,9 +2111,9 @@
     },
     {
      "file": "SM_Metric_consistent.R",
-     "outcome": "errored",
-     "reason": "other",
-     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
      "missing_files": "dummy_mallee.csv"
     },
     {
@@ -2132,16 +2132,16 @@
     },
     {
      "file": "TD_Condition_Metric_r4.R",
-     "outcome": "errored",
-     "reason": "other",
-     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
      "missing_files": null
     },
     {
      "file": "TW_Condition_Metric.R",
-     "outcome": "errored",
-     "reason": "other",
-     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
      "missing_files": null
     }
    ],
