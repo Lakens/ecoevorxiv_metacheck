@@ -158,11 +158,29 @@
   "16729_v1",
   "16733_v1",
   "16737_v1",
+  "16742_v1",
   "16744_v1",
   "16759_v1",
   "16765_v1"
  ],
  "papers": [
+  {
+   "id": "16742_v1",
+   "title": "Short-term rainfall increases terrestrial resource use and dietary convergence in the tetra Hemigrammus marginatus in a Neotropical river",
+   "url": "https://ecoevorxiv.org/repository/view/16742/",
+   "published": "2026-12-17T08:19:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "02_environmental-data_and_mapping.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in h(simpleError(msg, call)) : error in evaluating the argument 'x' in selecting a method for function 'crs': missing value where TRUE/FALSE needed",
+     "missing_files": null
+    }
+   ],
+   "scripts": 6
+  },
   {
    "id": "16702_v1",
    "title": "A Code Standard for Ecology and Evolution",

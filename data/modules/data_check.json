@@ -158,11 +158,47 @@
   "16729_v1",
   "16733_v1",
   "16737_v1",
+  "16742_v1",
   "16744_v1",
   "16759_v1",
   "16765_v1"
  ],
  "papers": [
+  {
+   "id": "16742_v1",
+   "title": "Short-term rainfall increases terrestrial resource use and dietary convergence in the tetra Hemigrammus marginatus in a Neotropical river",
+   "url": "https://ecoevorxiv.org/repository/view/16742/",
+   "published": "2026-12-17T08:19:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 22 files: 9 data, 6 code, 1 documentation, 6 materials.\n-  We found 9 tabular data files and extracted 57 columns from 9 of them.\n-  We grouped the files into 1 study group (ex1). We ran automated data-quality checks on 57 columns; 4 columns have at least one potential issue (4 columns that look like geographic coordinates). We detected demographic column for Gender.",
+   "findings": [
+    {
+     "file": "environmental_predictors.csv",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "environmental_predictors.csv",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "modelling_complete_list.csv",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "modelling_complete_list.csv",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    }
+   ]
+  },
   {
    "id": "16702_v1",
    "title": "A Code Standard for Ecology and Evolution",
