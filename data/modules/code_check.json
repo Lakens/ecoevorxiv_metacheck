@@ -113,6 +113,7 @@
   "16490_v1",
   "16491_v1",
   "16503_v1",
+  "16507_v1",
   "16514_v1",
   "16516_v1",
   "16518_v1",
@@ -173,6 +174,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 6 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in 05_model_stats.R.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "16507_v1",
+   "title": "The Curiosity Hypothesis of Human Evolution: Intergroup Conflict, Anticipatory Information-Seeking, and Hominin Encephalization in Four Agent-Based Studies",
+   "url": "https://ecoevorxiv.org/repository/view/16507/",
+   "published": "2026-12-17T08:12:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 111 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files. Repository https://doi.org/10.5281/zenodo.24184399 exceeds the 500 MB per-repository budget: fetched the smallest archive members up to the cap, 922 members omitted. Raise `max_download_size` to include more.\n-  13 code files (make_jobs_info_blind.py, pilot_and_benchmark.py, make_jobs_dispersal.py, hazard_rate.py, dispersal.py, hazard.py, spearman_perm.py, figure8_data.py, make_jobs_stage7.py, freeze.py, freeze.py, freeze.py, freeze.py) had no comments.\n-  Libraries/imports were loaded in multiple places in analyze.py, analyze.py, reproduce_sample.py, test_model.py, test_model.py, test_model.py, test_model.py, test_model.py.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   },
   {

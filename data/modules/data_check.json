@@ -113,6 +113,7 @@
   "16490_v1",
   "16491_v1",
   "16503_v1",
+  "16507_v1",
   "16514_v1",
   "16516_v1",
   "16518_v1",
@@ -197,6 +198,23 @@
      "column": "lon",
      "label": "Geographic coordinates",
      "detail": "Column name suggests geographic coordinates. Review before sharing."
+    }
+   ]
+  },
+  {
+   "id": "16507_v1",
+   "title": "The Curiosity Hypothesis of Human Evolution: Intergroup Conflict, Anticipatory Information-Seeking, and Hominin Encephalization in Four Agent-Based Studies",
+   "url": "https://ecoevorxiv.org/repository/view/16507/",
+   "published": "2026-12-17T08:12:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 14420 files: 14251 data, 145 code, 24 documentation.\n-  We found 15 tabular data files and extracted 265 columns from 15 of them.\n-  We grouped the files into 6 study groups (ex1, ex1b, ex2, ex3, ex4, pilot1), plus 2 collection-level files (README/ro-crate metadata).\n-  Repository https://doi.org/10.5281/zenodo.24184399 exceeds the 500 MB per-repository budget: fetched the smallest archive members up to the cap, 922 members omitted. Raise `max_download_size` to include more. We ran automated data-quality checks on 265 columns; 1 column has at least one potential issue (1 column with numeric values stored as text). We detected demographic column for Age.",
+   "findings": [
+    {
+     "file": "map.csv",
+     "column": "omega",
+     "label": "Numeric as text",
+     "detail": "Column is 80% numeric but 1 value cannot be parsed: \"none\""
     }
    ]
   },
