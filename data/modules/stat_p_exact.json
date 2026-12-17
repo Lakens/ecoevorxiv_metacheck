@@ -156,6 +156,7 @@
   "16702_v1",
   "16711_v1",
   "16733_v1",
+  "16737_v1",
   "16759_v1",
   "16765_v1"
  ],
@@ -192,6 +193,62 @@
     {
      "sentence": "p > 0.99",
      "mark": "p > 0.99",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "16737_v1",
+   "title": "Warming reveals metabolomic shifts in pesticide tolerant Gammarus pulex",
+   "url": "https://ecoevorxiv.org/repository/view/16737/",
+   "published": "2026-12-17T08:45:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 9 imprecise *p* values out of 43 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "In agricultural populations, amino acid and biogenic amine responses declined under warming alone and combined exposure (unadjusted p < 0.05).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "No significant differences among prochloraz concentrations were detected after adjustment (all adjusted p > 0.05; Supplementary Figure S2).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Seven of the 36 comparisons with site-specific controls had unadjusted p < 0.05, but none remained significant after Holm or Benjamini-Hochberg correction (Figure 4; Supplementary Table S3).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The full set of metabolite estimates, 95% confidence intervals, and unadjusted and adjusted p-values is provided in Supplementary Table S4. exposure at 22 °C. Metabolites with a Benjamini-Hochberg adjusted p < 0.05 in any comparison were prioritized.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The remaining metabolites were ranked by the largest change among comparisons with unadjusted p < 0.05 across both population origins and all three treatments.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Within each treatment condition and population origin, model-based contrasts tested log2 fold changes against zero (no change from the site-specific control). For the overall metabolome, Holm adjustment was applied separately to the six comparisons with controls and the three comparisons between population origins within treatment conditions. For metabolite classes, Holm and Benjamini-Hochberg adjustments were applied across the 36 comparisons with controls. For individual metabolites, Benjamini-Hochberg adjustment was applied across 588 comparisons with controls. For the separate baseline comparison, concentrations in pesticide free controls at 16 °C were expressed as log₂ fold changes relative to the mean concentration of the same metabolite in reference controls. The model included population origin as a fixed effect and random intercepts for site and metabolite identity. The single contrast between origins was reported without adjustment for multiple testing.To visualize treatment specific metabolite responses, 30 metabolites were selected across all metabolite classes. Metabolites with a Benjamini-Hochberg-adjusted p < 0.05 in any comparison with the corresponding site-specific control were prioritized. The remaining places were filled by ranking metabolites according to their largest absolute log₂ fold change among comparisons with unadjusted p < 0.05, considering both population origins and all three treatment conditions. The same 30 metabolites are shown for reference and agricultural populations under pesticide exposure at 16 °C, warming alone at 22 °C, and combined warming and pesticide exposure at 22 °C.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Within each treatment condition and population origin, model-based contrasts tested log2 fold changes against zero (no change from the site-specific control). For the overall metabolome, Holm adjustment was applied separately to the six comparisons with controls and the three comparisons between population origins within treatment conditions. For metabolite classes, Holm and Benjamini-Hochberg adjustments were applied across the 36 comparisons with controls. For individual metabolites, Benjamini-Hochberg adjustment was applied across 588 comparisons with controls. For the separate baseline comparison, concentrations in pesticide free controls at 16 °C were expressed as log₂ fold changes relative to the mean concentration of the same metabolite in reference controls. The model included population origin as a fixed effect and random intercepts for site and metabolite identity. The single contrast between origins was reported without adjustment for multiple testing.To visualize treatment specific metabolite responses, 30 metabolites were selected across all metabolite classes. Metabolites with a Benjamini-Hochberg-adjusted p < 0.05 in any comparison with the corresponding site-specific control were prioritized. The remaining places were filled by ranking metabolites according to their largest absolute log₂ fold change among comparisons with unadjusted p < 0.05, considering both population origins and all three treatment conditions. The same 30 metabolites are shown for reference and agricultural populations under pesticide exposure at 16 °C, warming alone at 22 °C, and combined warming and pesticide exposure at 22 °C.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure 3. Overall metabolomic responses of reference and agricultural populations under temperature and pesticide stress. Relative metabolomic responses are shown for organisms from (A) reference and (B) agricultural streams, and (C) the comparison between unexposed control organisms from reference and agricultural populations. Values in panels A and B are expressed relative to the corresponding site-specific control, whereas panel C is normalized to the reference population control as a common baseline (horizontal line = 100%). Bars represent model-estimated means ± SE. Asterisks indicate differences from baseline in A-B (Holm-adjusted across six comparisons) and between populations in C (unadjusted) (* p < 0.05, a dot indicates0.05 ≤ p < 0.10).",
+     "mark": "p < 0.10",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure 4. Relative metabolomic responses of major metabolite classes in agricultural and reference populations under different stress combinations. Metabolomic responses (%) are shown for six metabolite classes: (A) amino acids, (B) biogenic amines, (C) sugars, (D) acylcarnitines, (E) glycerophospholipids, and (F) sphingolipids. Values are expressed relative to the site-specific pesticide free control at 16 °C (dashed line = 100%). Bars represent modelestimated means ± SE on the log2 scale, with back transformed percentage labels. Symbols denote unadjusted comparisons with the corresponding control (* p < 0.05, ** p < 0.01, *** p < 0.001; a dot indicates0.05 ≤ p < 0.10).",
+     "mark": "p < 0.10",
      "note": "imprecise"
     }
    ]
