@@ -2426,14 +2426,14 @@
      "file": "000_eBd-filters-sophisticated-unfiltered (for unfiltered comm matrices).R",
      "outcome": "errored",
      "reason": "environment",
-     "message": "Error in fread(file.path(ebd_dir, \"ebd_KE_smp_relJan-2026.txt\"), sep = \"\\t\", : External command failed with exit code 127. This can happen when the disk is full in the temporary directory ('/tmp/Rtmp24MDp2'). See ?fread for the tmpdir argument.",
+     "message": "Error in fread(file.path(ebd_dir, \"ebd_KE_smp_relJan-2026.txt\"), sep = \"\\t\", : External command failed with exit code 127. This can happen when the disk is full in the temporary directory ('/tmp/RtmpclOcq0'). See ?fread for the tmpdir argument.",
      "missing_files": "ebd_ke_smp_reljan-2026.txt, ebd_tz_smp_reljan-2026.txt"
     },
     {
      "file": "000_eBd-filters-sophisticated.R",
      "outcome": "errored",
      "reason": "environment",
-     "message": "Error in fread(file.path(ebd_dir, \"ebd_KE_smp_relJan-2026.txt\"), sep = \"\\t\", : External command failed with exit code 127. This can happen when the disk is full in the temporary directory ('/tmp/RtmpXeZaID'). See ?fread for the tmpdir argument.",
+     "message": "Error in fread(file.path(ebd_dir, \"ebd_KE_smp_relJan-2026.txt\"), sep = \"\\t\", : External command failed with exit code 127. This can happen when the disk is full in the temporary directory ('/tmp/RtmpykPWpr'). See ?fread for the tmpdir argument.",
      "missing_files": "ebd_ke_smp_reljan-2026.txt, ebd_tz_smp_reljan-2026.txt"
     },
     {
@@ -3103,7 +3103,7 @@
    "title": "Microalgae and cyanobacteria on exposed mangrove surfaces",
    "url": "https://ecoevorxiv.org/repository/view/16263/",
    "published": "2026-11-25T13:55:00Z",
-   "report_page": false,
+   "report_page": true,
    "findings": [
     {
      "file": "verify_supplementary_data.py",
@@ -3351,6 +3351,13 @@
      "reason": "environment",
      "message": "Error: status == 0 is not TRUE",
      "missing_files": null
+    },
+    {
+     "file": "review-app.Rmd",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: Package 'av' is needed to draw the spectrograms. Install it with install.packages(\"av\").",
+     "missing_files": "identities_liliana.xlsx"
     },
     {
      "file": "check-results.R",
@@ -3724,6 +3731,13 @@
      "missing_files": null
     },
     {
+     "file": "sim_trunc.R",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error in if (commandArgs(TRUE)[1] == \"summary\") { : missing value where TRUE/FALSE needed",
+     "missing_files": "simpsi_inputs.rds"
+    },
+    {
      "file": "summarise_cell_v0.R",
      "outcome": "errored",
      "reason": "other",
@@ -3864,7 +3878,7 @@
      "missing_files": "curiango_covariates.csv"
     }
    ],
-   "scripts": 224
+   "scripts": 227
   },
   {
    "id": "16229_v1",
