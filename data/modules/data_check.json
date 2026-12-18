@@ -108,6 +108,7 @@
   "16464_v1",
   "16466_v1",
   "16472_v1",
+  "16475_v1",
   "16480_v1",
   "16487_v1",
   "16490_v1",
@@ -167,6 +168,29 @@
   "16765_v1"
  ],
  "papers": [
+  {
+   "id": "16475_v1",
+   "title": "Survival effects of body size and condition across replicate wild populations of dwarf Arctic charr (Salvelinus alpinus)",
+   "url": "https://ecoevorxiv.org/repository/view/16475/",
+   "published": "2026-12-18T10:48:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 6 files: 4 data, 1 code, 1 documentation.\n-  We found 4 tabular data files and extracted 35 columns from 4 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 35 columns; 2 columns have at least one potential issue (1 column with inconsistent category casing; 1 column with numeric values stored as text). We detected demographic column for Gender.",
+   "findings": [
+    {
+     "file": "validated_MR_dat.csv",
+     "column": "Sex",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: female/Female; male/Male"
+    },
+    {
+     "file": "validated_MR_dat.csv",
+     "column": "Unified.ID",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"úvTV\""
+    }
+   ]
+  },
   {
    "id": "16742_v1",
    "title": "Short-term rainfall increases terrestrial resource use and dietary convergence in the tetra Hemigrammus marginatus in a Neotropical river",
