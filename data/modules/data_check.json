@@ -12803,7 +12803,7 @@
    "published": "2026-11-20T06:43:00Z",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We classified 241 files: 149 data, 27 code, 29 documentation, 13 materials, 23 output.\n-  We found 148 tabular data files and extracted 3333 columns from 147 of them.\n-  We grouped the files into 1 study group (ex1), plus 2 collection-level files (README/ro-crate metadata).\n-  1 file read as a table but is not a usable rectangular dataset (response_term_mapping.csv: 75% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: response_term_mapping.csv. We ran automated data-quality checks on 3333 columns; 14 columns have at least one potential issue (14 columns with no observed values (entirely empty)).",
+   "summary": "-  We classified 241 files: 149 data, 27 code, 29 documentation, 13 materials, 23 output.\n-  We found 148 tabular data files and extracted 669 columns from 36 of them.\n-  111 data files were not read. They belong to 3 groups of many data files of the same kind and similar size in one folder; we read 3 of each group, and as these had the same columns, we took the others to have the same.\n-  We grouped the files into 1 study group (ex1), plus 2 collection-level files (README/ro-crate metadata).\n-  1 file read as a table but is not a usable rectangular dataset (response_term_mapping.csv: 75% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: response_term_mapping.csv. We ran automated data-quality checks on 669 columns; 14 columns have at least one potential issue (14 columns with no observed values (entirely empty)).",
    "findings": [
     {
      "file": "PapaYaw-Kwaafo/marine-heatwave-review-v1.0.0.zip/PapaYaw-Kwaafo-marine-heatwave-review-68a04f4/results/panels_sdmtmb/Med_n09_sp000_r001.csv",
@@ -14212,8 +14212,429 @@
    "published": "2026-11-12T20:00:00Z",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://doi.org/10.6084/m9.figshare.34969102 (could not be listed: unfound).",
-   "findings": []
+   "summary": "-  We classified 75 files: 71 data, 3 code, 1 documentation.\n-  We found 71 tabular data files and extracted 302 columns from 51 of them.\n-  9 data files were not read. They belong to a group of many data files of the same kind and similar size in one folder; we read 3 of each group, and as these had the same columns, we took the others to have the same.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata).\n-  11 files read as a table but are not a usable rectangular dataset (head_97000202_2026_08_12_0.csv: 100% of columns are free text, not variables; head_97097707_2026_08_11_0.csv: 100% of columns are free text, not variables; head_97157018_2026_08_11_0.csv: 100% of columns are free text, not variables; head_97159240_2026_08_11_0.csv: 100% of columns are free text, not variables; head_97186825_2026_08_11_0.csv: 100% of columns are free text, not variables; head_97213804_2026_08_12_0.csv: 100% of columns are free text, not variables; head_97294434_2026_08_12_0.csv: 100% of columns are free text, not variables; head_97302821_2026_08_11_0.csv: 100% of columns are free text, not variables; head_97331214_2026_08_11_0.csv: 100% of columns are free text, not variables; head_97334850_2026_08_11_0.csv: 100% of columns are free text, not variables; head_97370317_2026_08_11_0.csv: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: head_97000202_2026_08_12_0.csv, head_97097707_2026_08_11_0.csv, head_97157018_2026_08_11_0.csv, head_97159240_2026_08_11_0.csv, head_97186825_2026_08_11_0.csv, head_97213804_2026_08_12_0.csv, head_97294434_2026_08_12_0.csv, head_97302821_2026_08_11_0.csv, head_97331214_2026_08_11_0.csv, head_97334850_2026_08_11_0.csv, head_97370317_2026_08_11_0.csv. We ran automated data-quality checks on 302 columns; 62 columns have at least one potential issue (48 columns whose name contains file-illegal characters or is excessively long; 13 columns with no observed values (entirely empty); 3 columns that look like geographic coordinates; 1 column with numeric values stored as text). We detected demographic column for Age. 1 of 1 spreadsheet file has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "input_file.xlsx [Script_settings]",
+     "column": "Aggregation_of_soil_moisture_percentiles",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7 values are missing."
+    },
+    {
+     "file": "input_file.xlsx [Information_logger]",
+     "column": "Site_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 12 values are missing."
+    },
+    {
+     "file": "input_file.xlsx [Information_logger]",
+     "column": "Latitude",
+     "label": "Empty column",
+     "detail": "Column is empty: all 12 values are missing."
+    },
+    {
+     "file": "input_file.xlsx [Information_logger]",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "input_file.xlsx [Information_logger]",
+     "column": "Longitude",
+     "label": "Empty column",
+     "detail": "Column is empty: all 12 values are missing."
+    },
+    {
+     "file": "input_file.xlsx [Information_logger]",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "input_file.xlsx [Information_logger]",
+     "column": "Elevation",
+     "label": "Empty column",
+     "detail": "Column is empty: all 12 values are missing."
+    },
+    {
+     "file": "input_file.xlsx [Information_logger]",
+     "column": "EPSG",
+     "label": "Empty column",
+     "detail": "Column is empty: all 12 values are missing."
+    },
+    {
+     "file": "input_file.xlsx [Information_logger]",
+     "column": "GPS_accuracy",
+     "label": "Empty column",
+     "detail": "Column is empty: all 12 values are missing."
+    },
+    {
+     "file": "input_file.xlsx [Information_logger]",
+     "column": "GPS_accuracy",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "input_file.xlsx [Information_logger]",
+     "column": "Experiment_code",
+     "label": "Empty column",
+     "detail": "Column is empty: all 12 values are missing."
+    },
+    {
+     "file": "input_file.xlsx [Information_logger]",
+     "column": "Region",
+     "label": "Empty column",
+     "detail": "Column is empty: all 12 values are missing."
+    },
+    {
+     "file": "input_file.xlsx [Information_logger]",
+     "column": "Dates_to_be_removed",
+     "label": "Empty column",
+     "detail": "Column is empty: all 12 values are missing."
+    },
+    {
+     "file": "input_file.xlsx [Information_logger]",
+     "column": "Timezone",
+     "label": "Empty column",
+     "detail": "Column is empty: all 12 values are missing."
+    },
+    {
+     "file": "input_file.xlsx [Information_logger]",
+     "column": "Time_difference",
+     "label": "Empty column",
+     "detail": "Column is empty: all 12 values are missing."
+    },
+    {
+     "file": "input_file.xlsx [Information_logger]",
+     "column": "Logger_age",
+     "label": "Empty column",
+     "detail": "Column is empty: all 12 values are missing."
+    },
+    {
+     "file": "command_97000202_2026_08_12_0.csv",
+     "column": "<<@C=2026/08/12",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"<\", \"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "command_97000202_2026_08_12_0.csv",
+     "column": "16:41:11+04",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "command_97159240_2026_08_11_0.csv",
+     "column": ">> !SPACE",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "command_97213804_2026_08_12_0.csv",
+     "column": ">> !SPACE",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "command_97370317_2026_08_11_0.csv",
+     "column": "<<@C=2026/08/11",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"<\", \"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "command_97370317_2026_08_11_0.csv",
+     "column": "16:10:44+04",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_97000202_2026_08_12_0.csv",
+     "column": "2021.03.22 18:15",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_97097707_2026_08_11_0.csv",
+     "column": "2021.03.22 22:00",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_97157018_2026_08_11_0.csv",
+     "column": "2021.03.23 10:15",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_97159240_2026_08_11_0.csv",
+     "column": "2021.03.23 10:30",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_97186825_2026_08_11_0.csv",
+     "column": "2021.03.23 11:00",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_97213804_2026_08_12_0.csv",
+     "column": "2021.03.23 14:15",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_97278670_2026_08_11_0.csv",
+     "column": "2021.03.23 16:15",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_97294434_2026_08_12_0.csv",
+     "column": "2021.03.23 17:15",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_97302821_2026_08_11_0.csv",
+     "column": "2021.03.23 17:30",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_97331214_2026_08_11_0.csv",
+     "column": "2021.03.23 19:45",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_97334850_2026_08_11_0.csv",
+     "column": "2021.03.23 19:30",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "data_97370317_2026_08_11_0.csv",
+     "column": "2021.03.23 18:30",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "diagnostic_97000202_2026_08_12_0.csv",
+     "column": "2021.03.22 18:10:29",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "diagnostic_97097707_2026_08_11_0.csv",
+     "column": "2021.03.22 21:50:57",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "diagnostic_97157018_2026_08_11_0.csv",
+     "column": "2021.03.23 10:09:37",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "diagnostic_97159240_2026_08_11_0.csv",
+     "column": "2021.03.23 10:28:54",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "diagnostic_97186825_2026_08_11_0.csv",
+     "column": "2021.03.23 10:52:40",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "diagnostic_97213804_2026_08_12_0.csv",
+     "column": "2021.03.23 14:14:10",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "diagnostic_97278670_2026_08_11_0.csv",
+     "column": "2021.03.23 16:04:39",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "diagnostic_97294434_2026_08_12_0.csv",
+     "column": "2021.03.23 17:01:45",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "diagnostic_97302821_2026_08_11_0.csv",
+     "column": "2021.03.23 17:25:25",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "diagnostic_97331214_2026_08_11_0.csv",
+     "column": "2021.03.23 19:43:14",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "diagnostic_97334850_2026_08_11_0.csv",
+     "column": "2021.03.23 19:24:30",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "diagnostic_97370317_2026_08_11_0.csv",
+     "column": "2021.03.23 18:17:52",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "head_97278670_2026_08_11_0.csv",
+     "column": "00",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 5 values cannot be parsed: \"B007\", \"FF\", \"2D2401\", \"4E8E\", \"061D405D\""
+    },
+    {
+     "file": "teraterm_366D_data.txt",
+     "column": "\tMonth",
+     "label": "Problematic column name",
+     "detail": "Column name has 1 control character (tab/newline); leading/trailing whitespace. Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "teraterm_366D_data.txt",
+     "column": "\tDay",
+     "label": "Problematic column name",
+     "detail": "Column name has 1 control character (tab/newline); leading/trailing whitespace. Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "teraterm_366D_data.txt",
+     "column": "\tHour",
+     "label": "Problematic column name",
+     "detail": "Column name has 1 control character (tab/newline); leading/trailing whitespace. Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "teraterm_366D_data.txt",
+     "column": "\tMinute",
+     "label": "Problematic column name",
+     "detail": "Column name has 1 control character (tab/newline); leading/trailing whitespace. Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "teraterm_366D_data.txt",
+     "column": "\tSecond",
+     "label": "Problematic column name",
+     "detail": "Column name has 1 control character (tab/newline); leading/trailing whitespace. Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "teraterm_366D_data.txt",
+     "column": "\tTC_Reading",
+     "label": "Problematic column name",
+     "detail": "Column name has 1 control character (tab/newline); leading/trailing whitespace. Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "teraterm_366D_data.txt",
+     "column": "\tCJ_Reading",
+     "label": "Problematic column name",
+     "detail": "Column name has 1 control character (tab/newline); leading/trailing whitespace. Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "teraterm_366D_data.txt",
+     "column": "\tvBatt",
+     "label": "Problematic column name",
+     "detail": "Column name has 1 control character (tab/newline); leading/trailing whitespace. Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "teraterm_366D_data.txt",
+     "column": "\tSamples",
+     "label": "Problematic column name",
+     "detail": "Column name has 1 control character (tab/newline); leading/trailing whitespace. Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "teraterm_3674_data.txt",
+     "column": "\tMonth",
+     "label": "Problematic column name",
+     "detail": "Column name has 1 control character (tab/newline); leading/trailing whitespace. Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "teraterm_3674_data.txt",
+     "column": "\tDay",
+     "label": "Problematic column name",
+     "detail": "Column name has 1 control character (tab/newline); leading/trailing whitespace. Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "teraterm_3674_data.txt",
+     "column": "\tHour",
+     "label": "Problematic column name",
+     "detail": "Column name has 1 control character (tab/newline); leading/trailing whitespace. Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "teraterm_3674_data.txt",
+     "column": "\tMinute",
+     "label": "Problematic column name",
+     "detail": "Column name has 1 control character (tab/newline); leading/trailing whitespace. Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "teraterm_3674_data.txt",
+     "column": "\tSecond",
+     "label": "Problematic column name",
+     "detail": "Column name has 1 control character (tab/newline); leading/trailing whitespace. Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "teraterm_3674_data.txt",
+     "column": "\tTC_Reading",
+     "label": "Problematic column name",
+     "detail": "Column name has 1 control character (tab/newline); leading/trailing whitespace. Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "teraterm_3674_data.txt",
+     "column": "\tCJ_Reading",
+     "label": "Problematic column name",
+     "detail": "Column name has 1 control character (tab/newline); leading/trailing whitespace. Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "teraterm_3674_data.txt",
+     "column": "\tvBatt",
+     "label": "Problematic column name",
+     "detail": "Column name has 1 control character (tab/newline); leading/trailing whitespace. Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "teraterm_3674_data.txt",
+     "column": "\tSamples",
+     "label": "Problematic column name",
+     "detail": "Column name has 1 control character (tab/newline); leading/trailing whitespace. Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "input_file.xlsx",
+     "column": null,
+     "label": "General information",
+     "detail": "11 fully empty rows inside the data range."
+    },
+    {
+     "file": "input_file.xlsx",
+     "column": null,
+     "label": "General information",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "input_file.xlsx",
+     "column": null,
+     "label": "Script_settings",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "input_file.xlsx",
+     "column": null,
+     "label": "Information_experiment",
+     "detail": "11 columns are empty or have a blank header."
+    },
+    {
+     "file": "input_file.xlsx",
+     "column": null,
+     "label": "Information_logger",
+     "detail": "12 columns are empty or have a blank header."
+    }
+   ]
   }
  ]
 }

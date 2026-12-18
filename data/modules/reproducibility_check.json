@@ -4737,6 +4737,23 @@
     }
    ],
    "scripts": 19
+  },
+  {
+   "id": "16045_v1",
+   "title": "Microclimate loggers: A matter of shielding… or wrapping?",
+   "url": "https://ecoevorxiv.org/repository/view/16045/",
+   "published": "2026-11-12T20:00:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "TOMST_Clean.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in if (all.general.details$script.settings$Own_soil_data_provided) { : argument is of length zero",
+     "missing_files": "script myclim soil calibration.r"
+    }
+   ],
+   "scripts": 3
   }
  ]
 }
