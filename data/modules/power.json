@@ -255,11 +255,19 @@
    "published": "2026-11-14T22:14:00Z",
    "report_page": true,
    "light": "yellow",
-   "summary": "We detected 1 potential power analysis. 1 of 3 paragraphs could not be checked by the LLM, so power analyses in it are not counted. Re-run the check, or check it manually.",
+   "summary": "We detected 3 potential power analyses.",
    "findings": [
     {
+     "sentence": "Statistical power and minimum detectable effect. Each test uses n = 8 epoch means with midpoints treated as equally spaced (Δ = 6 years), leaving 6 residual degrees of freedom. Under the Holm correction, the most stringent two-sided level is α* = 0.05/2 = 0.025, with critical t = 2.97. With Σ(x i -x)² = n(n² -1)Δ²/12 = 1,512 yr², SE(β) = σ ε /38.9, where σ ε is the residual standard deviation of the estimand around the linear trend. At 80% power, the non-centrality",
+     "note": "Not found: the effect size, the effect size metric, the software."
+    },
+    {
      "sentence": "Each hypothesis of the Introduction was converted into one estimand, one test and one decision rule, specified before the projections were analysed (Table 1). H1 concerns the quantity axis of the regime vector, the mean territorial wolf density across occupied grids, D ̄t, and H2 its heterogeneity axis, the coefficient of variation of territorial wolf density among occupied grids, CV WD,t (Section 2.4). Both were averaged over eight 6-year forcing epochs (2016-2021, …, 2052-2057 and the partial epoch 2058-2060), which are reporting units and do not define ecological regimes. Each hypothesis h…",
-     "note": "Not found: the sample size, the alpha level, the power, the effect size, the effect size metric, the software."
+     "note": "Not found: the power, the software."
+    },
+    {
+     "sentence": "Each hypothesis of the Introduction was converted into one estimand, one test and one decision rule, specified before the projections were analysed (Table 1). H1 concerns the quantity axis of the regime vector, the mean territorial wolf density across occupied grids, D ̄t, and H2 its heterogeneity axis, the coefficient of variation of territorial wolf density among occupied grids, CV WD,t (Section 2.4). Both were averaged over eight 6-year forcing epochs (2016-2021, …, 2052-2057 and the partial epoch 2058-2060), which are reporting units and do not define ecological regimes. Each hypothesis h…",
+     "note": "Not found: the power, the software."
     }
    ]
   },
