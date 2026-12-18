@@ -49,7 +49,18 @@ ul.task-list{list-style: none;}
 
 
 
-<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style></head>
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: A cross-species correction for spatial confounding in joint species distribution models">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/ecoevorxiv_metacheck/16286_v1/">
+<meta property="og:image" content="https://lakens.github.io/ecoevorxiv_metacheck/16286_v1/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: A cross-species correction for spatial confounding in joint species distribution models">
+<meta name="twitter:card" content="summary_large_image">
+</head>
 
 <body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
 
@@ -163,6 +174,7 @@ details[open] > summary { margin-bottom: 8px; }
 table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
 th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
 th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
 table strong { color: var(--fix); }
 
 .done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
@@ -196,7 +208,7 @@ A cross-species correction for spatial confounding in joint species
 distribution models
 </p>
 <p class="meta">
-2026-12-09 · Metacheck 0.5.2.29
+2026-12-18 · Metacheck 0.6.0.10
 </p>
 </header>
 <div class="mc-main">
@@ -205,7 +217,7 @@ distribution models
 fix</span></a><a class="count improve" href="#improve"><b>1</b><span>to
 check</span></a><span class="count decide zero"><b>0</b><span>to decide
 by
-hand</span></span><a class="count fine" href="#fine"><b>2</b><span>fine</span></a><a class="count na" href="#na"><b>12</b><span>not
+hand</span></span><a class="count fine" href="#fine"><b>2</b><span>fine</span></a><a class="count na" href="#na"><b>13</b><span>not
 applicable</span></a>
 </nav>
 <h2 id="fix">To fix <span class="n">(1)</span></h2>
@@ -269,286 +281,7 @@ Show details
 automatic evaluation of these practices in the code files below. This
 check may miss things or produce false positives if your scripts are
 less typical.</p>
-<div style="max-height:15em;overflow:auto;">
-<table class="dt-static">
-<thead>
-<tr>
-<th style="text-align:left;">
-File Name
-</th>
-<th style="text-align:left;">
-% Comments
-</th>
-<th style="text-align:right;">
-Missing Files
-</th>
-<th style="text-align:right;">
-Absolute Paths
-</th>
-<th style="text-align:right;">
-Code Between Libraries
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/application/R/correction.R" target="_blank">correction.R</a>
-</td>
-<td style="text-align:left;">
-46%
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-NA
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/application/R/fit_sfa.R" target="_blank">fit_sfa.R</a>
-</td>
-<td style="text-align:left;">
-83%
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-NA
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/application/application_butterflies.R" target="_blank">application_butterflies.R</a>
-</td>
-<td style="text-align:left;">
-47%
-</td>
-<td style="text-align:right;">
-3
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-1
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/application/sensitivity_C3.R" target="_blank">sensitivity_C3.R</a>
-</td>
-<td style="text-align:left;">
-47%
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-1
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/application/woodland_species.R" target="_blank">woodland_species.R</a>
-</td>
-<td style="text-align:left;">
-23%
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-1
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/R/fit.R" target="_blank">fit.R</a>
-</td>
-<td style="text-align:left;">
-38%
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-NA
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/R/generate.R" target="_blank">generate.R</a>
-</td>
-<td style="text-align:left;">
-37%
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-NA
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/R/one_dataset.R" target="_blank">one_dataset.R</a>
-</td>
-<td style="text-align:left;">
-26%
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-NA
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/R/setup.R" target="_blank">setup.R</a>
-</td>
-<td style="text-align:left;">
-46%
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-NA
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/check_results.R" target="_blank">check_results.R</a>
-</td>
-<td style="text-align:left;">
-24%
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-1
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/design.R" target="_blank">design.R</a>
-</td>
-<td style="text-align:left;">
-57%
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-NA
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/make_figure.R" target="_blank">make_figure.R</a>
-</td>
-<td style="text-align:left;">
-37%
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-1
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/run_simulations.R" target="_blank">run_simulations.R</a>
-</td>
-<td style="text-align:left;">
-27%
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-37
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/summarise.R" target="_blank">summarise.R</a>
-</td>
-<td style="text-align:left;">
-27%
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-1
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/test_one.R" target="_blank">test_one.R</a>
-</td>
-<td style="text-align:left;">
-14%
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-1
-</td>
-</tr>
-</tbody>
-</table>
-</div>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:15em;overflow:auto;"><table class="dt-static"><thead><tr><th>File Name</th><th>% Comments</th><th class="dt-right">Missing Files</th><th class="dt-right">Absolute Paths</th><th class="dt-right">Code Between Libraries</th></tr></thead><tbody><tr><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/application/R/correction.R" target="_blank">correction.R</a></td><td>46%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right" data-na="1"></td></tr><tr><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/application/R/fit_sfa.R" target="_blank">fit_sfa.R</a></td><td>83%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right" data-na="1"></td></tr><tr><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/application/application_butterflies.R" target="_blank">application_butterflies.R</a></td><td>47%</td><td class="dt-right">3</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/application/sensitivity_C3.R" target="_blank">sensitivity_C3.R</a></td><td>47%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/application/woodland_species.R" target="_blank">woodland_species.R</a></td><td>23%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/R/fit.R" target="_blank">fit.R</a></td><td>38%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right" data-na="1"></td></tr><tr><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/R/generate.R" target="_blank">generate.R</a></td><td>37%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right" data-na="1"></td></tr><tr><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/R/one_dataset.R" target="_blank">one_dataset.R</a></td><td>26%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right" data-na="1"></td></tr><tr><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/R/setup.R" target="_blank">setup.R</a></td><td>46%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right" data-na="1"></td></tr><tr><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/check_results.R" target="_blank">check_results.R</a></td><td>24%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/design.R" target="_blank">design.R</a></td><td>57%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right" data-na="1"></td></tr><tr><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/make_figure.R" target="_blank">make_figure.R</a></td><td>37%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/run_simulations.R" target="_blank">run_simulations.R</a></td><td>27%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">37</td></tr><tr><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/summarise.R" target="_blank">summarise.R</a></td><td>27%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/test_one.R" target="_blank">test_one.R</a></td><td>14%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr></tbody></table></div></div>
 <h4 id="code-comments">Code Comments</h4>
 <p>Best programming practice is to add comments to code, to explain what
 the code does (to yourself in the future, or peers who want to re-use
@@ -558,28 +291,7 @@ your code). All your code files had comments.</p>
 automatically identified in the repository. Check if the following files
 are made available, so that others can reproduce your code, or that the
 files are missing:</p>
-<table class="dt-static">
-<thead>
-<tr>
-<th style="text-align:left;">
-File name
-</th>
-<th style="text-align:left;">
-Missing Files
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:left;">
-application_butterflies.R
-</td>
-<td style="text-align:left;">
-Butterfly_PA.csv, Butterfly_Cov.csv, Butterfly_LatLon_scaled.csv
-</td>
-</tr>
-</tbody>
-</table>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File name</th><th>Missing Files</th></tr></thead><tbody><tr><td>application_butterflies.R</td><td>Butterfly_PA.csv, Butterfly_Cov.csv, Butterfly_LatLon_scaled.csv</td></tr></tbody></table></div>
 <h4 id="absolute-paths">Absolute Paths</h4>
 <p>Best programming practice is to use relative file paths (e.g.,
 ‘./files’) instead of absolute file paths (e.g.,
@@ -593,28 +305,7 @@ analysis code: it hardcodes an assumption about the working directory
 when run anywhere else. Keep the working directory as the caller sets it
 and use relative paths. <code>setwd()</code> calls were found in 1 code
 file.</p>
-<table class="dt-static">
-<thead>
-<tr>
-<th style="text-align:left;">
-File name
-</th>
-<th style="text-align:left;">
-setwd() calls found
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:left;">
-run_simulations.R
-</td>
-<td style="text-align:left;">
-setwd(project_dir)
-</td>
-</tr>
-</tbody>
-</table>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File name</th><th>setwd() calls found</th></tr></thead><tbody><tr><td>run_simulations.R</td><td>setwd(project_dir)</td></tr></tbody></table></div>
 <h4 id="package-installation-install.packages">Package Installation
 (install.packages)</h4>
 <p>Best programming practice is to avoid <code>install.packages()</code>
@@ -673,7 +364,7 @@ zero or impossible <em>p</em> values out of 1 detected.</p>
 <p><span class="tag fine">Fine</span></p>
 </div>
 <div class="t">
-<p><a href="#detail-10">Repository Check</a></p>
+<p><a href="#detail-12">Repository Check</a></p>
 </div>
 <div class="d">
 <ul>
@@ -683,18 +374,17 @@ zero or impossible <em>p</em> values out of 1 detected.</p>
 </div>
 </div>
 </div>
-<h2 id="na">Not applicable <span class="n">(12)</span></h2>
+<h2 id="na">Not applicable <span class="n">(13)</span></h2>
 <div class="done">
 <div class="done-row">
 <div class="tagcell">
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
-<p><a href="#detail-1">Ethics Approval Check</a></p>
+<p><a href="#detail-1">Power Analysis Check</a></p>
 </div>
 <div class="d">
-<p>No papers appeared to report data about people or animals that need
-an ethics statement.</p>
+<p>No power analyses were detected.</p>
 </div>
 </div>
 <div class="done-row">
@@ -702,10 +392,11 @@ an ethics statement.</p>
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
-<p><a href="#detail-2">Power Analysis Check</a></p>
+<p>Marginal Significance</p>
 </div>
 <div class="d">
-<p>No power analyses were detected.</p>
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
 </div>
 </div>
 <div class="done-row">
@@ -724,11 +415,33 @@ an ethics statement.</p>
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
-<p>Marginal Significance</p>
+<p><a href="#detail-4">PubPeer Comments</a></p>
 </div>
 <div class="d">
-<p>No effects were described with terms related to ‘marginally
-significant’.</p>
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-5">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-6">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
 </div>
 </div>
 <div class="done-row">
@@ -770,10 +483,11 @@ statistics written in APA format.</p>
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
-<p>Codebook Check</p>
+<p><a href="#detail-11">Ethics Approval Check</a></p>
 </div>
 <div class="d">
-<p>We found no extracted data columns to check against a codebook.</p>
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
 </div>
 </div>
 <div class="done-row">
@@ -781,7 +495,7 @@ statistics written in APA format.</p>
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
-<p><a href="#detail-12">Data Check</a></p>
+<p><a href="#detail-14">Data Check</a></p>
 </div>
 <div class="d">
 <ul>
@@ -799,10 +513,10 @@ tabular data files to validate.</li>
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
-<p><a href="#detail-14">PubPeer Comments</a></p>
+<p>Codebook Check</p>
 </div>
 <div class="d">
-<p>No references with comments in PubPeer were found.</p>
+<p>We found no extracted data columns to check against a codebook.</p>
 </div>
 </div>
 <div class="done-row">
@@ -810,22 +524,11 @@ tabular data files to validate.</li>
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
-<p><a href="#detail-15">RetractionWatch</a></p>
+<p>Scale Check</p>
 </div>
 <div class="d">
-<p>No citations to articles in the RetractionWatch database were
-found.</p>
-</div>
-</div>
-<div class="done-row">
-<div class="tagcell">
-<p><span class="tag na">N/A</span></p>
-</div>
-<div class="t">
-<p><a href="#detail-16">Replication Check</a></p>
-</div>
-<div class="d">
-<p>No citations to articles in the FLoRA database were found.</p>
+<p>We found no columns in the shared data that could be the items of a
+scale.</p>
 </div>
 </div>
 </div>
@@ -1032,238 +735,7 @@ it</strong>. We examined 15 R code files.</p>
 <p>The scripts were ordered by their data dependencies (a script writing
 a file another reads runs first), <code>source()</code> calls, and
 numeric filename prefixes.</p>
-<div style="max-height:28em;overflow:auto;">
-<table class="dt-static">
-<thead>
-<tr>
-<th style="text-align:right;">
-Order
-</th>
-<th style="text-align:left;">
-File
-</th>
-<th style="text-align:left;">
-Runs after
-</th>
-<th style="text-align:left;">
-Basis
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:left;">
-sensitivity_C3.R
-</td>
-<td style="text-align:left;">
-—
-</td>
-<td style="text-align:left;">
-numeric
-</td>
-</tr>
-<tr>
-<td style="text-align:right;">
-2
-</td>
-<td style="text-align:left;">
-correction.R
-</td>
-<td style="text-align:left;">
-—
-</td>
-<td style="text-align:left;">
-none
-</td>
-</tr>
-<tr>
-<td style="text-align:right;">
-3
-</td>
-<td style="text-align:left;">
-design.R
-</td>
-<td style="text-align:left;">
-—
-</td>
-<td style="text-align:left;">
-none
-</td>
-</tr>
-<tr>
-<td style="text-align:right;">
-4
-</td>
-<td style="text-align:left;">
-fit_sfa.R
-</td>
-<td style="text-align:left;">
-—
-</td>
-<td style="text-align:left;">
-none
-</td>
-</tr>
-<tr>
-<td style="text-align:right;">
-5
-</td>
-<td style="text-align:left;">
-application_butterflies.R
-</td>
-<td style="text-align:left;">
-correction.R, fit_sfa.R
-</td>
-<td style="text-align:left;">
-dependency
-</td>
-</tr>
-<tr>
-<td style="text-align:right;">
-6
-</td>
-<td style="text-align:left;">
-fit.R
-</td>
-<td style="text-align:left;">
-—
-</td>
-<td style="text-align:left;">
-none
-</td>
-</tr>
-<tr>
-<td style="text-align:right;">
-7
-</td>
-<td style="text-align:left;">
-generate.R
-</td>
-<td style="text-align:left;">
-—
-</td>
-<td style="text-align:left;">
-none
-</td>
-</tr>
-<tr>
-<td style="text-align:right;">
-8
-</td>
-<td style="text-align:left;">
-one_dataset.R
-</td>
-<td style="text-align:left;">
-—
-</td>
-<td style="text-align:left;">
-none
-</td>
-</tr>
-<tr>
-<td style="text-align:right;">
-9
-</td>
-<td style="text-align:left;">
-setup.R
-</td>
-<td style="text-align:left;">
-—
-</td>
-<td style="text-align:left;">
-none
-</td>
-</tr>
-<tr>
-<td style="text-align:right;">
-10
-</td>
-<td style="text-align:left;">
-check_results.R
-</td>
-<td style="text-align:left;">
-setup.R, generate.R, design.R
-</td>
-<td style="text-align:left;">
-dependency
-</td>
-</tr>
-<tr>
-<td style="text-align:right;">
-11
-</td>
-<td style="text-align:left;">
-run_simulations.R
-</td>
-<td style="text-align:left;">
-setup.R, generate.R, fit.R, one_dataset.R, design.R
-</td>
-<td style="text-align:left;">
-dependency
-</td>
-</tr>
-<tr>
-<td style="text-align:right;">
-12
-</td>
-<td style="text-align:left;">
-summarise.R
-</td>
-<td style="text-align:left;">
-design.R
-</td>
-<td style="text-align:left;">
-dependency
-</td>
-</tr>
-<tr>
-<td style="text-align:right;">
-13
-</td>
-<td style="text-align:left;">
-make_figure.R
-</td>
-<td style="text-align:left;">
-summarise.R
-</td>
-<td style="text-align:left;">
-dependency
-</td>
-</tr>
-<tr>
-<td style="text-align:right;">
-14
-</td>
-<td style="text-align:left;">
-test_one.R
-</td>
-<td style="text-align:left;">
-setup.R, generate.R, fit.R, one_dataset.R, design.R
-</td>
-<td style="text-align:left;">
-dependency
-</td>
-</tr>
-<tr>
-<td style="text-align:right;">
-15
-</td>
-<td style="text-align:left;">
-woodland_species.R
-</td>
-<td style="text-align:left;">
-—
-</td>
-<td style="text-align:left;">
-none
-</td>
-</tr>
-</tbody>
-</table>
-</div>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th class="dt-right">Order</th><th>File</th><th>Runs after</th><th>Basis</th></tr></thead><tbody><tr><td class="dt-right">1</td><td>sensitivity_C3.R</td><td>—</td><td>numeric</td></tr><tr><td class="dt-right">2</td><td>correction.R</td><td>—</td><td>none</td></tr><tr><td class="dt-right">3</td><td>design.R</td><td>—</td><td>none</td></tr><tr><td class="dt-right">4</td><td>fit_sfa.R</td><td>—</td><td>none</td></tr><tr><td class="dt-right">5</td><td>application_butterflies.R</td><td>correction.R, fit_sfa.R</td><td>dependency</td></tr><tr><td class="dt-right">6</td><td>fit.R</td><td>—</td><td>none</td></tr><tr><td class="dt-right">7</td><td>generate.R</td><td>—</td><td>none</td></tr><tr><td class="dt-right">8</td><td>one_dataset.R</td><td>—</td><td>none</td></tr><tr><td class="dt-right">9</td><td>setup.R</td><td>—</td><td>none</td></tr><tr><td class="dt-right">10</td><td>check_results.R</td><td>setup.R, generate.R, design.R</td><td>dependency</td></tr><tr><td class="dt-right">11</td><td>run_simulations.R</td><td>setup.R, generate.R, fit.R, one_dataset.R, design.R</td><td>dependency</td></tr><tr><td class="dt-right">12</td><td>summarise.R</td><td>design.R</td><td>dependency</td></tr><tr><td class="dt-right">13</td><td>make_figure.R</td><td>summarise.R</td><td>dependency</td></tr><tr><td class="dt-right">14</td><td>test_one.R</td><td>setup.R, generate.R, fit.R, one_dataset.R, design.R</td><td>dependency</td></tr><tr><td class="dt-right">15</td><td>woodland_species.R</td><td>—</td><td>none</td></tr></tbody></table></div></div>
 <h4 id="file-paths">File paths</h4>
 <p>The data paths in the code to files the repository holds work as
 deposited, but 4 paths name a file the repository does not hold:
@@ -1285,70 +757,7 @@ in the deposit, and no script of the deposit writes:
 <p>6 files only define functions, so running them on their own says
 nothing: a function counts when a script uses it. These files are not
 counted as scripts. 0 are used by no script in the deposit.</p>
-<table class="dt-static">
-<thead>
-<tr>
-<th style="text-align:left;">
-File
-</th>
-<th style="text-align:left;">
-Used by
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:left;">
-correction.R
-</td>
-<td style="text-align:left;">
-fit_sfa.R, application_butterflies.R, fit.R, one_dataset.R
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-fit_sfa.R
-</td>
-<td style="text-align:left;">
-application_butterflies.R, one_dataset.R
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-fit.R
-</td>
-<td style="text-align:left;">
-fit_sfa.R, application_butterflies.R, one_dataset.R, run_simulations.R,
-test_one.R
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-generate.R
-</td>
-<td style="text-align:left;">
-one_dataset.R, check_results.R, run_simulations.R, test_one.R
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-one_dataset.R
-</td>
-<td style="text-align:left;">
-run_simulations.R, test_one.R
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-setup.R
-</td>
-<td style="text-align:left;">
-generate.R, one_dataset.R, check_results.R, run_simulations.R,
-test_one.R
-</td>
-</tr>
-</tbody>
-</table>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Used by</th></tr></thead><tbody><tr><td>correction.R</td><td>fit_sfa.R, application_butterflies.R, fit.R, one_dataset.R</td></tr><tr><td>fit_sfa.R</td><td>application_butterflies.R, one_dataset.R</td></tr><tr><td>fit.R</td><td>fit_sfa.R, application_butterflies.R, one_dataset.R, run_simulations.R, test_one.R</td></tr><tr><td>generate.R</td><td>one_dataset.R, check_results.R, run_simulations.R, test_one.R</td></tr><tr><td>one_dataset.R</td><td>run_simulations.R, test_one.R</td></tr><tr><td>setup.R</td><td>generate.R, one_dataset.R, check_results.R, run_simulations.R, test_one.R</td></tr></tbody></table></div>
 <h4 id="execution">Execution</h4>
 <p><strong>The code was run.</strong> Each script ran in an isolated
 Docker container against a throwaway copy of the repository, in the run
@@ -1358,229 +767,7 @@ its own dependencies is unavailable, 0 did not parse, and 7 were run by
 another script with <code>source()</code>. Running against current
 package versions: a break can reflect version drift, which argues for
 pinning versions.</p>
-<table class="dt-static">
-<thead>
-<tr>
-<th style="text-align:left;">
-File
-</th>
-<th style="text-align:left;">
-Outcome
-</th>
-<th style="text-align:left;">
-Detail
-</th>
-<th style="text-align:right;">
-Time (s)
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:left;">
-sensitivity_C3.R
-</td>
-<td style="text-align:left;">
-errored
-</td>
-<td style="text-align:left;">
-runtime
-</td>
-<td style="text-align:right;">
-2.5
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-correction.R
-</td>
-<td style="text-align:left;">
-run_by_source
-</td>
-<td style="text-align:left;">
-</td>
-<td style="text-align:right;">
-0.0
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-design.R
-</td>
-<td style="text-align:left;">
-run_by_source
-</td>
-<td style="text-align:left;">
-</td>
-<td style="text-align:right;">
-0.0
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-fit_sfa.R
-</td>
-<td style="text-align:left;">
-run_by_source
-</td>
-<td style="text-align:left;">
-</td>
-<td style="text-align:right;">
-0.0
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-application_butterflies.R
-</td>
-<td style="text-align:left;">
-errored
-</td>
-<td style="text-align:left;">
-runtime
-</td>
-<td style="text-align:right;">
-3.1
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-fit.R
-</td>
-<td style="text-align:left;">
-run_by_source
-</td>
-<td style="text-align:left;">
-</td>
-<td style="text-align:right;">
-0.0
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-generate.R
-</td>
-<td style="text-align:left;">
-run_by_source
-</td>
-<td style="text-align:left;">
-</td>
-<td style="text-align:right;">
-0.0
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-one_dataset.R
-</td>
-<td style="text-align:left;">
-run_by_source
-</td>
-<td style="text-align:left;">
-</td>
-<td style="text-align:right;">
-0.0
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-setup.R
-</td>
-<td style="text-align:left;">
-run_by_source
-</td>
-<td style="text-align:left;">
-</td>
-<td style="text-align:right;">
-0.0
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-check_results.R
-</td>
-<td style="text-align:left;">
-errored
-</td>
-<td style="text-align:left;">
-runtime
-</td>
-<td style="text-align:right;">
-3.8
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-run_simulations.R
-</td>
-<td style="text-align:left;">
-errored
-</td>
-<td style="text-align:left;">
-runtime
-</td>
-<td style="text-align:right;">
-74.1
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-summarise.R
-</td>
-<td style="text-align:left;">
-errored
-</td>
-<td style="text-align:left;">
-runtime
-</td>
-<td style="text-align:right;">
-2.6
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-make_figure.R
-</td>
-<td style="text-align:left;">
-errored
-</td>
-<td style="text-align:left;">
-runtime
-</td>
-<td style="text-align:right;">
-2.0
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-test_one.R
-</td>
-<td style="text-align:left;">
-errored
-</td>
-<td style="text-align:left;">
-runtime
-</td>
-<td style="text-align:right;">
-5.2
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-woodland_species.R
-</td>
-<td style="text-align:left;">
-errored
-</td>
-<td style="text-align:left;">
-runtime
-</td>
-<td style="text-align:right;">
-2.6
-</td>
-</tr>
-</tbody>
-</table>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Outcome</th><th>Detail</th><th class="dt-right">Time (s)</th></tr></thead><tbody><tr><td>sensitivity_C3.R</td><td>errored</td><td>runtime</td><td class="dt-right">5.3</td></tr><tr><td>correction.R</td><td>run_by_source</td><td></td><td class="dt-right">0</td></tr><tr><td>design.R</td><td>run_by_source</td><td></td><td class="dt-right">0</td></tr><tr><td>fit_sfa.R</td><td>run_by_source</td><td></td><td class="dt-right">0</td></tr><tr><td>application_butterflies.R</td><td>errored</td><td>runtime</td><td class="dt-right">4.9</td></tr><tr><td>fit.R</td><td>run_by_source</td><td></td><td class="dt-right">0</td></tr><tr><td>generate.R</td><td>run_by_source</td><td></td><td class="dt-right">0</td></tr><tr><td>one_dataset.R</td><td>run_by_source</td><td></td><td class="dt-right">0</td></tr><tr><td>setup.R</td><td>run_by_source</td><td></td><td class="dt-right">0</td></tr><tr><td>check_results.R</td><td>errored</td><td>runtime</td><td class="dt-right">4.9</td></tr><tr><td>run_simulations.R</td><td>errored</td><td>runtime</td><td class="dt-right">98.3</td></tr><tr><td>summarise.R</td><td>errored</td><td>runtime</td><td class="dt-right">6</td></tr><tr><td>make_figure.R</td><td>errored</td><td>runtime</td><td class="dt-right">4.2</td></tr><tr><td>test_one.R</td><td>errored</td><td>runtime</td><td class="dt-right">10.7</td></tr><tr><td>woodland_species.R</td><td>errored</td><td>runtime</td><td class="dt-right">3.7</td></tr></tbody></table></div>
 <p><strong><code>setwd()</code> in the code</strong></p>
 <p><strong>1 script calls <code>setwd()</code>.</strong> This is bad
 practice: it hardcodes where the code must run (often an absolute path
@@ -1589,122 +776,29 @@ anywhere else. To run the code we replaced these calls with a statement
 that does nothing. Any such script that then ran is <strong>reproducible
 only after ignoring a <code>setwd()</code> that should not have been in
 the code and needs to be fixed</strong>.</p>
-<table class="dt-static">
-<thead>
-<tr>
-<th style="text-align:left;">
-File
-</th>
-<th style="text-align:right;">
-setwd() removed
-</th>
-<th style="text-align:left;">
-Path(s) it set
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:left;">
-run_simulations.R
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:left;">
-(non-literal)
-</td>
-</tr>
-</tbody>
-</table>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th class="dt-right">setwd() removed</th><th>Path(s) it set</th></tr></thead><tbody><tr><td>run_simulations.R</td><td class="dt-right">1</td><td>(non-literal)</td></tr></tbody></table></div>
 <p><strong>Run by another script</strong></p>
 <p>7 scripts are run by another script with <code>source()</code>, so
 they were not run on their own: each script runs in a fresh R process,
 and on their own a sourced script lacks the packages and objects the
 sourcing script sets up first. Their outcome is part of the sourcing
 script’s outcome.</p>
-<table class="dt-static">
-<thead>
-<tr>
-<th style="text-align:left;">
-File
-</th>
-<th style="text-align:left;">
-Run by
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:left;">
-correction.R
-</td>
-<td style="text-align:left;">
-application_butterflies.R
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-fit_sfa.R
-</td>
-<td style="text-align:left;">
-application_butterflies.R
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-setup.R
-</td>
-<td style="text-align:left;">
-check_results.R, run_simulations.R, test_one.R
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-generate.R
-</td>
-<td style="text-align:left;">
-check_results.R, run_simulations.R, test_one.R
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-design.R
-</td>
-<td style="text-align:left;">
-check_results.R, run_simulations.R, summarise.R, test_one.R
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-fit.R
-</td>
-<td style="text-align:left;">
-run_simulations.R, test_one.R
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-one_dataset.R
-</td>
-<td style="text-align:left;">
-run_simulations.R, test_one.R
-</td>
-</tr>
-</tbody>
-</table>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Run by</th></tr></thead><tbody><tr><td>correction.R</td><td>application_butterflies.R</td></tr><tr><td>fit_sfa.R</td><td>application_butterflies.R</td></tr><tr><td>setup.R</td><td>check_results.R, run_simulations.R, test_one.R</td></tr><tr><td>generate.R</td><td>check_results.R, run_simulations.R, test_one.R</td></tr><tr><td>design.R</td><td>check_results.R, run_simulations.R, summarise.R, test_one.R</td></tr><tr><td>fit.R</td><td>run_simulations.R, test_one.R</td></tr><tr><td>one_dataset.R</td><td>run_simulations.R, test_one.R</td></tr></tbody></table></div>
 <p><em>Expand a row below to see the output each script
 produced.</em></p>
-<div class="callout-tip" title="Output — sensitivity_C3.R (errored)" collapse="true">
-<p><strong>Output (stdout):</strong></p>
-<pre><code>&gt; library(dplyr)
+<details>
+<summary>
+Output — sensitivity_C3.R (errored)
+</summary>
+<strong>Output (stdout):</strong>
+<pre class="repro-output">&gt; library(dplyr)
 &gt; library(ggplot2)
 &gt; args &lt;- commandArgs(TRUE)
 &gt; fit_file &lt;- if (length(args) &gt;= 1) args[1] else file.path(&quot;results&quot;, &quot;fit_random_K2.rds&quot;)
 &gt; cov_file &lt;- if (length(args) &gt;= 2) args[2] else file.path(&quot;results&quot;, &quot;butterflies_covariates.csv&quot;)
-&gt; f  &lt;- readRDS(fit_file)</code></pre>
-<p><strong>Messages / errors (stderr):</strong></p>
-<pre><code>
+&gt; f  &lt;- readRDS(fit_file)</pre>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">
 Attaching package: ‘dplyr’
 
 The following objects are masked from ‘package:stats’:
@@ -1720,11 +814,14 @@ Calls: .repro_docker_run -&gt; withVisible -&gt; eval -&gt; eval -&gt; readRDS -
 In addition: Warning message:
 In gzfile(file, &quot;rb&quot;) :
   cannot open compressed file &#39;results/fit_random_K2.rds&#39;, probable reason &#39;No such file or directory&#39;
-Execution halted</code></pre>
-</div>
-<div class="callout-tip" title="Output — application_butterflies.R (errored)" collapse="true">
-<p><strong>Output (stdout):</strong></p>
-<pre><code>&gt; library(dplyr)
+Execution halted</pre>
+</details>
+<details>
+<summary>
+Output — application_butterflies.R (errored)
+</summary>
+<strong>Output (stdout):</strong>
+<pre class="repro-output">&gt; library(dplyr)
 &gt; library(tidyr)
 &gt; library(ggplot2)
 &gt; library(TMB)
@@ -1743,9 +840,9 @@ Execution halted</code></pre>
 &gt;   &quot;Data files not found: &quot;, paste(files_needed[!file.exists(files_needed)], collapse = &quot;, &quot;),
 &gt;   &quot;\nCurrent working directory: &quot;, getwd(),
 &gt;   &quot;\nDownload them from https://zenodo.org/records/1452066 (folder Datasets/Butterflies) and put them in &quot;,
-&gt;   normalizePath(DATA_DIR, mustWork = FALSE), &quot;, or set DATA_DIR to the folder that contains them.&quot;, call. = FALSE)</code></pre>
-<p><strong>Messages / errors (stderr):</strong></p>
-<pre><code>
+&gt;   normalizePath(DATA_DIR, mustWork = FALSE), &quot;, or set DATA_DIR to the folder that contains them.&quot;, call. = FALSE)</pre>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">
 Attaching package: ‘dplyr’
 
 The following objects are masked from ‘package:stats’:
@@ -1766,11 +863,14 @@ The following objects are masked from ‘package:tidyr’:
 Error: Data files not found: ../data/Butterfly_PA.csv, ../data/Butterfly_LatLon_scaled.csv, ../data/Butterfly_Cov.csv
 Current working directory: /sandbox/application
 Download them from https://zenodo.org/records/1452066 (folder Datasets/Butterflies) and put them in /sandbox/data, or set DATA_DIR to the folder that contains them.
-Execution halted</code></pre>
-</div>
-<div class="callout-tip" title="Output — check_results.R (errored)" collapse="true">
-<p><strong>Output (stdout):</strong></p>
-<pre><code>&gt; library(dplyr)
+Execution halted</pre>
+</details>
+<details>
+<summary>
+Output — check_results.R (errored)
+</summary>
+<strong>Output (stdout):</strong>
+<pre class="repro-output">&gt; library(dplyr)
 &gt; library(autoFRK)
 &gt; library(fmesher)
 &gt; source(&quot;R/setup.R&quot;)
@@ -1789,9 +889,9 @@ Core scenarios in the current design.R: 8
          6 Hui et al., sX = 1
          7       NB reference
          8   Matern generator
-&gt; S &lt;- setup_sites()</code></pre>
-<p><strong>Messages / errors (stderr):</strong></p>
-<pre><code>
+&gt; S &lt;- setup_sites()</pre>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">
 Attaching package: ‘dplyr’
 
 The following objects are masked from ‘package:stats’:
@@ -1820,11 +920,14 @@ Calls: .repro_docker_run ... eval -&gt; setup_sites -&gt; read.csv -&gt; read.ta
 In addition: Warning message:
 In file(file, &quot;rt&quot;) :
   cannot open file &#39;../data/Butterfly_LatLon_scaled.csv&#39;: No such file or directory
-Execution halted</code></pre>
-</div>
-<div class="callout-tip" title="Output — run_simulations.R (errored)" collapse="true">
-<p><strong>Output (stdout):</strong></p>
-<pre><code>&gt; library(TMB)
+Execution halted</pre>
+</details>
+<details>
+<summary>
+Output — run_simulations.R (errored)
+</summary>
+<strong>Output (stdout):</strong>
+<pre class="repro-output">&gt; library(TMB)
 &gt; library(dplyr)
 &gt; library(autoFRK)
 &gt; library(fmesher)
@@ -1837,9 +940,9 @@ Execution halted</code></pre>
 &gt; source(&quot;design.R&quot;)
 &gt; load_tmb_models()
 g++ -std=gnu++20 -I&quot;/usr/local/lib/R/include&quot; -DNDEBUG -I&quot;/usr/local/lib/R/site-library/TMB/include&quot; -I&quot;/usr/local/lib/R/site-library/RcppEigen/include&quot;  -DTMB_SAFEBOUNDS -DTMB_EIGEN_DISABLE_WARNINGS -DLIB_UNLOAD=R_unload_TMBINLA_SFA_binary  -DTMB_LIB_INIT=R_init_TMBINLA_SFA_binary  -DCPPAD_FRAMEWORK  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c tmb/TMBINLA_SFA_binary.cpp -o tmb/TMBINLA_SFA_binary.o
-g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o tmb/TMBINLA_SFA_binary.so tmb/TMBINLA_SFA_binary.o -L/usr/local/lib/R/lib -lR</code></pre>
-<p><strong>Messages / errors (stderr):</strong></p>
-<pre><code>
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o tmb/TMBINLA_SFA_binary.so tmb/TMBINLA_SFA_binary.o -L/usr/local/lib/R/lib -lR</pre>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">
 Attaching package: ‘dplyr’
 
 The following objects are masked from ‘package:stats’:
@@ -1875,11 +978,14 @@ Error in dyn.load(lib) :
   unable to load shared object &#39;/sandbox/simulations/tmb/TMBINLA_SFA_binary.so&#39;:
   /sandbox/simulations/tmb/TMBINLA_SFA_binary.so: failed to map segment from shared object
 Calls: .repro_docker_run ... withVisible -&gt; eval -&gt; eval -&gt; load_tmb_models -&gt; dyn.load
-Execution halted</code></pre>
-</div>
-<div class="callout-tip" title="Output — summarise.R (errored)" collapse="true">
-<p><strong>Output (stdout):</strong></p>
-<pre><code>&gt; library(dplyr)
+Execution halted</pre>
+</details>
+<details>
+<summary>
+Output — summarise.R (errored)
+</summary>
+<strong>Output (stdout):</strong>
+<pre class="repro-output">&gt; library(dplyr)
 &gt; library(tidyr)
 &gt; library(ggplot2)
 &gt; source(&quot;design.R&quot;)
@@ -1892,9 +998,9 @@ Execution halted</code></pre>
 &gt; cat(sum(ok_run), &quot;datasets read,&quot;, sum(!ok_run), &quot;failed\n&quot;)
 0 datasets read, 0 failed
 &gt; runs &lt;- runs[ok_run]
-&gt; if (!length(runs)) stop(&quot;No results found in results/&quot;)</code></pre>
-<p><strong>Messages / errors (stderr):</strong></p>
-<pre><code>
+&gt; if (!length(runs)) stop(&quot;No results found in results/&quot;)</pre>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">
 Attaching package: ‘dplyr’
 
 The following objects are masked from ‘package:stats’:
@@ -1907,15 +1013,18 @@ The following objects are masked from ‘package:base’:
 
 Error in eval(e, envir = env) : No results found in results/
 Calls: .repro_docker_run -&gt; withVisible -&gt; eval -&gt; eval
-Execution halted</code></pre>
-</div>
-<div class="callout-tip" title="Output — make_figure.R (errored)" collapse="true">
-<p><strong>Output (stdout):</strong></p>
-<pre><code>&gt; library(dplyr)
+Execution halted</pre>
+</details>
+<details>
+<summary>
+Output — make_figure.R (errored)
+</summary>
+<strong>Output (stdout):</strong>
+<pre class="repro-output">&gt; library(dplyr)
 &gt; library(ggplot2)
-&gt; tab &lt;- read.csv(file.path(&quot;results&quot;, &quot;main_methods.csv&quot;))</code></pre>
-<p><strong>Messages / errors (stderr):</strong></p>
-<pre><code>
+&gt; tab &lt;- read.csv(file.path(&quot;results&quot;, &quot;main_methods.csv&quot;))</pre>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">
 Attaching package: ‘dplyr’
 
 The following objects are masked from ‘package:stats’:
@@ -1931,11 +1040,14 @@ Calls: .repro_docker_run ... withVisible -&gt; eval -&gt; eval -&gt; read.csv -&
 In addition: Warning message:
 In file(file, &quot;rt&quot;) :
   cannot open file &#39;results/main_methods.csv&#39;: No such file or directory
-Execution halted</code></pre>
-</div>
-<div class="callout-tip" title="Output — test_one.R (errored)" collapse="true">
-<p><strong>Output (stdout):</strong></p>
-<pre><code>&gt; library(TMB)
+Execution halted</pre>
+</details>
+<details>
+<summary>
+Output — test_one.R (errored)
+</summary>
+<strong>Output (stdout):</strong>
+<pre class="repro-output">&gt; library(TMB)
 &gt; library(dplyr)
 &gt; library(autoFRK)
 &gt; library(fmesher)
@@ -1945,9 +1057,9 @@ Execution halted</code></pre>
 &gt; source(&quot;R/fit.R&quot;)
 &gt; source(&quot;R/one_dataset.R&quot;)
 &gt; source(&quot;design.R&quot;)
-&gt; load_tmb_models()</code></pre>
-<p><strong>Messages / errors (stderr):</strong></p>
-<pre><code>
+&gt; load_tmb_models()</pre>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">
 Attaching package: ‘dplyr’
 
 The following objects are masked from ‘package:stats’:
@@ -1982,11 +1094,14 @@ Error in dyn.load(lib) :
   unable to load shared object &#39;/sandbox/simulations/tmb/TMBINLA_SFA_binary.so&#39;:
   /sandbox/simulations/tmb/TMBINLA_SFA_binary.so: failed to map segment from shared object
 Calls: .repro_docker_run ... withVisible -&gt; eval -&gt; eval -&gt; load_tmb_models -&gt; dyn.load
-Execution halted</code></pre>
-</div>
-<div class="callout-tip" title="Output — woodland_species.R (errored)" collapse="true">
-<p><strong>Output (stdout):</strong></p>
-<pre><code>&gt; library(dplyr)
+Execution halted</pre>
+</details>
+<details>
+<summary>
+Output — woodland_species.R (errored)
+</summary>
+<strong>Output (stdout):</strong>
+<pre class="repro-output">&gt; library(dplyr)
 &gt; library(tidyr)
 &gt; library(ggplot2)
 &gt; library(patchwork)
@@ -1997,9 +1112,9 @@ Execution halted</code></pre>
 &gt;   filter(model == &quot;random&quot;, K == 2, covariate %in% c(&quot;blwood&quot;, &quot;conwood&quot;),
 &gt;          method %in% c(&quot;RSFA&quot;, &quot;Corrected&quot;)) %&gt;%
 &gt;   mutate(lo = est - z * se, hi = est + z * se,
-&gt;          sig = ifelse(lo &gt; 0, &quot;positive&quot;, ifelse(hi &lt; 0, &quot;negative&quot;, &quot;ns&quot;)))</code></pre>
-<p><strong>Messages / errors (stderr):</strong></p>
-<pre><code>
+&gt;          sig = ifelse(lo &gt; 0, &quot;positive&quot;, ifelse(hi &lt; 0, &quot;negative&quot;, &quot;ns&quot;)))</pre>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">
 Attaching package: ‘dplyr’
 
 The following objects are masked from ‘package:stats’:
@@ -2015,8 +1130,8 @@ Calls: .repro_docker_run ... %&gt;% -&gt; mutate -&gt; filter -&gt; read.csv -&g
 In addition: Warning message:
 In file(file, &quot;rt&quot;) :
   cannot open file &#39;results/butterflies_coefficients.csv&#39;: No such file or directory
-Execution halted</code></pre>
-</div>
+Execution halted</pre>
+</details>
 <p>Dependencies were installed into a throwaway library before running:
 7 succeeded, 1 failed. autoFRK, dplyr, fmesher, ggplot2, patchwork,
 tidyr, TMB were installed.</p>
@@ -2068,21 +1183,14 @@ files and empty folders are marked.</p>
 <div class="more">
 <details id="detail-1">
 <summary>
-Ethics Approval Check
-</summary>
-<div class="fold">
-<p>The paper does not appear to report data about individual people or
-animals (we found: simulations), so we do not expect an ethics
-statement.</p>
-</div>
-</details>
-<details id="detail-2">
-<summary>
 Power Analysis Check
 </summary>
 <div class="fold">
 <p>No power analyses were detected.</p>
-<div class="callout-tip" title="Learn More" collapse="true">
+<details>
+<summary>
+Learn More
+</summary>
 <p>Power analyses need to contain the following information to be
 interpretable: the type of power analysis, the statistical test, the
 software used, sample size, critical alpha criterion, power level,
@@ -2107,773 +1215,10 @@ indicated that with 64 participants in each group, and an alpha level of
 0.05, a desired power level of 80% was reached for an effect size of d =
 0.5.</p>
 </blockquote>
-</div>
+</details>
 </div>
 </details>
-<details id="detail-10">
-<summary>
-Repository Check
-</summary>
-<div class="fold">
-<h4 id="whose-deposits">Whose Deposits</h4>
-<table class="dt-static">
-<thead>
-<tr>
-<th style="text-align:left;">
-Repository
-</th>
-<th style="text-align:left;">
-Cited in
-</th>
-<th style="text-align:left;">
-Whose
-</th>
-<th style="text-align:left;">
-Why
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:left;">
-<a href="https://github.com/martin-biosp/jsdm-crossspecies-correction" target="_blank">github.com/martin-biosp/jsdm-crossspecies-correction</a>
-</td>
-<td style="text-align:left;">
-text
-</td>
-<td style="text-align:left;">
-the authors’, for this paper
-</td>
-<td style="text-align:left;">
-the deposit names this paper (its DOI, its title, or a link to it)
-</td>
-</tr>
-</tbody>
-</table>
-<h4 id="repositories">Repositories</h4>
-<table class="dt-static">
-<thead>
-<tr>
-<th style="text-align:left;">
-Repository
-</th>
-<th style="text-align:left;">
-Platform
-</th>
-<th style="text-align:right;">
-All Files
-</th>
-<th style="text-align:right;">
-Data Files
-</th>
-<th style="text-align:right;">
-Code Files
-</th>
-<th style="text-align:right;">
-READMEs
-</th>
-<th style="text-align:right;">
-Archives
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:left;">
-<a href="https://github.com/martin-biosp/jsdm-crossspecies-correction" target="_blank">github.com/martin-biosp/jsdm-crossspecies-correction</a>
-</td>
-<td style="text-align:left;">
-github
-</td>
-<td style="text-align:right;">
-23
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-19
-</td>
-<td style="text-align:right;">
-2
-</td>
-<td style="text-align:right;">
-0
-</td>
-</tr>
-</tbody>
-</table>
-<h4 id="files-1">Files</h4>
-<div style="max-height:28em;overflow:auto;">
-<table class="dt-static">
-<thead>
-<tr>
-<th style="text-align:left;">
-Repository
-</th>
-<th style="text-align:left;">
-File
-</th>
-<th style="text-align:left;">
-Size
-</th>
-<th style="text-align:left;">
-Type
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:left;">
-<a href="https://github.com/martin-biosp/jsdm-crossspecies-correction" class="uri">https://github.com/martin-biosp/jsdm-crossspecies-correction</a>
-</td>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/.gitignore" target="_blank">.gitignore</a>
-</td>
-<td style="text-align:left;">
-198 B
-</td>
-<td style="text-align:left;">
-other
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://github.com/martin-biosp/jsdm-crossspecies-correction" class="uri">https://github.com/martin-biosp/jsdm-crossspecies-correction</a>
-</td>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/LICENSE" target="_blank">LICENSE</a>
-</td>
-<td style="text-align:left;">
-35.1 kB
-</td>
-<td style="text-align:left;">
-other
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://github.com/martin-biosp/jsdm-crossspecies-correction" class="uri">https://github.com/martin-biosp/jsdm-crossspecies-correction</a>
-</td>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/README.md" target="_blank">README.md</a>
-</td>
-<td style="text-align:left;">
-7.1 kB
-</td>
-<td style="text-align:left;">
-readme
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://github.com/martin-biosp/jsdm-crossspecies-correction" class="uri">https://github.com/martin-biosp/jsdm-crossspecies-correction</a>
-</td>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/application/R/correction.R" target="_blank">correction.R</a>
-</td>
-<td style="text-align:left;">
-5 kB
-</td>
-<td style="text-align:left;">
-code
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://github.com/martin-biosp/jsdm-crossspecies-correction" class="uri">https://github.com/martin-biosp/jsdm-crossspecies-correction</a>
-</td>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/application/R/fit_sfa.R" target="_blank">fit_sfa.R</a>
-</td>
-<td style="text-align:left;">
-7.3 kB
-</td>
-<td style="text-align:left;">
-code
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://github.com/martin-biosp/jsdm-crossspecies-correction" class="uri">https://github.com/martin-biosp/jsdm-crossspecies-correction</a>
-</td>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/application/application_butterflies.R" target="_blank">application_butterflies.R</a>
-</td>
-<td style="text-align:left;">
-18.6 kB
-</td>
-<td style="text-align:left;">
-code
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://github.com/martin-biosp/jsdm-crossspecies-correction" class="uri">https://github.com/martin-biosp/jsdm-crossspecies-correction</a>
-</td>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/application/sensitivity_C3.R" target="_blank">sensitivity_C3.R</a>
-</td>
-<td style="text-align:left;">
-5.8 kB
-</td>
-<td style="text-align:left;">
-code
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://github.com/martin-biosp/jsdm-crossspecies-correction" class="uri">https://github.com/martin-biosp/jsdm-crossspecies-correction</a>
-</td>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/application/tmb/TMB_SFA_fixed.cpp" target="_blank">TMB_SFA_fixed.cpp</a>
-</td>
-<td style="text-align:left;">
-3.7 kB
-</td>
-<td style="text-align:left;">
-code
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://github.com/martin-biosp/jsdm-crossspecies-correction" class="uri">https://github.com/martin-biosp/jsdm-crossspecies-correction</a>
-</td>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/application/tmb/TMB_SFA_random.cpp" target="_blank">TMB_SFA_random.cpp</a>
-</td>
-<td style="text-align:left;">
-4.4 kB
-</td>
-<td style="text-align:left;">
-code
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://github.com/martin-biosp/jsdm-crossspecies-correction" class="uri">https://github.com/martin-biosp/jsdm-crossspecies-correction</a>
-</td>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/application/woodland_species.R" target="_blank">woodland_species.R</a>
-</td>
-<td style="text-align:left;">
-3.4 kB
-</td>
-<td style="text-align:left;">
-code
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://github.com/martin-biosp/jsdm-crossspecies-correction" class="uri">https://github.com/martin-biosp/jsdm-crossspecies-correction</a>
-</td>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/data/README.md" target="_blank">README.md</a>
-</td>
-<td style="text-align:left;">
-1.2 kB
-</td>
-<td style="text-align:left;">
-readme
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://github.com/martin-biosp/jsdm-crossspecies-correction" class="uri">https://github.com/martin-biosp/jsdm-crossspecies-correction</a>
-</td>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/R/fit.R" target="_blank">fit.R</a>
-</td>
-<td style="text-align:left;">
-6.9 kB
-</td>
-<td style="text-align:left;">
-code
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://github.com/martin-biosp/jsdm-crossspecies-correction" class="uri">https://github.com/martin-biosp/jsdm-crossspecies-correction</a>
-</td>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/R/generate.R" target="_blank">generate.R</a>
-</td>
-<td style="text-align:left;">
-3.7 kB
-</td>
-<td style="text-align:left;">
-code
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://github.com/martin-biosp/jsdm-crossspecies-correction" class="uri">https://github.com/martin-biosp/jsdm-crossspecies-correction</a>
-</td>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/R/one_dataset.R" target="_blank">one_dataset.R</a>
-</td>
-<td style="text-align:left;">
-3.1 kB
-</td>
-<td style="text-align:left;">
-code
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://github.com/martin-biosp/jsdm-crossspecies-correction" class="uri">https://github.com/martin-biosp/jsdm-crossspecies-correction</a>
-</td>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/R/setup.R" target="_blank">setup.R</a>
-</td>
-<td style="text-align:left;">
-1.8 kB
-</td>
-<td style="text-align:left;">
-code
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://github.com/martin-biosp/jsdm-crossspecies-correction" class="uri">https://github.com/martin-biosp/jsdm-crossspecies-correction</a>
-</td>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/check_results.R" target="_blank">check_results.R</a>
-</td>
-<td style="text-align:left;">
-2.6 kB
-</td>
-<td style="text-align:left;">
-code
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://github.com/martin-biosp/jsdm-crossspecies-correction" class="uri">https://github.com/martin-biosp/jsdm-crossspecies-correction</a>
-</td>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/design.R" target="_blank">design.R</a>
-</td>
-<td style="text-align:left;">
-4.9 kB
-</td>
-<td style="text-align:left;">
-code
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://github.com/martin-biosp/jsdm-crossspecies-correction" class="uri">https://github.com/martin-biosp/jsdm-crossspecies-correction</a>
-</td>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/make_figure.R" target="_blank">make_figure.R</a>
-</td>
-<td style="text-align:left;">
-2.7 kB
-</td>
-<td style="text-align:left;">
-code
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://github.com/martin-biosp/jsdm-crossspecies-correction" class="uri">https://github.com/martin-biosp/jsdm-crossspecies-correction</a>
-</td>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/run_simulations.R" target="_blank">run_simulations.R</a>
-</td>
-<td style="text-align:left;">
-3.5 kB
-</td>
-<td style="text-align:left;">
-code
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://github.com/martin-biosp/jsdm-crossspecies-correction" class="uri">https://github.com/martin-biosp/jsdm-crossspecies-correction</a>
-</td>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/summarise.R" target="_blank">summarise.R</a>
-</td>
-<td style="text-align:left;">
-12.4 kB
-</td>
-<td style="text-align:left;">
-code
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://github.com/martin-biosp/jsdm-crossspecies-correction" class="uri">https://github.com/martin-biosp/jsdm-crossspecies-correction</a>
-</td>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/test_one.R" target="_blank">test_one.R</a>
-</td>
-<td style="text-align:left;">
-1.6 kB
-</td>
-<td style="text-align:left;">
-code
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://github.com/martin-biosp/jsdm-crossspecies-correction" class="uri">https://github.com/martin-biosp/jsdm-crossspecies-correction</a>
-</td>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/tmb/TMBINLA_SFA_binary.cpp" target="_blank">TMBINLA_SFA_binary.cpp</a>
-</td>
-<td style="text-align:left;">
-3.5 kB
-</td>
-<td style="text-align:left;">
-code
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-<a href="https://github.com/martin-biosp/jsdm-crossspecies-correction" class="uri">https://github.com/martin-biosp/jsdm-crossspecies-correction</a>
-</td>
-<td style="text-align:left;">
-<a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/tmb/TMBINLA_SFA_negbin.cpp" target="_blank">TMBINLA_SFA_negbin.cpp</a>
-</td>
-<td style="text-align:left;">
-3.7 kB
-</td>
-<td style="text-align:left;">
-code
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-<p>README files were found in all repositories.</p>
-<h4 id="file-classification">File Classification</h4>
-<div class="callout-note" title="See how every file was classified and grouped" collapse="true">
-<p><strong>code</strong> (19 files)</p>
-<div style="max-height:28em;overflow:auto;">
-<table class="dt-static">
-<thead>
-<tr>
-<th style="text-align:left;">
-File
-</th>
-<th style="text-align:left;">
-Group
-</th>
-<th style="text-align:left;">
-Path
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:left;">
-correction.R
-</td>
-<td style="text-align:left;">
-ex1
-</td>
-<td style="text-align:left;">
-application/R/correction.R
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-fit_sfa.R
-</td>
-<td style="text-align:left;">
-ex1
-</td>
-<td style="text-align:left;">
-application/R/fit_sfa.R
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-application_butterflies.R
-</td>
-<td style="text-align:left;">
-ex1
-</td>
-<td style="text-align:left;">
-application/application_butterflies.R
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-sensitivity_C3.R
-</td>
-<td style="text-align:left;">
-ex1
-</td>
-<td style="text-align:left;">
-application/sensitivity_C3.R
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-TMB_SFA_fixed.cpp
-</td>
-<td style="text-align:left;">
-ex1
-</td>
-<td style="text-align:left;">
-application/tmb/TMB_SFA_fixed.cpp
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-TMB_SFA_random.cpp
-</td>
-<td style="text-align:left;">
-ex1
-</td>
-<td style="text-align:left;">
-application/tmb/TMB_SFA_random.cpp
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-woodland_species.R
-</td>
-<td style="text-align:left;">
-ex1
-</td>
-<td style="text-align:left;">
-application/woodland_species.R
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-fit.R
-</td>
-<td style="text-align:left;">
-ex1
-</td>
-<td style="text-align:left;">
-simulations/R/fit.R
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-generate.R
-</td>
-<td style="text-align:left;">
-ex1
-</td>
-<td style="text-align:left;">
-simulations/R/generate.R
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-one_dataset.R
-</td>
-<td style="text-align:left;">
-ex1
-</td>
-<td style="text-align:left;">
-simulations/R/one_dataset.R
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-setup.R
-</td>
-<td style="text-align:left;">
-ex1
-</td>
-<td style="text-align:left;">
-simulations/R/setup.R
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-check_results.R
-</td>
-<td style="text-align:left;">
-ex1
-</td>
-<td style="text-align:left;">
-simulations/check_results.R
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-design.R
-</td>
-<td style="text-align:left;">
-ex1
-</td>
-<td style="text-align:left;">
-simulations/design.R
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-make_figure.R
-</td>
-<td style="text-align:left;">
-ex1
-</td>
-<td style="text-align:left;">
-simulations/make_figure.R
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-run_simulations.R
-</td>
-<td style="text-align:left;">
-ex1
-</td>
-<td style="text-align:left;">
-simulations/run_simulations.R
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-summarise.R
-</td>
-<td style="text-align:left;">
-ex1
-</td>
-<td style="text-align:left;">
-simulations/summarise.R
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-test_one.R
-</td>
-<td style="text-align:left;">
-ex1
-</td>
-<td style="text-align:left;">
-simulations/test_one.R
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-TMBINLA_SFA_binary.cpp
-</td>
-<td style="text-align:left;">
-ex1
-</td>
-<td style="text-align:left;">
-simulations/tmb/TMBINLA_SFA_binary.cpp
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-TMBINLA_SFA_negbin.cpp
-</td>
-<td style="text-align:left;">
-ex1
-</td>
-<td style="text-align:left;">
-simulations/tmb/TMBINLA_SFA_negbin.cpp
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-<p><strong>documentation</strong> (3 files)</p>
-<table class="dt-static">
-<thead>
-<tr>
-<th style="text-align:left;">
-File
-</th>
-<th style="text-align:left;">
-Group
-</th>
-<th style="text-align:left;">
-Path
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:left;">
-LICENSE
-</td>
-<td style="text-align:left;">
-—
-</td>
-<td style="text-align:left;">
-LICENSE
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-README.md
-</td>
-<td style="text-align:left;">
-—
-</td>
-<td style="text-align:left;">
-README.md
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-README.md
-</td>
-<td style="text-align:left;">
-—
-</td>
-<td style="text-align:left;">
-data/README.md
-</td>
-</tr>
-</tbody>
-</table>
-<p><strong>materials</strong> (1 file)</p>
-<table class="dt-static">
-<thead>
-<tr>
-<th style="text-align:left;">
-File
-</th>
-<th style="text-align:left;">
-Group
-</th>
-<th style="text-align:left;">
-Path
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:left;">
-.gitignore
-</td>
-<td style="text-align:left;">
-ex1
-</td>
-<td style="text-align:left;">
-.gitignore
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-</details>
-<details id="detail-12">
-<summary>
-Data Check
-</summary>
-<div class="fold">
-<p>This module classifies repository files and, for tabular data files
-available locally, extracts each column’s type and summary
-statistics.</p>
-</div>
-</details>
-<details id="detail-14">
+<details id="detail-4">
 <summary>
 PubPeer Comments
 </summary>
@@ -2882,7 +1227,7 @@ PubPeer Comments
 PubPeer were found.</p>
 </div>
 </details>
-<details id="detail-15">
+<details id="detail-5">
 <summary>
 RetractionWatch
 </summary>
@@ -2891,7 +1236,7 @@ RetractionWatch
 RetractionWatch database were found.</p>
 </div>
 </details>
-<details id="detail-16">
+<details id="detail-6">
 <summary>
 Replication Check
 </summary>
@@ -2900,124 +1245,50 @@ Replication Check
 FLoRA database were found.</p>
 </div>
 </details>
-<details>
+<details id="detail-11">
 <summary>
-How Ethics Approval Check works
+Ethics Approval Check
 </summary>
 <div class="fold">
-<p>This module searches for statements of ethics approval, IRB approval,
-institutional review board approval, and related terms.</p>
-<p>Patterns are designed to capture:</p>
-<p><strong>Human research committee names</strong> -
-<code>Institutional Review Board</code> / IRB (US standard), also
-<code>Internal Review Board</code> -
-<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
-clinical trial term); not <code>IEC</code> followed by a number, which
-is a technical standard - <code>Ethical/Ethics Review Board</code>
-(generic) -
-<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
-in the singular or plural -
-<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
-- <code>Medical Ethics Committee</code>,
-<code>Bioethics Committee/Commission</code>,
-<code>Ethikkommission</code> -
-<code>Ethical Review Authority/Unit/Office/Agency</code> -
-<code>Human Subjects/Research Committee</code> /
-<code>Human Research Ethics (Advisory) Panel</code> -
-<code>Human Research Protection Office/Program</code>,
-<code>Office for Human Subjects Protection</code> -
-<code>Committee for/on the Protection of Human Subjects</code> -
-<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
-<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
-ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
-unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
-abbreviation, <code>DEC</code> as a decision-task label,
-<code>Reb</code> as an author surname), so these four require an
-ethics/approval/committee/board/panel/institutional/ protocol word
-within ~30 characters in the same sentence. IRB and IEC are kept
-unconstrained as they are not observed to collide in practice. - Dutch:
-<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
-<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
-<p><strong>Animal research committee names</strong> -
-<code>Institutional Animal Care and Use Committee</code> / IACUC (US
-standard) - Any sentence containing <code>animal(s)</code> and
-<code>committee</code> (or <code>board</code>/<code>panel</code>) within
-~5 words of each other — catches
-<code>Experimental Animal Care and Use Committee</code>,
-<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
-<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
-<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
-<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
-<code>Instantie voor Dierenwelzijn</code> / IvD - German:
-<code>Tierversuchskommission</code> / TvK (advisory committee under §15
-Tierschutzgesetz) - French:
-<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
-<code>Comité d&#39;éthique animale</code> - Spanish:
-<code>Comité de ética en experimentación animal</code> / CEEA</p>
-<p><strong>Approval phrasing</strong> -
-<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
-- <code>Ethically approved</code> -
-<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
--
-<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
-- <code>Study was ethically approved</code> -
-<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
-- <code>In accordance with ... ethical (guidelines|standards)</code> -
-<code>Ethics protocol</code> -
-<code>Approved under (protocol|reference|number)</code></p>
-<p><strong>Waiver / exemption</strong> -
-<code>Ethics/Ethical (waiver|exemption)</code> -
-<code>IRB (waiver|exemption|exempt)</code> -
-<code>Exempted from (ethics|irb|institutional review)</code> -
-<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
-- <code>Deemed exempt</code> - Ethics review that was not needed:
-<code>Ethics review was not required</code>,
-<code>did not require further ethical review</code>,
-<code>exempt from formal human   research ethics review</code>,
-<code>no new institutional ethics review</code></p>
-<p>A template line the authors have not filled in (“[Add ethics approval
-… here.]”) is not a statement.</p>
-<p><strong>Declaration of Helsinki</strong> -
-<code>Declaration of Helsinki</code> /
-<code>Helsinki Declaration</code></p>
-<p>Patterns are NOT designed to capture: - General ethical
-considerations or ethical dilemmas in study content - Mentions of
-“ethics” in theoretical or philosophical contexts - Author approval of a
-manuscript (e.g. “all authors approved the final version”) - Ethical
-behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
-containing “ethics” in path components</p>
-<p><strong>When a statement is expected</strong></p>
-<p>The module sorts each paper by where its data came from (the internal
-<code>.data_source()</code>; the signs and how the rule was tested are
-described in <code>R/data-source.R</code>): - <code>own</code>: the
-authors collected data from people or animals, for this paper, in an
-earlier study of their own, or (a protocol) will collect them; -
-<code>existing_records</code>: records about individual people that the
-authors obtained for this study, such as hospital records or a cohort; -
-<code>existing_unclear</code>: existing data about people from a source
-the module could not identify; - <code>open_resource</code>: an open
-resource any researcher can use, such as UK Biobank or NHANES; -
-<code>none</code>: no data about people or animals (a review,
-simulation, commentary, theory, tutorial, coding of published papers, or
-figures about groups); - <code>uncertain</code>: the signs were missing
-or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
-<p>A statement is expected for <code>own</code>,
-<code>existing_records</code> and <code>existing_unclear</code>. A paper
-without a statement in these classes, or in <code>uncertain</code>, is
-flagged. The module reads the text, and the results of
-<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
-<code>repo_check</code>, <code>data_check</code> and
-<code>prereg_check</code> when they ran before it (run it after them);
-without <code>stat_p_exact</code>, it finds the p-values in the
-text.</p>
-<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
-fixed, the module decided right whether a statement is needed for 86.9%
-(the earlier live-data search: 83.4%). Its main errors: other people’s
-studies described in the words of a new study, records and specimens
-described only as counts, and open resources the paper does not call
-open.</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
-manual</a>.</p>
+<p>The paper does not appear to report data about individual people or
+animals (we found: simulations), so we do not expect an ethics
+statement.</p>
+</div>
+</details>
+<details id="detail-12">
+<summary>
+Repository Check
+</summary>
+<div class="fold">
+<h4 id="whose-deposits">Whose Deposits</h4>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Cited in</th><th>Whose</th><th>Why</th></tr></thead><tbody><tr><td><a href="https://github.com/martin-biosp/jsdm-crossspecies-correction" target="_blank">github.com/martin-biosp/jsdm-crossspecies-correction</a></td><td>text</td><td>the authors&#39;, for this paper</td><td>the deposit names this paper (its DOI, its title, or a link to it)</td></tr></tbody></table></div>
+<h4 id="repositories">Repositories</h4>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Platform</th><th class="dt-right">All Files</th><th class="dt-right">Data Files</th><th class="dt-right">Code Files</th><th class="dt-right">READMEs</th><th class="dt-right">Archives</th></tr></thead><tbody><tr><td><a href="https://github.com/martin-biosp/jsdm-crossspecies-correction" target="_blank">github.com/martin-biosp/jsdm-crossspecies-correction</a></td><td>github</td><td class="dt-right">23</td><td class="dt-right">0</td><td class="dt-right">19</td><td class="dt-right">2</td><td class="dt-right">0</td></tr></tbody></table></div>
+<h4 id="files-1">Files</h4>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th>Repository</th><th>File</th><th>Size</th><th>Type</th></tr></thead><tbody><tr><td>https://github.com/martin-biosp/jsdm-crossspecies-correction</td><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/.gitignore" target="_blank">.gitignore</a></td><td>198 B</td><td>other</td></tr><tr><td>https://github.com/martin-biosp/jsdm-crossspecies-correction</td><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/LICENSE" target="_blank">LICENSE</a></td><td>35.1 kB</td><td>other</td></tr><tr><td>https://github.com/martin-biosp/jsdm-crossspecies-correction</td><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/README.md" target="_blank">README.md</a></td><td>7.3 kB</td><td>readme</td></tr><tr><td>https://github.com/martin-biosp/jsdm-crossspecies-correction</td><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/application/R/correction.R" target="_blank">correction.R</a></td><td>5 kB</td><td>code</td></tr><tr><td>https://github.com/martin-biosp/jsdm-crossspecies-correction</td><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/application/R/fit_sfa.R" target="_blank">fit_sfa.R</a></td><td>7.3 kB</td><td>code</td></tr><tr><td>https://github.com/martin-biosp/jsdm-crossspecies-correction</td><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/application/application_butterflies.R" target="_blank">application_butterflies.R</a></td><td>19.2 kB</td><td>code</td></tr><tr><td>https://github.com/martin-biosp/jsdm-crossspecies-correction</td><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/application/sensitivity_C3.R" target="_blank">sensitivity_C3.R</a></td><td>5.8 kB</td><td>code</td></tr><tr><td>https://github.com/martin-biosp/jsdm-crossspecies-correction</td><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/application/tmb/TMB_SFA_fixed.cpp" target="_blank">TMB_SFA_fixed.cpp</a></td><td>3.7 kB</td><td>code</td></tr><tr><td>https://github.com/martin-biosp/jsdm-crossspecies-correction</td><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/application/tmb/TMB_SFA_random.cpp" target="_blank">TMB_SFA_random.cpp</a></td><td>4.4 kB</td><td>code</td></tr><tr><td>https://github.com/martin-biosp/jsdm-crossspecies-correction</td><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/application/woodland_species.R" target="_blank">woodland_species.R</a></td><td>4.5 kB</td><td>code</td></tr><tr><td>https://github.com/martin-biosp/jsdm-crossspecies-correction</td><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/data/README.md" target="_blank">README.md</a></td><td>1.2 kB</td><td>readme</td></tr><tr><td>https://github.com/martin-biosp/jsdm-crossspecies-correction</td><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/R/fit.R" target="_blank">fit.R</a></td><td>6.9 kB</td><td>code</td></tr><tr><td>https://github.com/martin-biosp/jsdm-crossspecies-correction</td><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/R/generate.R" target="_blank">generate.R</a></td><td>3.7 kB</td><td>code</td></tr><tr><td>https://github.com/martin-biosp/jsdm-crossspecies-correction</td><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/R/one_dataset.R" target="_blank">one_dataset.R</a></td><td>3.1 kB</td><td>code</td></tr><tr><td>https://github.com/martin-biosp/jsdm-crossspecies-correction</td><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/R/setup.R" target="_blank">setup.R</a></td><td>1.8 kB</td><td>code</td></tr><tr><td>https://github.com/martin-biosp/jsdm-crossspecies-correction</td><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/check_results.R" target="_blank">check_results.R</a></td><td>2.6 kB</td><td>code</td></tr><tr><td>https://github.com/martin-biosp/jsdm-crossspecies-correction</td><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/design.R" target="_blank">design.R</a></td><td>4.9 kB</td><td>code</td></tr><tr><td>https://github.com/martin-biosp/jsdm-crossspecies-correction</td><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/make_figure.R" target="_blank">make_figure.R</a></td><td>2.8 kB</td><td>code</td></tr><tr><td>https://github.com/martin-biosp/jsdm-crossspecies-correction</td><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/run_simulations.R" target="_blank">run_simulations.R</a></td><td>3.5 kB</td><td>code</td></tr><tr><td>https://github.com/martin-biosp/jsdm-crossspecies-correction</td><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/summarise.R" target="_blank">summarise.R</a></td><td>12.4 kB</td><td>code</td></tr><tr><td>https://github.com/martin-biosp/jsdm-crossspecies-correction</td><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/test_one.R" target="_blank">test_one.R</a></td><td>1.6 kB</td><td>code</td></tr><tr><td>https://github.com/martin-biosp/jsdm-crossspecies-correction</td><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/tmb/TMBINLA_SFA_binary.cpp" target="_blank">TMBINLA_SFA_binary.cpp</a></td><td>3.5 kB</td><td>code</td></tr><tr><td>https://github.com/martin-biosp/jsdm-crossspecies-correction</td><td><a href="https://raw.githubusercontent.com/martin-biosp/jsdm-crossspecies-correction/main/simulations/tmb/TMBINLA_SFA_negbin.cpp" target="_blank">TMBINLA_SFA_negbin.cpp</a></td><td>3.7 kB</td><td>code</td></tr></tbody></table></div></div>
+<p>README files were found in all repositories.</p>
+<h4 id="file-classification">File Classification</h4>
+<details>
+<summary>
+See how every file was classified and grouped
+</summary>
+<p><strong>code</strong> (19 files)</p>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>correction.R</td><td>ex1</td><td>application/R/correction.R</td></tr><tr><td>fit_sfa.R</td><td>ex1</td><td>application/R/fit_sfa.R</td></tr><tr><td>application_butterflies.R</td><td>ex1</td><td>application/application_butterflies.R</td></tr><tr><td>sensitivity_C3.R</td><td>ex1</td><td>application/sensitivity_C3.R</td></tr><tr><td>TMB_SFA_fixed.cpp</td><td>ex1</td><td>application/tmb/TMB_SFA_fixed.cpp</td></tr><tr><td>TMB_SFA_random.cpp</td><td>ex1</td><td>application/tmb/TMB_SFA_random.cpp</td></tr><tr><td>woodland_species.R</td><td>ex1</td><td>application/woodland_species.R</td></tr><tr><td>fit.R</td><td>ex1</td><td>simulations/R/fit.R</td></tr><tr><td>generate.R</td><td>ex1</td><td>simulations/R/generate.R</td></tr><tr><td>one_dataset.R</td><td>ex1</td><td>simulations/R/one_dataset.R</td></tr><tr><td>setup.R</td><td>ex1</td><td>simulations/R/setup.R</td></tr><tr><td>check_results.R</td><td>ex1</td><td>simulations/check_results.R</td></tr><tr><td>design.R</td><td>ex1</td><td>simulations/design.R</td></tr><tr><td>make_figure.R</td><td>ex1</td><td>simulations/make_figure.R</td></tr><tr><td>run_simulations.R</td><td>ex1</td><td>simulations/run_simulations.R</td></tr><tr><td>summarise.R</td><td>ex1</td><td>simulations/summarise.R</td></tr><tr><td>test_one.R</td><td>ex1</td><td>simulations/test_one.R</td></tr><tr><td>TMBINLA_SFA_binary.cpp</td><td>ex1</td><td>simulations/tmb/TMBINLA_SFA_binary.cpp</td></tr><tr><td>TMBINLA_SFA_negbin.cpp</td><td>ex1</td><td>simulations/tmb/TMBINLA_SFA_negbin.cpp</td></tr></tbody></table></div></div>
+<p><strong>documentation</strong> (3 files)</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>LICENSE</td><td>—</td><td>LICENSE</td></tr><tr><td>README.md</td><td>—</td><td>README.md</td></tr><tr><td>README.md</td><td>—</td><td>data/README.md</td></tr></tbody></table></div>
+<p><strong>materials</strong> (1 file)</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>.gitignore</td><td>ex1</td><td>.gitignore</td></tr></tbody></table></div>
+</details>
+</div>
+</details>
+<details id="detail-14">
+<summary>
+Data Check
+</summary>
+<div class="fold">
+<p>This module classifies repository files and, for tabular data files
+available locally, extracts each column’s type and summary
+statistics.</p>
 </div>
 </details>
 <details>
@@ -3056,6 +1327,37 @@ statements, 203 were correctly detected (true positives), 22 were missed
 (false negatives) and 21 were incorrectly detected (false positives).
 Overall, among all instances flagged as power statements, 90.6% were
 correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
 </div>
 </div>
 </details>
@@ -3106,33 +1408,99 @@ manual</a>.</p>
 </details>
 <details>
 <summary>
-How Marginal Significance works
+How PubPeer Comments works
 </summary>
 <div class="fold">
-<p>List all sentences that describe an effect as ‘marginally
-significant’.</p>
-<p>The marginal module searches for regular expressions that match a
-predefined pattern. The list of terms is a subset of those listed in a
-<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
-post by Matthew Hankins</a>. The module returns all sentences that match
-terms describing ‘marginally significant’ results.</p>
-<p>Some of the terms identified might not be problematic in some
-contexts, and there are ways to describe ‘marginal significance’ that
-are not detected by the module.</p>
-<p>This module was developed by Daniel Lakens</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
 manual</a>.</p>
-<div class="validation">
-<p>Validation: In a sample of 51 papers with 87 statements, this module
-correctly identified 38 statements (true positives) and incorrectly
-flagged 22 statements (false positives). It failed to detect 27
-statements. Thus, among all statements flagged by the module, 63% were
-genuine cases (positive predictive value). However, the module missed
-42% of all true statements (false negative rate). This validation was
-made with an earlier, looser pattern; the pattern now requires
-“significant” or “significance” to follow the trigger word closely
-(#695).</p>
 </div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
 </div>
 </details>
 <details>
@@ -3331,53 +1699,122 @@ sizes, it correctly indicated coherence in 480 (99%)</p>
 </details>
 <details>
 <summary>
-How Codebook Check works
+How Ethics Approval Check works
 </summary>
 <div class="fold">
-<p>This module checks whether the data columns in a repository are
-documented in a codebook or README. It locates codebook/readme files,
-extracts the variable definitions they contain, matches those
-definitions against the data columns extracted by
-<code>data_check</code>, and reports documentation coverage: how many
-data columns are documented, and which documented variables are never
-used.</p>
-<p>The Codebook Check module consumes the columns and file
-classification produced by <code>data_check</code> (and, transitively,
-<code>repo_check</code>). Files classified as <code>codebook</code> or
-<code>readme</code> are parsed with <code>parse_codebook()</code>, which
-reads structured tables (CSV/TSV/Excel with a variable-name column and a
-label column), embedded labels in haven files (SPSS/Stata/SAS), and
-plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
-labels from data files are also harvested directly.</p>
-<p>Each data column is then matched against the parsed variable
-definitions with <code>match_column_labels()</code>, using
-normalised-name matching with experiment-group scoping, haven-label
-priority, and rule-based label-equivalence merging.</p>
-<p>Beyond the variable label, the module harvests the DDI-style
-per-variable properties a source supplies: the <strong>value labels /
-code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
-— from SPSS/Stata value labels and from a codebook “values”/“coding”
-column), the <strong>missing-value scheme</strong> (which codes denote
-missingness, from haven declared missings and labels that read as
-“refused”/“n/a”), and <strong>question text</strong> and columns when
-present. These are carried onto the matched data columns and exported
-into the Psych-DS <code>variableMeasured</code> (as a schema.org code
-list plus namespaced <code>metacheck:</code> fields).</p>
-<p>The module defaults to <strong>rules-only</strong> when
-<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
-optional LLM tiers run: parsing unstructured codebook text that the
-rules could not handle, fuzzy-matching still-unlabelled columns to
-still-unmatched codebook variables, and merging conflicting label
-definitions into a single canonical label.</p>
-<p>This module was developed by Daniel Lakens</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
 manual</a>.</p>
-<div class="validation">
-<p>Validation: This module has not been validated. All checks in the
-codebook_check module have unknown error rates. Carefully evaluate the
-output of this module. You can help improve this module by reporting an
-issue on GitHub.</p>
-</div>
 </div>
 </details>
 <details>
@@ -3666,6 +2103,138 @@ issue on GitHub.</p>
 </details>
 <details>
 <summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p><strong>Finding and naming scales: what works.</strong> What authors
+can do so that the scales in their data are found and named
+(<code>extract_scales = TRUE</code>), with how often each worked on
+1,361 scales labelled by hand in 303 shared data files (measured
+2026-12-13 with <code>scale_method = &quot;rule&quot;</code> and no LLM; the
+selection rule’s weights were fitted on these files, so the rates are
+somewhat optimistic; scienceverse-database,
+work/scale_eval/35_best_practices.R):</p>
+<ul>
+<li>Name the item columns of a scale with one shared start and the item
+number (<code>DASS_1</code> to <code>DASS_21</code>, <code>pi1</code> to
+<code>pi7</code>). Such scales were found 84% of the time, other scales
+43%.</li>
+<li>Give the wording of each item: as variable labels in the data file
+(SPSS .sav, Stata .dta, jamovi .omv, JASP .jasp), in a codebook, or in
+the Qualtrics .qsf file. With numbered columns, 94% of the scales were
+found, against 78% without the wording.</li>
+<li>Define the instrument in the paper with its abbreviation (“the
+Depression Anxiety Stress Scales (DASS-21)”), and begin the item columns
+with that same abbreviation. Only then does metacheck name a scale
+without an LLM: 81% of such scales with numbered columns were found and
+named correctly, 25% of those without numbered columns (16 scales), and
+1% or less of the scales the paper gives no abbreviation for. With the
+item wording as well, 10 of 10 scales (in 4 data files) were found and
+named, too few to promise it.</li>
+<li>A subscale’s columns can add its name after the abbreviation
+(<code>DASS_Stress_1</code>): an English word there is added to the
+scale’s name (“Depression Anxiety Stress Scales: Stress”). Not measured
+yet.</li>
+<li>Without the paper’s abbreviation, a scale is named, with low
+confidence, by the English words its column names begin with
+(<code>National_Identification_1</code>: “National Identification”); 9%
+of all scales were found and named correctly that way.</li>
+</ul>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Scale Check works
+</summary>
+<div class="fold">
+<p>This module reports the scales in the shared data: the sets of
+columns that are the items of one questionnaire. It lists the scales it
+recognised, and the columns that could be a scale but that it could not
+recognise as one, with what the authors can do so that they are
+recognised. It says nothing when the data hold no columns that could be
+a scale.</p>
+<p>The scales are found by <code>codebook_check</code> (its
+<code>extract_scales = TRUE</code>), from the columns and files of
+<code>data_check</code>: the names of the columns, their answers, the
+labels of a codebook, the authors’ scripts and stored scores propose
+sets of columns, and a selection rule keeps the likely scales (see
+<code>codebook_check</code> for what makes a scale easy to find and
+name). When <code>codebook_check</code> ran with
+<code>extract_scales = TRUE</code> before this module in the same run
+(<code>report()</code>, <code>report_module_run()</code>), its results
+are used and nothing is read again; give it
+<code>scale_report = FALSE</code> there, so that the scales are reported
+once, by this module. Otherwise this module runs
+<code>codebook_check</code> itself, which reads the data again.</p>
+<p>The result is “na” when no set of columns could be a scale, green
+when every scale found was matched with high confidence to a named
+instrument and no file has rating columns left over, and yellow when
+something could be a scale but was not recognised as one: a set of
+columns without a name or with a name of medium or low confidence, a
+score without its items, or a file with five or more rating columns that
+are in no scale.</p>
+<p>Returns the scales as <code>scales_osd</code> (OpenScales records,
+OSD 1.1.0), which [repo_file_metadata()] writes into the RO-Crate,
+<code>table</code> (one row per scale), <code>scale_unassigned</code>
+(per data file, the rating columns in no scale) and
+<code>scale_groups_dropped</code> (sets of columns proposed and
+rejected).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-scale-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+scale_check module have unknown error rates. Carefully evaluate the
+output of this module.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
 How Reproducibility Check works
 </summary>
 <div class="fold">
@@ -3877,90 +2446,6 @@ any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
 outputs).</p>
 <p>This module was developed by Daniel Lakens</p>
 <p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
-manual</a>.</p>
-</div>
-</details>
-<details>
-<summary>
-How PubPeer Comments works
-</summary>
-<div class="fold">
-<p>This module checks references and warns for citations that have
-comments on pubpeer (excluding Statcheck comments).</p>
-<p>The PubPeer module uses the PubPeer API to check for each reference
-that has a DOI whether there are comments on the post-publication peer
-review platform. If comments are found, a link to the comments is
-provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
-<p>The module requires that the reference has a DOI: the DOI in the
-paper’s reference list, or one looked up with
-<code>add_bib_match()</code> before the module runs (see
-<code>ref_table()</code>). References without a DOI are not checked.</p>
-<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
-<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
-manual</a>.</p>
-</div>
-</details>
-<details>
-<summary>
-How RetractionWatch works
-</summary>
-<div class="fold">
-<p>This module checks references and warns for citations in the
-RetractionWatch Database.</p>
-<p>The RetractionWatch Check module compares the reference list against
-studies in the RetractionWatch database based on the DOI. If a study in
-the database is found, a reminder is provided that the study was
-retracted, has an expression of concern, or a correction.</p>
-<p>The module requires that the reference has a DOI: the DOI in the
-paper’s reference list, or one looked up with
-<code>add_bib_match()</code> before the module runs (see
-<code>ref_table()</code>). References without a DOI are not checked.</p>
-<p>It is possible the authors are already aware that a study was
-retracted, but the module can’t evaluate this.</p>
-<p>The database can be manually updated with the rw_update function. For
-more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
-<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
-manual</a>.</p>
-</div>
-</details>
-<details>
-<summary>
-How Replication Check works
-</summary>
-<div class="fold">
-<p>This module checks references and warns for citations of original
-studies for which replication or reproduction studies exist in the FLoRA
-database.</p>
-<p>The Replication Check module compares the reference list against
-original studies in the FLoRA (FORRT Library of Reproduction and
-Replication Attempts) database based on the DOI. If a study in the
-database is found, a reminder is provided that a replication or
-reproduction of the original study exists, and should be cited.</p>
-<p>No reminder is given when the paper already cites that replication or
-reproduction, or is that replication. A reference matches when it has
-the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
-individual report of a study in a project paper, or that project paper),
-or when its text contains both the replication’s title (of at least 20
-characters, compared as words in lower case) and the surname of its
-first author. The title and surname also find a replication cited
-without a DOI or as another version, and keep apart replications with
-the same title by different authors. The paper itself counts as the
-replication when it has the replication’s DOI or its title.</p>
-<p>Original studies are found only by DOI: the DOI in the paper’s
-reference list, or one looked up with <code>add_bib_match()</code>
-before the module runs (see <code>ref_table()</code>). A cited original
-without a DOI is not checked.</p>
-<p>It is possible the original study was cited for other reasons than
-the empirical claim tested, or that the replication/reproduction in the
-FLoRA database is for only one of the studies in the paper, and not the
-study the authors discuss.</p>
-<p>The database can be manually updated with the
-<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
-<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
-Wallrich</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
 manual</a>.</p>
 </div>
 </details>
