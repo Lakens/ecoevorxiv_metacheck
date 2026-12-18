@@ -173,9 +173,83 @@
   "16778_v1",
   "16788_v1",
   "16799_v1",
+  "16801_v1",
   "16804_v1"
  ],
  "papers": [
+  {
+   "id": "16801_v1",
+   "title": "Historic and ongoing impacts of human utilisation on population abundance",
+   "url": "https://ecoevorxiv.org/repository/view/16801/",
+   "published": "2026-12-18T11:35:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "01.PrepareLPD.R",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "Error in data.table::fread(\"Data/LPD - use and trade/LPD_20260424.csv\") : External command failed with exit code 127. This can happen when the disk is full in the temporary directory ('/tmp/Rtmp4wSpuP'). See ?fread for the tmpdir argument.",
+     "missing_files": "lpd_20260424.csv"
+    },
+    {
+     "file": "02.Explore.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "03.Global.model.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "04.Global.model.preds.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "05.Disaggregated.models.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "06.Disaggregated.model.preds.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "class.figures.plotting.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": "actinopteri_draws.v2.csv, actinopteri_summary_contrast.v2.csv, aves_draws.v2.csv, aves_summary_contrast.v2.csv, elasmobranchii_draws.v2.csv, elasmobranchii_summary_contrast.v2.csv, mammalia_draws.v2.csv, mammalia_summary_contrast.v2.csv, reptilia_draws.v2.csv, reptilia_summary_contrast.v2.csv"
+    },
+    {
+     "file": "region.figures.plotting.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": "africa_draws.csv, africa_summary_contrast.csv, antarctic_draws.csv, antarctic_summary_contrast.csv, asia_draws.csv, asia_summary_contrast.csv, europe_draws.csv, europe_summary_contrast.csv, latin america and caribbean_draws.csv, latin america and caribbean_summary_contrast.csv, north america_draws.csv, north america_summary_contrast.csv, oceania_draws.csv, oceania_summary_contrast.csv"
+    },
+    {
+     "file": "threat.figures.plotting.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": "ave.draws.inter.rds"
+    }
+   ],
+   "scripts": 10
+  },
   {
    "id": "16799_v1",
    "title": "What makes woody plants have more than one stem? Investigating multi-stem architecture in a temperate forest",
