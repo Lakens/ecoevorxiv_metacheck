@@ -170,9 +170,123 @@
   "16771_v1",
   "16776_v1",
   "16777_v1",
-  "16778_v1"
+  "16778_v1",
+  "16788_v1"
  ],
  "papers": [
+  {
+   "id": "16788_v1",
+   "title": "Thermal bottlenecks in fish life cycles are methodological artefacts",
+   "url": "https://ecoevorxiv.org/repository/view/16788/",
+   "published": "2026-12-18T11:23:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 131 files: 103 data, 3 code, 7 documentation, 18 materials.\n-  We found 103 tabular data files and extracted 494 columns from 88 of them.\n-  We grouped the files into 1 study group (ex1), plus 2 collection-level files (README/ro-crate metadata).\n-  1 tabular data file could not be read because it was not downloaded. This can happen for private repositories or failed downloads; you can also pass `local_path` to point at a local copy.\n-  Repository https://github.com/p-pottier/zebrafish_TLS_life_stages exceeds the 500 MB per-repository budget: downloaded the smallest files up to the cap, 3 files omitted. Raise `max_download_size` to include more. We ran automated data-quality checks on 494 columns; 16 columns have at least one potential issue (14 columns with numeric values stored as text; 1 column with inconsistent category casing; 1 column with no observed values (entirely empty)). 1 of 1 spreadsheet file has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "data_zebrafish_TDT.xlsx [LETHAL_TDT]",
+     "column": "Temperature_assay",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data_zebrafish_TDT.xlsx [SUBLETHAL_TDT]",
+     "column": "Notes",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: PICO reading 0.1 higher than the Testo/PICO reading 0.1 higher than the TESTO"
+    },
+    {
+     "file": "data_zebrafish_TDT.xlsx [LT50]",
+     "column": "Temperature_assay",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data_zebrafish_TDT.xlsx [LT50]",
+     "column": "N_total",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data_zebrafish_TDT.xlsx [LT50]",
+     "column": "Mortality_day_1_afternoon",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data_zebrafish_TDT.xlsx [LT50]",
+     "column": "Mortality_day_2_morning",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data_zebrafish_TDT.xlsx [LT50]",
+     "column": "Mortality_day_2_midday",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data_zebrafish_TDT.xlsx [LT50]",
+     "column": "Mortality_day_2_afternoon",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data_zebrafish_TDT.xlsx [LT50]",
+     "column": "Hatching_day_2_morning",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data_zebrafish_TDT.xlsx [LT50]",
+     "column": "Hatching_day_2_midday",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data_zebrafish_TDT.xlsx [LT50]",
+     "column": "Hatching_day_2_afternoon",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data_zebrafish_TDT.xlsx [LT50]",
+     "column": "N_malformed",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data_zebrafish_TDT.xlsx [Temperature_data]",
+     "column": "Room_temperature",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data_zebrafish_TDT.xlsx [Temperature_data]",
+     "column": "Holding_tank_temp_low",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data_zebrafish_TDT.xlsx [Temperature_data]",
+     "column": "Holding_tank_temp_high",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data_zebrafish_TDT.xlsx [Temperature_data]",
+     "column": "Notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "data_zebrafish_TDT.xlsx",
+     "column": null,
+     "label": "Temperature_data",
+     "detail": "1 column is empty or has a blank header."
+    }
+   ]
+  },
   {
    "id": "16475_v1",
    "title": "Survival effects of body size and condition across replicate wild populations of dwarf Arctic charr (Salvelinus alpinus)",

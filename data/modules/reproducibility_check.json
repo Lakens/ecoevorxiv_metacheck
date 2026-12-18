@@ -170,9 +170,34 @@
   "16771_v1",
   "16776_v1",
   "16777_v1",
-  "16778_v1"
+  "16778_v1",
+  "16788_v1"
  ],
  "papers": [
+  {
+   "id": "16788_v1",
+   "title": "Thermal bottlenecks in fish life cycles are methodological artefacts",
+   "url": "https://ecoevorxiv.org/repository/view/16788/",
+   "published": "2026-12-18T11:23:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "Conceptual_figures.qmd",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in grid.newpage() : no active or default device",
+     "missing_files": null
+    },
+    {
+     "file": "Data_analysis_zebrafish_life_stages.qmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(\"medrc\") : there is no package called ‘medrc’",
+     "missing_files": null
+    }
+   ],
+   "scripts": 2
+  },
   {
    "id": "16475_v1",
    "title": "Survival effects of body size and condition across replicate wild populations of dwarf Arctic charr (Salvelinus alpinus)",
