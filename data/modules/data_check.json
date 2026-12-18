@@ -171,9 +171,63 @@
   "16776_v1",
   "16777_v1",
   "16778_v1",
-  "16788_v1"
+  "16788_v1",
+  "16799_v1"
  ],
  "papers": [
+  {
+   "id": "16799_v1",
+   "title": "What makes woody plants have more than one stem? Investigating multi-stem architecture in a temperate forest",
+   "url": "https://ecoevorxiv.org/repository/view/16799/",
+   "published": "2026-12-18T11:29:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 74 files: 38 data, 11 code, 8 documentation, 2 materials, 15 output.\n-  We found 37 tabular data files and extracted 338 columns from 36 of them.\n-  We grouped the files into 2 study groups (ex1, ex2), plus 2 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 338 columns; 7 columns have at least one potential issue (5 columns with numeric values stored as text; 1 column with inconsistent category casing; 1 column with no observed values (entirely empty)).",
+   "findings": [
+    {
+     "file": "serc.stem2.Rdata",
+     "column": "dbh",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 1 value cannot be parsed: \"NULL\""
+    },
+    {
+     "file": "serc.stem3.Rdata",
+     "column": "hom",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NULL\""
+    },
+    {
+     "file": "serc.stem1.Rdata",
+     "column": "dbh",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NULL\""
+    },
+    {
+     "file": "SERC_census1_2025.csv",
+     "column": "dbh",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NULL\""
+    },
+    {
+     "file": "soil_moisture_coords_2011.csv",
+     "column": "SMCodeID",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1600 values are missing."
+    },
+    {
+     "file": "soil_moisture_coords_2011.csv",
+     "column": "Notes",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: No Tag/no tag"
+    },
+    {
+     "file": "tableB3_moran.csv",
+     "column": "p.value",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"< 0.001\""
+    }
+   ]
+  },
   {
    "id": "16788_v1",
    "title": "Thermal bottlenecks in fish life cycles are methodological artefacts",

@@ -171,9 +171,27 @@
   "16776_v1",
   "16777_v1",
   "16778_v1",
-  "16788_v1"
+  "16788_v1",
+  "16799_v1"
  ],
  "papers": [
+  {
+   "id": "16799_v1",
+   "title": "What makes woody plants have more than one stem? Investigating multi-stem architecture in a temperate forest",
+   "url": "https://ecoevorxiv.org/repository/view/16799/",
+   "published": "2026-12-18T11:29:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "02_neighborhood_density.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(forestexplorR) : there is no package called ‘forestexplorR’",
+     "missing_files": null
+    }
+   ],
+   "scripts": 9
+  },
   {
    "id": "16788_v1",
    "title": "Thermal bottlenecks in fish life cycles are methodological artefacts",
