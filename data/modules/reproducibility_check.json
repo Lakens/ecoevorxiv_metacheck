@@ -4506,6 +4506,20 @@
    "report_page": true,
    "findings": [
     {
+     "file": "2_data.qmd",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in select(data, species) : unused argument (species)",
+     "missing_files": null
+    },
+    {
+     "file": "4_weather.qmd",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
      "file": "5_simulations.qmd",
      "outcome": "errored",
      "reason": "package",
