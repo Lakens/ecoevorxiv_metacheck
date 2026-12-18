@@ -208,7 +208,7 @@ Evaluating the Accuracy of Agefrom-Stage Methods Across Diverse Life
 Histories Authors
 </p>
 <p class="meta">
-2026-12-16 · Metacheck 0.6.0.19
+2026-12-18 · Metacheck 0.6.0.10
 </p>
 </header>
 <div class="mc-main">
@@ -233,8 +233,8 @@ applicable</span></a>
 <ul>
 <li>We assessed 21 R code files for reproducibility and ran 20 of them
 (each in an isolated Docker container).</li>
-<li>14 of 20 scripts ran without error when executed.</li>
-<li>Of the others, 1 did not reproduce and 5 did not finish within the
+<li>15 of 20 scripts ran without error when executed.</li>
+<li>Of the others, 1 did not reproduce and 4 did not finish within the
 time limit.</li>
 <li>19 installable dependencies detected.</li>
 <li>81 statistics stored from the extracted output; 2 of 5 reported
@@ -390,7 +390,7 @@ zero or impossible <em>p</em> values out of 1 detected.</p>
 <p><span class="tag fine">Fine</span></p>
 </div>
 <div class="t">
-<p><a href="#detail-9">Repository Check</a></p>
+<p><a href="#detail-12">Repository Check</a></p>
 </div>
 <div class="d">
 <ul>
@@ -405,7 +405,7 @@ zero or impossible <em>p</em> values out of 1 detected.</p>
 <p><span class="tag fine">Fine</span></p>
 </div>
 <div class="t">
-<p><a href="#detail-11">Data Check</a></p>
+<p><a href="#detail-14">Data Check</a></p>
 </div>
 <div class="d">
 <ul>
@@ -434,11 +434,10 @@ detected demographic column for Age.</li>
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
-<p><a href="#detail-1">Ethics Approval Check</a></p>
+<p><a href="#detail-1">Power Analysis Check</a></p>
 </div>
 <div class="d">
-<p>No papers appeared to report data about people or animals that need
-an ethics statement.</p>
+<p>No power analyses were detected.</p>
 </div>
 </div>
 <div class="done-row">
@@ -446,10 +445,11 @@ an ethics statement.</p>
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
-<p><a href="#detail-2">Power Analysis Check</a></p>
+<p>Marginal Significance</p>
 </div>
 <div class="d">
-<p>No power analyses were detected.</p>
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
 </div>
 </div>
 <div class="done-row">
@@ -468,11 +468,33 @@ an ethics statement.</p>
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
-<p>Marginal Significance</p>
+<p><a href="#detail-4">PubPeer Comments</a></p>
 </div>
 <div class="d">
-<p>No effects were described with terms related to ‘marginally
-significant’.</p>
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-5">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-6">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
 </div>
 </div>
 <div class="done-row">
@@ -514,6 +536,18 @@ statistics written in APA format.</p>
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
+<p><a href="#detail-11">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
 <p>Scale Check</p>
 </div>
 <div class="d">
@@ -521,47 +555,13 @@ statistics written in APA format.</p>
 scale.</p>
 </div>
 </div>
-<div class="done-row">
-<div class="tagcell">
-<p><span class="tag na">N/A</span></p>
-</div>
-<div class="t">
-<p><a href="#detail-15">PubPeer Comments</a></p>
-</div>
-<div class="d">
-<p>No references with comments in PubPeer were found.</p>
-</div>
-</div>
-<div class="done-row">
-<div class="tagcell">
-<p><span class="tag na">N/A</span></p>
-</div>
-<div class="t">
-<p><a href="#detail-16">RetractionWatch</a></p>
-</div>
-<div class="d">
-<p>No citations to articles in the RetractionWatch database were
-found.</p>
-</div>
-</div>
-<div class="done-row">
-<div class="tagcell">
-<p><span class="tag na">N/A</span></p>
-</div>
-<div class="t">
-<p><a href="#detail-17">Replication Check</a></p>
-</div>
-<div class="d">
-<p>No citations to articles in the FLoRA database were found.</p>
-</div>
-</div>
 </div>
 <h2 id="section-reproducibility_check">Reproducibility Check</h2>
 <p>We ran the paper’s 20 R scripts in the order they depend on each
 other, each in an isolated container, for at most 5 minutes per
 script.</p>
-<p><strong>14 of 20 scripts ran to the end</strong>: 1 did not
-reproduce, and 5 did not finish within our time limit.</p>
+<p><strong>15 of 20 scripts ran to the end</strong>: 1 did not
+reproduce, and 4 did not finish within our time limit.</p>
 <table>
 <colgroup>
 <col width="33%" />
@@ -658,9 +658,8 @@ script.</td>
 </tr>
 <tr class="even">
 <td>stage_sensitivity_analysis.R</td>
-<td>Ran out of time</td>
-<td>It was still running after 300 seconds, our time limit per
-script.</td>
+<td>Ran to the end</td>
+<td></td>
 </tr>
 <tr class="odd">
 <td>generate_figures.R</td>
@@ -717,7 +716,6 @@ minutes.</strong></p>
 <li><code>exclusion_diagnostics.R</code></li>
 <li><code>qsd_diagnostic.R</code></li>
 <li><code>abc_normalisation_robustness.R</code></li>
-<li><code>stage_sensitivity_analysis.R</code></li>
 </ul>
 <p>State in the README how long each script runs. If some steps take
 hours, save their results (such as fitted models) to files, add those to
@@ -786,12 +784,12 @@ scripts. 0 are used by no script in the deposit.</p>
 <h4 id="execution">Execution</h4>
 <p><strong>The code was run.</strong> Each script ran in an isolated
 Docker container against a throwaway copy of the repository, in the run
-order above, with a 300-second per-script timeout. Of 20 scripts: 14 ran
-without error, 1 errored, 5 timed out, 0 could not run because one of
+order above, with a 300-second per-script timeout. Of 20 scripts: 15 ran
+without error, 1 errored, 4 timed out, 0 could not run because one of
 its own dependencies is unavailable, 0 did not parse. Running against
 current package versions: a break can reflect version drift, which
 argues for pinning versions.</p>
-<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:40em;overflow:auto;"><table class="dt-static"><thead><tr><th>File</th><th>Outcome</th><th>Detail</th><th class="dt-right">Time (s)</th></tr></thead><tbody><tr><td>compadre_comadre_benchmark.R</td><td>ran_ok</td><td></td><td class="dt-right">28.8</td></tr><tr><td>demographic_metrics.R</td><td>timed_out</td><td>timeout</td><td class="dt-right">306.1</td></tr><tr><td>demographic_metrics_figures.R</td><td>ran_ok</td><td></td><td class="dt-right">9.5</td></tr><tr><td>exclusion_diagnostics.R</td><td>timed_out</td><td>timeout</td><td class="dt-right">305.9</td></tr><tr><td>gompertz_regression_sensitivity.R</td><td>ran_ok</td><td></td><td class="dt-right">5.9</td></tr><tr><td>growth_rate_sensitivity.R</td><td>ran_ok</td><td></td><td class="dt-right">271.8</td></tr><tr><td>lx_crit_sensitivity.R</td><td>ran_ok</td><td></td><td class="dt-right">33.7</td></tr><tr><td>parameter_bound_exploration.R</td><td>ran_ok</td><td></td><td class="dt-right">4.8</td></tr><tr><td>qsd_diagnostic.R</td><td>timed_out</td><td>timeout</td><td class="dt-right">306.2</td></tr><tr><td>render.R</td><td>errored</td><td>runtime</td><td class="dt-right">40.8</td></tr><tr><td>rescore_weibull_ceiling_fix.R</td><td>ran_ok</td><td></td><td class="dt-right">205.5</td></tr><tr><td>abc_normalisation_robustness.R</td><td>timed_out</td><td>timeout</td><td class="dt-right">306.2</td></tr><tr><td>fertility_coupling_analysis.R</td><td>ran_ok</td><td></td><td class="dt-right">6.6</td></tr><tr><td>hazard_departure_metric.R</td><td>ran_ok</td><td></td><td class="dt-right">19.9</td></tr><tr><td>simulate_and_reconstruct.R</td><td>ran_ok</td><td></td><td class="dt-right">4.2</td></tr><tr><td>stage_sensitivity_analysis.R</td><td>timed_out</td><td>timeout</td><td class="dt-right">306.1</td></tr><tr><td>generate_figures.R</td><td>ran_ok</td><td></td><td class="dt-right">59.2</td></tr><tr><td>manuscript_main.Rmd</td><td>ran_ok</td><td></td><td class="dt-right">15.6</td></tr><tr><td>manuscript_SI.Rmd</td><td>ran_ok</td><td></td><td class="dt-right">4.5</td></tr><tr><td>title_page.Rmd</td><td>ran_ok</td><td></td><td class="dt-right">2.6</td></tr><tr><td>true_life_table.R</td><td>defines_functions</td><td></td><td class="dt-right">0</td></tr></tbody></table></div></div>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:40em;overflow:auto;"><table class="dt-static"><thead><tr><th>File</th><th>Outcome</th><th>Detail</th><th class="dt-right">Time (s)</th></tr></thead><tbody><tr><td>compadre_comadre_benchmark.R</td><td>ran_ok</td><td></td><td class="dt-right">27.7</td></tr><tr><td>demographic_metrics.R</td><td>timed_out</td><td>timeout</td><td class="dt-right">305.9</td></tr><tr><td>demographic_metrics_figures.R</td><td>ran_ok</td><td></td><td class="dt-right">9.2</td></tr><tr><td>exclusion_diagnostics.R</td><td>timed_out</td><td>timeout</td><td class="dt-right">306</td></tr><tr><td>gompertz_regression_sensitivity.R</td><td>ran_ok</td><td></td><td class="dt-right">5.5</td></tr><tr><td>growth_rate_sensitivity.R</td><td>ran_ok</td><td></td><td class="dt-right">267.5</td></tr><tr><td>lx_crit_sensitivity.R</td><td>ran_ok</td><td></td><td class="dt-right">30.6</td></tr><tr><td>parameter_bound_exploration.R</td><td>ran_ok</td><td></td><td class="dt-right">3.8</td></tr><tr><td>qsd_diagnostic.R</td><td>timed_out</td><td>timeout</td><td class="dt-right">306.1</td></tr><tr><td>render.R</td><td>errored</td><td>runtime</td><td class="dt-right">37.5</td></tr><tr><td>rescore_weibull_ceiling_fix.R</td><td>ran_ok</td><td></td><td class="dt-right">136.1</td></tr><tr><td>abc_normalisation_robustness.R</td><td>timed_out</td><td>timeout</td><td class="dt-right">307.1</td></tr><tr><td>fertility_coupling_analysis.R</td><td>ran_ok</td><td></td><td class="dt-right">5.4</td></tr><tr><td>hazard_departure_metric.R</td><td>ran_ok</td><td></td><td class="dt-right">17.3</td></tr><tr><td>simulate_and_reconstruct.R</td><td>ran_ok</td><td></td><td class="dt-right">3.6</td></tr><tr><td>stage_sensitivity_analysis.R</td><td>ran_ok</td><td></td><td class="dt-right">281.2</td></tr><tr><td>generate_figures.R</td><td>ran_ok</td><td></td><td class="dt-right">44.2</td></tr><tr><td>manuscript_main.Rmd</td><td>ran_ok</td><td></td><td class="dt-right">13.5</td></tr><tr><td>manuscript_SI.Rmd</td><td>ran_ok</td><td></td><td class="dt-right">3.9</td></tr><tr><td>title_page.Rmd</td><td>ran_ok</td><td></td><td class="dt-right">1.9</td></tr><tr><td>true_life_table.R</td><td>defines_functions</td><td></td><td class="dt-right">0</td></tr></tbody></table></div></div>
 <p><em>Expand a row below to see the output each script
 produced.</em></p>
 <details>
@@ -1247,55 +1245,55 @@ The following objects are masked from ‘package:base’:
 
     intersect, setdiff, setequal, union
 
- ■                                  1% |  ETA:  7m
- ■                                  1% |  ETA:  7m
- ■■                                 2% |  ETA:  7m
- ■■                                 3% |  ETA:  6m
- ■■                                 4% |  ETA:  6m
- ■■■                                5% |  ETA:  6m
+ ■                                  1% |  ETA:  6m
+ ■■                                 2% |  ETA:  6m
+ ■■                                 3% |  ETA:  5m
+ ■■                                 4% |  ETA:  5m
+ ■■                                 5% |  ETA:  5m
  ■■■                                6% |  ETA:  5m
  ■■■                                7% |  ETA:  5m
  ■■■                                8% |  ETA:  5m
  ■■■■                               9% |  ETA:  5m
  ■■■■                              10% |  ETA:  5m
  ■■■■                              11% |  ETA:  5m
+ ■■■■                              12% |  ETA:  5m
  ■■■■■                             12% |  ETA:  5m
  ■■■■■                             13% |  ETA:  5m
  ■■■■■                             14% |  ETA:  5m
- ■■■■■                             15% |  ETA:  5m
- ■■■■■■                            16% |  ETA:  5m
+ ■■■■■■                            15% |  ETA:  4m
+ ■■■■■■                            16% |  ETA:  4m
  ■■■■■■                            17% |  ETA:  4m
- ■■■■■■                            18% |  ETA:  4m
+ ■■■■■■■                           18% |  ETA:  4m
  ■■■■■■■                           19% |  ETA:  4m
  ■■■■■■■                           20% |  ETA:  4m
  ■■■■■■■                           21% |  ETA:  4m
  ■■■■■■■■                          22% |  ETA:  4m
  ■■■■■■■■                          23% |  ETA:  4m
  ■■■■■■■■                          24% |  ETA:  4m
- ■■■■■■■■                          25% |  ETA:  4m
+ ■■■■■■■■■                         25% |  ETA:  4m
  ■■■■■■■■■                         26% |  ETA:  4m
  ■■■■■■■■■                         27% |  ETA:  4m
- ■■■■■■■■■                         28% |  ETA:  4m
+ ■■■■■■■■■■                        28% |  ETA:  4m
  ■■■■■■■■■■                        29% |  ETA:  4m
  ■■■■■■■■■■                        30% |  ETA:  4m
  ■■■■■■■■■■                        31% |  ETA:  4m
- ■■■■■■■■■■■                       32% |  ETA:  4m
+ ■■■■■■■■■■■                       32% |  ETA:  3m
  ■■■■■■■■■■■                       33% |  ETA:  3m
  ■■■■■■■■■■■                       34% |  ETA:  3m
- ■■■■■■■■■■■                       35% |  ETA:  3m
- ■■■■■■■■■■■■                      36% |  ETA:  3m
+ ■■■■■■■■■■■■                      35% |  ETA:  3m
  ■■■■■■■■■■■■                      37% |  ETA:  3m
  ■■■■■■■■■■■■                      38% |  ETA:  3m
  ■■■■■■■■■■■■■                     39% |  ETA:  3m
+ ■■■■■■■■■■■■■                     40% |  ETA:  3m
  ■■■■■■■■■■■■■                     40% |  ETA:  3m
  ■■■■■■■■■■■■■                     41% |  ETA:  3m
  ■■■■■■■■■■■■■■                    42% |  ETA:  3m
  ■■■■■■■■■■■■■■                    43% |  ETA:  3m
  ■■■■■■■■■■■■■■                    44% |  ETA:  3m
- ■■■■■■■■■■■■■■                    45% |  ETA:  3m
+ ■■■■■■■■■■■■■■■                   45% |  ETA:  3m
  ■■■■■■■■■■■■■■■                   46% |  ETA:  3m
  ■■■■■■■■■■■■■■■                   47% |  ETA:  3m
- ■■■■■■■■■■■■■■■                   48% |  ETA:  3m
+ ■■■■■■■■■■■■■■■■                  48% |  ETA:  3m
  ■■■■■■■■■■■■■■■■                  49% |  ETA:  3m
  ■■■■■■■■■■■■■■■■                  50% |  ETA:  3m
  ■■■■■■■■■■■■■■■■                  51% |  ETA:  2m
@@ -1305,48 +1303,48 @@ The following objects are masked from ‘package:base’:
  ■■■■■■■■■■■■■■■■■■                55% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■                56% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■                57% |  ETA:  2m
- ■■■■■■■■■■■■■■■■■■                58% |  ETA:  2m
- ■■■■■■■■■■■■■■■■■■■               59% |  ETA:  2m
+ ■■■■■■■■■■■■■■■■■■■               58% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■               60% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■               61% |  ETA:  2m
+ ■■■■■■■■■■■■■■■■■■■               62% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■■              62% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■■              63% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■■              64% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■■■             65% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■■■             66% |  ETA:  2m
- ■■■■■■■■■■■■■■■■■■■■■             67% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■■■             68% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■■■■            69% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■■■■            70% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■■■■            71% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■■■■■■           72% |  ETA:  1m
+ ■■■■■■■■■■■■■■■■■■■■■■            72% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■           73% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■           74% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■■■■■■■          75% |  ETA:  1m
+ ■■■■■■■■■■■■■■■■■■■■■■■           75% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■■          76% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■■          77% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■■■■■■■■         78% |  ETA:  1m
+ ■■■■■■■■■■■■■■■■■■■■■■■■          78% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■■■         79% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■■■         80% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■■■         81% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■■■■        82% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■■■■        83% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■■■■■■■■■        84% |  ETA: 47s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■       86% |  ETA: 44s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■       87% |  ETA: 41s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■       88% |  ETA: 38s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      89% |  ETA: 34s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      90% |  ETA: 32s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      91% |  ETA: 28s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      92% |  ETA: 25s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     93% |  ETA: 22s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     93% |  ETA: 20s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     95% |  ETA: 17s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■    96% |  ETA: 13s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■    96% |  ETA: 11s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■    98% |  ETA:  7s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■   98% |  ETA:  5s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■   99% |  ETA:  2s</pre>
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■        84% |  ETA: 49s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■        85% |  ETA: 45s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■       86% |  ETA: 42s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■       87% |  ETA: 39s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■       88% |  ETA: 36s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      89% |  ETA: 33s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      90% |  ETA: 30s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      91% |  ETA: 27s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     92% |  ETA: 24s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     93% |  ETA: 21s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     94% |  ETA: 18s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■    95% |  ETA: 15s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■    96% |  ETA: 12s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■    97% |  ETA:  9s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■    98% |  ETA:  6s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■   99% |  ETA:  3s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  100% |  ETA:  0s</pre>
 </details>
 <details>
 <summary>
@@ -1637,104 +1635,103 @@ The following objects are masked from ‘package:base’:
 
     intersect, setdiff, setequal, union
 
- ■■                                 2% |  ETA: 41s
- ■■■■■                             13% |  ETA: 27s
- ■■■■■■■■                          22% |  ETA: 24s
+ ■■■■■                             13% |  ETA: 28s
+ ■■■■■■■■                          22% |  ETA: 25s
  ■■■■■■■■■■                        30% |  ETA: 23s
- ■■■■■■■■■■■■■                     40% |  ETA: 20s
+ ■■■■■■■■■■■■■                     39% |  ETA: 20s
  ■■■■■■■■■■■■■■■■                  50% |  ETA: 16s
- ■■■■■■■■■■■■■■■■■■■               60% |  ETA: 12s
- ■■■■■■■■■■■■■■■■■■■■■■            71% |  ETA:  9s
- ■■■■■■■■■■■■■■■■■■■■■■■■■         82% |  ETA:  6s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     92% |  ETA:  2s
- ■■■■■                             13% |  ETA: 25s
- ■■■■■■■■                          22% |  ETA: 24s
- ■■■■■■■■■■                        30% |  ETA: 22s
- ■■■■■■■■■■■■■                     40% |  ETA: 19s
- ■■■■■■■■■■■■■■■■                  49% |  ETA: 16s
- ■■■■■■■■■■■■■■■■■■■               60% |  ETA: 12s
- ■■■■■■■■■■■■■■■■■■■■■■            71% |  ETA:  9s
+ ■■■■■■■■■■■■■■■■■■■               60% |  ETA: 13s
+ ■■■■■■■■■■■■■■■■■■■■■■            70% |  ETA:  9s
  ■■■■■■■■■■■■■■■■■■■■■■■■■         81% |  ETA:  6s
  ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      91% |  ETA:  3s
  ■■■■                              11% |  ETA: 26s
- ■■■■■■■                           21% |  ETA: 23s
- ■■■■■■■■■■                        30% |  ETA: 21s
+ ■■■■■■■                           21% |  ETA: 24s
+ ■■■■■■■■■■                        29% |  ETA: 23s
+ ■■■■■■■■■■■■■                     39% |  ETA: 20s
+ ■■■■■■■■■■■■■■■■                  49% |  ETA: 16s
+ ■■■■■■■■■■■■■■■■■■■               58% |  ETA: 13s
+ ■■■■■■■■■■■■■■■■■■■■■■            69% |  ETA: 10s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■         79% |  ETA:  6s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      90% |  ETA:  3s
+ ■■■■                              10% |  ETA: 26s
+ ■■■■■■■                           20% |  ETA: 24s
+ ■■■■■■■■■■                        29% |  ETA: 22s
  ■■■■■■■■■■■■■                     39% |  ETA: 19s
- ■■■■■■■■■■■■■■■■                  50% |  ETA: 15s
- ■■■■■■■■■■■■■■■■■■■               60% |  ETA: 12s
- ■■■■■■■■■■■■■■■■■■■■■■            71% |  ETA:  9s
- ■■■■■■■■■■■■■■■■■■■■■■■■■         81% |  ETA:  6s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     92% |  ETA:  2s
- ■                                  1% |  ETA:  5m
- ■                                  1% |  ETA: 11m
- ■                                  1% |  ETA: 10m
- ■■                                 2% |  ETA:  7m
- ■■                                 3% |  ETA:  7m
- ■■                                 5% |  ETA:  6m
- ■■■                                6% |  ETA:  5m
- ■■■                                7% |  ETA:  5m
- ■■■                                8% |  ETA:  5m
- ■■■■                               9% |  ETA:  5m
- ■■■■                              10% |  ETA:  5m
- ■■■■                              12% |  ETA:  4m
- ■■■■■                             13% |  ETA:  4m
- ■■■■■                             14% |  ETA:  4m
- ■■■■■■                            16% |  ETA:  4m
- ■■■■■■                            18% |  ETA:  4m
- ■■■■■■■                           20% |  ETA:  3m
- ■■■■■■■■                          22% |  ETA:  3m
- ■■■■■■■■                          25% |  ETA:  3m
- ■■■■■■■■■                         27% |  ETA:  3m
- ■■■■■■■■■■                        29% |  ETA:  3m
- ■■■■■■■■■■                        32% |  ETA:  2m
- ■■■■■■■■■■■                       34% |  ETA:  2m
- ■■■■■■■■■■■■                      36% |  ETA:  2m
- ■■■■■■■■■■■■■                     38% |  ETA:  2m
- ■■■■■■■■■■■■■                     41% |  ETA:  2m
- ■■■■■■■■■■■■■■                    43% |  ETA:  2m
- ■■■■■■■■■■■■■■■                   45% |  ETA:  2m
- ■■■■■■■■■■■■■■■                   48% |  ETA:  2m
- ■■■■■■■■■■■■■■■■                  51% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■                 53% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■                56% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■■               59% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■■               62% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■■■              64% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■■■■             67% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■■■■■            70% |  ETA: 47s
- ■■■■■■■■■■■■■■■■■■■■■■■           73% |  ETA: 42s
- ■■■■■■■■■■■■■■■■■■■■■■■■          76% |  ETA: 37s
- ■■■■■■■■■■■■■■■■■■■■■■■■■         79% |  ETA: 32s
- ■■■■■■■■■■■■■■■■■■■■■■■■■         82% |  ETA: 28s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■        84% |  ETA: 24s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■       87% |  ETA: 19s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      90% |  ETA: 14s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     93% |  ETA: 10s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■    96% |  ETA:  6s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■   98% |  ETA:  2s
- ■                                  1% |  ETA:  3m
- ■                                  1% |  ETA: 10m
- ■                                  1% |  ETA: 16m
- ■                                  1% |  ETA: 22m
- ■                                  1% |  ETA: 28m
- ■■                                 2% |  ETA: 15m
- ■■                                 3% |  ETA:  9m
- ■■                                 5% |  ETA:  7m
- ■■■                                7% |  ETA:  6m
- ■■■■                               9% |  ETA:  5m
+ ■■■■■■■■■■■■■■■                   48% |  ETA: 16s
+ ■■■■■■■■■■■■■■■■■■■               59% |  ETA: 13s
+ ■■■■■■■■■■■■■■■■■■■■■■            69% |  ETA:  9s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■         80% |  ETA:  6s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      90% |  ETA:  3s
+ ■                                  1% |  ETA:  4m
+ ■                                  1% |  ETA:  7m
+ ■■                                 2% |  ETA:  6m
+ ■■                                 3% |  ETA:  6m
+ ■■                                 4% |  ETA:  5m
+ ■■■                                5% |  ETA:  5m
+ ■■■                                7% |  ETA:  4m
+ ■■■                                8% |  ETA:  4m
  ■■■■                              10% |  ETA:  4m
+ ■■■■                              11% |  ETA:  4m
  ■■■■■                             12% |  ETA:  4m
  ■■■■■                             14% |  ETA:  4m
  ■■■■■■                            16% |  ETA:  3m
- ■■■■■■■                           19% |  ETA:  3m
+ ■■■■■■■                           18% |  ETA:  3m
  ■■■■■■■                           21% |  ETA:  3m
- ■■■■■■■■                          23% |  ETA:  3m
- ■■■■■■■■■                         26% |  ETA:  3m
- ■■■■■■■■■                         28% |  ETA:  2m
- ■■■■■■■■■■                        31% |  ETA:  2m
+ ■■■■■■■■                          24% |  ETA:  2m
+ ■■■■■■■■■                         27% |  ETA:  2m
+ ■■■■■■■■■■                        30% |  ETA:  2m
  ■■■■■■■■■■■                       33% |  ETA:  2m
  ■■■■■■■■■■■■                      35% |  ETA:  2m
- ■■■■■■■■■■■■                      38% |  ETA:  2m</pre>
+ ■■■■■■■■■■■■                      38% |  ETA:  2m
+ ■■■■■■■■■■■■■                     41% |  ETA:  2m
+ ■■■■■■■■■■■■■■                    44% |  ETA:  1m
+ ■■■■■■■■■■■■■■■                   47% |  ETA:  1m
+ ■■■■■■■■■■■■■■■■                  50% |  ETA:  1m
+ ■■■■■■■■■■■■■■■■■                 52% |  ETA:  1m
+ ■■■■■■■■■■■■■■■■■                 55% |  ETA:  1m
+ ■■■■■■■■■■■■■■■■■■                57% |  ETA:  1m
+ ■■■■■■■■■■■■■■■■■■■               60% |  ETA:  1m
+ ■■■■■■■■■■■■■■■■■■■■              63% |  ETA:  1m
+ ■■■■■■■■■■■■■■■■■■■■■             66% |  ETA: 47s
+ ■■■■■■■■■■■■■■■■■■■■■             68% |  ETA: 44s
+ ■■■■■■■■■■■■■■■■■■■■■■            71% |  ETA: 40s
+ ■■■■■■■■■■■■■■■■■■■■■■■           74% |  ETA: 36s
+ ■■■■■■■■■■■■■■■■■■■■■■■■          77% |  ETA: 32s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■         79% |  ETA: 28s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■        82% |  ETA: 24s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■        85% |  ETA: 20s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■       88% |  ETA: 16s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      91% |  ETA: 12s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     94% |  ETA:  8s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■    97% |  ETA:  4s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  100% |  ETA:  1s
+ ■                                  1% |  ETA:  5m
+ ■                                  1% |  ETA: 12m
+ ■                                  1% |  ETA: 18m
+ ■                                  1% |  ETA: 23m
+ ■■                                 2% |  ETA: 12m
+ ■■                                 4% |  ETA:  7m
+ ■■■                                6% |  ETA:  6m
+ ■■■                                7% |  ETA:  5m
+ ■■■■                               9% |  ETA:  4m
+ ■■■■                              11% |  ETA:  4m
+ ■■■■■                             13% |  ETA:  3m
+ ■■■■■■                            15% |  ETA:  3m
+ ■■■■■■                            18% |  ETA:  3m
+ ■■■■■■■                           20% |  ETA:  3m
+ ■■■■■■■■                          22% |  ETA:  3m
+ ■■■■■■■■                          25% |  ETA:  2m
+ ■■■■■■■■■                         28% |  ETA:  2m
+ ■■■■■■■■■■                        30% |  ETA:  2m
+ ■■■■■■■■■■■                       33% |  ETA:  2m
+ ■■■■■■■■■■■■                      36% |  ETA:  2m
+ ■■■■■■■■■■■■■                     38% |  ETA:  2m
+ ■■■■■■■■■■■■■                     41% |  ETA:  2m
+ ■■■■■■■■■■■■■■                    44% |  ETA:  1m
+ ■■■■■■■■■■■■■■■                   47% |  ETA:  1m
+ ■■■■■■■■■■■■■■■■                  50% |  ETA:  1m
+ ■■■■■■■■■■■■■■■■■                 52% |  ETA:  1m
+ ■■■■■■■■■■■■■■■■■                 55% |  ETA:  1m</pre>
 </details>
 <details>
 <summary>
@@ -1921,91 +1918,90 @@ The following objects are masked from ‘package:base’:
     intersect, setdiff, setequal, union
 
  ■■■                                6% |  ETA:  1m
- ■■■■                              11% |  ETA:  1m
- ■■■■■■                            16% |  ETA:  1m
+ ■■■■                              10% |  ETA:  1m
+ ■■■■■                             15% |  ETA:  1m
  ■■■■■■■                           20% |  ETA:  1m
- ■■■■■■■■■                         25% |  ETA: 47s
- ■■■■■■■■■■                        30% |  ETA: 45s
- ■■■■■■■■■■■                       34% |  ETA: 42s
- ■■■■■■■■■■■■■                     39% |  ETA: 39s
- ■■■■■■■■■■■■■■                    43% |  ETA: 36s
- ■■■■■■■■■■■■■■■                   48% |  ETA: 33s
- ■■■■■■■■■■■■■■■■■                 53% |  ETA: 30s
- ■■■■■■■■■■■■■■■■■■                56% |  ETA: 29s
- ■■■■■■■■■■■■■■■■■■■               60% |  ETA: 26s
- ■■■■■■■■■■■■■■■■■■■■              64% |  ETA: 24s
- ■■■■■■■■■■■■■■■■■■■■■■            68% |  ETA: 21s
+ ■■■■■■■■                          24% |  ETA: 48s
+ ■■■■■■■■■■                        29% |  ETA: 46s
+ ■■■■■■■■■■■                       34% |  ETA: 43s
+ ■■■■■■■■■■■■                      38% |  ETA: 40s
+ ■■■■■■■■■■■■■■                    42% |  ETA: 37s
+ ■■■■■■■■■■■■■■■                   47% |  ETA: 34s
+ ■■■■■■■■■■■■■■■■■                 52% |  ETA: 31s
+ ■■■■■■■■■■■■■■■■■                 55% |  ETA: 30s
+ ■■■■■■■■■■■■■■■■■■■               59% |  ETA: 27s
+ ■■■■■■■■■■■■■■■■■■■■              64% |  ETA: 25s
+ ■■■■■■■■■■■■■■■■■■■■■             68% |  ETA: 22s
  ■■■■■■■■■■■■■■■■■■■■■■■           73% |  ETA: 18s
- ■■■■■■■■■■■■■■■■■■■■■■■■■         78% |  ETA: 14s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■        83% |  ETA: 11s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■       88% |  ETA:  8s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     92% |  ETA:  5s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■    97% |  ETA:  2s
- ■■                                 3% |  ETA: 47s
+ ■■■■■■■■■■■■■■■■■■■■■■■■          78% |  ETA: 15s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■        82% |  ETA: 12s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■       86% |  ETA:  9s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      91% |  ETA:  6s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■    96% |  ETA:  3s
  ■■                                 4% |  ETA:  2m
  ■■■                                6% |  ETA:  2m
- ■■■■■                             13% |  ETA:  1m
+ ■■■■■                             12% |  ETA:  1m
  ■■■■■■                            17% |  ETA:  1m
  ■■■■■■■                           21% |  ETA:  1m
- ■■■■■■■■■                         25% |  ETA:  1m
- ■■■■■■■■■■                        30% |  ETA:  1m
- ■■■■■■■■■■■■                      36% |  ETA: 46s
- ■■■■■■■■■■■■■■                    42% |  ETA: 39s
- ■■■■■■■■■■■■■■■                   48% |  ETA: 34s
+ ■■■■■■■■                          24% |  ETA:  1m
+ ■■■■■■■■■■                        28% |  ETA:  1m
+ ■■■■■■■■■■■                       34% |  ETA: 48s
+ ■■■■■■■■■■■■■                     40% |  ETA: 41s
+ ■■■■■■■■■■■■■■■                   46% |  ETA: 36s
  ■■■■■■■■■■■■■■■■                  50% |  ETA: 34s
- ■■■■■■■■■■■■■■■■■                 54% |  ETA: 36s
- ■■■■■■■■■■■■■■■■■■                57% |  ETA: 33s
- ■■■■■■■■■■■■■■■■■■■               60% |  ETA: 32s
- ■■■■■■■■■■■■■■■■■■■■■             65% |  ETA: 26s
- ■■■■■■■■■■■■■■■■■■■■■             68% |  ETA: 26s
- ■■■■■■■■■■■■■■■■■■■■■■            70% |  ETA: 24s
- ■■■■■■■■■■■■■■■■■■■■■■■           74% |  ETA: 20s
- ■■■■■■■■■■■■■■■■■■■■■■■■■         79% |  ETA: 16s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■       85% |  ETA: 11s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■       88% |  ETA:  9s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     93% |  ETA:  5s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■    98% |  ETA:  2s
+ ■■■■■■■■■■■■■■■■■                 53% |  ETA: 32s
+ ■■■■■■■■■■■■■■■■■                 54% |  ETA: 35s
+ ■■■■■■■■■■■■■■■■■■                57% |  ETA: 32s
+ ■■■■■■■■■■■■■■■■■■■               61% |  ETA: 29s
+ ■■■■■■■■■■■■■■■■■■■■■             66% |  ETA: 25s
+ ■■■■■■■■■■■■■■■■■■■■■             68% |  ETA: 25s
+ ■■■■■■■■■■■■■■■■■■■■■■■           72% |  ETA: 21s
+ ■■■■■■■■■■■■■■■■■■■■■■■■          77% |  ETA: 17s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■        82% |  ETA: 13s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■       87% |  ETA: 10s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      92% |  ETA:  6s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■    96% |  ETA:  3s
  ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■   99% |  ETA:  1s
- ■■                                 2% |  ETA:  1m
- ■■■                                8% |  ETA: 48s
- ■■■■■                             14% |  ETA: 46s
- ■■■■■■■                           19% |  ETA: 43s
+ ■■■                                7% |  ETA:  1m
+ ■■■■■                             12% |  ETA: 48s
+ ■■■■■■                            18% |  ETA: 44s
  ■■■■■■■■                          23% |  ETA: 43s
- ■■■■■■■■■■                        29% |  ETA: 40s
- ■■■■■■■■■■■                       34% |  ETA: 38s
+ ■■■■■■■■■                         28% |  ETA: 40s
+ ■■■■■■■■■■■                       33% |  ETA: 38s
  ■■■■■■■■■■■■■                     39% |  ETA: 34s
- ■■■■■■■■■■■■■■■                   45% |  ETA: 31s
+ ■■■■■■■■■■■■■■                    44% |  ETA: 31s
  ■■■■■■■■■■■■■■■■                  50% |  ETA: 28s
- ■■■■■■■■■■■■■■■■■■                56% |  ETA: 24s
- ■■■■■■■■■■■■■■■■■■■■              62% |  ETA: 21s
- ■■■■■■■■■■■■■■■■■■■■■             67% |  ETA: 18s
- ■■■■■■■■■■■■■■■■■■■■■■■           73% |  ETA: 15s
- ■■■■■■■■■■■■■■■■■■■■■■■■■         79% |  ETA: 12s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■        84% |  ETA:  8s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      90% |  ETA:  6s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■    95% |  ETA:  3s
- ■■■                                6% |  ETA:  1m
- ■■■■                              10% |  ETA:  1m
+ ■■■■■■■■■■■■■■■■■■                56% |  ETA: 25s
+ ■■■■■■■■■■■■■■■■■■■               61% |  ETA: 22s
+ ■■■■■■■■■■■■■■■■■■■■■             66% |  ETA: 19s
+ ■■■■■■■■■■■■■■■■■■■■■■■           72% |  ETA: 16s
+ ■■■■■■■■■■■■■■■■■■■■■■■■          77% |  ETA: 13s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■        83% |  ETA: 10s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■       88% |  ETA:  7s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     94% |  ETA:  4s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■   99% |  ETA:  1s
+ ■■                                 4% |  ETA:  1m
+ ■■■■                               9% |  ETA:  1m
  ■■■■■                             13% |  ETA:  1m
  ■■■■■■                            16% |  ETA:  1m
  ■■■■■■■                           21% |  ETA:  1m
  ■■■■■■■■                          24% |  ETA:  1m
- ■■■■■■■■■                         27% |  ETA:  1m
- ■■■■■■■■■■                        30% |  ETA:  1m
- ■■■■■■■■■■■■                      36% |  ETA: 50s
- ■■■■■■■■■■■■■                     41% |  ETA: 44s
- ■■■■■■■■■■■■■■■                   46% |  ETA: 39s
- ■■■■■■■■■■■■■■■■                  50% |  ETA: 36s
- ■■■■■■■■■■■■■■■■■                 55% |  ETA: 33s
- ■■■■■■■■■■■■■■■■■■■               59% |  ETA: 30s
- ■■■■■■■■■■■■■■■■■■■■              64% |  ETA: 25s
- ■■■■■■■■■■■■■■■■■■■■■■            69% |  ETA: 22s
- ■■■■■■■■■■■■■■■■■■■■■■■           74% |  ETA: 19s
- ■■■■■■■■■■■■■■■■■■■■■■■■          77% |  ETA: 16s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■        82% |  ETA: 12s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■       87% |  ETA:  9s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     92% |  ETA:  5s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■    98% |  ETA:  1s
+ ■■■■■■■■■■                        29% |  ETA: 50s
+ ■■■■■■■■■■■                       34% |  ETA: 47s
+ ■■■■■■■■■■■■■                     39% |  ETA: 42s
+ ■■■■■■■■■■■■■■                    44% |  ETA: 38s
+ ■■■■■■■■■■■■■■■■                  48% |  ETA: 34s
+ ■■■■■■■■■■■■■■■■■                 53% |  ETA: 31s
+ ■■■■■■■■■■■■■■■■■■                57% |  ETA: 29s
+ ■■■■■■■■■■■■■■■■■■■               61% |  ETA: 27s
+ ■■■■■■■■■■■■■■■■■■■■■             66% |  ETA: 23s
+ ■■■■■■■■■■■■■■■■■■■■■■            71% |  ETA: 19s
+ ■■■■■■■■■■■■■■■■■■■■■■■           75% |  ETA: 17s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■         80% |  ETA: 14s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■        85% |  ETA: 10s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      90% |  ETA:  7s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     95% |  ETA:  3s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  100% |  ETA:  0s
 There were 50 or more warnings (use warnings() to see the first 50)</pre>
 </details>
 <details>
@@ -2301,25 +2297,25 @@ The following objects are masked from ‘package:base’:
  ■                                  1% |  ETA:  5m
  ■■                                 2% |  ETA:  5m
  ■■                                 3% |  ETA:  5m
- ■■                                 4% |  ETA:  5m
- ■■■                                5% |  ETA:  5m
+ ■■                                 4% |  ETA:  4m
+ ■■■                                6% |  ETA:  4m
  ■■■                                7% |  ETA:  4m
  ■■■                                8% |  ETA:  4m
  ■■■■                               9% |  ETA:  4m
- ■■■■                              10% |  ETA:  4m
  ■■■■                              11% |  ETA:  4m
  ■■■■■                             12% |  ETA:  4m
  ■■■■■                             13% |  ETA:  4m
  ■■■■■                             14% |  ETA:  4m
  ■■■■■■                            15% |  ETA:  4m
+ ■■■■■■                            16% |  ETA:  4m
  ■■■■■■                            17% |  ETA:  4m
- ■■■■■■                            18% |  ETA:  4m
- ■■■■■■■                           19% |  ETA:  4m
+ ■■■■■■■                           18% |  ETA:  4m
  ■■■■■■■                           20% |  ETA:  4m
- ■■■■■■■                           21% |  ETA:  4m
- ■■■■■■■■                          22% |  ETA:  4m
+ ■■■■■■■                           21% |  ETA:  3m
+ ■■■■■■■■                          22% |  ETA:  3m
  ■■■■■■■■                          23% |  ETA:  3m
  ■■■■■■■■                          24% |  ETA:  3m
+ ■■■■■■■■■                         25% |  ETA:  3m
  ■■■■■■■■■                         26% |  ETA:  3m
  ■■■■■■■■■                         27% |  ETA:  3m
  ■■■■■■■■■                         28% |  ETA:  3m
@@ -2339,13 +2335,14 @@ The following objects are masked from ‘package:base’:
  ■■■■■■■■■■■■■■                    42% |  ETA:  3m
  ■■■■■■■■■■■■■■                    43% |  ETA:  3m
  ■■■■■■■■■■■■■■                    44% |  ETA:  3m
+ ■■■■■■■■■■■■■■                    45% |  ETA:  3m
  ■■■■■■■■■■■■■■■                   45% |  ETA:  3m
  ■■■■■■■■■■■■■■■                   46% |  ETA:  3m
- ■■■■■■■■■■■■■■■                   47% |  ETA:  2m
- ■■■■■■■■■■■■■■■                   48% |  ETA:  2m
+ ■■■■■■■■■■■■■■■                   47% |  ETA:  3m
+ ■■■■■■■■■■■■■■■                   48% |  ETA:  3m
  ■■■■■■■■■■■■■■■■                  49% |  ETA:  2m
  ■■■■■■■■■■■■■■■■                  50% |  ETA:  2m
- ■■■■■■■■■■■■■■■■                  51% |  ETA:  2m
+ ■■■■■■■■■■■■■■■■                  50% |  ETA:  2m
  ■■■■■■■■■■■■■■■■                  51% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■                 52% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■                 53% |  ETA:  2m
@@ -2356,25 +2353,26 @@ The following objects are masked from ‘package:base’:
  ■■■■■■■■■■■■■■■■■■                57% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■                58% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■               59% |  ETA:  2m
- ■■■■■■■■■■■■■■■■■■■               60% |  ETA:  2m
+ ■■■■■■■■■■■■■■■■■■■               59% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■               60% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■               61% |  ETA:  2m
+ ■■■■■■■■■■■■■■■■■■■               62% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■■              62% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■■              63% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■■              64% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■■              64% |  ETA:  2m
- ■■■■■■■■■■■■■■■■■■■■              65% |  ETA:  2m
- ■■■■■■■■■■■■■■■■■■■■■             66% |  ETA:  2m
+ ■■■■■■■■■■■■■■■■■■■■■             65% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■■■             66% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■■■             67% |  ETA:  2m
+ ■■■■■■■■■■■■■■■■■■■■■             67% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■■■             68% |  ETA:  2m
- ■■■■■■■■■■■■■■■■■■■■■■            68% |  ETA:  2m
+ ■■■■■■■■■■■■■■■■■■■■■■            69% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■■■■            69% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■■■■            70% |  ETA:  2m
- ■■■■■■■■■■■■■■■■■■■■■■            70% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■■■■            71% |  ETA:  2m
- ■■■■■■■■■■■■■■■■■■■■■■■           72% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■■■■■■           72% |  ETA:  1m
+ ■■■■■■■■■■■■■■■■■■■■■■            71% |  ETA:  2m
+ ■■■■■■■■■■■■■■■■■■■■■■■           72% |  ETA:  2m
+ ■■■■■■■■■■■■■■■■■■■■■■■           73% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■           73% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■           74% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■           74% |  ETA:  1m
@@ -2387,17 +2385,15 @@ The following objects are masked from ‘package:base’:
  ■■■■■■■■■■■■■■■■■■■■■■■■■         79% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■■■         79% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■■■         80% |  ETA:  1m
+ ■■■■■■■■■■■■■■■■■■■■■■■■■         80% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■■■         81% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■■■■■■■■         81% |  ETA:  1m
+ ■■■■■■■■■■■■■■■■■■■■■■■■■         82% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■■■■        82% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■■■■■■■■■        82% |  ETA:  1m
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■        83% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■■■■        83% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■■■■        84% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■■■■        84% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■■■■■■■■■        85% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■       85% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■       86% |  ETA: 49s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■       86% |  ETA: 47s</pre>
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■        85% |  ETA:  1m</pre>
 </details>
 <details>
 <summary>
@@ -2513,70 +2509,47 @@ dbl (3): b_0, b_1, A
 ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
  ■■                                 2% |  ETA:  3m
  ■■                                 4% |  ETA:  3m
- ■■■                                5% |  ETA:  3m
- ■■■                                7% |  ETA:  3m
- ■■■■                              10% |  ETA:  2m
+ ■■■                                6% |  ETA:  3m
+ ■■■                                8% |  ETA:  2m
  ■■■■                              11% |  ETA:  2m
- ■■■■■                             14% |  ETA:  2m
- ■■■■■■                            16% |  ETA:  2m
- ■■■■■■                            18% |  ETA:  2m
- ■■■■■■■                           21% |  ETA:  2m
+ ■■■■■                             13% |  ETA:  2m
+ ■■■■■■                            15% |  ETA:  2m
+ ■■■■■■                            17% |  ETA:  2m
+ ■■■■■■■                           20% |  ETA:  2m
  ■■■■■■■■                          23% |  ETA:  2m
- ■■■■■■■■■                         25% |  ETA:  2m
- ■■■■■■■■■                         28% |  ETA:  2m
- ■■■■■■■■■■                        30% |  ETA:  2m
- ■■■■■■■■■■■                       32% |  ETA:  2m
- ■■■■■■■■■■■■                      35% |  ETA:  1m
- ■■■■■■■■■■■■                      38% |  ETA:  1m
+ ■■■■■■■■■                         26% |  ETA:  2m
+ ■■■■■■■■■■                        29% |  ETA:  2m
+ ■■■■■■■■■■                        31% |  ETA:  1m
+ ■■■■■■■■■■■                       34% |  ETA:  1m
+ ■■■■■■■■■■■■                      37% |  ETA:  1m
  ■■■■■■■■■■■■■                     40% |  ETA:  1m
- ■■■■■■■■■■■■■■                    42% |  ETA:  1m
- ■■■■■■■■■■■■■■                    44% |  ETA:  1m
+ ■■■■■■■■■■■■■■                    43% |  ETA:  1m
  ■■■■■■■■■■■■■■■                   46% |  ETA:  1m
  ■■■■■■■■■■■■■■■                   48% |  ETA:  1m
- ■■■■■■■■■■■■■■■■                  50% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■                 52% |  ETA:  1m
+ ■■■■■■■■■■■■■■■■                  51% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■                 54% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■                55% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■                57% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■■               59% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■■               61% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■■■              62% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■■■              64% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■■■■             65% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■■■■             67% |  ETA: 49s
- ■■■■■■■■■■■■■■■■■■■■■             68% |  ETA: 48s
- ■■■■■■■■■■■■■■■■■■■■■■            69% |  ETA: 47s
- ■■■■■■■■■■■■■■■■■■■■■■            70% |  ETA: 47s
- ■■■■■■■■■■■■■■■■■■■■■■            72% |  ETA: 44s
- ■■■■■■■■■■■■■■■■■■■■■■■           72% |  ETA: 44s
- ■■■■■■■■■■■■■■■■■■■■■■■           74% |  ETA: 42s
- ■■■■■■■■■■■■■■■■■■■■■■■           74% |  ETA: 41s
- ■■■■■■■■■■■■■■■■■■■■■■■■          76% |  ETA: 40s
- ■■■■■■■■■■■■■■■■■■■■■■■■          76% |  ETA: 39s
- ■■■■■■■■■■■■■■■■■■■■■■■■          77% |  ETA: 38s
- ■■■■■■■■■■■■■■■■■■■■■■■■          78% |  ETA: 37s
- ■■■■■■■■■■■■■■■■■■■■■■■■■         79% |  ETA: 35s
- ■■■■■■■■■■■■■■■■■■■■■■■■■         80% |  ETA: 34s
- ■■■■■■■■■■■■■■■■■■■■■■■■■         81% |  ETA: 33s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■        82% |  ETA: 32s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■        83% |  ETA: 31s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■        84% |  ETA: 30s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■        84% |  ETA: 28s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■       85% |  ETA: 27s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■       86% |  ETA: 26s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■       87% |  ETA: 24s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■       88% |  ETA: 23s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      89% |  ETA: 21s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      90% |  ETA: 19s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      91% |  ETA: 18s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     92% |  ETA: 16s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     93% |  ETA: 14s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     94% |  ETA: 12s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     95% |  ETA: 10s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■    96% |  ETA:  8s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■    97% |  ETA:  6s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■   98% |  ETA:  3s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■   99% |  ETA:  1s
+ ■■■■■■■■■■■■■■■■■■■               59% |  ETA: 47s
+ ■■■■■■■■■■■■■■■■■■■■              62% |  ETA: 44s
+ ■■■■■■■■■■■■■■■■■■■■              64% |  ETA: 42s
+ ■■■■■■■■■■■■■■■■■■■■■             67% |  ETA: 38s
+ ■■■■■■■■■■■■■■■■■■■■■■            69% |  ETA: 36s
+ ■■■■■■■■■■■■■■■■■■■■■■            71% |  ETA: 34s
+ ■■■■■■■■■■■■■■■■■■■■■■■           73% |  ETA: 32s
+ ■■■■■■■■■■■■■■■■■■■■■■■■          75% |  ETA: 30s
+ ■■■■■■■■■■■■■■■■■■■■■■■■          77% |  ETA: 28s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■         79% |  ETA: 25s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■         81% |  ETA: 24s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■        83% |  ETA: 22s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■        84% |  ETA: 20s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■       86% |  ETA: 18s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■       88% |  ETA: 15s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      89% |  ETA: 14s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      91% |  ETA: 12s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     93% |  ETA: 10s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     95% |  ETA:  7s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■    96% |  ETA:  5s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■   99% |  ETA:  2s
 Warning message:
 There were 33932 warnings in `mutate()`.
 The first warning was:
@@ -2643,38 +2616,36 @@ The following objects are masked from ‘package:base’:
 
     intersect, setdiff, setequal, union
 
- ■                                  1% |  ETA:  6m
- ■■                                 2% |  ETA:  5m
- ■■                                 3% |  ETA:  5m
+ ■                                  1% |  ETA:  4m
+ ■■                                 3% |  ETA:  4m
  ■■                                 4% |  ETA:  4m
- ■■■                                6% |  ETA:  4m
- ■■■                                7% |  ETA:  4m
- ■■■                                8% |  ETA:  4m
- ■■■■                               9% |  ETA:  4m
- ■■■■                              11% |  ETA:  4m
- ■■■■■                             12% |  ETA:  4m
- ■■■■■                             13% |  ETA:  4m
- ■■■■■                             15% |  ETA:  3m
- ■■■■■■                            16% |  ETA:  3m
+ ■■■                                5% |  ETA:  4m
+ ■■■                                7% |  ETA:  3m
+ ■■■                                8% |  ETA:  3m
+ ■■■■                              10% |  ETA:  3m
+ ■■■■                              11% |  ETA:  3m
+ ■■■■■                             13% |  ETA:  3m
+ ■■■■■                             14% |  ETA:  3m
+ ■■■■■■                            15% |  ETA:  3m
  ■■■■■■                            17% |  ETA:  3m
+ ■■■■■■                            18% |  ETA:  3m
  ■■■■■■■                           19% |  ETA:  3m
- ■■■■■■■                           20% |  ETA:  3m
  ■■■■■■■                           21% |  ETA:  3m
+ ■■■■■■■■                          22% |  ETA:  3m
  ■■■■■■■■                          23% |  ETA:  3m
- ■■■■■■■■                          24% |  ETA:  3m
- ■■■■■■■■■                         25% |  ETA:  3m
+ ■■■■■■■■                          25% |  ETA:  3m
  ■■■■■■■■■                         26% |  ETA:  3m
+ ■■■■■■■■■                         27% |  ETA:  3m
  ■■■■■■■■■                         28% |  ETA:  3m
- ■■■■■■■■■■                        29% |  ETA:  3m
  ■■■■■■■■■■                        30% |  ETA:  3m
  ■■■■■■■■■■                        31% |  ETA:  3m
  ■■■■■■■■■■■                       32% |  ETA:  3m
  ■■■■■■■■■■■                       33% |  ETA:  3m
- ■■■■■■■■■■■                       34% |  ETA:  3m
- ■■■■■■■■■■■■                      36% |  ETA:  3m
- ■■■■■■■■■■■■                      37% |  ETA:  3m
- ■■■■■■■■■■■■                      38% |  ETA:  3m
- ■■■■■■■■■■■■■                     39% |  ETA:  3m
+ ■■■■■■■■■■■                       34% |  ETA:  2m
+ ■■■■■■■■■■■■                      36% |  ETA:  2m
+ ■■■■■■■■■■■■                      37% |  ETA:  2m
+ ■■■■■■■■■■■■                      38% |  ETA:  2m
+ ■■■■■■■■■■■■■                     39% |  ETA:  2m
  ■■■■■■■■■■■■■                     40% |  ETA:  2m
  ■■■■■■■■■■■■■                     41% |  ETA:  2m
  ■■■■■■■■■■■■■■                    42% |  ETA:  2m
@@ -2690,28 +2661,27 @@ The following objects are masked from ‘package:base’:
  ■■■■■■■■■■■■■■■■■                 52% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■                 53% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■                 54% |  ETA:  2m
- ■■■■■■■■■■■■■■■■■                 55% |  ETA:  2m
- ■■■■■■■■■■■■■■■■■■                56% |  ETA:  2m
+ ■■■■■■■■■■■■■■■■■■                55% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■                56% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■                57% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■                58% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■               59% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■               60% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■               61% |  ETA:  2m
+ ■■■■■■■■■■■■■■■■■■■               61% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■■              62% |  ETA:  2m
- ■■■■■■■■■■■■■■■■■■■■              63% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■■              63% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■■              64% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■■              65% |  ETA:  2m
+ ■■■■■■■■■■■■■■■■■■■■■             65% |  ETA:  2m
  ■■■■■■■■■■■■■■■■■■■■■             66% |  ETA:  2m
- ■■■■■■■■■■■■■■■■■■■■■             67% |  ETA:  2m
- ■■■■■■■■■■■■■■■■■■■■■             67% |  ETA:  2m
- ■■■■■■■■■■■■■■■■■■■■■             68% |  ETA:  2m
+ ■■■■■■■■■■■■■■■■■■■■■             67% |  ETA:  1m
+ ■■■■■■■■■■■■■■■■■■■■■             68% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■            69% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■            69% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■            70% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■            71% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■■■■■            72% |  ETA:  1m
+ ■■■■■■■■■■■■■■■■■■■■■■            71% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■           72% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■           73% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■           74% |  ETA:  1m
@@ -2724,25 +2694,28 @@ The following objects are masked from ‘package:base’:
  ■■■■■■■■■■■■■■■■■■■■■■■■■         79% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■■■         79% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■■■         80% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■■■■■■■■         80% |  ETA:  1m
+ ■■■■■■■■■■■■■■■■■■■■■■■■■         81% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■■■         81% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■■■■        82% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■■■■■■■■■        82% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■■■■        83% |  ETA:  1m
  ■■■■■■■■■■■■■■■■■■■■■■■■■■        83% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■■■■■■■■■        84% |  ETA:  1m
- ■■■■■■■■■■■■■■■■■■■■■■■■■■        85% |  ETA: 49s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■       85% |  ETA: 47s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■       86% |  ETA: 45s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■       86% |  ETA: 43s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■       87% |  ETA: 42s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■       88% |  ETA: 40s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■       88% |  ETA: 38s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■        84% |  ETA: 49s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■        84% |  ETA: 47s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■       85% |  ETA: 45s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■       86% |  ETA: 44s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■       86% |  ETA: 42s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■       87% |  ETA: 40s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■       87% |  ETA: 39s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■       88% |  ETA: 37s
  ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      89% |  ETA: 36s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      89% |  ETA: 35s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      90% |  ETA: 33s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      91% |  ETA: 31s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      91% |  ETA: 29s</pre>
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      89% |  ETA: 34s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      90% |  ETA: 32s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      90% |  ETA: 31s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      91% |  ETA: 29s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      91% |  ETA: 27s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     92% |  ETA: 25s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     93% |  ETA: 24s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     93% |  ETA: 22s</pre>
 </details>
 <details>
 <summary>
@@ -2919,9 +2892,8 @@ The following objects are masked from ‘package:base’:
 
     intersect, setdiff, setequal, union
 
- ■■■                                6% |  ETA: 37s
- ■■■■■■■■■■■■■■■■                  51% |  ETA:  5s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  100% |  ETA:  0s</pre>
+ ■■■■                               9% |  ETA: 23s
+ ■■■■■■■■■■■■■■■■■                 54% |  ETA:  4s</pre>
 </details>
 <details>
 <summary>
@@ -3095,7 +3067,7 @@ The following objects are masked from ‘package:base’:
 </details>
 <details>
 <summary>
-Output — stage_sensitivity_analysis.R (timed_out)
+Output — stage_sensitivity_analysis.R (ran_ok)
 </summary>
 <strong>Output (stdout):</strong>
 <pre class="repro-output">&gt; library(dplyr)
@@ -3172,7 +3144,118 @@ Running stage sensitivity sweep for Gompertz-Makeham ( 800 schedules )...
 &gt; siler_schedules &lt;- sample_schedules(&quot;siler_params_viable_species_ABC_norm_by_ltlx_sum.csv&quot;, c(&quot;a0&quot;, &quot;a1&quot;, &quot;C&quot;, &quot;b0&quot;, &quot;b1&quot;), N_SCHEDULES_PER_MODEL, SEED)
 &gt; cat(&quot;Running stage sensitivity sweep for Siler (&quot;, nrow(siler_schedules), &quot;schedules )...\n&quot;)
 Running stage sensitivity sweep for Siler ( 800 schedules )...
-&gt; siler_ss &lt;- run_stage_sweep(siler_schedules, c(&quot;a0&quot;, &quot;a1&quot;, &quot;C&quot;, &quot;b0&quot;, &quot;b1&quot;), &quot;siler&quot;)</pre>
+&gt; siler_ss &lt;- run_stage_sweep(siler_schedules, c(&quot;a0&quot;, &quot;a1&quot;, &quot;C&quot;, &quot;b0&quot;, &quot;b1&quot;), &quot;siler&quot;)
+&gt; write_csv(siler_ss, file.path(outputs_dir, &quot;siler_stage_sensitivity.csv&quot;))
+&gt; combined &lt;- bind_rows(
+&gt;   gompertz_ss |&gt; mutate(model = &quot;Gompertz&quot;),
+&gt;   weibull_ss |&gt; mutate(model = &quot;Weibull&quot;),
+&gt;   gompertz_makeham_ss |&gt; mutate(model = &quot;Gompertz-Makeham&quot;),
+&gt;   siler_ss |&gt; mutate(model = &quot;Siler&quot;)
+&gt; ) |&gt;
+&gt;   mutate(model = factor(model, levels = c(&quot;Gompertz&quot;, &quot;Weibull&quot;, &quot;Gompertz-Makeham&quot;, &quot;Siler&quot;)))
+&gt; write_csv(combined, file.path(outputs_dir, &quot;stage_sensitivity_vs_error.csv&quot;))
+&gt; cat(&quot;\n=== Viability rate by stage_count x boundary_scheme (all models pooled) ===\n&quot;)
+
+=== Viability rate by stage_count x boundary_scheme (all models pooled) ===
+&gt; combined |&gt;
+&gt;   filter(boundary_scheme != &quot;default&quot;) |&gt;
+&gt;   group_by(stage_count, boundary_scheme) |&gt;
+&gt;   summarise(viable_pct = round(100 * mean(viable), 1), .groups = &quot;drop&quot;) |&gt;
+&gt;   as.data.frame() |&gt;
+&gt;   print()
+   stage_count boundary_scheme viable_pct
+1            2     early_heavy      100.0
+2            2           equal      100.0
+3            2      late_heavy      100.0
+4            2        quantile       95.8
+5            3     early_heavy      100.0
+6            3           equal      100.0
+7            3      late_heavy      100.0
+8            3        quantile       54.8
+9            5     early_heavy       33.8
+10           5           equal       74.2
+11           5      late_heavy       33.8
+12           5        quantile       13.0
+13          10     early_heavy        5.4
+14          10           equal       33.8
+15          10      late_heavy        5.4
+16          10        quantile        2.6
+&gt; cat(&quot;\n=== Median log(ABC) by stage_count x boundary_scheme, per model (viable only) ===\n&quot;)
+
+=== Median log(ABC) by stage_count x boundary_scheme, per model (viable only) ===
+&gt; combined |&gt;
+&gt;   filter(viable, boundary_scheme != &quot;default&quot;) |&gt;
+&gt;   group_by(model, stage_count, boundary_scheme) |&gt;
+&gt;   summarise(median_log_ABC = round(median(log(ABC)), 2), n = n(), .groups = &quot;drop&quot;) |&gt;
+&gt;   as.data.frame() |&gt;
+&gt;   print()
+              model stage_count boundary_scheme median_log_ABC   n
+1          Gompertz           2     early_heavy          -2.98 800
+2          Gompertz           2           equal          -2.38 800
+3          Gompertz           2      late_heavy          -2.06 800
+4          Gompertz           2        quantile          -2.55 800
+5          Gompertz           3     early_heavy          -4.64 800
+6          Gompertz           3           equal          -3.00 800
+7          Gompertz           3      late_heavy          -2.34 800
+8          Gompertz           3        quantile          -3.82 702
+9          Gompertz           5     early_heavy          -3.60  81
+10         Gompertz           5           equal          -4.50 448
+11         Gompertz           5      late_heavy          -2.53  81
+12         Gompertz           5        quantile          -4.02 195
+13         Gompertz          10     early_heavy          -3.41   4
+14         Gompertz          10           equal          -4.48  81
+15         Gompertz          10      late_heavy          -2.53   4
+16         Gompertz          10        quantile          -4.26  27
+17          Weibull           2     early_heavy          -0.98 800
+18          Weibull           2           equal          -1.03 800
+19          Weibull           2      late_heavy          -0.72 800
+20          Weibull           2        quantile          -0.65 664
+21          Weibull           3     early_heavy          -1.48 800
+22          Weibull           3           equal          -1.36 800
+23          Weibull           3      late_heavy          -1.04 800
+24          Weibull           3        quantile          -0.77 343
+25          Weibull           5     early_heavy          -1.41 276
+26          Weibull           5           equal          -1.83 613
+27          Weibull           5      late_heavy          -1.05 276
+28          Weibull           5        quantile          -0.73 128
+29          Weibull          10     early_heavy          -1.37  51
+30          Weibull          10           equal          -2.25 276
+31          Weibull          10      late_heavy          -0.86  51
+32          Weibull          10        quantile          -1.39  53
+33 Gompertz-Makeham           2     early_heavy          -3.24 800
+34 Gompertz-Makeham           2           equal          -2.73 800
+35 Gompertz-Makeham           2      late_heavy          -2.43 800
+36 Gompertz-Makeham           2        quantile          -5.89 800
+37 Gompertz-Makeham           3     early_heavy          -7.06 800
+38 Gompertz-Makeham           3           equal          -2.90 800
+39 Gompertz-Makeham           3      late_heavy          -2.54 800
+40 Gompertz-Makeham           3        quantile          -7.16 173
+41 Gompertz-Makeham           5     early_heavy          -6.24 243
+42 Gompertz-Makeham           5           equal          -3.62 585
+43 Gompertz-Makeham           5      late_heavy          -1.55 243
+44 Gompertz-Makeham           5        quantile          -8.25  26
+45 Gompertz-Makeham          10     early_heavy          -6.82  40
+46 Gompertz-Makeham          10           equal          -2.93 243
+47 Gompertz-Makeham          10      late_heavy          -1.06  40
+48 Gompertz-Makeham          10        quantile         -18.89   4
+49            Siler           2     early_heavy          -2.61 800
+50            Siler           2           equal          -2.13 800
+51            Siler           2      late_heavy          -1.98 800
+52            Siler           2        quantile          -3.37 800
+53            Siler           3     early_heavy          -3.81 800
+54            Siler           3           equal          -2.36 800
+55            Siler           3      late_heavy          -2.09 800
+56            Siler           3        quantile          -4.60 537
+57            Siler           5     early_heavy          -4.74 482
+58            Siler           5           equal          -2.76 727
+59            Siler           5      late_heavy          -1.83 482
+60            Siler           5        quantile          -6.51  68
+61            Siler          10     early_heavy          -4.75  77
+62            Siler          10           equal          -3.16 482
+63            Siler          10      late_heavy          -1.18  77
+&gt; cat(&quot;\nResults written to:&quot;, outputs_dir, &quot;\n&quot;)
+
+Results written to: /sandbox/AgeFromStage_public_2026-12-11/code/outputs </pre>
 <strong>Messages / errors (stderr):</strong>
 <pre class="repro-output">
 Attaching package: ‘dplyr’
@@ -3188,100 +3271,95 @@ The following objects are masked from ‘package:base’:
  ■■                                 5% |  ETA:  1m
  ■■■■                              10% |  ETA:  1m
  ■■■■■                             15% |  ETA:  1m
- ■■■■■■■                           20% |  ETA: 47s
- ■■■■■■■■■                         25% |  ETA: 44s
- ■■■■■■■■■■                        30% |  ETA: 41s
- ■■■■■■■■■■■■                      36% |  ETA: 38s
- ■■■■■■■■■■■■■                     41% |  ETA: 35s
- ■■■■■■■■■■■■■■■                   46% |  ETA: 32s
- ■■■■■■■■■■■■■■■■                  51% |  ETA: 29s
+ ■■■■■■■                           20% |  ETA: 48s
+ ■■■■■■■■                          25% |  ETA: 45s
+ ■■■■■■■■■■                        30% |  ETA: 42s
+ ■■■■■■■■■■■                       35% |  ETA: 39s
+ ■■■■■■■■■■■■■                     40% |  ETA: 35s
+ ■■■■■■■■■■■■■■■                   45% |  ETA: 32s
+ ■■■■■■■■■■■■■■■■                  50% |  ETA: 29s
  ■■■■■■■■■■■■■■■■■■                56% |  ETA: 26s
  ■■■■■■■■■■■■■■■■■■■               61% |  ETA: 23s
  ■■■■■■■■■■■■■■■■■■■■■             66% |  ETA: 20s
  ■■■■■■■■■■■■■■■■■■■■■■            71% |  ETA: 17s
- ■■■■■■■■■■■■■■■■■■■■■■■■          75% |  ETA: 15s
- ■■■■■■■■■■■■■■■■■■■■■■■■■         80% |  ETA: 12s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■       86% |  ETA:  9s
+ ■■■■■■■■■■■■■■■■■■■■■■■■          76% |  ETA: 14s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■         81% |  ETA: 11s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■       86% |  ETA:  8s
  ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      91% |  ETA:  5s
  ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■    96% |  ETA:  2s
  ■■                                 4% |  ETA:  1m
- ■■                                 5% |  ETA:  2m
- ■■■                                8% |  ETA:  2m
+ ■■■                                5% |  ETA:  2m
+ ■■■■                              10% |  ETA:  1m
  ■■■■■                             12% |  ETA:  2m
- ■■■■■                             14% |  ETA:  2m
- ■■■■■■■                           19% |  ETA:  1m
- ■■■■■■■                           22% |  ETA:  1m
- ■■■■■■■■■                         26% |  ETA:  1m
- ■■■■■■■■■■                        30% |  ETA:  1m
+ ■■■■■■                            17% |  ETA:  1m
+ ■■■■■■■                           20% |  ETA:  1m
+ ■■■■■■■■                          25% |  ETA:  1m
+ ■■■■■■■■■■                        29% |  ETA:  1m
  ■■■■■■■■■■■                       33% |  ETA:  1m
- ■■■■■■■■■■■                       35% |  ETA:  1m
- ■■■■■■■■■■■■■                     40% |  ETA:  1m
- ■■■■■■■■■■■■■■                    44% |  ETA:  1m
- ■■■■■■■■■■■■■■■                   48% |  ETA: 46s
- ■■■■■■■■■■■■■■■■■                 53% |  ETA: 40s
- ■■■■■■■■■■■■■■■■■■                56% |  ETA: 39s
- ■■■■■■■■■■■■■■■■■■                57% |  ETA: 39s
- ■■■■■■■■■■■■■■■■■■■               60% |  ETA: 35s
- ■■■■■■■■■■■■■■■■■■■■              63% |  ETA: 33s
- ■■■■■■■■■■■■■■■■■■■■■             68% |  ETA: 28s
- ■■■■■■■■■■■■■■■■■■■■■■■           72% |  ETA: 25s
- ■■■■■■■■■■■■■■■■■■■■■■■           73% |  ETA: 25s
- ■■■■■■■■■■■■■■■■■■■■■■■■          76% |  ETA: 21s
- ■■■■■■■■■■■■■■■■■■■■■■■■■         82% |  ETA: 16s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■        84% |  ETA: 14s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■       87% |  ETA: 12s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      90% |  ETA:  9s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     94% |  ETA:  5s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     95% |  ETA:  5s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■    96% |  ETA:  3s
- ■■                                 4% |  ETA:  1m
- ■■■■                               9% |  ETA:  1m
+ ■■■■■■■■■■■■                      36% |  ETA:  1m
+ ■■■■■■■■■■■■■                     41% |  ETA: 49s
+ ■■■■■■■■■■■■■■■                   46% |  ETA: 44s
+ ■■■■■■■■■■■■■■■■                  50% |  ETA: 40s
+ ■■■■■■■■■■■■■■■■■                 55% |  ETA: 35s
+ ■■■■■■■■■■■■■■■■■■                57% |  ETA: 35s
+ ■■■■■■■■■■■■■■■■■■■               60% |  ETA: 32s
+ ■■■■■■■■■■■■■■■■■■■■              64% |  ETA: 29s
+ ■■■■■■■■■■■■■■■■■■■■■■            69% |  ETA: 25s
+ ■■■■■■■■■■■■■■■■■■■■■■■           72% |  ETA: 22s
+ ■■■■■■■■■■■■■■■■■■■■■■■           74% |  ETA: 21s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■         79% |  ETA: 17s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■        83% |  ETA: 14s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■       87% |  ETA: 11s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      90% |  ETA:  8s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     95% |  ETA:  4s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     95% |  ETA:  4s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■   99% |  ETA:  1s
+ ■■                                 3% |  ETA:  1m
+ ■■■■                               8% |  ETA:  1m
  ■■■■■                             13% |  ETA:  1m
- ■■■■■■                            18% |  ETA:  1m
- ■■■■■■■■                          22% |  ETA:  1m
- ■■■■■■■■■                         27% |  ETA: 48s
- ■■■■■■■■■■                        32% |  ETA: 45s
- ■■■■■■■■■■■■                      36% |  ETA: 41s
- ■■■■■■■■■■■■■                     40% |  ETA: 40s
- ■■■■■■■■■■■■■■■                   45% |  ETA: 36s
- ■■■■■■■■■■■■■■■■                  50% |  ETA: 32s
- ■■■■■■■■■■■■■■■■■■                55% |  ETA: 29s
- ■■■■■■■■■■■■■■■■■■                57% |  ETA: 28s
- ■■■■■■■■■■■■■■■■■■■■              62% |  ETA: 25s
- ■■■■■■■■■■■■■■■■■■■■■             68% |  ETA: 21s
- ■■■■■■■■■■■■■■■■■■■■■■■           72% |  ETA: 19s
- ■■■■■■■■■■■■■■■■■■■■■■■           74% |  ETA: 17s
- ■■■■■■■■■■■■■■■■■■■■■■■■          78% |  ETA: 15s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■        83% |  ETA: 12s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■       88% |  ETA:  8s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     92% |  ETA:  5s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■    97% |  ETA:  2s
- ■■                                 4% |  ETA:  1m
- ■■■                                8% |  ETA:  1m
+ ■■■■■■                            18% |  ETA: 50s
+ ■■■■■■■■                          23% |  ETA: 47s
+ ■■■■■■■■■                         28% |  ETA: 44s
+ ■■■■■■■■■■■                       32% |  ETA: 42s
+ ■■■■■■■■■■■■                      37% |  ETA: 38s
+ ■■■■■■■■■■■■■■                    42% |  ETA: 36s
+ ■■■■■■■■■■■■■■■                   47% |  ETA: 33s
+ ■■■■■■■■■■■■■■■■■                 52% |  ETA: 29s
+ ■■■■■■■■■■■■■■■■■■                56% |  ETA: 27s
+ ■■■■■■■■■■■■■■■■■■■               61% |  ETA: 24s
+ ■■■■■■■■■■■■■■■■■■■■■             66% |  ETA: 21s
+ ■■■■■■■■■■■■■■■■■■■■■■            71% |  ETA: 18s
+ ■■■■■■■■■■■■■■■■■■■■■■■           75% |  ETA: 16s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■         79% |  ETA: 13s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■        84% |  ETA: 10s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      89% |  ETA:  7s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     94% |  ETA:  4s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■   99% |  ETA:  1s
+ ■■                                 3% |  ETA:  1m
+ ■■■                                7% |  ETA:  1m
  ■■■■■                             12% |  ETA:  1m
  ■■■■■■                            16% |  ETA:  1m
  ■■■■■■■                           20% |  ETA:  1m
- ■■■■■■■■                          23% |  ETA:  1m
- ■■■■■■■■■                         27% |  ETA:  1m
- ■■■■■■■■■■                        31% |  ETA:  1m
- ■■■■■■■■■■■■                      35% |  ETA:  1m
- ■■■■■■■■■■■■■                     40% |  ETA: 46s
- ■■■■■■■■■■■■■■                    44% |  ETA: 42s
- ■■■■■■■■■■■■■■■■                  49% |  ETA: 38s
- ■■■■■■■■■■■■■■■■■                 52% |  ETA: 36s
- ■■■■■■■■■■■■■■■■■■                56% |  ETA: 33s
- ■■■■■■■■■■■■■■■■■■■               59% |  ETA: 31s
- ■■■■■■■■■■■■■■■■■■■■              62% |  ETA: 29s
- ■■■■■■■■■■■■■■■■■■■■■             66% |  ETA: 26s
- ■■■■■■■■■■■■■■■■■■■■■■            69% |  ETA: 25s
- ■■■■■■■■■■■■■■■■■■■■■■■           72% |  ETA: 22s
- ■■■■■■■■■■■■■■■■■■■■■■■■          76% |  ETA: 20s
- ■■■■■■■■■■■■■■■■■■■■■■■■■         80% |  ETA: 16s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■        84% |  ETA: 13s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■       87% |  ETA: 10s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      91% |  ETA:  7s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     94% |  ETA:  5s
- ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■    97% |  ETA:  2s</pre>
+ ■■■■■■■■                          24% |  ETA:  1m
+ ■■■■■■■■■■                        29% |  ETA: 50s
+ ■■■■■■■■■■■                       33% |  ETA: 47s
+ ■■■■■■■■■■■■                      38% |  ETA: 44s
+ ■■■■■■■■■■■■■■                    42% |  ETA: 40s
+ ■■■■■■■■■■■■■■■                   47% |  ETA: 37s
+ ■■■■■■■■■■■■■■■■                  51% |  ETA: 34s
+ ■■■■■■■■■■■■■■■■■■                55% |  ETA: 31s
+ ■■■■■■■■■■■■■■■■■■■               59% |  ETA: 28s
+ ■■■■■■■■■■■■■■■■■■■■              63% |  ETA: 26s
+ ■■■■■■■■■■■■■■■■■■■■■             67% |  ETA: 23s
+ ■■■■■■■■■■■■■■■■■■■■■■            71% |  ETA: 20s
+ ■■■■■■■■■■■■■■■■■■■■■■■           75% |  ETA: 18s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■         79% |  ETA: 15s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■        83% |  ETA: 12s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■       87% |  ETA:  9s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      92% |  ETA:  6s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■    95% |  ETA:  3s
+ ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■   99% |  ETA:  1s
+There were 50 or more warnings (use warnings() to see the first 50)</pre>
 </details>
 <details>
 <summary>
@@ -4322,23 +4400,6 @@ files and empty folders are marked.</p>
 <div class="more">
 <details id="detail-1">
 <summary>
-Ethics Approval Check
-</summary>
-<div class="fold">
-<p>The paper does not appear to report data about individual people or
-animals (we found: a simulation study named in the title or abstract),
-so we do not expect an ethics statement.</p>
-<p>We based this on:</p>
-<blockquote>
-<p>We simulated life histories from four mortality models (Gompertz,
-Weibull, Gompertz-Makeham and Siler) across biologically plausible
-parameter space, converted each true life table to a stage-structured
-matrix, reconstructed the age trajectory, and measured the error.</p>
-</blockquote>
-</div>
-</details>
-<details id="detail-2">
-<summary>
 Power Analysis Check
 </summary>
 <div class="fold">
@@ -4374,7 +4435,51 @@ indicated that with 64 participants in each group, and an alpha level of
 </details>
 </div>
 </details>
-<details id="detail-9">
+<details id="detail-4">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 39 references with DOIs. No references with comments in
+PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-5">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 39 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-6">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 39 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details id="detail-11">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found: a simulation study named in the title or abstract),
+so we do not expect an ethics statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>We simulated life histories from four mortality models (Gompertz,
+Weibull, Gompertz-Makeham and Siler) across biologically plausible
+parameter space, converted each true life table to a stage-structured
+matrix, reconstructed the age trajectory, and measured the error.</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-12">
 <summary>
 Repository Check
 </summary>
@@ -4410,7 +4515,7 @@ See how every file was classified and grouped
 </details>
 </div>
 </details>
-<details id="detail-11">
+<details id="detail-14">
 <summary>
 Data Check
 </summary>
@@ -4529,153 +4634,6 @@ files.</p>
 <p>We examined 344 columns across 50 data files.</p>
 </div>
 </details>
-<details id="detail-15">
-<summary>
-PubPeer Comments
-</summary>
-<div class="fold">
-<p>We checked 39 references with DOIs. No references with comments in
-PubPeer were found.</p>
-</div>
-</details>
-<details id="detail-16">
-<summary>
-RetractionWatch
-</summary>
-<div class="fold">
-<p>We checked 39 references with DOIs. No citations to articles in the
-RetractionWatch database were found.</p>
-</div>
-</details>
-<details id="detail-17">
-<summary>
-Replication Check
-</summary>
-<div class="fold">
-<p>We checked 39 references with DOIs. No citations to articles in the
-FLoRA database were found.</p>
-</div>
-</details>
-<details>
-<summary>
-How Ethics Approval Check works
-</summary>
-<div class="fold">
-<p>This module searches for statements of ethics approval, IRB approval,
-institutional review board approval, and related terms.</p>
-<p>Patterns are designed to capture:</p>
-<p><strong>Human research committee names</strong> -
-<code>Institutional Review Board</code> / IRB (US standard), also
-<code>Internal Review Board</code> -
-<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
-clinical trial term); not <code>IEC</code> followed by a number, which
-is a technical standard - <code>Ethical/Ethics Review Board</code>
-(generic) -
-<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
-in the singular or plural -
-<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
-- <code>Medical Ethics Committee</code>,
-<code>Bioethics Committee/Commission</code>,
-<code>Ethikkommission</code> -
-<code>Ethical Review Authority/Unit/Office/Agency</code> -
-<code>Human Subjects/Research Committee</code> /
-<code>Human Research Ethics (Advisory) Panel</code> -
-<code>Human Research Protection Office/Program</code>,
-<code>Office for Human Subjects Protection</code> -
-<code>Committee for/on the Protection of Human Subjects</code> -
-<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
-<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
-ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
-unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
-abbreviation, <code>DEC</code> as a decision-task label,
-<code>Reb</code> as an author surname), so these four require an
-ethics/approval/committee/board/panel/institutional/ protocol word
-within ~30 characters in the same sentence. IRB and IEC are kept
-unconstrained as they are not observed to collide in practice. - Dutch:
-<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
-<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
-<p><strong>Animal research committee names</strong> -
-<code>Institutional Animal Care and Use Committee</code> / IACUC (US
-standard) - Any sentence containing <code>animal(s)</code> and
-<code>committee</code> (or <code>board</code>/<code>panel</code>) within
-~5 words of each other — catches
-<code>Experimental Animal Care and Use Committee</code>,
-<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
-<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
-<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
-<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
-<code>Instantie voor Dierenwelzijn</code> / IvD - German:
-<code>Tierversuchskommission</code> / TvK (advisory committee under §15
-Tierschutzgesetz) - French:
-<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
-<code>Comité d&#39;éthique animale</code> - Spanish:
-<code>Comité de ética en experimentación animal</code> / CEEA</p>
-<p><strong>Approval phrasing</strong> -
-<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
-- <code>Ethically approved</code> -
-<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
--
-<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
-- <code>Study was ethically approved</code> -
-<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
-- <code>In accordance with ... ethical (guidelines|standards)</code> -
-<code>Ethics protocol</code> -
-<code>Approved under (protocol|reference|number)</code></p>
-<p><strong>Waiver / exemption</strong> -
-<code>Ethics/Ethical (waiver|exemption)</code> -
-<code>IRB (waiver|exemption|exempt)</code> -
-<code>Exempted from (ethics|irb|institutional review)</code> -
-<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
-- <code>Deemed exempt</code> - Ethics review that was not needed:
-<code>Ethics review was not required</code>,
-<code>did not require further ethical review</code>,
-<code>exempt from formal human   research ethics review</code>,
-<code>no new institutional ethics review</code></p>
-<p>A template line the authors have not filled in (“[Add ethics approval
-… here.]”) is not a statement.</p>
-<p><strong>Declaration of Helsinki</strong> -
-<code>Declaration of Helsinki</code> /
-<code>Helsinki Declaration</code></p>
-<p>Patterns are NOT designed to capture: - General ethical
-considerations or ethical dilemmas in study content - Mentions of
-“ethics” in theoretical or philosophical contexts - Author approval of a
-manuscript (e.g. “all authors approved the final version”) - Ethical
-behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
-containing “ethics” in path components</p>
-<p><strong>When a statement is expected</strong></p>
-<p>The module sorts each paper by where its data came from (the internal
-<code>.data_source()</code>; the signs and how the rule was tested are
-described in <code>R/data-source.R</code>): - <code>own</code>: the
-authors collected data from people or animals, for this paper, in an
-earlier study of their own, or (a protocol) will collect them; -
-<code>existing_records</code>: records about individual people that the
-authors obtained for this study, such as hospital records or a cohort; -
-<code>existing_unclear</code>: existing data about people from a source
-the module could not identify; - <code>open_resource</code>: an open
-resource any researcher can use, such as UK Biobank or NHANES; -
-<code>none</code>: no data about people or animals (a review,
-simulation, commentary, theory, tutorial, coding of published papers, or
-figures about groups); - <code>uncertain</code>: the signs were missing
-or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
-<p>A statement is expected for <code>own</code>,
-<code>existing_records</code> and <code>existing_unclear</code>. A paper
-without a statement in these classes, or in <code>uncertain</code>, is
-flagged. The module reads the text, and the results of
-<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
-<code>repo_check</code>, <code>data_check</code> and
-<code>prereg_check</code> when they ran before it (run it after them);
-without <code>stat_p_exact</code>, it finds the p-values in the
-text.</p>
-<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
-fixed, the module decided right whether a statement is needed for 86.9%
-(the earlier live-data search: 83.4%). Its main errors: other people’s
-studies described in the words of a new study, records and specimens
-described only as counts, and open resources the paper does not call
-open.</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
-manual</a>.</p>
-</div>
-</details>
 <details>
 <summary>
 How Power Analysis Check works
@@ -4712,6 +4670,37 @@ statements, 203 were correctly detected (true positives), 22 were missed
 (false negatives) and 21 were incorrectly detected (false positives).
 Overall, among all instances flagged as power statements, 90.6% were
 correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
 </div>
 </div>
 </details>
@@ -4762,33 +4751,99 @@ manual</a>.</p>
 </details>
 <details>
 <summary>
-How Marginal Significance works
+How PubPeer Comments works
 </summary>
 <div class="fold">
-<p>List all sentences that describe an effect as ‘marginally
-significant’.</p>
-<p>The marginal module searches for regular expressions that match a
-predefined pattern. The list of terms is a subset of those listed in a
-<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
-post by Matthew Hankins</a>. The module returns all sentences that match
-terms describing ‘marginally significant’ results.</p>
-<p>Some of the terms identified might not be problematic in some
-contexts, and there are ways to describe ‘marginal significance’ that
-are not detected by the module.</p>
-<p>This module was developed by Daniel Lakens</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
 manual</a>.</p>
-<div class="validation">
-<p>Validation: In a sample of 51 papers with 87 statements, this module
-correctly identified 38 statements (true positives) and incorrectly
-flagged 22 statements (false positives). It failed to detect 27
-statements. Thus, among all statements flagged by the module, 63% were
-genuine cases (positive predictive value). However, the module missed
-42% of all true statements (false negative rate). This validation was
-made with an earlier, looser pattern; the pattern now requires
-“significant” or “significance” to follow the trigger word closely
-(#695).</p>
 </div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
 </div>
 </details>
 <details>
@@ -4983,6 +5038,126 @@ reported Cohen’s d effect sizes, it correctly indicated coherence in 218
 cases (99%). In a validation against 485 partial eta-squared effect
 sizes, it correctly indicated coherence in 480 (99%)</p>
 </div>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
 </div>
 </details>
 <details>
@@ -5382,10 +5557,9 @@ once, by this module. Otherwise this module runs
 when every scale found was matched with high confidence to a named
 instrument and no file has rating columns left over, and yellow when
 something could be a scale but was not recognised as one: a set of
-columns without a name or with a name of medium or low confidence, a set
-named after what the paper says it measures and not after an instrument
-(scale_source “topic”), a score without its items, or a file with five
-or more rating columns that are in no scale.</p>
+columns without a name or with a name of medium or low confidence, a
+score without its items, or a file with five or more rating columns that
+are in no scale.</p>
 <p>Returns the scales as <code>scales_osd</code> (OpenScales records,
 OSD 1.1.0), which [repo_file_metadata()] writes into the RO-Crate,
 <code>table</code> (one row per scale), <code>scale_unassigned</code>
@@ -5615,103 +5789,6 @@ any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
 outputs).</p>
 <p>This module was developed by Daniel Lakens</p>
 <p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
-manual</a>.</p>
-</div>
-</details>
-<details>
-<summary>
-How PubPeer Comments works
-</summary>
-<div class="fold">
-<p>This module checks references and warns for citations that have
-comments on pubpeer (excluding Statcheck comments).</p>
-<p>The PubPeer module uses the PubPeer API to check for each reference
-that has a DOI whether there are comments on the post-publication peer
-review platform. If comments are found, a link to the comments is
-provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
-<p>The module requires that the reference has a DOI: the DOI in the
-paper’s reference list, or one looked up with
-<code>add_bib_match()</code> before the module runs (see
-<code>ref_table()</code>). References without a DOI are not checked.</p>
-<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
-<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
-manual</a>.</p>
-</div>
-</details>
-<details>
-<summary>
-How RetractionWatch works
-</summary>
-<div class="fold">
-<p>This module checks references and warns for citations in the
-RetractionWatch Database.</p>
-<p>The RetractionWatch Check module compares the reference list against
-studies in the RetractionWatch database based on the DOI. If a study in
-the database is found, a reminder is provided that the study was
-retracted, has an expression of concern, or a correction.</p>
-<p>The module requires that the reference has a DOI: the DOI in the
-paper’s reference list, or one looked up with
-<code>add_bib_match()</code> before the module runs (see
-<code>ref_table()</code>). References without a DOI are not checked.</p>
-<p>It is possible the authors are already aware that a study was
-retracted, but the module can’t evaluate this.</p>
-<p>The table gives the date of each notice
-(<code>retraction_date</code>, in the order of the notices in
-<code>retractionwatch</code>). For a paper with a publication date
-(<code>published_date</code> in <code>info</code>),
-<code>notice_after_paper</code> says whether every notice of a reference
-is dated after it: the authors could not have known of such a notice
-when they wrote the paper.</p>
-<p>The database can be manually updated with the rw_update function. For
-more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
-<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
-manual</a>.</p>
-</div>
-</details>
-<details>
-<summary>
-How Replication Check works
-</summary>
-<div class="fold">
-<p>This module checks references and warns for citations of original
-studies for which replication or reproduction studies exist in the FLoRA
-database.</p>
-<p>The Replication Check module compares the reference list against
-original studies in the FLoRA (FORRT Library of Reproduction and
-Replication Attempts) database based on the DOI. If a study in the
-database is found, a reminder is provided that a replication or
-reproduction of the original study exists, and should be cited.</p>
-<p>No reminder is given when the paper already cites that replication or
-reproduction, or is that replication. A reference matches when it has
-the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
-individual report of a study in a project paper, or that project paper),
-or when its text contains both the replication’s title (of at least 20
-characters, compared as words in lower case) and the surname of its
-first author. The title and surname also find a replication cited
-without a DOI or as another version, and keep apart replications with
-the same title by different authors. The paper itself counts as the
-replication when it has the replication’s DOI or its title.</p>
-<p>No reminder is given either for a replication or reproduction
-published more than a year after the paper, which the authors could not
-have cited: the year in brackets in FLoRA’s reference is compared with
-the year of the paper’s publication date (<code>published_date</code> in
-<code>info</code>). A paper without a publication date, such as a
-manuscript, gets every reminder.</p>
-<p>Original studies are found only by DOI: the DOI in the paper’s
-reference list, or one looked up with <code>add_bib_match()</code>
-before the module runs (see <code>ref_table()</code>). A cited original
-without a DOI is not checked.</p>
-<p>It is possible the original study was cited for other reasons than
-the empirical claim tested, or that the replication/reproduction in the
-FLoRA database is for only one of the studies in the paper, and not the
-study the authors discuss.</p>
-<p>The database can be manually updated with the
-<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
-<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
-Wallrich</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
 manual</a>.</p>
 </div>
 </details>
