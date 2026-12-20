@@ -158,6 +158,7 @@
   "16702_v1",
   "16711_v1",
   "16713_v1",
+  "16726_v1",
   "16729_v1",
   "16733_v1",
   "16737_v1",
@@ -179,6 +180,311 @@
   "16804_v1"
  ],
  "papers": [
+  {
+   "id": "16726_v1",
+   "title": "CNNs versus Audio Transformers for the Classification and Detection of Biophony in Passive Acoustic Monitoring in the Amazon and Neotropical Ecosystems: A Systematic Review with Structured Narrative Synthesis and Descriptive Forest Plots without Pooling",
+   "url": "https://ecoevorxiv.org/repository/view/16726/",
+   "published": "2026-12-20T20:40:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 18 files: 7 data, 2 code, 7 documentation, 2 materials.\n-  We found 7 tabular data files and extracted 221 columns from 7 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 221 columns; 20 columns have at least one potential issue (11 columns whose name contains file-illegal characters or is excessively long; 9 columns with numeric values stored as text). 5 of 5 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "Full_Extraction_Bioacoustics_Review_2026-12-15_EN.xlsx [Secondary_contrasts]",
+     "column": "delta",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 2 values cannot be parsed: \"see notes\", \"see pilot\""
+    },
+    {
+     "file": "Full_Extraction_Bioacoustics_Review_2026-12-15_EN.xlsx [Batch2_macroF1]",
+     "column": "n_repetitions",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"NR\""
+    },
+    {
+     "file": "Full_Extraction_Bioacoustics_Review_2026-12-15_EN.xlsx [k_summary]",
+     "column": "k_eligible",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"Not calculated\""
+    },
+    {
+     "file": "Risk_of_Bias_14_Contrasts_2026-12-15_EN.xlsx [RoB_14]",
+     "column": "Stratum/metric",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Risk_of_Bias_14_Contrasts_2026-12-15_EN.xlsx [RoB_14]",
+     "column": "D1 Train/test leakage — judgement",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Risk_of_Bias_14_Contrasts_2026-12-15_EN.xlsx [RoB_14]",
+     "column": "D1 Train/test leakage — justification (1 sentence)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Risk_of_Bias_14_Contrasts_2026-12-15_EN.xlsx [RoB_14]",
+     "column": "D5 Pretraining/contamination — judgement",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Risk_of_Bias_14_Contrasts_2026-12-15_EN.xlsx [RoB_14]",
+     "column": "D5 Pretraining/contamination — justification (1 sentence)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Risk_of_Bias_14_Contrasts_2026-12-15_EN.xlsx [RoB_14]",
+     "column": "Source (extraction + PDF page/table)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Risk_of_Bias_14_Contrasts_2026-12-15_EN.xlsx [Domain_summary]",
+     "column": "Low",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"Studies\""
+    },
+    {
+     "file": "Risk_of_Bias_14_Contrasts_2026-12-15_EN.xlsx [Domain_summary]",
+     "column": "Some concerns",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"High judgements\""
+    },
+    {
+     "file": "Risk_of_Bias_14_Contrasts_2026-12-15_EN.xlsx [Domain_summary]",
+     "column": "High",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"of\""
+    },
+    {
+     "file": "Risk_of_Bias_14_Contrasts_2026-12-15_EN.xlsx [Domain_summary]",
+     "column": "Total",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"%\""
+    },
+    {
+     "file": "PRISMA_2020_Checklist_2026-12-15_EN.xlsx",
+     "column": "Justification / notes",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Characteristics_68_Included_2026-12-15_EN.xlsx [Summary]",
+     "column": "n",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"filled\""
+    },
+    {
+     "file": "Characteristics_68_Included_2026-12-15_EN.xlsx [Summary]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"with NR\""
+    },
+    {
+     "file": "Characteristics_68_Included_2026-12-15_EN.xlsx [Characteristics_68]",
+     "column": "study/authors (year)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Characteristics_68_Included_2026-12-15_EN.xlsx [Characteristics_68]",
+     "column": "location/geography",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Characteristics_68_Included_2026-12-15_EN.xlsx [Characteristics_68]",
+     "column": "dataset/source",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Characteristics_68_Included_2026-12-15_EN.xlsx [Characteristics_68]",
+     "column": "preprint/published (if stated)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Dictionary_PT_EN_2026-12-15.xlsx",
+     "column": null,
+     "label": "How_to_audit",
+     "detail": "3 fully empty rows inside the data range."
+    },
+    {
+     "file": "Dictionary_PT_EN_2026-12-15.xlsx",
+     "column": null,
+     "label": "Sheets",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Dictionary_PT_EN_2026-12-15.xlsx",
+     "column": null,
+     "label": "Columns",
+     "detail": "2 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Dictionary_PT_EN_2026-12-15.xlsx",
+     "column": null,
+     "label": "Categories",
+     "detail": "2 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Dictionary_PT_EN_2026-12-15.xlsx",
+     "column": null,
+     "label": "Terms_phrases",
+     "detail": "2 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Dictionary_PT_EN_2026-12-15.xlsx",
+     "column": null,
+     "label": "Full_text_translated",
+     "detail": "2 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Full_Extraction_Bioacoustics_Review_2026-12-15_EN.xlsx",
+     "column": null,
+     "label": "Instructions",
+     "detail": "2 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Full_Extraction_Bioacoustics_Review_2026-12-15_EN.xlsx",
+     "column": null,
+     "label": "Batch1_mAP_cmAP",
+     "detail": "37 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Full_Extraction_Bioacoustics_Review_2026-12-15_EN.xlsx",
+     "column": null,
+     "label": "Secondary_contrasts",
+     "detail": "4 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Full_Extraction_Bioacoustics_Review_2026-12-15_EN.xlsx",
+     "column": null,
+     "label": "Decision_log",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Full_Extraction_Bioacoustics_Review_2026-12-15_EN.xlsx",
+     "column": null,
+     "label": "Batch2_mAP_cmAP",
+     "detail": "37 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Full_Extraction_Bioacoustics_Review_2026-12-15_EN.xlsx",
+     "column": null,
+     "label": "Batch2_macroF1",
+     "detail": "37 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Risk_of_Bias_14_Contrasts_2026-12-15_EN.xlsx",
+     "column": null,
+     "label": "Instructions",
+     "detail": "1 merged range (A1:B1) breaks the rectangular grid."
+    },
+    {
+     "file": "Risk_of_Bias_14_Contrasts_2026-12-15_EN.xlsx",
+     "column": null,
+     "label": "Instructions",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Risk_of_Bias_14_Contrasts_2026-12-15_EN.xlsx",
+     "column": null,
+     "label": "RoB_14",
+     "detail": "120 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Risk_of_Bias_14_Contrasts_2026-12-15_EN.xlsx",
+     "column": null,
+     "label": "Domain_summary",
+     "detail": "12 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Risk_of_Bias_14_Contrasts_2026-12-15_EN.xlsx",
+     "column": null,
+     "label": "Domain_summary",
+     "detail": "3 merged ranges (A1:F1, A11:F11, A13:F13) break the rectangular grid."
+    },
+    {
+     "file": "Risk_of_Bias_14_Contrasts_2026-12-15_EN.xlsx",
+     "column": null,
+     "label": "Domain_summary",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "Risk_of_Bias_14_Contrasts_2026-12-15_EN.xlsx",
+     "column": null,
+     "label": "Domain_summary",
+     "detail": "5 columns are empty or have a blank header."
+    },
+    {
+     "file": "Risk_of_Bias_14_Contrasts_2026-12-15_EN.xlsx",
+     "column": null,
+     "label": "Log",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "PRISMA_2020_Checklist_2026-12-15_EN.xlsx",
+     "column": null,
+     "label": "README",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "PRISMA_2020_Checklist_2026-12-15_EN.xlsx",
+     "column": null,
+     "label": "PRISMA_2020_27_items",
+     "detail": "44 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "PRISMA_2020_Checklist_2026-12-15_EN.xlsx",
+     "column": null,
+     "label": "PRISMA_Abstracts_12",
+     "detail": "18 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Characteristics_68_Included_2026-12-15_EN.xlsx",
+     "column": null,
+     "label": "Header not on first row",
+     "detail": "The column header is on row 5; above it is a partial label row (Descriptive characteristics of the 68 included studies — bioacoustics systematic review (CNN vs audio Transformers, PAM)); then a partial label row (Reconciliation date: 15 Dec 2026. One row per included study (unique pool_index), orde…"
+    },
+    {
+     "file": "Characteristics_68_Included_2026-12-15_EN.xlsx",
+     "column": null,
+     "label": "Summary",
+     "detail": "3 fully empty rows inside the data range."
+    },
+    {
+     "file": "Characteristics_68_Included_2026-12-15_EN.xlsx",
+     "column": null,
+     "label": "Summary",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "Characteristics_68_Included_2026-12-15_EN.xlsx",
+     "column": null,
+     "label": "Characteristics_68",
+     "detail": "966 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Characteristics_68_Included_2026-12-15_EN.xlsx",
+     "column": null,
+     "label": "NR_dictionary",
+     "detail": "4 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Characteristics_68_Included_2026-12-15_EN.xlsx",
+     "column": null,
+     "label": "References_68",
+     "detail": "17 cells use fill colour to encode information; colour is lost on CSV export."
+    }
+   ]
+  },
   {
    "id": "16799_v1",
    "title": "What makes woody plants have more than one stem? Investigating multi-stem architecture in a temperate forest",
