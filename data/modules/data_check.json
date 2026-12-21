@@ -188,9 +188,189 @@
   "16821_v1",
   "16822_v1",
   "16857_v1",
-  "16860_v1"
+  "16860_v1",
+  "16874_v1"
  ],
  "papers": [
+  {
+   "id": "16874_v1",
+   "title": "Non-linear delayed thermal and rainfall effects on Aedes albopictus oviposition dynamics across Europe",
+   "url": "https://ecoevorxiv.org/repository/view/16874/",
+   "published": "2026-12-21T21:34:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 130 files: 29 data, 29 code, 5 documentation, 67 materials.\n-  We found 29 tabular data files and extracted 258 columns from 20 of them.\n-  We grouped the files into 3 study groups (ex1, ex2, ex3), plus 2 collection-level files (README/ro-crate metadata).\n-  7 tabular data files could not be read because they were not downloaded. This can happen for private repositories or failed downloads; you can also pass `local_path` to point at a local copy.\n-  1 R workspace file (`.RData`/`.rda`/`.rds`) contains no reusable tabular data — only fitted models or saved session objects. Such files need R (and the exact packages used) to open and are not machine-readable. Share the underlying data as CSV (or a documented `.sav`/`.dta`) with a codebook so it can be reused without R: lp_fixed_cal.rds.\n-  1 file read as a table but is not a usable rectangular dataset (Table3.csv: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: Table3.csv. We ran automated data-quality checks on 258 columns; 26 columns have at least one potential issue (20 columns that look like geographic coordinates; 4 columns whose values look like personal information; 2 columns with no observed values (entirely empty); 2 columns whose name suggests personal information).",
+   "findings": [
+    {
+     "file": "aggregated_albopictus_observations_2026-03-23.RDS",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "aggregated_albopictus_observations_2026-03-23.RDS",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "bio.matrix_cal.rds",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "bio.matrix_cal.rds",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "bio.matrix_test_regions.rds",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "bio.matrix_test_regions.rds",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "bio.matrix_test_regions_pred.rds",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "bio.matrix_test_regions_pred.rds",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "bio.matrix_test_years.rds",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "bio.matrix_test_years.rds",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "bio.matrix_test_years_pred.rds",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "bio.matrix_test_years_pred.rds",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "localities_clim_weekly.rds",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "localities_clim_weekly.rds",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "VectAbundance015_ER5.RDS",
+     "column": "longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "VectAbundance015_ER5.RDS",
+     "column": "latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "VectAbundance015_ER5.RDS",
+     "column": "contact_person_email",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (24726 values, 100%). Review before sharing."
+    },
+    {
+     "file": "VectAbundance015_ER5.RDS",
+     "column": "contact_person_email",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: email). Review before sharing."
+    },
+    {
+     "file": "VectAbundance015_ER5.RDS",
+     "column": "DOI_website",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (3752 values, 15%). Review before sharing."
+    },
+    {
+     "file": "VectAbundance015_ER5.RDS",
+     "column": "volume",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24726 values are missing."
+    },
+    {
+     "file": "Vectabundace_v015.xlsx",
+     "column": "longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Vectabundace_v015.xlsx",
+     "column": "latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Vectabundace_v015.xlsx",
+     "column": "contact_person_email",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (42853 values, 100%). Review before sharing."
+    },
+    {
+     "file": "Vectabundace_v015.xlsx",
+     "column": "contact_person_email",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: email). Review before sharing."
+    },
+    {
+     "file": "Vectabundace_v015.xlsx",
+     "column": "DOI_website",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (5006 values, 12%). Review before sharing."
+    },
+    {
+     "file": "Vectabundace_v015.xlsx",
+     "column": "volume",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42853 values are missing."
+    },
+    {
+     "file": "biomatrix.RDS",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "biomatrix.RDS",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    }
+   ]
+  },
   {
    "id": "16779_v1",
    "title": "Bootstrap inference for angular separation between nutritional optima in the Geometric Framework for Nutrition",

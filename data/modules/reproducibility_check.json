@@ -188,9 +188,153 @@
   "16821_v1",
   "16822_v1",
   "16857_v1",
-  "16860_v1"
+  "16860_v1",
+  "16874_v1"
  ],
  "papers": [
+  {
+   "id": "16874_v1",
+   "title": "Non-linear delayed thermal and rainfall effects on Aedes albopictus oviposition dynamics across Europe",
+   "url": "https://ecoevorxiv.org/repository/view/16874/",
+   "published": "2026-12-21T21:34:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "01_albo_eggs_dlnm_analysis.Rmd",
+     "outcome": "out_of_memory",
+     "reason": "environment",
+     "message": "[reproducibility_check] The script was stopped for using more than the memory limit of 7.25 GB that each script has here; this says nothing about the code.",
+     "missing_files": null
+    },
+    {
+     "file": "envMatrix.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: [rast] cannot open this file as a SpatRaster: tas_week_2008_2023.nc (GDAL) tas_week_2008_2023.nc: No such file or directory",
+     "missing_files": null
+    },
+    {
+     "file": "extract_ERA5_forVectabundance.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: [rast] cannot open this file as a SpatRaster: tas_week_2018_2023.nc (GDAL) tas_week_2018_2023.nc: No such file or directory",
+     "missing_files": null
+    },
+    {
+     "file": "processingEra5_prec.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in if (all(i)) return(x) : missing value where TRUE/FALSE needed",
+     "missing_files": "eu_weeklymedianprec_2008_2022.rds"
+    },
+    {
+     "file": "processingEra5_temp.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: unable to find an inherited method for function ‘tapp’ for signature ‘x = \"NULL\"’",
+     "missing_files": null
+    },
+    {
+     "file": "1_process_env_covariates.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: [rast] cannot open this file as a SpatRaster: /home/dared/Documents/PoD/marieCurie2022/ZanZemap/ML/Download_Process_ClimData/2025/data/weekly/t2m_weekly_stats_201001-202512_C.nc (GDAL) /home/dared/Documents/PoD/marieCurie2022/ZanZemap/ML/Download_Process_ClimData/2025/data/weekly/t2m_weekly_…",
+     "missing_files": null
+    },
+    {
+     "file": "1b_DataSplitting_table1.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: nrow(dplyr::intersect(bio.matrix_cal %>% dplyr::select(ID, year, .... is not TRUE",
+     "missing_files": null
+    },
+    {
+     "file": "2_DLNM_crossVal.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "3_DLNM_Effects_alternative_61_62_71.R",
+     "outcome": "out_of_memory",
+     "reason": "environment",
+     "message": "[reproducibility_check] The script was stopped for using more than the memory limit of 7.25 GB that each script has here; this says nothing about the code.",
+     "missing_files": null
+    },
+    {
+     "file": "5_DLNM_ExtraAnalyses.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in `method(update_ggplot, list(class_any, ggplot2::ggplot))`: ! Can't add `p2` to a <ggplot> object.",
+     "missing_files": null
+    },
+    {
+     "file": "1_model_training_and_current_predictions.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(mlr3extralearners) : there is no package called ‘mlr3extralearners’",
+     "missing_files": null
+    },
+    {
+     "file": "2a_change_factors.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in (function (cond) : error in evaluating the argument 'x' in selecting a method for function 'rast': subscript out of bounds",
+     "missing_files": null
+    },
+    {
+     "file": "2b_future_daily_covariates.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in eval(e, envir = env) : No adjusted raster .tif files found in: data/ Run Script 2a first to generate change-factor-adjusted rasters.",
+     "missing_files": null
+    },
+    {
+     "file": "2c_future_weekly_covariates_and_lags.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in eval(e, envir = env) : No daily covariate files found in: data/ Run Script 2b first.",
+     "missing_files": null
+    },
+    {
+     "file": "2d_spatial_predictions_on_scenarios.R",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error in gzfile(file, \"rb\") : invalid 'description' argument",
+     "missing_files": null
+    },
+    {
+     "file": "3a_map_mean_current_predictions.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": "predictions_current_scenario_2026-07-14.rds, mean_predictions_current_scenario_2025-08-19.rds"
+    },
+    {
+     "file": "3b_map_mean_future_predictions.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in eval(e, envir = env) : No future prediction files found in: data/ Expected pattern: Predictions_<model>_<period>_<date>.RDS",
+     "missing_files": null
+    },
+    {
+     "file": "3c_lci_uci_future.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in eval(e, envir = env) : No aggregated scenario prediction files found in: ~/Dati/albo_cc/ Expected pattern: Mean_Predictions_<model>_<period>_<date>.RDS",
+     "missing_files": null
+    },
+    {
+     "file": "4_delta.R",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error in h(simpleError(msg, call)) : error in evaluating the argument 'x' in selecting a method for function 'unwrap': invalid 'description' argument",
+     "missing_files": null
+    }
+   ],
+   "scripts": 27
+  },
   {
    "id": "16807_v1",
    "title": "CallConfidence: a workflow to enable reproducible & comparable assessments of SNP calling in bacterial communities",
