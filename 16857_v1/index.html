@@ -1,0 +1,1965 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Protracted speciation explains phylogenetic
+imbalance, overbalance, and lineage-accumulation slowdowns</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: Protracted speciation explains phylogenetic imbalance, overbalance, and lineage-accumulation slowdowns">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/psyarxiv_metacheck/16857_v1/">
+<meta property="og:image" content="https://lakens.github.io/psyarxiv_metacheck/16857_v1/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: Protracted speciation explains phylogenetic imbalance, overbalance, and lineage-accumulation slowdowns">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Protracted speciation explains phylogenetic imbalance, overbalance, and
+lineage-accumulation slowdowns
+</p>
+<p class="meta">
+2026-12-21 · Metacheck 0.6.1.10
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to fix</span></span><span class="count improve zero"><b>0</b><span>to check</span></span><span class="count decide zero"><b>0</b><span>to decide by
+hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>16</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="info">For information <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag info">Info</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>You cited 1 reference with comments in PubPeer.</p>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(16)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Scale Check</p>
+</div>
+<div class="d">
+<p>We found no columns in the shared data that could be the items of a
+scale.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-17">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found: simulations), so we do not expect an ethics
+statement.</p>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 94 of 102 references; 8 had no DOI. You cited 1 reference
+with comments in PubPeer.</p>
+<p>Pubpeer is a platform for post-publication peer review. We have
+filtered out Pubpeer comments by ‘Statcheck’. You can check out the
+comments by visiting the URLs below:</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Reference</th><th class="dt-right">Comments</th><th>Commenters</th><th>PubPeer Link</th></tr></thead><tbody><tr><td>Rabosky, D. L. (2014). Automatic detection of key innovations, rate shifts, and diversity- dependence on phylogenetic trees. PLOS ONE, 9 (2), e89543. https : / / doi.org / 10.1371/journal.pone.0089543</td><td class="dt-right">1</td><td>Peer 1</td><td><a href="https://pubpeer.com/publications/DF69C9F4A2C5F349FEEE47EC0CED37" target="_blank">link</a></td></tr></tbody></table></div>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 94 of 102 references; 8 had no DOI. No citations to
+articles in the RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-17">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 94 of 102 references; 8 had no DOI. No citations to
+articles in the FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The module also finds the registration numbers of other study
+registries in the text and links of the article
+(<code>registration_ids()</code>): ClinicalTrials.gov, ISRCTN, the EU
+registers (EudraCT, CTIS), the WHO’s primary clinical trial registries
+(ANZCTR, ChiCTR, DRKS, CTRI, jRCT and UMIN, PACTR, IRCT, the Netherlands
+Trial Register, ReBEC, CRiS, TCTR and others), PROSPERO and INPLASY, the
+AEA RCT Registry, EGAP, RIDIE, PreclinicalTrials.eu and the Animal Study
+Registry. These are named in the report with a link to the record where
+one can be made, and returned as <code>registrations</code>; they are
+not counted in <code>preregistration</code>. The summary table gives
+their number (<code>registrations_other</code>) and the numbers
+themselves (<code>registration_ids</code>). The study’s own
+registrations on ClinicalTrials.gov (<code>ctgov_info()</code>, up to
+100 in one request), ISRCTN (<code>isrctn_info()</code>, up to 40 in one
+request), DRKS (<code>drks_info()</code>, one request every 10 seconds),
+the EU Clinical Trials Register (<code>euctr_info()</code>, up to 5 in
+one request), CTIS (<code>ctis_info()</code>, one request each), the AEA
+RCT Registry (<code>aea_info()</code>, one request each),
+PreclinicalTrials.eu (<code>pcte_info()</code>, all in one request), the
+Animal Study Registry (<code>asr_info()</code>, its DataCite metadata),
+INPLASY (<code>inplasy_info()</code>, the protocol’s PDF) , PROSPERO
+(<code>prospero_info()</code>, one request each) and, from a snapshot of
+the WHO ICTRP when there is one (<code>ictrp_info()</code>, no
+requests), the other registries of the WHO network (ANZCTR, ChiCTR,
+CRiS, CTRI, jRCT and UMIN, IRCT, PACTR, the Dutch register and others)
+are read. For ClinicalTrials.gov the report gives when each was
+registered and the study started, the sample size and the primary
+outcomes; ClinicalTrials.gov gives the current version of a
+registration, which may have been changed since the study started. For
+ISRCTN, which keeps the earlier text of a changed item, it gives when
+the trial was registered and recruitment started, which items have
+changed, and the primary outcomes as registered. For PROSPERO, which
+keeps every version, it gives when the review was registered and
+started, how far the review was when it was registered, which items have
+changed since, and the main outcomes as registered. They are returned as
+<code>registration_info</code>, and <code>registered_after_start</code>
+in the summary table counts those registered after the study started
+(for a review on PROSPERO: after data extraction had started), which
+makes the check yellow. The content of the other registries is not read
+yet.</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>In the table, <code>sample_size_text</code> is the answer about the
+sample size as it was written, and <code>sample_size</code> the sample
+size as a whole number only when the whole answer is one (“120”,
+“1,200”; not “14 people”), as the other registries give it.</p>
+<p>If you want to extend the package to be able to download information
+from other registries, reach out to the Metacheck development team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module’s language model steps (file types, column concepts and
+measurement levels, study groups) are blocked for now, whatever
+<code>llm_use()</code> or the <code>llm</code> argument says: they do
+not add enough to run them currently (#893), so everything described
+below as done with <code>llm_use(TRUE)</code> is done by the rules
+alone.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>The language model steps that FIND scales (the instruments the paper
+names, matching groups of columns to them, and scales the model makes up
+from the columns) are blocked for now, whatever <code>llm_use()</code>
+or the <code>llm</code> argument says: measured on 2026-12-13, the model
+found scales no better than the rules. Naming the scales the rules found
+still uses the model, with <code>llm_use(TRUE)</code>,
+<code>llm = TRUE</code> or <code>llm_scale_names = TRUE</code>.</p>
+<p><strong>Finding and naming scales: what works.</strong> What authors
+can do so that the scales in their data are found and named
+(<code>extract_scales = TRUE</code>), with how often each worked on
+1,361 scales labelled by hand in 303 shared data files (measured
+2026-12-13 with <code>scale_method = &quot;rule&quot;</code> and no LLM; the
+selection rule’s weights were fitted on these files, so the rates are
+somewhat optimistic; scienceverse-database,
+work/scale_eval/35_best_practices.R):</p>
+<ul>
+<li>Name the item columns of a scale with one shared start and the item
+number (<code>DASS_1</code> to <code>DASS_21</code>, <code>pi1</code> to
+<code>pi7</code>). Such scales were found 84% of the time, other scales
+43%.</li>
+<li>Give the wording of each item: as variable labels in the data file
+(SPSS .sav, Stata .dta, jamovi .omv, JASP .jasp), in a codebook, or in
+the Qualtrics .qsf file. With numbered columns, 94% of the scales were
+found, against 78% without the wording.</li>
+<li>Define the instrument in the paper with its abbreviation (“the
+Depression Anxiety Stress Scales (DASS-21)”), and begin the item columns
+with that same abbreviation. Only then does metacheck name a scale
+without an LLM: 81% of such scales with numbered columns were found and
+named correctly, 25% of those without numbered columns (16 scales), and
+1% or less of the scales the paper gives no abbreviation for. With the
+item wording as well, 10 of 10 scales (in 4 data files) were found and
+named, too few to promise it.</li>
+<li>A subscale’s columns can add its name after the abbreviation
+(<code>DASS_Stress_1</code>): an English word there is added to the
+scale’s name (“Depression Anxiety Stress Scales: Stress”). Not measured
+yet.</li>
+<li>Without the paper’s abbreviation, a scale is named, with low
+confidence, by the English words its column names begin with
+(<code>National_Identification_1</code>: “National Identification”); 9%
+of all scales were found and named correctly that way.</li>
+</ul>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Scale Check works
+</summary>
+<div class="fold">
+<p>This module reports the scales in the shared data: the sets of
+columns that are the items of one questionnaire. It lists the scales it
+recognised, and the columns that could be a scale but that it could not
+recognise as one, with what the authors can do so that they are
+recognised. When the data files hold columns but no scale and no
+experimental task was found, it gives general advice on how to make
+scales and tasks findable. It says nothing when there are no data
+files.</p>
+<p>The scales are found by <code>codebook_check</code> (its
+<code>extract_scales = TRUE</code>), from the columns and files of
+<code>data_check</code>: the names of the columns, their answers, the
+labels of a codebook, the authors’ scripts and stored scores propose
+sets of columns, and a selection rule keeps the likely scales (see
+<code>codebook_check</code> for what makes a scale easy to find and
+name). When <code>codebook_check</code> ran with
+<code>extract_scales = TRUE</code> before this module in the same run
+(<code>report()</code>, <code>report_module_run()</code>), its results
+are used and nothing is read again; give it
+<code>scale_report = FALSE</code> there, so that the scales are reported
+once, by this module. Otherwise this module runs
+<code>codebook_check</code> itself, which reads the data again.</p>
+<p>The result is “na” when no set of columns could be a scale (“info”,
+with the general advice, when the data files hold columns and
+<code>codebook_check</code> also saw no file with the columns of an
+experimental task), green when every scale found was matched with high
+confidence to a named instrument and no file has rating columns left
+over, and yellow when something could be a scale but was not recognised
+as one: a set of columns without a name or with a name of medium or low
+confidence, a set named after what the paper says it measures and not
+after an instrument (scale_source “topic”), a score without its items,
+or a file with five or more rating columns that are in no scale.</p>
+<p>Returns the scales as <code>scales_osd</code> (OpenScales records,
+OSD 1.1.0), which [repo_file_metadata()] writes into the RO-Crate,
+<code>table</code> (one row per scale), <code>scale_unassigned</code>
+(per data file, the rating columns in no scale) and
+<code>scale_groups_dropped</code> (sets of columns proposed and
+rejected).</p>
+<p>Under the scales, the module reports the experimental tasks that
+<code>codebook_check</code> found in the trial-level data files (its
+<code>extract_tasks</code>): the name of each task and where it comes
+from, its files, its response-time and accuracy columns and its phases,
+and feedback on the names of the files: files that do not say which task
+they hold, files of one folder that only their names keep apart
+(possibly one task), files with the same trials as another (raw and
+processed versions), and files in which only a column tells tasks or
+experiments apart. The first two make the result yellow. No numbers of
+participants or trials are given, as a report does not download every
+file of a task. The tasks are returned as <code>tasks</code> (one row
+per task) and <code>task_feedback</code> (one row per finding).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-scale-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+scale_check module have unknown error rates. Carefully evaluate the
+output of this module.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>metacheck looks for a newer FLoRA once a day (see
+<code>FLoRA()</code>), and <code>FLoRA_update()</code> looks at once.
+For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Phylogenetic imbalance, an uneven distribution of species across clades, is a common feature of empirical phylogenies. So too are slowdowns in rates of lineage accumulation towards the present. Among the various explanations proposed for these two widespread patterns, models of age-dependent speciation (where new species diversify either faster or slower early in their lifespan) have been suggested for the former, and models of protracted (non-instantaneous) speciation for the latter. However, age-dependent and protracted speciation are two sides of the same coin, which have not been examined as a joint explanation for both imbalance and lineage-accumulation slowdowns. We investigated this possibility by using simulations with a birth-death-maturation model, in which newborn species are first incipient, and may diversify at different rates than good species, which they may turn into once speciation is complete. We find that high imbalance and strong lineage-accumulation slowdowns are readily produced when speciation takes a substantial amount of time, if good and incipient species differ in their diversification potential. The results are broadly in line with the levels of imbalance and slowdown found in published empirical phylogenies. Interestingly, our model can also explain overbalanced trees, i.e. trees that are more balanced than Yule trees, which is a known but hitherto unexplained phenomenon. In our model overbalance occurs when the duration of speciation is intermediate and good species diversify faster than incipient species. Our results suggest that protracted speciation may serve as a good general null model against which to compare more complex diversification models, as it can explain multiple patterns simultaneously with very few assumptions and parameters.</p>
+<h3>Introduction</h3>
+<p>The rise in accessibility of modern sequencing technologies over the past decades has produced a wealth of published phylogenetic studies, providing scientists with the necessary data to ask questions not just about the natural history of various groups of organisms, but also about the underlying evolutionary processes that gave rise to such biological diversity (Piel et al., 2009).</p>
+<p>Beyond deciphering the genetic and evolutionary relationships among taxa (the goal of phylogenetics), the field of phylodynamics aims at explaining the patterns observed in phylogenetic trees (why phylogenetic trees look the way they look, Grenfell et al., 2004), in the hope of getting deeper insights into the general rules that govern the evolution of life on Earth. It has long been recognized, for example, that diversity is not evenly distributed across the tree of life, and that some groups of organisms have more species than others (e.g. the speciose clades of beetles within insects, Evans, 1975, angiosperms within vascular plants, Crepet and Niklas, 2009 , teleosts within ray-finned fish, Hughes et al., 2018 , passerines within birds, Raikow, 1986; Kochmer and Wagner, 1988, or tetrapods within lobe-finned fish, Benton, 2005), in a pattern called phylogenetic imbalance -the asymmetric distribution of descendent lineages between sister clades (Fischer et al., 2023). Phylogenetic imbalance has since been documented more systematically in a great variety of taxa and at various time scales (Guyer &amp; Slowinski, 1991; Heard, 1992; Guyer &amp; Slowinski, 1993; Mooers &amp; Heard, 1997; Aldous, 2001; Blum &amp; François, 2006).</p>
+<p>Proposed explanations for seemingly ubiquitous phylogenetic imbalance have revolved around any kind of macroevolutionary process that would result in unequal rates of diversification among lineages (Raup et al., 1973; Kirkpatrick &amp; Slatkin, 1993; Agapow &amp; Purvis, 2002; Blum &amp; François, 2005). Examples include trait-dependent diversification (Heard, 1996; Agapow &amp; Purvis, 2002; Heard &amp; Mooers, 2002), adaptive radiations (Guyer &amp; Slowinski, 1993; Steel &amp; McKenzie, 2001; Etienne &amp; Haegeman, 2012), mass extinctions (Heard &amp; Mooers, 2002), agedependent speciation (Bellman &amp; Harris, 1952; Rogers, 1996; Agapow &amp; Purvis, 2002; Pinelis, 2003; Jones, 2011; Hagen et al., 2015) or even (evolutionary) relatedness-dependent diversification (Qin et al., 2025). Apart from evolutionary explanations, some methodological artefacts have also been shown to inflate the imbalance of reconstructed trees (Felsenstein, 1978; Heard, 1992; Huelsenbeck &amp; Kirkpatrick, 1996; Mooers &amp; Heard, 1997; Salisbury, 1999). An important, but understudied, potential explanation for phylogenetic imbalance stems from the basic fact that speciation is a protracted process (i.e. it takes time and is not instantaneous; Etienne and Rosindell, 2012).</p>
+<p>Except for occasional hybrid or polyploid speciation events, genetic and fossil evidence suggest that the divergence and reproductive isolation required for speciation to be considered complete can take thousands to millions of years to arise (Coyne &amp; Orr, 2004; Curnoe et al., 2006; Rabosky &amp; Matute, 2013; Etienne et al., 2014; Hua et al., 2022). Populations in the process of speciation may suffer demographic bottlenecks, inbreeding depression, increased drift, migration load, maladaptive hybridization, or simply need time to adapt and become established in a new environment (Mayr, 1963; Losos &amp; Adler, 1995; Coyne &amp; Orr, 2004). Hence, incipient species may require more time than their parent good species before they can resume diversifying (i.e. speciation is positively age-dependent and requires a refractory period), possibly affecting phylogenetic imbalance. Alternatively, incipient species may benefit from conditions that increase their diversification rate compared to good species, for example, the evolution of a key innovation allowing the colonization of a new adaptive zone (Simpson, 1944; Schluter, 2000; Etienne &amp; Haegeman, 2012; Jønsson et al., 2012; Rabosky, 2014; Miller et al., 2022), or new geographical regions with vacant ecological niches to occupy (e.g. Darwin&#x27;s finches in the Galápagos, Grant and Grant, 2008, or Anolis lizards in the Caribbean, Losos, 2009). Such scenarios where new lineages have a higher diversification potential early in their history (i.e. speciation is negatively age-dependent) have been shown to bring phylogenetic imbalance close to that observed in the empirical literature (Agapow &amp; Purvis, 2002; Jones, 2011; Hagen et al., 2015).</p>
+<p>Differences in diversification potential between good and incipient species are to be expected, as daughter species often differ substantially from their parents in population size, geographic range, genetic diversity, and adaptive traits, eventually affecting speciation and extinction rates.</p>
+<p>Such asymmetries characterize virtually all modes of speciation: peripatric colonization of remote areas by small propagules (Mayr, 1963; Coyne &amp; Orr, 2004), local adaptation at species range edges (Coyne &amp; Orr, 2004; Gavrilets, 2004; Nosil, 2012), frequency-dependent switches to new ecological niches in sympatry (Coyne &amp; Orr, 2004; Dieckmann et al., 2004), asymmetric vicariance from geographic barriers (Pigot et al., 2010 (Pigot et al., , 2012)), and even polyploid or hybrid speciation, which typically initiate with very few individuals (Coyne &amp; Orr, 2004; Mallet et al., 2007). Yet, the consequences of these asymmetries for tree balance are not always intuitive.</p>
+<p>Models in which newly formed species experience a refractory period before they can diversify have shown that, while long refractory periods can generate imbalance (Rogers, 1996; Pinelis, 2003), shorter periods can produce trees that are more balanced than expected under a Yule process (the baseline expectation of phylogenetic tree growth under constant rates of diversification; Losos and Adler, 1995). The mechanism behind this overbalance remains unclear, suggesting that the effects of speciation on tree shape depend on the interplay between differences in diversification potential and the duration of speciation.</p>
+<p>The protracted nature of speciation has been proposed to explain slowdowns in the rate of accumulation of lineages towards the present -another widespread phenomenon in phylogenies (McPeek, 2008; Phillimore &amp; Price, 2008; Rabosky &amp; Lovette, 2008; Rabosky, 2013; Moen &amp; Morlon, 2014). Lineage-accumulation slowdowns have often been attributed to diversitydependenct diversification or fluctuating abiotic conditions (Barnosky, 2001; Benton, 2005; Etienne &amp; Haegeman, 2012; Etienne et al., 2012; Rabosky, 2013; Moen &amp; Morlon, 2014; Etienne et al., 2016; Condamine et al., 2019; Pannetier et al., 2021). However, these processes affect all lineages equally at a given time and do not generate excess imbalance (Aldous, 2001; Blum &amp; François, 2005). Under protracted speciation, recently diverged lineages may not yet be recognized as separate species and are thus missing from species-level phylogenies, producing an apparent slowdown (Rosindell et al., 2010; Etienne &amp; Rosindell, 2012; Lambert et al., 2015).</p>
+<p>Nevertheless, it remains unclear whether protracted speciation can also generate imbalance under the same parameters.</p>
+<p>In this study, we use simulations of the protracted birth death model (Purvis et al., 2009; Rosindell et al., 2010; Etienne &amp; Rosindell, 2012), an extension of the classic birth death model (Yule, 1925; Kendall, 1948; Raup et al., 1973; Nee et al., 1994), to examine how the duration of speciation and differences in diversification potential between good and incipient species jointly affect phylogenetic balance and lineage accumulation. We ask whether the same conditions can produce both imbalance and slowdowns comparable to those observed in empirical phylogenies, and investigate the mechanism underlying the counter-intuitive pattern of overbalance. We find that the model can in principle jointly explain phylogenetic imbalance and lineage-accumulation slowdowns similar to those observed in empirical phylogenies, and propose an explanation for overbalance.</p>
+<h3>Methods Simulations</h3>
+<p>We simulated phylogenetic trees under the protracted birth death model of species diversification (PBD, Rosindell et al., 2010; Etienne and Rosindell, 2012; Lambert et al., 2015; Simonet et al., 2018, Fig. 1A-B), in which new lineages appear as strict bifurcations from a parent lineage at a certain birth rate (or speciation-initiation rate), and disappear at a certain death rate (or extinction rate). Lineages come in two states: when they appear (through speciation-initiation events), they are first considered incipient species, i.e. diverging lineages that have not yet completed speciation. They can subsequently complete speciation and become good species at rate λ, the speciation-completion rate. In the model, good species give rise to new incipient species at rate b G , the speciation-initiation rate of good species, but incipient species can also give rise to other incipient species at rate b I , the speciation-initiation rate of incipient species.</p>
+<p>Both types of species go extinct at rates µ G and µ I , respectively.</p>
+<p>Trees were simulated using the function pbd sim of the package PBD (Etienne &amp; Haegeman, 2012; Etienne, 2017) within the R computing environment (R Core Team, 2025). Each simulation starts with a clade consisting of a pair consisting of a single good species and its first descendant incipient species. Subsequent diversification unfolds according to a Gillespie algorithm (Gillespie, 2007). Once a simulation is complete, extinct branches are pruned from the resulting phylogeny, leaving only extant tips in a so-called lineage tree. This tree contains all lineages (incipient and good species), irrespective of whether they have completed speciation or not. However, the protracted model assumes that lineages that have not completed speciation are usually not recognized as separate by taxonomists, and so, in one last step of phylogenetic reconstruction, the lineage tree is further processed into a final species tree, where lineages belonging to the same species are collapsed into a single representative one (Fig. S1; see Etienne and Rosindell, 2012 for details).</p>
+<h3>Evolutionary scenarios -unconstrained parameter set</h3>
+<p>We considered nine evolutionary scenarios, representing various ways in which diversification potential could differ (or not) between good and incipient species (Table 1). In the Pure Birth (PB) scenario, extinction is zero and good and incipient species have equal speciation-initiation rates.</p>
+<p>In the Birth Death (BD) scenario, good and incipient species have equal speciation-initiation and equal, nonzero extinction rates. In the Asymmetric Pure Birth (APB) scenario, extinction is zero and only good species produce new incipient species. The Asymmetric Birth with Symmetric Death (ABSD) scenario is the same as APB, but with equal levels of nonzero extinction between good and incipient species. In the Asymmetric Birth with Asymmetric Death (ABAD) scenario, only good species can give rise to new incipient species, and only incipient species can go extinct. In the Symmetric Birth with Asymmetric Death (SBAD) scenario, good and incipient species produce new lineages at equal rates but only incipient species can go extinct. In the Adaptive Radiation-like Pure Birth (ARPB) scenario, good species diversify twice as slowly as incipient species (we chose this over doubling the diversification rate of incipient species to avoid prohibitively large trees), and there is no extinction. The Adaptive Radiation-like Birth with Symmetric Death (ARBSD) scenario is the same as ARPB, except all lineages go extinct at the same nonzero rate. Finally, in the Adaptive Radiation-like Birth with Asymmetric Death (ARBAD) scenario, good species diversify twice as slowly as incipient species but cannot go extinct, contrary to incipient species. We use the phrase &quot;adaptive radiation-like&quot; to intuitively refer to negative age-dependent speciation, whose dynamics can resemble adaptive radiations (i.e. negative age-dependent speciation, as opposed to the other scenarios which are positively age-dependent), but without implying that such models truly give rise to adaptive radiations.</p>
+<p>We ran simulations across a range of values for the speciation-completion rate λ -from low to high, 1/64, 1/32, 1/16, 1/8, 1/4, 1/2, 1, 10, 100, 1 000 and ∞ completion events per million year (Myr -1 ). This covers a range of expected speciation-completion times ranging from 64 Myr to instantaneous. Despite 64 Myr being a very long time for speciation to complete given the total simulation time of 40 Myr (crown age), this number is the mean of an exponential distribution, and still results in speciation events completing before that time (Table 2). Besides, we mostly used this value out of curiosity for what happens at the extreme end of the continuum. In a first set of simulations, we fixed b = 0.13 Myr -1 (the value of b G and/or b I whenever those were nonzero, see Table 1) and µ = 0.1 Myr -1 (similarly, the value of µ G and µ I whenever nonzero), and ran 100 replicate simulations for each parameter combination. The values of speciation-initiation and extinction rates were chosen so as to result in manageably sized trees across the range of combinations we tested. The simulation time of 40 Myr was chosen because it was close to the average age of trees in a set of tetrapod phylogenies to which we compared our simulations (Condamine et al., 2019; see section on empirical trees below).</p>
+<p>Note that when the speciation-completion rate is infinite (λ = ∞, i.e. speciation is instantaneous), scenarios PB, APB, ABAD, SBAD, ARPB and ARAD all correspond to the constant-rate pure birth, or Yule, model (Yule, 1925; Kendall, 1948), and BD, ABSD and ARSD all correspond to the constant-rate birth death model (Raup et al., 1973; Nee et al., 1994), respectively. Besides, because the PBD package does not technically allow for exactly infinite speciation-completion rate, we used the function rbdtree from the R package ape (Paradis &amp; Schliep, 2019) to simulate trees with λ = ∞.</p>
+<h3>Conditioning on tree size -constrained parameter set</h3>
+<p>While the aforementioned approach generated insights about the effect of increasing the duration of speciation while maintaining other parameters constant, it is difficult to conclude whether these general effects are relevant for real-world empirical phylogenies. First, unbalanced trees may be detected in settings with unrealistically long or short speciation-completion times, or for parameter combinations that would generate abnormally small or large trees. Second, for a given empirical tree, one may wonder what imbalance and lineage accumulation would look like if the evolutionary process had run under different speciation-completion rates. Changing that parameter while keeping speciation-initiation and extinction rates constant would not answer that question, because doing so may result in trees of widely different sizes, which may hardly be considered equivalent to the original tree. For these reasons, we ran a second simulation experiment in which we varied the rate of speciation completion within each scenario, but this time keeping the output species-tree size more-or-less constant. To do this, for each combination of parameters tested in each of the aforementioned evolutionary scenarios, we estimated the speciation-initiation rate (of good and/or incipient species depending on the scenario, see Table 1) that would be needed to produce a species tree with n = 80 tips on average, using preliminary simulations and an exponential regression (Fig. S2, Table S1). This number of tips was chosen because it is close to the mean tree size observed in the same published set of empirical phylogenies of tetrapods that motivated a simulation time of 40 Myr (Condamine et al., 2019). Then, within each evolutionary scenario and across three different fixed levels of extinction (µ = 0.1, 0.2 and 0.3 wherever applicable, Table 1), we varied the speciation-completion rate jointly with the (relevant) speciation-initiation rate, picking values of the latter previously estimated as resulting in trees of similar size. (Thus, higher extinction rates µ really correspond to higher species turnovers, as they are accompanied by higher speciation-initiation rates.)</p>
+<p>The above approach has two advantages. First, it restricts the exploration of parameter space to combinations of values that may be more biologically plausible than in a free and unconstrained search (conditioning on producing trees of sizes often seen in the empirical literature). As such, in this second experiment we only covered values of λ from 1/32 to 1 000 Myr -1 , which may be more representative of the average duration of speciation in real-world clades (e.g. Curnoe et al., 2006; Rabosky and Matute, 2013; Etienne et al., 2014; Hua et al., 2022). Second, by design, changes in speciation-completion rates are also changes in the speciation-initiation rate, adjusted to produce similar-looking trees. This is important because something akin to the rate of birth of new incipient species is difficult to know from empirical systems, owing to cryptic genetic structure or dependence on the species concept used to establish species boundaries (Isaac et al., 2004; Sangster, 2009; Dufresnes et al., 2023). Theories exist that propose very high rates of appearance of new populations (e.g. Rosenblum et al., 2012), filtered out by high rates of extinction. However, in practice these rates remain virtually unknown. By keeping the speciation-initiation rate within biologically reasonable bounds when varying the speciation-completion rate, this simulation approach avoids fixing arbitrary values of speciation-initiation rate for which we have no good prior knowledge.</p>
+<p>We note that under this approach some simulations could not be completed within a reasonable time (Fig. S3), but we believe that this did not affect our conclusions qualitatively (see Supplementary Methods S1).</p>
+<h3>Analysis</h3>
+<p>We measured phylogenetic imbalance (Fig. 1C) using the Colless index I C , which takes the sum of |L -R| over all nodes in the tree, where L and R are the numbers of extant tips descending from each of the two daughter lineages of each node (Colless, 1982; Heard, 1992). The Colless index was subsequently normalized based on its known mean and standard deviation expected under a Yule process (Kirkpatrick &amp; Slatkin, 1993; Blum et al., 2006). Hence, positive values of the normalized index stand for trees that are more unbalanced than Yule trees of the same size, and vice versa for negative values. For comparison, we also computed two other commonly used imbalance statistics: the Sackin index (Sackin, 1972; Shao &amp; Sokal, 1990), and the β statistic (Aldous, 2001). The choice of statistic did not impact our findings (see Supplementary Methods S2 for details). To quantify the pace of accumulation of lineages through time, we measured the γ statistic (Pybus &amp; Harvey, 2000), which compares the temporal location of the internal nodes of a tree relative to a Yule process, and is commonly used to identify lineage-accumulation slowdowns (Moen &amp; Morlon, 2014). Negative values of γ indicate that internal nodes are shifted towards the root of the tree (i.e. slowdown), while positive values mean that internal nodes are shifted towards the tips (i.e. acceleration in lineage accumulation closer to the present). Note that γ is sensitive to tree size (but that did not affect our conclusions). All tree statistics were computed using the R package treestats (Janzen &amp; Etienne, 2024).</p>
+<h3>Empirical trees</h3>
+<p>We computed the aforementioned statistics on the set of empirical tetrapod phylogenies compiled in Condamine et al. (2019) and used them as comparison for our simulated results. This dataset is a collection of trees from previous studies (Jaffe et al., 2011; Oaks, 2011; Jetz et al., 2012; Pyron &amp; Wiens, 2013; Pyron &amp; Burbrink, 2014; Rolland et al., 2014) and was chosen as possibly representative of the broader empirical literature, as containing a relatively large number of phylogenetic trees (N = 218), and screening all tetrapod lineages indiscriminately and with relatively few missing species (n = 16 643, groups with 80% species coverage minimum, or 60% for squamates and amphibians, see Condamine et al., 2019 for details), thus reducing the chances of a bias in imbalance or lineage accumulation slowdown. Within this dataset, trees are on average 37.9 Myr old in crown age and have a mean number of tips of 76.34 (Fig. 2).</p>
+<h3>Specifications</h3>
+<p>All computations were performed in R 4.3.3 (R Core Team, 2025). The key packages used were ape 5.7-1 (Paradis &amp; Schliep, 2019), PBD 1.4 (Etienne &amp; Rosindell, 2012; Etienne, 2017) and treestats 1.70.7 (Janzen &amp; Etienne, 2024), as well as their dependencies.</p>
+<h3>Results</h3>
+<h3>Phylogenetic imbalance</h3>
+<p>Results of parameter-space exploration were broadly similar between our unconstrained dataset and our more constrained one. However, at low speciation-completion rate λ, trees in the unconstrained dataset became extremely small in some scenarios, rendering computed statistics hard to interpret. For this reason, here we describe the (more relevant) patterns observed in our constrained dataset, and relegate the results from the unconstrained scenarios to the supplements (Fig. S5-S13). Examples of simulated phylogenetic trees are shown in Figure 3.</p>
+<p>As expected, Pure Birth trees (PB, Fig. 4, S5) and Birth Death trees (BD, Fig. 4, S6), show no effect of protracted speciation on imbalance, and trees are just as unbalanced as Yule trees, as expected because good and incipient species diversify at the same rate. In the Asymmetric Pure Birth scenario (APB), where only good species can give rise to new incipient species, phylogenetic imbalance is generated when the speciation-completion rate is low (Fig. 4, S7).</p>
+<p>Adding random extinction to the APB scenario (Asymmetric Birth with Symmetric Death, ABSD) also results in a pattern of increased imbalance as the speciation-completion time increases (Fig. 4, S8). In the Asymmetric Birth with Asymmetric Death scenario (ABAD, Fig. 4, S9), significant imbalance is not generated in our unconstrained dataset, but can be observed in our more constrained dataset (where the speciation-initiation rate b is tuned for each value of the speciation-completion rate λ to condition on a constant species-tree size of 80 species on average), when the rate of extinction (i.e. turnover, since b is modified accordingly) is low (µ = 0.1, Fig. S9). In the Symmetric Birth with Asymmetric Death scenario (SBAD, Fig. 4, S10), where incipient lineages go extinct at a higher rate than good species, no notable effect of the speciation-completion rate on imbalance is observed, and trees are generally as unbalanced as Yule trees.</p>
+<p>Reversing the asymmetry by giving higher diversification potential to incipient species compared to good species results in the Adaptive Radiation-like scenarios. In the Adaptive Radiation-like Pure Birth scenario (ARPB, Fig. 5, S11), where incipient species have a higher speciation-initiation rate than good species and there is no extinction, trees are more unbalanced than Yule trees at intermediate speciation-completion rates, but then become similar to Yule trees again at very low speciation-completion rates. Adding random extinction to the ARPB scenario (Adaptive Radiation-like Birth with Symmetric Death, ARBSD, Fig. 5, S12) removes any visible effect of the rate of speciation completion on the level of imbalance: all trees are more-or-less as unbalanced as Yule trees, regardless of the speciation-completion time.</p>
+<p>In the Adaptive Radiation-like Birth with Asymmetric Death scenario (ARBAD, Fig. 5, S13), where only incipient species can go extinct, we recover the effect observed in the ARPB scenario, where a decrease in speciation-completion rate leads to an increase in imbalance above that of Yule trees. Contrary to the ARPB scenario, this imbalance does not decrease at low speciation-completion rates. We note that the decrease in imbalance in scenario ARPB at low speciation-completion rates is likely because when speciation takes very long, (by definition) most species are in the incipient state and therefore, most nodes have descending daughter lineages diversifying at the same rate. Taken to the extreme, any imbalance should disappear in this scenario if species are expected to take longer than the age of the tree (40 Myr) to complete speciation on a per-lineage basis (i.e. λ ≈ 0.025 Myr -1 ), which is more-or-less what we observe in Figure S11A. This may be less visible in the ARBAD scenario because in that case extinction reduces the proportion of incipient species relative to good species. Some notable differences between constrained and unconstrained parameter spaces include the higher levels of imbalance reached in the constrained parameter space for scenarios APB, ABSD and ABAD (Fig. S7, S8, S9). Of the scenarios that produce an increase in imbalance with reduced speciation-completion rate before regaining balance as speciation-completion rate decreases more (ARPB and ARBAD, Fig. S11, S13), only ARPB goes back to zero imbalance in constrained parameter space, while ARBAD reaches even higher levels of imbalance. We note that the higher imbalance reached at low λ in constrained parameter space is likely due to the extremely small trees produced at such λ values in the unconstrained parameter space (panel E in Fig. S8) -without conditioning on output tree size, very long speciation durations may lead to trees that are too small to compute meaningful statistics.</p>
+<p>Overbalance A clear pattern in some scenarios with higher speciation-initiation rate in good than in incipient species, is the higher balance observed at intermediate speciation-completion rates λ, higher even than Yule trees, and which we term overbalance. This phenomenon is observed in the APB and the ABAD scenarios (Fig. 4, S7, S9), but not in the ABSD scenario (Fig. S8), where imbalance only goes up with longer speciation time (i.e. lower speciation-completion rate).</p>
+<p>The phenomenon of overbalance, while speciation-initiation rates b G and b I are unequal, may be explained with the following example. Figure 6 shows an ultrametric tree with three tips, A, B and C, with B and C branching closer together than either with A. Consider, for simplicity, that there is no extinction, that new speciation-initiation events are not sampled from a Gillespie algorithm (as in Etienne and Rosindell, 2012) but instead occur along a given branch of the tree at exactly every ∆t = 1/b time units, and that the speciation-completion time is exactly τ = 1/λ time units. In this tree, time has reached t = 2/b, which is also the time at which the next speciation-initiation event is about to happen. On the one hand, under a Yule process, that is, λ → ∞ (instantaneous speciation), all branches have equal chances to harbor that event; it will occur on the A side of the root node with probability 1/3, and the {B, C} side with probability 2/3 (this is why Yule trees are not completely balanced). On the other hand, if λ → 0, chances are that A and C are still incipient at time t, assuming that B was the original good species they branched from. If that is true, the next branching event will occur with 100% probability in clade {B, C}, thus also accentuating the imbalance of the (lineage) tree. Something interesting happens when λ is of intermediate value, such that at time t species A has completed speciation but C is still incipient (Fig. 6C). In that case, there is only one lineage that can branch within each of the two clades (A and B), so the next branching event will occur in either clade with probability 1/2. Even though one side of the tree has more lineages (and would have accumulated even more under Yule-like circumstances), the chances of branching on the species-poor parts of the tree are increased because of the refractory period suffered by incipient lineages, thus producing overbalance. This proposed mechanism for overbalance leads to predictions which can be compared to simulated data. In the above example (no extinction and constant speciation-completion times), trees should be more balanced than Yule trees if the speciation-completion time 1/λ is greater than 1/b, such that the youngest species C has not yet completed speciation by time t, but only if 1/λ is also smaller than 2/b (the time for two speciation events to occur), because A must have completed speciation before time t for this to work. Hence, trees more balanced We also tested our predictions by analyzing simulations at the level of single nodes. If the hypothesis presented in Figure 6 is correct, we should observe that in unbalanced trees, the time for the daughter incipient species of any given internal node to complete speciation (hereafter T 1 ) should be longer, on average and across all nodes in the tree, than the time for the parent good species to undergo two consecutive speciation-initiation events (hereafter T 2 ). In overbalanced trees we should expect the opposite (i.e. T 2 &gt; T 1 ), while at the transition point (along rates of speciation completion λ), this difference between T 1 and T 2 should be approximately zero. This is indeed what we find (Fig. 8).</p>
+<h3>lineage-accumulation slowdowns</h3>
+<p>In our simulations, increasing the duration of speciation (i.e. decreasing the speciation-completion rate λ) slows down the accumulation of lineages towards the present, across the board (as measured by decreasing values of the γ statistic, Fig. 4, 5). This is only visible in species trees and not in lineage trees because with a longer time to complete speciation, many species are not yet recognized closer to the present (Fig. S5-S13; Etienne and Rosindell, 2012). If anything, lineage trees exhibit accelerations in lineage accumulation towards the present (positive values of γ) in scenarios with extinction (BD, ABSD, ARSD, Fig. S6, S8 and S12). This is a known hallmark of extinction termed pull of the present, in which many species close to the present are yet to go extinct (Nee et al., 1994). Typically, this effect is counteracted by protracted speciation in the reconstructed species trees (Etienne &amp; Rosindell, 2012).</p>
+<p>Note that the pull of the present is not found in scenarios ABAD, SBAD and ARBAD (Fig. S9, S10 and S13) because in those scenarios extinction only affects incipient species, which are nearly absent when speciation is rapid, rendering those scenarios essentially extinction-free.</p>
+<p>Although in those scenarios a pull of the present could have appeared for larger speciationcompletion times, it is counteracted by the slowdown effect of lower speciation-completion rates (but only for species trees, and as expected, a pull of the present is detected as λ decreases in lineage trees).</p>
+<h3>Empirical trees</h3>
+<p>In parallel to our analyses of simulations, we measured imbalance and slowdowns on a set of multiple phylogenies comprising all species of tetrapods (Fig. 2, see Methods). We find an average value of the Colless index of 1.024 (indicating imbalance) and an average γ of -1.106 (indicating a lineage accumulation slowdown towards the present). Among our refined simulation data, all scenarios show a decrease of γ, indicating intensifying slowdown with decreased speciation-completion rate, and all reach levels of the γ statistic at least as negative as the one observed in empirical trees. However, only four scenarios come close to the observed empirical trees in terms of imbalance, on average: APB, ABSD, ARPB and ARBAD (Fig. 9). These scenarios produce the most unbalanced species trees when the speciation-completion rate is low -a condition under which they also produce strong lineage-accumulation slowdowns, albeit slightly stronger than the average trend observed in the empirical trees.</p>
+<h3>Discussion</h3>
+<p>We compared various models of protracted speciation in their propensity to generate phylogenetic imbalance and lineage-accumulation slowdowns. We find that the protracted speciation process can generate both highly unbalanced and highly balanced phylogenies. High imbalance and strong lineage-accumulation slowdowns can be produced concomitantly when good and incipient species differ in their diversification potential and when speciation takes time (although a long refractory period is needed when good species diversify faster than incipient ones). High (i.e. over-) balance is generated at intermediate speciation duration when good species speciate faster than incipient species. The results are broadly in line with the levels of imbalance and slowdown found in published species-level phylogenies.</p>
+<p>A key ingredient for generating phylogenetic imbalance is a difference in diversification potential between good and incipient lineages. These discrepancies best express at low speciationcompletion rates (i.e. long durations of speciation), in which case lineages spend a substantial amount of evolutionary time in the incipient state. In some scenarios with such rate heterogeneity, good species diversify faster than incipient species -a situation that resembles positive age-dependent speciation models in which speciation is halted shorty after the birth of a new (sub-)species, and only resumes after a refractory period (e.g. Losos and Adler, 1995). Such scenarios have parallels with Mayr&#x27;s foundational peripatric model of speciation (Mayr, 1963), in which small and isolated peripheral populations have high rates of extinction and low establishment probabilities. They are hereafter referred to as Mayrian scenarios. Conversely, scenarios in which incipient species diversify faster than good species are reminiscent of negative agedependent speciation models, i.e. with diversification bursts upon colonization of new adaptive zones (Simpson, 1944; Schluter, 2000). They are referred to here as Simpsonian scenarios. Long durations of speciation are also the necessary condition to produce strong lineage-accumulation slowdowns, owing to the non-recognition of lineages as separate species at present (Etienne &amp; Rosindell, 2012). We find that the degree of lineage-accumulation slowdowns depends almost exclusively on the duration of speciation and little on the difference in diversification potential of good and incipient species.</p>
+<p>Not all scenarios with rate discrepancies are equal in generating phylogenetic imbalance. For example, Mayrian scenarios with a higher risk of extinction for incipient species than for good species fail at producing unbalanced trees, despite being the closest to Mayr&#x27;s original peripatric model. In fact, extinction of incipient species cancels out the unbalancing effect of the higher speciation of good species, by pruning out portions of the tree that could have otherwise participated in the build-up of imbalance. That said, the slightly higher imbalance produced under asymmetric extinction at very low speciation-completion rates suggests that imbalance may still be produced at much longer durations of speciation, but we did not test that (we looked at mean completion times of up to 32 Myr per incipient lineages, which corresponds to 50% of speciation events completing within 22 Myr, and 25% within 9 Myr, given the exponential distribution of completion times in Etienne and Rosindell, 2012). In any case, Mayrian scenarios produce the most imbalance when the duration of speciation is truly very long.</p>
+<p>Results are similar for Simpsonian scenarios, which for the most part produce stronger imbalance as the duration of speciation increases. However, in one case (the Adaptive Radiation-like Pure Birth scenario), trees become less unbalanced as the duration of speciation becomes very long, because in that case trees mostly consist of incipient species all diversifying at the same rate. This phenomenon is likely at play in Simpsonian scenarios with non-zero extinction, but masked due to the removal of incipient lineages, thus maintaining the discrepancies in net diversification between good and incipient portions of the tree. The high diversification rate of incipient species is similar to what happens in an unfolding adaptive radiation, where lineages branch off each other early in their history. Therefore, while radiating clades within trees have been shown to increase imbalance (e.g. by acquiring key innovations, Etienne and Haegeman, 2012), within radiations imbalance is actually expected to be low, unless speciation does not take too long and both slowly diversifying good species and rapidly diversifying incipient species are found within that clade. As such, the most explosive adaptive radiations (those with mostly rapidly diversifying incipient lineages, e.g. East African cichlids, Seehausen, 2006; Ronco et al., 2021) may actually be less conducive to imbalance than more moderate radiations.</p>
+<p>In this study, we also show that under moderate durations of speciation, trees generated by Mayrian scenarios, though asymmetric in nature, can be more balanced than expected in Yule trees whose diversification process is symmetrical (Blum &amp; François, 2005 , 2006). Patterns of overbalance have been described by Losos and Adler (1995) in refractory period models, and Rogers (1996) and Pinelis (2003) later showed that this occurs at intermediate durations of such periods during which new species cannot diversify (akin to the duration of speciation in our Mayrian scenarios). Although highly unintuitive, the mechanism behind this pattern was not explored in previous studies. Here, we propose that when one side of a node has gained a new species, the refractory period increases the probability that the next speciation event will occur on the other side of that node. This compensatory speciation hypothesis only works if the speciation-completion time is not too long. If it is, the continued production of new species during the refractory period by the parent lineage (which is not experiencing the refractory period) contributes to generating more imbalance. We propose that the critical transition between overbalance and imbalance happens when the refractory period is approximately twice the time period between two consecutive speciation-initiation events along a branch. We confirm these proposed transitions using simulations. Contrary to more symmetrical (and external) influences such as vicariance events (Losos &amp; Adler, 1995; Chan &amp; Moore, 1999), specific biogeographic scenarios (e.g. Marquitti et al., 2020) or conceptually similar co-speciation dynamics in hosts and symbionts (e.g. de Vienne et al., 2013), here we introduce a purely internal and asymmetrical force acting to increase the balance of a phylogeny during the evolutionary process. We note that the pattern of overbalance disappears when both good and incipient species experience extinction, but not when only incipient species do, consistent with our prediction that good species must be present on both sides of a node for compensatory speciation events to occur on the side of a node that did not gain a new species last.</p>
+<p>We find that patterns of imbalance are less extreme for species trees than their all-lineages counterparts. Our results suggest that the sampling of representative lineages during phylogenetic reconstruction may erase some of the imbalance generated by the underlying diversification process. This is at odds with previous research showing that sampling bias in the fossil record may instead inflate imbalance (Harcourt-Brown et al., 2001) or that data incompleteness does not affect the imbalance of published phylogenies (Stam, 2002). Based on our findings, we instead propose that sampling of lineages may substantially underestimate the imbalance of a tree if the generative process is a very unbalanced one, when we take into account that speciation takes time. This also suggests that the pull of the present (Nee et al., 1994) generated by adding incipient lineages to a reconstructed phylogeny (Etienne &amp; Rosindell, 2012) may itself be a source of phylogenetic imbalance. In turn, empirical species trees may under-represent the true imbalance of the processes that gave rise to them at the level of populations within species.</p>
+<p>The true diversification dynamics of incipient species or populations, which underlie specieslevel phylogenies, are inherently difficult to assess. New incipient species may be produced and disappear at very high rates across the tree of life (Futuyma, 1987 (Futuyma, , 2010;; Rosenblum et al., 2012). However, despite supporting evidence from the fossil record (Jablonski, 2017a (Jablonski, , 2017b) ) or relatively unfiltered explosive species radiations (e.g. East African cichlids, Seehausen, 2006), rates of speciation initiation and extinction of incipient lineages can be confounded by cryptic genetic structure within species, limited population sampling, gene flow, and conceptual issues in the delimitation of incipient species themselves (Mallet, 1995; Isaac et al., 2004; Sangster, 2009; Adams et al., 2014; Chan et al., 2020; Guo et al., 2022; Dufresnes et al., 2023). While likelihood methods exist that infer the duration of speciation from branch-length distributions in phylogenies by assuming a protracted process (Etienne &amp; Rosindell, 2012; Etienne et al., 2014; Lambert et al., 2015; Sukumaran et al., 2021; Hua et al., 2022), these tools ignore the information contained in tree topology and are restricted to cases in which good and incipient species diversify at the same rate. Our results suggest that non-likelihood-based inference methods, such as approximate Bayesian computation or machine learning (Beaumont, 2010; Borowiec et al., 2022), could in principle jointly use phylogenetic imbalance and lineage-accumulation slowdowns (and possibly other statistics, Janzen and Etienne, 2024) to independently test hypotheses about diversification dynamics of populations within species.</p>
+<p>To conclude, we show that protracted speciation combined with realistic asymmetries in diversification can generate the full range of phylogenetic patterns observed in nature. We identify compensatory speciation as an internal evolutionary force that drives phylogenetic balance under certain conditions. These findings suggest that phylogenetic shape can reflect the speciation process itself, with important implications: inferring evolutionary rates at the population level from species tree topology may be feasible, if protracted speciation is taken into account.</p>
+<p>Tables Table 1: Figure 1: The model. (A-B) Illustration of phylogenetic balance and imbalance looks like. (A) A completely unbalanced tree (also called a caterpillar tree). (B) A completely balanced tree. (C) Schematic representation of the protracted birth death process (as modeled in Etienne and Rosindell, 2012). Good species produce incipient species at per capita speciation-initiation rate b G . Incipient species produce new incipient species at per capita rate b I , and become good species at per capita speciation-completion rate λ. Good and incipient species go extinct at per capita rates µ G and µ I , respectively. Note that because our model is stochastic these rates only determine the mean waiting time for the respective event to happen; the distributions of the waiting times are exponential. 1). In any case, regardless of whether the missing trees are too large or too small, we may still consider these cases as not particularly crucial to understand the variation in patterns of imbalance, and consider that the simulations that did complete can be relied upon to give us relevant insights into this evolutionary process.</p>
+<h3>S2 Sackin and β statistics</h3>
+<p>To establish the robustness of our findings we compared the Colless index of phylogenetic imbalance with two other indices, the Sackin index and the β statistic. The Sackin index is computed as the sum of the depths (i.e. number of internal nodes) of all the tips in a tree (Sackin, 1972; Shao &amp; Sokal, 1990). The higher the sum, the more unbalanced the tree. This index has a known mean and standard deviation under a Yule process, and so was normalized in the same way as the Colless index was (see Methods), resulting in values relative to Yule trees of the same size (Kirkpatrick &amp; Slatkin, 1993; Blum et al., 2006). The β statistic is obtained by fitting a β-splitting model to the nodes of the tree with maximum likelihood, assuming that the number of descending lineages on each side of a node follows a β distribution (Aldous, 2001).</p>
+<p>Contrary to the Colless and Sackin indices, β scales negatively with imbalance and is therefore a measure of balance. The β statistic automatically measures balance relative to a Yule tree of the same size (β = 0). That said, it has been shown that positive values of β tend to become less positive with larger trees (Janzen &amp; Etienne, 2024).</p>
+<p>Table S1: Estimated speciation-initiation rates b 80 needed to produce species trees with 80 tips, on average, under various scenarios and parameter combinations. The values are estimated as described in the Methods and shown in Figure S2.</p>
+<p>µ, extinction rate; λ, speciation-completion rate (both in Myr -1 ). λ µ Scenario 1 000 100 10 1 1/2 1/4 1/8 1/16 1/32 0.1 PB 0.104 0.099 0.102 0.110 0.105 0.101 0.118 0.131 0.155 0.1 APB 0.104 0.108 0.108 0.120 0.136 0.185 0.229 0.370 0.555 0.1 BD 0.181 0.185 0.185 0.191 0.188 0.204 0.217 0.218 0.253 0.3 BD 0.382 0.383 0.382 0.366 0.417 0.427 0.458 0.469 0.569 0.5 BD 0.565 0.561 0.573 0.565 0.594 0.633 0.653 0.666 0.800 0.1 ABSD 0.182 0.181 0.189 0.224 0.291 0.379 0.505 0.943 1.508 0.3 ABSD 0.384 0.405 0.398 0.555 0.741 1.039 1.661 4.084 14.107 0.5 ABSD 0.549 0.559 0.637 1.249 1.305 2.343 6.854 NA NA 0.1 SBAD 0.107 0.099 0.111 0.118 0.125 0.145 0.150 0.202 0.214 0.3 SBAD 0.102 0.111 0.107 0.139 0.160 0.193 0.263 0.362 0.409 0.5 SBAD 0.097 0.110 0.100 0.145 0.193 0.257 0.390 0.534 0.602 0.1 ABAD 0.102 0.096 0.110 0.131 0.153 0.200 0.316 0.505 0.832 0.3 ABAD 0.101 0.103 0.116 0.142 0.203 0.294 0.454 0.753 1.237 0.5 ABAD 0.096 0.099 0.108 0.168 0.242 0.353 0.615 1.090 1.992 0.1 ARPB 0.222 0.207 0.200 0.190 0.180 0.172 0.166 0.174 0.166 0.1 ARBAD 0.199 0.207 0.200 0.215 0.215 0.221 0.253 0.255 0.341 0.3 ARBAD 0.206 0.208 0.216 0.233 0.265 0.312 0.383 0.417 0.559 0.5 ARBAD 0.197 0.201 0.225 0.268 0.329 0.399 0.502 0.654 0.770 0.1 ARBSD 0.165 0.180 0.182 0.216 0.304 0.287 0.261 0.266 0.288 0.3 ARBSD 0.361 0.383 0.379 0.510 0.586 0.508 0.485 0.607 0.628 0.5 ARBSD 0.553 0.588 0.598 0.917 1.378 0.772 0.823 0.709 0.889 Figure S1: Reconstruction of the species tree from the lineage tree. (A) Complete tree, including all (good and incipient) lineages that have ever existed in a given simulation, including extinct lineages (crosses). Legend as in Fig. 1A-B. (B) Lineage tree, which is the tree in A with extinct lineages pruned. The three colored ensembles show the three recognizable species in the tree, and the lineages that compose them. (C) The reconstructed species tree. The reconstruction of the species tree involves picking the good species, or, if it has gone extinct, a random incipient lineage per recognizable species as representative of that species.</p>
+<p>Figure S2: Estimation of reasonable speciation-initiation rates for incipient lineages. (A) For each scenario (columns), protractedness level (rows) and extinction rate (gray scale, for models with nonzero extinction), 100 simulations were run (points) and exponential regressions fitted (red curves), to find speciation-initiation rates b 80 (yellow dots) such that the species tree would contain on average 80 recognized species (vertical axis). Note that simulations lasting more than 10 seconds were automatically aborted, to avoid prohibitively large trees. (B) Summary of the estimated speciation-initiation rate b 80 for each scenario. Values of b 80 are also shown in Table S1.</p>
+<p>Figure S3: Overview of parameter combinations for which some simulations did not complete within the allocated time (i.e. 10 seconds), in number of completed simulations for each parameter combination. Figure S7: Same as Fig. S5 but for the Asymmetric Pure Birth (APB) scenario.</p>
+<p>Figure S8: Same as Fig. S5 but for the Asymmetric Birth with Symmetric Death (ABSD) scenario.</p>
+<p>Figure S9: Same as Fig. S5 but for the Asymmetric Birth with Asymmetric Death (ABAD) scenario.</p>
+<p>Figure S10: Same as Fig. S5 but for the Symmetric Birth with Asymmetric Death (SBAD) scenario.</p>
+<p>Figure S11: Same as Fig. S5 but for the Adaptive Radiation-like Pure Birth (ARPB) scenario.</p>
+<p>Figure S12: Same as Fig. S5 but for the Adaptive Radiation-like Birth with Symmetric Death (ARBSD) scenario.</p>
+<p>Figure S13: Same as Fig. S5 but for the Adaptive Radiation-like Birth with Asymmetric Death (ARBAD) scenario.</p>
+<h3>Acknowledgments</h3>
+<p>We thank Camille Simonet, Artur Rego Costa, Mark Kirkpatrick and Arne Mooers for helpful discussions and suggestions in the development and write-up of this project. RS was funded by an Adaptive Life scholarship from the University of Groningen, the Netherlands (no. 190181604).</p>
+<h3>Author Contributions</h3>
+<p>RSE conceptualized the initial project. RS developed the analysis pipeline, wrote the code, ran and analyzed the simulations, and wrote the first draft. TJ and RSE provided technical supervision and all authors contributed to the revision of the manuscript.</p>
+<h3>Artificial Intelligence</h3>
+<p>During the preparation of this work, the authors used Claude (Anthropic) to improve the clarity and language of the manuscript text. The authors also used ChatGPT (OpenAI), Claude (Anthropic) and Gemini (Google), accessed through GitHub Copilot (Microsoft), to assist with applying bulk modifications to the analysis code base. All AI-generated text and code were reviewed, tested and edited by the authors, who take full responsibility for the content of the publication.</p>
+<h3>S1 Missing trees</h3>
+<p>In our restricted parameter space (see Methods), we set an arbitrary maximum run time of 10 seconds per simulation, as we observed that some simulations took prohibitively long times to complete. Simulations running beyond that time were aborted. We did not improve much the number of aborted simulations by increasing the maximum allowed run time from 3 to 10 seconds per simulation (not shown), suggesting that many of the simulations that were not done within that time would truly take a very long time. All simulations completed within a reasonable time in our unconstrained dataset, so we did not need to set a maximum run time there. Our parameter space exploration is therefore truncated, as only containing the subset of simulations that finished on time (Fig. S3). This needs not be a problem, however, as aborted simulations may not be representative of the trees we aimed to produce in our restricted parameter set (conditioning on a specific number of reconstructed species, see Methods).</p>
+<p>Simulations may run for a long time for three (not necessarily exclusive) possible reasons in our pipeline. First, the number of lineages and species may become unmanageably large in the course of a simulation, due to the geometric nature of tree growth. Second, the number of extinctions may be too high, such that there are no surviving lineages by the end of simulation time, in which case PBD&#x27;s pbd sim function starts over (Etienne &amp; Rosindell, 2012), as it is conditioned on the survival on at least two good species. Third, and similarly, the number of lineages may be reasonable, but there may be too few lineages completing speciation to produce the required number of surviving good species.</p>
+<p>In our data, missing simulations primarily occur when the speciation-completion rate λ is very low, in scenarios with nonzero extinction (Fig. S3). That this occurs in scenarios where good and incipient species diversify with the same rate (e.g. BD) just as well as with different rates (e.g. ABSD, ARBSD, ARBAD) suggests that the problem stems from protracted speciation itself, in that too many lineages are found in the incipient state and not enough survive in the form of good species by the end of simulation time. Consistent with that, parameter combinations with many missing simulations (or combinations nearby in parameter space) tend to exhibit drastic reductions in the number of tips in the reconstructed species trees (see panel K in e.g. Fig. S6, S8, S12 and S13). That said, under these parameters the surviving simulations usually do not have extremely small species trees (same figures), which we might have expected if indeed too few lineages complete speciation. Combined with the observation that the number of missing simulations becomes particularly large when extinction µ (and so species turnover, see Methods) is high (Fig. S3), this suggests that in these cases both trees with prohibitively many lineages as well as trees with prohibitively few good species may be produced, with a large variance in outcome due to the amplification of small discrepancies between speciation and extinction events when b and µ are both very high. Consequently, we may only see the more central samples of this distribution (the ones that finished), which reassuringly happen to have a number of good species close to our target number.</p>
+<h3>Supplementary</h3>
+<p>Tables Supplementary Figures</p>
+<h3>References</h3>
+<p>Adams, M., Raadik, T. A., Burridge, C. P., &amp; Georges, A. (2014). Global biodiversity assessment and hyper-cryptic species complexes: More than one species of elephant in the room? Systematic Biology, 63 (4), 518-533. https://doi.org/10.1093/sysbio/syu017</p>
+<p>Agapow, P.-M., &amp; Purvis, A. (2002). Power of eight tree shape statistics to detect nonrandom diversification: A comparison by simulation of two models of cladogenesis. Systematic Biology, 51 (6), 866-872. https://doi.org/10.1080/10635150290102564</p>
+<p>Aldous, D. J. (2001). Stochastic models and descriptive statistics for phylogenetic trees, from Yule to today. Statistical Science, 16 (1), 23-34. https://doi.org/http://www.jstor.org/ stable/2676778</p>
+<p>Barnosky, A. D. (2001). Distinguishing the effects of the Red Queen and Court Jester on Miocene mammal evolution in the northern Rocky Mountains. Journal of Vertebrate Paleontology, 21 (1), 172-185. https://doi.org/10.1671/0272-4634(2001)021[0172:DTEOTR]2.0.CO;</p>
+<p>Beaumont, M. A. (2010). Approximate Bayesian computation in evolution and ecology. Annual Review of Ecology, Evolution, and Systematics, 41 (1), 379-406. https :/ /doi.org/10.1146/annurev-ecolsys-102209-144621</p>
+<p>Bellman, R., &amp; Harris, T. (1952). On age-dependent binary branching processes. Annals of Mathematics, 55 (2), 280-295. https://doi.org/10.2307/1969779</p>
+<p>Benton, M. J. (2005). Vertebrate palaeontology (3rd ed.). Blackwell.</p>
+<p>Blum, M. G. B., &amp; François, O. (2005). On statistical tests of phylogenetic tree imbalance: The Sackin and other indices revisited. Mathematical Biosciences, 195 (2), 141-153. https://doi.org/10.1016/j.mbs.2005.03.003</p>
+<p>Blum, M. G. B., &amp; François, O. (2006). Which random processes describe the tree of life? A large-scale study of phylogenetic tree imbalance. Systematic Biology, 55 (4), 685-691. https://doi.org/10.1080/10635150600889625</p>
+<p>Blum, M. G. B., François, O., &amp; Janson, S. (2006). The mean, variance and limiting distribution of two statistics sensitive to phylogenetic tree balance. The Annals of Applied Probability, 16 (4), 2195-2214. https://doi.org/10.1214/105051606000000547</p>
+<p>Borowiec, M. L., Dikow, R. B., Frandsen, P. B., McKeeken, A., Valentini, G., &amp; White, A. E. (2022). Deep learning as a tool for ecology and evolution. Methods in Ecology and Evo- lution, 13 (8), 1640-1660. https://doi.org/10.1111/2041-210X.13901</p>
+<p>Chan, K. M. A., &amp; Moore, B. R. (1999). Accounting for mode of speciation increases power and realism of tests of phylogenetic asymmetry. The American Naturalist, 153 (3), 332-346. https://doi.org/10.1086/303173</p>
+<p>Chan, K. O., Hutter, C. R., Wood Jr, P. L., Grismer, L. L., Das, I., &amp; Brown, R. M. (2020). Gene flow creates a mirage of cryptic species in a southeast asian spotted stream frog complex. Molecular Ecology, 29 (20), 3970-3987. https://doi.org/10.1111/mec.15603</p>
+<p>Colless, D. H. (1982). Review of phylogenetics: The theory and practice of phylogenetic system- atics. Systematic Zoology, 31 (1), 100-104. https://doi.org/10.2307/2413420</p>
+<p>Condamine, F. L., Rolland, J., &amp; Morlon, H. (2019). Assessing the causes of diversification slowdowns: Temperature-dependent and diversity-dependent models receive equivalent support. Ecology Letters, 22 (11), 1900-1912. https://doi.org/10.1111/ele.13382</p>
+<p>Coyne, J. A., &amp; Orr, H. A. (2004). Speciation. Sinauer Associates.</p>
+<p>Crepet, W. L., &amp; Niklas, K. J. (2009). Darwin&#x27;s second &quot;abominable mystery&quot;: Why are there so many angiosperm species? American Journal of Botany, 96 (1), 366-381. https://doi.org/10.3732/ajb.0800126</p>
+<p>Curnoe, D., Thorne, A., &amp; Coate, J. A. (2006). Timing and tempo of primate speciation. Journal of Evolutionary Biology, 19 (1), 59-65. https://doi.org/10.1111/j.1420-9101.2005.00989.</p>
+<p>x de Vienne, D. M., Refrégier, G., López-Villavicencio, M., Tellier, A., Hood, M. E., &amp; Giraud, T. (2013). Cospeciation vs host-shift speciation: Methods for testing, evidence from natural associations and relation to coevolution. New Phytologist, 198 (2), 347-385. https://doi.org/10.1111/nph.12150</p>
+<p>Dieckmann, U., Doebeli, M., Metz, J. A. J., &amp; Tautz, D. (2004). Adaptive speciation. Cambridge University Press. https://doi.org/10.1017/CBO9781139342179</p>
+<p>Dufresnes, C., Poyarkov, N., &amp; Jablonski, D. (2023). Acknowledging more biodiversity without more species. Proceedings of the National Academy of Sciences, 120 (40), e2302424120. https://doi.org/10.1073/pnas.2302424120</p>
+<p>Etienne, R. S. (2017). PBD: Protracted birth-death model of diversification. https://doi.org/10.32614/CRAN.package.PBD</p>
+<p>Etienne, R. S., &amp; Haegeman, B. (2012). A conceptual and statistical framework for adaptive radiations with a key role for diversity dependence. The American Naturalist, 180 (4), E75-E89. https://doi.org/10.1086/667574</p>
+<p>Etienne, R. S., Haegeman, B., Stadler, T., Aze, T., Pearson, P. N., Purvis, A., &amp; Phillimore, A. B. (2012). Diversity-dependence brings molecular phylogenies closer to agreement with the fossil record. Proceedings of the Royal Society B: Biological Sciences, 279 (1732), 1300- 1309. https://doi.org/10.1098/rspb.2011.1439</p>
+<p>Etienne, R. S., Morlon, H., &amp; Lambert, A. (2014). Estimating the duration of speciation from phylogenies. Evolution, 68 (8), 2430-2440. https://doi.org/10.1111/evo.12433</p>
+<p>Etienne, R. S., Pigot, A. L., &amp; Phillimore, A. B. (2016). How reliably can we infer diversity- dependent diversification from phylogenies? Methods in Ecology and Evolution, 7 (9), 1092-1099. https://doi.org/10.1111/2041-210X.12565</p>
+<p>Etienne, R. S., &amp; Rosindell, J. (2012). Prolonging the past counteracts the pull of the present: Protracted speciation can explain observed slowdowns in diversification. Systematic Bi- ology, 61 (2), 204. https://doi.org/10.1093/sysbio/syr091</p>
+<p>Evans, G. (1975). The life of beetles. Allen &amp; Unwin.</p>
+<p>Felsenstein, J. (1978). Cases in which parsimony or compatibility methods will be positively misleading. Systematic Biology, 27 (4), 401-410. https://doi.org/10.1093/sysbio/27.4.</p>
+<p>Fischer, M., Herbst, L., Kersting, S., Kühn, L., &amp; Wicke, K. (2023). Tree balance indices -a comprehensive survey. Springer. Retrieved October 17, 2023, from https://www.isbn. de/buch/9783031397998/tree-balance-indices</p>
+<p>Futuyma, D. J. (1987). On the role of species in anagenesis. The American Naturalist, 130 (3), 465-473. https://doi.org/10.1086/284724</p>
+<p>Futuyma, D. J. (2010). Evolutionary constraint and ecological consequences. Evolution, 64 (7), 1865-1884. https://doi.org/10.1111/j.1558-5646.2010.00960.x</p>
+<p>Gavrilets, S. (2004). Fitness landscapes and the origin of species. Princeton University Press.</p>
+<p>Gillespie, D. T. (2007). Stochastic simulation of chemical kinetics. Annual Review of Physical Chemistry, 58 (1), 35-55. https://doi.org/10.1146/annurev.physchem.58.032806.104637</p>
+<p>Grant, P. R., &amp; Grant, B. R. (2008). How and why species multiply: The radiation of Darwin&#x27;s finches. Princeton University Press. https://doi.org/10.2307/j.ctvx5wc23</p>
+<p>Grenfell, B. T., Pybus, O. G., Gog, J. R., Wood, J. L. N., Daly, J. M., Mumford, J. A., &amp; Holmes, E. C. (2004). Unifying the epidemiological and evolutionary dynamics of pathogens. Science, 303 (5656), 327-332. https://doi.org/10.1126/science.1090727</p>
+<p>Guo, W., Sun, D., Cao, Y., Xiao, L., Huang, X., Ren, W., Xu, S., &amp; Yang, G. (2022). Extensive interspecific gene flow shaped complex evolutionary history and underestimated species diversity in rapidly radiated dolphins. Journal of Mammalian Evolution, 29 (2), 353-367. https://doi.org/10.1007/s10914-021-09581-6</p>
+<p>Guyer, C., &amp; Slowinski, J. B. (1991). Comparisons of observed phylogenetic topologies with null expectations among three monophyletic lineages. Evolution, 45 (2), 340-350. https://doi.org/10.1111/j.1558-5646.1991.tb04408.x</p>
+<p>Guyer, C., &amp; Slowinski, J. B. (1993). Adaptive radiation and the topology of large phylogenies. Evolution, 47 (1), 253-263. https://doi.org/10.1111/j.1558-5646.1993.tb01214.x</p>
+<p>Hagen, O., Hartmann, K., Steel, M., &amp; Stadler, T. (2015). Age-dependent speciation can explain the shape of empirical phylogenies. Systematic Biology, 64 (3), 432-440. https://doi.org/10.1093/sysbio/syv001</p>
+<p>Harcourt-Brown, K. G., Pearson, P. N., &amp; Wilkinson, M. (2001). The imbalance of paleonto- logical trees. Paleobiology, 27 (2), 188-204. https://doi.org/10.1666/0094-8373(2001)027⟨0188:TIOPT⟩2.0.CO;</p>
+<p>Heard, S. B. (1992). Patterns in tree balance among cladistic, phenetic, and randomly generated phylogenetic trees. Evolution, 46 (6), 1818-1826. https : / / doi.org / 10.1111/j.1558-5646.1992.tb01171.x</p>
+<p>Heard, S. B. (1996). Patterns in phylogenetic tree balance with variable and evolving speciation rates. Evolution, 50 (6), 2141-2148. https://doi.org/10.1111/j.1558-5646.1996.tb03604.x Heard, S. B., &amp; Mooers, A. Ø. (2002). Signatures of random and selective mass extinctions in phylogenetic tree balance. Systematic Biology, 51 (6), 889-897. https://doi.org/10.1080/10635150290102591</p>
+<p>Hua, X., Herdha, T., &amp; Burden, C. J. (2022). Protracted speciation under the state-dependent speciation and extinction approach. Systematic Biology, 71 (6), 1362-1377. https://doi.org/10.1093/sysbio/syac041</p>
+<p>Huelsenbeck, J. P., &amp; Kirkpatrick, M. (1996). Do phylogenetic methods produce trees with biased shapes? Evolution, 50 (4), 1418-1424. https://doi.org/10.1111/j.1558-5646.1996.tb03915.x Hughes, L. C., Ortí, G., Huang, Y., Sun, Y., Baldwin, C. C., Thompson, A. W., Arcila, D., Betancur-R., R., Li, C., Becker, L., Bellora, N., Zhao, X., Li, X., Wang, M., Fang, C., Xie, B., Zhou, Z., Huang, H., Chen, S., . . . Shi, Q. (2018). Comprehensive phylogeny of ray-finned fishes (Actinopterygii) based on transcriptomic and genomic data. Proceedings of the National Academy of Sciences, 115 (24), 6249-6254. https://doi.org/10.1073/pnas.1719358115</p>
+<p>Isaac, N. J. B., Mallet, J., &amp; Mace, G. M. (2004). Taxonomic inflation: Its influence on macroe- cology and conservation. Trends in Ecology &amp; Evolution, 19 (9), 464-469. https://doi.org/10.1016/j.tree.2004.06.004</p>
+<p>Jablonski, D. (2017a). Approaches to macroevolution: 1. General concepts and origin of varia- tion. Evolutionary Biology, 44 (4), 427-450. https://doi.org/10.1007/s11692-017-9420-0</p>
+<p>Jablonski, D. (2017b). Approaches to macroevolution: 2. Sorting of variation, some overarching issues, and general conclusions. Evolutionary Biology, 44 (4), 451-475. https://doi.org/10.1007/s11692-017-9434-7</p>
+<p>Jaffe, A. L., Slater, G. J., &amp; Alfaro, M. E. (2011). The evolution of island gigantism and body size variation in tortoises and turtles. Biology Letters, 7 (4), 558-561. https://doi.org/10.1098/rsbl.2010.1084</p>
+<p>Janzen, T., &amp; Etienne, R. S. (2024). Phylogenetic tree statistics: A systematic overview using the new R package &#x27;treestats&#x27;. Molecular Phylogenetics and Evolution, 200, 108168. https://doi.org/10.1016/j.ympev.2024.108168</p>
+<p>Jetz, W., Thomas, G. H., Joy, J. B., Hartmann, K., &amp; Mooers, A. O. (2012). The global diversity of birds in space and time. Nature, 491 (7424), 444-448. https://doi.org/10.1038/nature11631</p>
+<p>Jones, G. R. (2011). Tree models for macroevolution and phylogenetic analysis. Systematic Biology, 60 (6), 735-746. https://doi.org/10.1093/sysbio/syr086</p>
+<p>Jønsson, K. A., Fabre, P.-H., Fritz, S. A., Etienne, R. S., Ricklefs, R. E., Jørgensen, T. B., Fjeldså, J., Rahbek, C., Ericson, P. G. P., Woog, F., Pasquet, E., &amp; Irestedt, M. (2012). Ecological and evolutionary determinants for the adaptive radiation of the Madagascan vangas. Proceedings of the National Academy of Sciences, 109 (17), 6620-6625. https://doi.org/10.1073/pnas.1115835109</p>
+<p>Kendall, D. G. (1948). On the generalized &quot;birth-and-death&quot; process. The Annals of Mathemat- ical Statistics, 19 (1), 1-15. https://doi.org/10.1214/aoms/1177730285</p>
+<p>Kirkpatrick, M., &amp; Slatkin, M. (1993). Searching for evolutionary patterns in the shape of a phylogenetic tree. Evolution, 47 (4), 1171-1181. https : / / doi.org / 10.1111/j.1558-5646.1993.tb02144.x</p>
+<p>Kochmer, J. P., &amp; Wagner, R. H. (1988). Why are there so many kinds of passerine birds? Because they are small. A reply to Raikow. Systematic Biology, 37 (1), 68-69. https://doi.org/10.2307/2413193</p>
+<p>Lambert, A., Morlon, H., &amp; Etienne, R. S. (2015). The reconstructed tree in the lineage-based model of protracted speciation. Journal of Mathematical Biology, 70 (1), 367-397. https://doi.org/10.1007/s00285-014-0767-x</p>
+<p>Losos, J. B. (2009). Lizards in an evolutionary tree: Ecology and adaptive radiation of anoles. University of California Press. Retrieved August 29, 2019, from https://www.ucpress. edu/book/9780520269842/lizards-in-an-evolutionary-tree Losos, J. B., &amp; Adler, F. R. (1995). Stumped by trees? A generalized null model for patterns of organismal diversity. The American Naturalist, 145 (3), 329-342. https://doi.org/10.1086/285743</p>
+<p>Mallet, J. (1995). A species definition for the modern synthesis. Trends in Ecology &amp; Evolution, 10 (7), 294-299. https://doi.org/10.1016/0169-5347(95)90031-4</p>
+<p>Mallet, J., Beltrán, M., Neukirchen, W., &amp; Linares, M. (2007). Natural hybridization in heli- coniine butterflies: The species boundary as a continuum. BMC Evolutionary Biology, 7 (1), Article 1, 1-16. https://doi.org/10.1186/1471-2148-7-28</p>
+<p>Marquitti, F. M. D., Fernandes, L. D., &amp; de Aguiar, M. A. M. (2020). Allopatry increases the balance of phylogenetic trees during radiation under neutral speciation. Ecography, 43 (10), 1487-1498. https://doi.org/10.1111/ecog.04937</p>
+<p>Mayr, E. (1963). Animal species and evolution. Belknap Press of Harvard University Press.</p>
+<p>McPeek, M. A. (2008). The ecological dynamics of clade diversification and community assem- bly. The American Naturalist, 172 (6), E270-E284. https://doi.org/10.1086/593137</p>
+<p>Miller, A. H., Stroud, J. T., &amp; Losos, J. B. (2022). The ecology and evolution of key innovations. Trends in Ecology &amp; Evolution. https://doi.org/10.1016/j.tree.2022.09.005</p>
+<p>Moen, D., &amp; Morlon, H. (2014). Why does diversification slow down? Trends in Ecology &amp; Evolution, 29 (4), 190-197. https://doi.org/10.1016/j.tree.2014.01.010</p>
+<p>Mooers, A. O., &amp; Heard, S. B. (1997). Inferring evolutionary process from phylogenetic tree shape. The Quarterly Review of Biology, 72 (1), 31-54. https://doi.org/10.1086/419657</p>
+<p>Nee, S., Holmes, E. C., May, R. M., Harvey, P. H., Lawton, J. H., &amp; May, R. M. (1994). Ex- tinction rates can be estimated from molecular phylogenies. Philosophical Transactions of the Royal Society B: Biological Sciences, 344 (1307), 77-82. https://doi.org/10.1098/rstb.1994.0054</p>
+<p>Nosil, P. (2012). Ecological speciation. Oxford University Press.</p>
+<p>Oaks, J. R. (2011). A time-calibrated species tree of Crocodylia reveals a recent radiation of the true crocodiles. Evolution, 65 (11), 3285-3297. https : / / doi.org / 10.1111/j.1558-5646.2011.01373.x</p>
+<p>Pannetier, T., Martinez, C., Bunnefeld, L., &amp; Etienne, R. S. (2021). Branching patterns in phylogenies cannot distinguish diversity-dependent diversification from time-dependent diversification. Evolution, 75 (1), 25-38. https://doi.org/10.1111/evo.14124</p>
+<p>Paradis, E., &amp; Schliep, K. (2019). Ape 5.0: An environment for modern phylogenetics and evolutionary analyses in R. Bioinformatics, 35, 526-528. https : / / doi.org / 10.1093/bioinformatics/bty633</p>
+<p>Phillimore, A. B., &amp; Price, T. D. (2008). Density-dependent cladogenesis in birds. PLOS Biology, 6 (3), e71. https://doi.org/10.1371/journal.pbio.0060071</p>
+<p>Piel, W. H., Chan, L., Dominus, M. J., Ruan, J., Vos, R. A., &amp; Tannen, V. (2009). TreeBASE v. 2: A database of phylogenetic knowledge. e-BioSphere, 2009. https://doi.org/https://treebase.org/ Pigot, A. L., Owens, I. P. F., &amp; Orme, C. D. L. (2012). Speciation and extinction drive the appearance of directional range size evolution in phylogenies and the fossil record. PLOS Biology, 10 (2), e1001260. https://doi.org/10.1371/journal.pbio.1001260</p>
+<p>Pigot, A. L., Phillimore, A. B., Owens, I. P. F., &amp; Orme, C. D. L. (2010). The shape and temporal dynamics of phylogenetic trees arising from geographic speciation. Systematic Biology, 59 (6), 660-673. https://doi.org/10.1093/sysbio/syq058</p>
+<p>Pinelis, I. (2003). Evolutionary models of phylogenetic trees. Proceedings of the Royal Society B: Biological Sciences, 270 (1522), 1425-1431. https://doi.org/10.1098/rspb.2003.2374</p>
+<p>Purvis, A., Orme, C. D. L., Toomey, N. H., &amp; Pearson, P. N. (2009). Temporal patterns in diversification rates. In R. Butlin, D. Schluter, &amp; J. Bridle (Eds.), Speciation and patterns of diversity (pp. 278-300). Cambridge University Press. https : / / doi.org / 10.1017/CBO9780511815683</p>
+<p>Pybus, O. G., &amp; Harvey, P. H. (2000). Testing macro-evolutionary models using incomplete molecular phylogenies. Proceedings of the Royal Society B: Biological Sciences, 267 (1459), 2267-2272. https://doi.org/10.1098/rspb.2000.1278</p>
+<p>Pyron, R. A., &amp; Burbrink, F. T. (2014). Early origin of viviparity and multiple reversions to oviparity in squamate reptiles. Ecology Letters, 17 (1), 13-21. https://doi.org/10.1111/ele.12168</p>
+<p>Pyron, R. A., &amp; Wiens, J. J. (2013). Large-scale phylogenetic analyses reveal the causes of high tropical amphibian diversity. Proceedings of the Royal Society B: Biological Sciences, 280 (1770), 20131622. https://doi.org/10.1098/rspb.2013.1622</p>
+<p>Qin, T., Valente, L., &amp; Etienne, R. S. (2025). Impact of evolutionary relatedness on species diversification and tree shape. Journal of Theoretical Biology, 598, 111992. https://doi.org/10.1016/j.jtbi.2024.111992</p>
+<p>R Core Team. (2025). R: A language and environment for statistical computing. R Foundation for Statistical Computing. https://r-project.org/ Rabosky, D. L. (2013). Diversity-dependence, ecological speciation, and the role of competition in macroevolution. Annual Review of Ecology, Evolution, and Systematics, 44 (1), 481- 502. https://doi.org/10.1146/annurev-ecolsys-110512-135800</p>
+<p>Rabosky, D. L. (2014). Automatic detection of key innovations, rate shifts, and diversity- dependence on phylogenetic trees. PLOS ONE, 9 (2), e89543. https : / / doi.org / 10.1371/journal.pone.0089543</p>
+<p>Rabosky, D. L., &amp; Lovette, I. J. (2008). Density-dependent diversification in North American wood warblers. Proceedings of the Royal Society B: Biological Sciences, 275 (1649), 2363- 2371. https://doi.org/10.1098/rspb.2008.0630</p>
+<p>Rabosky, D. L., &amp; Matute, D. R. (2013). Macroevolutionary speciation rates are decoupled from the evolution of intrinsic reproductive isolation in Drosophila and birds. Proceedings of the National Academy of Sciences, 110 (38), 15354-15359. https://doi.org/10.1073/pnas.1305529110</p>
+<p>Raikow, R. J. (1986). Why are there so many kinds of passerine birds? Systematic Zoology, 35 (2), 255-259. https://doi.org/10.2307/2413436</p>
+<p>Raup, D. M., Gould, S. J., Schopf, T. J. M., &amp; Simberloff, D. S. (1973). Stochastic models of phylogeny and the evolution of diversity. The Journal of Geology, 81 (5), 525-542. https://doi.org/10.1086/627905</p>
+<p>Rogers, J. S. (1996). Central moments and probability distributions of three measures of phy- logenetic tree imbalance. Systematic Biology, 45 (1), 99-110. https://doi.org/10.1093/sysbio/45.1.99</p>
+<p>Rolland, J., Condamine, F. L., Jiguet, F., &amp; Morlon, H. (2014). Faster speciation and reduced extinction in the tropics contribute to the mammalian latitudinal diversity gradient. PLOS Biology, 12 (1), e1001775. https://doi.org/10.1371/journal.pbio.1001775</p>
+<p>Ronco, F., Matschiner, M., Böhne, A., Boila, A., Büscher, H. H., El Taher, A., Indermaur, A., Malinsky, M., Ricci, V., Kahmen, A., Jentoft, S., &amp; Salzburger, W. (2021). Drivers and dynamics of a massive adaptive radiation in cichlid fishes. Nature, 589 (7840), 76-81. https://doi.org/10.1038/s41586-020-2930-4</p>
+<p>Rosenblum, E. B., Sarver, B. A. J., Brown, J. W., Des Roches, S., Hardwick, K. M., Hether, T. D., Eastman, J. M., Pennell, M. W., &amp; Harmon, L. J. (2012). Goldilocks meets Santa Rosalia: An ephemeral speciation model explains patterns of diversification across time scales. Evolutionary Biology, 39 (2), 255-261. https://doi.org/10.1007/s11692-012-9171-x Rosindell, J., Cornell, S. J., Hubbell, S. P., &amp; Etienne, R. S. (2010). Protracted speciation revitalizes the neutral theory of biodiversity. Ecology Letters, 13 (6), 716-727. https://doi.org/10.1111/j.1461-0248.2010.01463.x</p>
+<p>Sackin, M. J. (1972). &quot;Good&quot; and &quot;bad&quot; phenograms. Systematic Biology, 21 (2), 225-226. https://doi.org/10.1093/sysbio/21.2.225</p>
+<p>Salisbury, B. A. (1999). Misinformative characters and phylogeny shape. Systematic Biology, 48 (1), 153-169. https://doi.org/10.1080/106351599260508</p>
+<p>Sangster, G. (2009). Increasing numbers of bird species result from taxonomic progress, not taxonomic inflation. Proceedings of the Royal Society B: Biological Sciences, 276 (1670), 3185-3191. https://doi.org/10.1098/rspb.2009.0582</p>
+<p>Schluter, D. (2000). The ecology of adaptive radiation. Oxford University Press.</p>
+<p>Seehausen, O. (2006). African cichlid fish: A model system in adaptive radiation research. Pro- ceedings of the Royal Society B: Biological Sciences, 273 (1597), 1987-1998. https://doi.org/10.1098/rspb.2006.3539</p>
+<p>Shao, K.-T., &amp; Sokal, R. R. (1990). Tree balance. Systematic Biology, 39 (3), 266-276. https://doi.org/10.2307/2992186</p>
+<p>Simonet, C., Scherrer, R., Rego-Costa, A., &amp; Etienne, R. S. (2018). Robustness of the approx- imate likelihood of the protracted speciation model. Journal of Evolutionary Biology, 31 (3), 469-479. https://doi.org/10.1111/jeb.13233</p>
+<p>Simpson, G. G. (1944). Tempo and mode in evolution. Columbia University Press.</p>
+<p>Stam, E. (2002). Does imbalance in phylogenies reflect only bias? Evolution, 56 (6), 1292-1295. https://doi.org/https://www.jstor.org/stable/3061692</p>
+<p>Steel, M., &amp; McKenzie, A. (2001). Properties of phylogenetic trees generated by Yule-type speciation models. Mathematical Biosciences, 170 (1), 91-112. https://doi.org/10.1016/S0025-5564(00)00061-4</p>
+<p>Sukumaran, J., Holder, M. T., &amp; Knowles, L. L. (2021). Incorporating the speciation process into species delimitation. PLOS Computational Biology, 17 (5), e1008924. https://doi.org/10.1371/journal.pcbi.1008924</p>
+<p>Yule, G. U. (1925). II.-a mathematical theory of evolution, based on the conclusions of dr. J. C. Willis, F. R. S. Philosophical Transactions of the Royal Society of London. Series B, Containing Papers of a Biological Character, 213 (402-410), 21-87. https://doi.org/10.1098/rstb.1925.0002</p>
+<p>than Yule trees should occur for b/2 &lt; λ &lt; b, and trees more unbalanced than Yule trees are expected for 1/λ &gt; 2/b, and so, when λ &lt; b/2. These predictions are consistent with our simulations. In trees simulated under the APB scenario and a fixed speciation-initiation rate of b = 0.13 Myr -1 (Fig 4, S7A), the median level of imbalance of lineage trees goes from negative to positive, as λ decreases, somewhere between λ = 1/16 = 0.0625 Myr -1 and λ = 1/8 = 0.125 Myr -1 -an interval which encompasses b/2 = 0.065 Myr -1 (some deviations are expected due to the stochasticity of the simulation process). Additional simulations of the APB scenario run with different speciation-initiation rates further confirm that the transition from positive to negative imbalance along the λ-axis occurs close to b/2 (regardless of b, Fig 7).</p>
+<p>Evolutionary scenarios and parameter values. Symbol Name b G b I µ G µ I -like Birth with Asymmetric Death b/2 b 0 µ</p>
+<p>FiguresFigure 1: Figures</p>
+<p>Figure 2: Overview of a set of 218 empirical tetrapod phylogenies (taken from Condamine et al., 2019), (A) in terms of tree size (in number of tips) and age (in Myr) and (B) in terms of slowdown (γ statistic) and imbalance (Colless index, I C ). Means are shown in blue, medians in green. Mean age = 37.90 Myr (median = 30.22 Myr). Mean size = 76.34 tips (median = 40 tips). Mean I C = 1.024 (median = 0.709). Mean γ = -1.106 (median = -1.109).</p>
+<p>Figure 3: Example trees generated by the protracted speciation model, in cases with no extinction (µ G = µ I = 0 Myr -1 ). (A-D) Lineage trees with good species in black and incipient species in gray. (A) Overbalanced tree produced under the Asymmetric Pure Birth (APB) scenario with short speciation duration (b G = 0.13 Myr -1 , b I = 0 Myr -1 , λ = 0.25 Myr -1 , Colless index, I C = -0.937, γ-statistic, γ = 1.58). (B) Unbalanced tree produced under the APB scenario with long speciation duration (b G = 0.13 Myr -1 , b I = 0 Myr -1 , λ = 0.05 Myr -1 , I C = 1.05, γ = -0.03). (C) Pure Birth tree with equal rates between good and incipient species (b G = b I = 0.13 Myr -1 , λ = 0.125 Myr -1 , I C = -0.489, γ = 0.72). (D) Unbalanced, Adaptive Radiation-like Pure Birth tree (b G = 0.065 Myr -1 , b I = 0.13 Myr -1 , λ = 0.05 Myr -1 , I C = 0.71, γ = 0.6). (E-H) Reconstructed species trees corresponding to each of the lineage trees above, respectively. (E, I C = -0.93, γ = -1.80; F, I C = 1.35, γ = -2.81; G, I C = -0.76, γ = -6.17; H, I C = 0.91, γ = -2.3.) (I-L) Number of accumulated lineages through time for each respective pair of lineage (gray) and species (black) tree (mind the logarithmic scale of the vertical axis).</p>
+<p>Figure4: Distributions of the Yule-normalized Colless imbalance statistic (left), the γ-statistic (middle) and size (in number of tips, right), of the lineage trees and reconstructed species trees, across simulations spanning a range of speciation-completion rates λ, and extinction rates µ, for different evolutionary scenarios (see Table1for details). The simulations in this figure have been conditioned on a more-or-less constant size of the species tree (see Methods).</p>
+<p>Figure5: Same as Figure4but for the &quot;adaptive radiation-like&quot; scenarios (see Table1).</p>
+<p>Figure 6: The mechanism through which overbalanced trees can be produced under the protracted birth death model, even when good and incipient species are asymmetrical in their diversification rates. (A) The model used as an example, with τ being the constant speciationcompletion time and ∆t the time interval between two successive speciation-initiation events. (B-D) Different versions of the same tree, across a continuum of levels of protractedness. Here, the scenario assumed is Asymmetric Pure Birth (see Table 1), where only good species can speciate (green dots) and incipient species cannot (red crosses). Numbers in blue indicate the probability that a speciation-initiation event happening at present occurs in the {B, C}-clade (blue rectangle) and not in the A-lineage. For λ &gt; b, trees are expected to be similar in balance to Yule trees, while for b/2 &lt; λ &lt; b overbalanced trees are expected, and for λ &lt; b/2 trees should be more unbalanced than Yule trees.</p>
+<p>Figure 7: Pinpointing the speciation-completion rate at which trees go from unbalanced to balanced. Here we compare patterns of (A) phylogenetic imbalance and (B) tree size over a narrow range of speciation-completion rates λ, across three levels of speciation-initiation rate b, in a set of extra simulations all run under scenario APB (see Table 1, Fig S7). (100 replicate simulations were run per parameter combination.) Note that we predict that the speciationcompletion rate λ * at which trees transition from unbalanced to balanced (i.e. from positive to negative normalized Colless) should be close to half the speciation-initiation rate, which is close to what we observe here (λ * = 0.05, 0.1 and 0.15 Myr -1 for b = 0.1, 0.2 and 0.3 Myr -1 , respectively).</p>
+<p>Figure 8: Testing our hypothesis for overbalance. Here we picked three trees among trees simulated under the APB scenario with b = 0.3 Myr -1 (see Fig 7): one very unbalanced tree among trees with speciation-completion rate λ = 0.05 Myr -1 (left), one average tree with λ = 0.15 Myr -1 (middle), and one very balanced tree among those with λ = 0.25 Myr -1 (right).(Top) For each node in each tree we measured T 1 , the time (in Myr) until its daughter incipient linage completes speciation, and T 2 , the time for itself (the good species) to undergo two speciation-initiation events. We compare the distributions of the difference between these two statistics across nodes (vertical solid lined indicate means of each distribution). As predicted, in overbalanced trees the time for incipient species to complete speciation tends to be longer than the time for good species to undergo two consecutive speciation-initiation events. (Bottom) The three trees we picked, with in black the good species and in gray the incipient species.</p>
+<p>Figure 9: Comparison between observed data and mean simulated outcomes. In black, the average values of the Colless index and γ statistic for each combination of parameters in our restricted dataset (see Methods). In blue, the mean Colless and γ across all trees in our empirical dataset.</p>
+<p>Figure S4: Correspondence among (im)balance statistics. (A, B) Colless index against Sackin (A) and β (B) across our simulated datasets (lineage and species trees, unconstrained and reasonable datasets, see Methods). (C, D) Simulated distributions of Sackin (C) and β (D) across scenarios and speciation-completion rates (λ) in our unconstrained dataset.</p>
+<p>FigureS5: Simulation results for the Pure Birth (PB) scenario. Each panel shows the distributions, across a range of speciation-completion rates (λ), of certain statistics in lineage trees and species trees separately (A, C, E, G, I, K), or the difference (∆) thereof between species trees and their respective lineage trees (B, D, F, H, J, L), for three metrics: the Colless index (A, B, G, H), γ-statistic (C, D, I, J) and tree size (E, F, K, L). (A-F) Simulations from our unconstrained exploration of parameter space. (G-L) Simulations from our refined, more plausible dataset.</p>
+<p>FigureS6: Same as Fig.S5but for the Birth Death (BD) scenario.</p>
+<p>Table 2: Distribution summary of speciation-completion times (in Myr) under different speciation-completion rates λ (in Myr -1 ).</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
