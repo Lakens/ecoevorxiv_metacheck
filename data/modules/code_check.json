@@ -189,6 +189,7 @@
   "16822_v1",
   "16857_v1",
   "16860_v1",
+  "16870_v1",
   "16874_v1",
   "16880_v1"
  ],
@@ -201,6 +202,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 27 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  1 file could not be downloaded, so the checks did not see it.\n-  All your code files had comments.\n-  setwd() calls were found.\n-  Libraries/imports were loaded in multiple places in 01_albo_eggs_dlnm_analysis.Rmd, 02_albo_twoStages_analysis.Rmd, code_zanzara_tigre.R.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "16870_v1",
+   "title": "Cortical neuron number scaled by relative brain size: a proposed universal scale of cognitive capacity for mammals and birds",
+   "url": "https://ecoevorxiv.org/repository/view/16870/",
+   "published": "2026-12-21T21:28:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 9 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   },
   {

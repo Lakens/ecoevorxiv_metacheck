@@ -189,6 +189,7 @@
   "16822_v1",
   "16857_v1",
   "16860_v1",
+  "16870_v1",
   "16874_v1",
   "16880_v1"
  ],
@@ -369,6 +370,59 @@
      "column": "lat",
      "label": "Geographic coordinates",
      "detail": "Column name suggests geographic coordinates. Review before sharing."
+    }
+   ]
+  },
+  {
+   "id": "16870_v1",
+   "title": "Cortical neuron number scaled by relative brain size: a proposed universal scale of cognitive capacity for mammals and birds",
+   "url": "https://ecoevorxiv.org/repository/view/16870/",
+   "published": "2026-12-21T21:28:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 23 files: 13 data, 9 code, 1 documentation.\n-  We found 9 tabular data files and extracted 107 columns from 9 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 107 columns; 7 columns have at least one potential issue (5 columns whose name contains file-illegal characters or is excessively long; 1 column with numeric values stored as text; 1 column whose name suggests personal information).",
+   "findings": [
+    {
+     "file": "anage_data.txt",
+     "column": "Gestation/Incubation (days)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "anage_data.txt",
+     "column": "Litter/Clutch size",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "anage_data.txt",
+     "column": "Litters/Clutches per year",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "anage_data.txt",
+     "column": "Inter-litter/Interbirth interval",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "anage_data.txt",
+     "column": "Growth rate (1/days)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "anage_data.txt",
+     "column": "Source",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 18 values cannot be parsed: \"website feedback\", \"Sarah Shannon, pers. comm.\", \"Zoe Bryant, pers. comm.\", \"Julie Zickefoose, pers. comm.\", \"Paul Thompson, pers. comm.\", \"John Gramieri, pers. comm.\", \"Thomas Brockmann, pers. comm.\", \"Melody Brooks, pers. comm.\", \"Steven Aust…"
+    },
+    {
+     "file": "neurons_feb2022.csv",
+     "column": "BS_N",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: bsn). Review before sharing."
     }
    ]
   },
