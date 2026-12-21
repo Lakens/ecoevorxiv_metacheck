@@ -182,6 +182,7 @@
   "16800_v1",
   "16801_v1",
   "16804_v1",
+  "16807_v1",
   "16810_v1",
   "16816_v1",
   "16821_v1",
@@ -190,6 +191,79 @@
   "16860_v1"
  ],
  "papers": [
+  {
+   "id": "16807_v1",
+   "title": "CallConfidence: a workflow to enable reproducible & comparable assessments of SNP calling in bacterial communities",
+   "url": "https://ecoevorxiv.org/repository/view/16807/",
+   "published": "2026-12-21T20:22:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "genome_report.Rmd",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in `left_join()`: ! Can't join `x$query` with `y$query` due to incompatible types. ℹ `x$query` is a <logical>. ℹ `y$query` is a <character>.",
+     "missing_files": null
+    },
+    {
+     "file": "test_pipeline.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "annotate_repeats.py",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "NameError: name 'snakemake' is not defined",
+     "missing_files": null
+    },
+    {
+     "file": "assess_variants.py",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "NameError: name 'snakemake' is not defined",
+     "missing_files": null
+    },
+    {
+     "file": "assess_variants_debugging.py",
+     "outcome": "not_parsed",
+     "reason": "syntax",
+     "message": null,
+     "missing_files": null
+    },
+    {
+     "file": "blend_reads.py",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "NameError: name 'snakemake' is not defined",
+     "missing_files": null
+    },
+    {
+     "file": "find_homologs.py",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "NameError: name 'snakemake' is not defined",
+     "missing_files": null
+    },
+    {
+     "file": "mmseqs_search.py",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "NameError: name 'snakemake' is not defined",
+     "missing_files": null
+    },
+    {
+     "file": "mutate_reference.py",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "NameError: name 'snakemake' is not defined",
+     "missing_files": null
+    }
+   ],
+   "scripts": 21
+  },
   {
    "id": "16779_v1",
    "title": "Bootstrap inference for angular separation between nutritional optima in the Geometric Framework for Nutrition",

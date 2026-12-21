@@ -182,6 +182,7 @@
   "16800_v1",
   "16801_v1",
   "16804_v1",
+  "16807_v1",
   "16810_v1",
   "16816_v1",
   "16821_v1",
@@ -198,6 +199,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 2 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "16807_v1",
+   "title": "CallConfidence: a workflow to enable reproducible & comparable assessments of SNP calling in bacterial communities",
+   "url": "https://ecoevorxiv.org/repository/view/16807/",
+   "published": "2026-12-21T20:22:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 1 R, 20 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  2 code files (test_annotate_repeats.py, test_mmseqs_search.py) had no comments.\n-  Libraries/imports were loaded in multiple places in harness.py, smk.py, test_mutate_reference.py, test_pipeline.py, test_report.py, test_workflow.py, assess_variants_debugging.py.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   },
   {
