@@ -175,6 +175,7 @@
   "16776_v1",
   "16777_v1",
   "16778_v1",
+  "16779_v1",
   "16788_v1",
   "16792_v1",
   "16799_v1",
@@ -187,6 +188,86 @@
   "16822_v1"
  ],
  "papers": [
+  {
+   "id": "16779_v1",
+   "title": "Bootstrap inference for angular separation between nutritional optima in the Geometric Framework for Nutrition",
+   "url": "https://ecoevorxiv.org/repository/view/16779/",
+   "published": "2026-12-21T20:19:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "nutrigonometry_ANGLE_SEPARATION_UNIFIED_SWEEP.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "nutrigonometry_CENTRALITY_COMPARISON_STUDY.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "nutrigonometry_CI_RELIABILITY.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "nutrigonometry_CONVERGENCE_STUDY.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "nutrigonometry_EDGE_EDGE_STUDY.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "nutrigonometry_FIGURES_AND_TABLES.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in in_out(\"Centrality_Coverage_Full.csv\") : Missing input: /sandbox/outputs/Centrality_Coverage_Full.csv - see the INPUTS list at the top of this script.",
+     "missing_files": "validationgrid_lee_design_snr.rds"
+    },
+    {
+     "file": "nutrigonometry_PREVALENCE_STUDY.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "nutrigonometry_REALDATA_LEE_EXAMPLE.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "nutrigonometry_TWOSURFACE_COVERAGE_STUDY.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "nutrigonometry_USER_EXAMPLE.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    }
+   ],
+   "scripts": 13
+  },
   {
    "id": "16801_v1",
    "title": "Historic and ongoing impacts of human utilisation on population abundance",
