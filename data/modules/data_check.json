@@ -9,6 +9,7 @@
   "16020_v1",
   "16024_v1",
   "16026_v1",
+  "16027_v1",
   "16029_v1",
   "16033_v1",
   "16036_v3",
@@ -15465,6 +15466,119 @@
      "column": null,
      "label": "Information_logger",
      "detail": "12 columns are empty or have a blank header."
+    }
+   ]
+  },
+  {
+   "id": "16027_v1",
+   "title": "Evaluating Cittarium pica for reef restoration: From grazing effects to post-release retention",
+   "url": "https://ecoevorxiv.org/repository/view/16027/",
+   "published": "2026-11-11T13:53:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 7 files: 5 data, 1 code, 1 documentation.\n-  We found 5 tabular data files and extracted 108 columns from 5 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 108 columns; 2 columns have at least one potential issue (1 column with numeric values stored as text; 1 column whose name contains file-illegal characters or is excessively long). 6 of 6 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "Dataset whelk depths.xlsx",
+     "column": "Cage_Nr",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"-\""
+    },
+    {
+     "file": "Enclosed effect on benthic community.xlsx [Meta]",
+     "column": "Description / Coding",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Whelk retention Hot Springs.xlsx",
+     "column": null,
+     "label": "Meta",
+     "detail": "12 fully empty rows inside the data range."
+    },
+    {
+     "file": "Whelk retention Hot Springs.xlsx",
+     "column": null,
+     "label": "Data",
+     "detail": "12 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Dataset whelk depths.xlsx",
+     "column": null,
+     "label": "Meta",
+     "detail": "30 fully empty rows inside the data range."
+    },
+    {
+     "file": "Dataset whelk depths.xlsx",
+     "column": null,
+     "label": "Meta",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "Dataset whelk depths.xlsx",
+     "column": null,
+     "label": "Whelk_Depths",
+     "detail": "1 cell uses fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Enclosed effect on benthic community.xlsx",
+     "column": null,
+     "label": "Header not on first row",
+     "detail": "The column header is on row 4; above it is a partial label row (EXPERIMENT 4: EFFECT OF ENSCLOSED C. PICA ON BENTHIC COMMUNITY COMPOSITION — CODEBOOK); then a partial label row (This dataset contains percentage-cover estimates of benthic organisms and substrate categories from photographs of experi…"
+    },
+    {
+     "file": "Enclosed effect on benthic community.xlsx",
+     "column": null,
+     "label": "Meta",
+     "detail": "13 fully empty rows inside the data range."
+    },
+    {
+     "file": "Enclosed effect on benthic community.xlsx",
+     "column": null,
+     "label": "Meta",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "Whelk post-caged retention.xlsx",
+     "column": null,
+     "label": "Meta",
+     "detail": "40 fully empty rows inside the data range."
+    },
+    {
+     "file": "Whelk post-caged retention.xlsx",
+     "column": null,
+     "label": "Meta",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "Whelk post-caged retention.xlsx",
+     "column": null,
+     "label": "Retention_Data",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Mechanisms explaining retention.xlsx",
+     "column": null,
+     "label": "Meta",
+     "detail": "12 fully empty rows inside the data range."
+    },
+    {
+     "file": "Mechanisms explaining retention.xlsx",
+     "column": null,
+     "label": "Meta",
+     "detail": "5 columns are empty or have a blank header."
+    },
+    {
+     "file": "README - overview of experimental datasets.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "README - overview of experimental datasets.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "1 column is empty or has a blank header."
     }
    ]
   }
