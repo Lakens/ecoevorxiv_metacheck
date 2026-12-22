@@ -6,6 +6,7 @@
   "15448_v1",
   "15959_v1",
   "15963_v1",
+  "15969_v1",
   "15983_v1",
   "16019_v1",
   "16020_v1",
@@ -751,6 +752,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 66 files in 2 repositories.\n-  We found 1 README file and 1 repository without READMEs.",
+   "findings": []
+  },
+  {
+   "id": "15969_v1",
+   "title": "Closing the reference gap for Australo-Papuan rodents: a 431-mitogenome library for environmental DNA and species discovery",
+   "url": "https://ecoevorxiv.org/repository/view/15969/",
+   "published": "2026-11-10T13:15:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 766 files in 2 repositories.\n-  We did not check 1 linked deposit that is not this paper's own: http://github.com/linzhi2013/MitoZ/issues/212 (others' code).\n-  We found 2 README files and 1 repository without READMEs.\n-  We could not classify 181 files.\n-  We found 270 files with a naming suggestion.\n-  We left out 1 symbolic link: a link is stored as a small text file holding the path of the file it points to, so the checks would read that path as the file's content.",
    "findings": []
   }
  ]

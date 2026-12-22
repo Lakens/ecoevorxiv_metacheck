@@ -6,6 +6,7 @@
   "15448_v1",
   "15959_v1",
   "15963_v1",
+  "15969_v1",
   "15983_v1",
   "16019_v1",
   "16020_v1",
@@ -15595,6 +15596,461 @@
      "file": "README - overview of experimental datasets.xlsx",
      "column": null,
      "label": "Sheet1",
+     "detail": "1 column is empty or has a blank header."
+    }
+   ]
+  },
+  {
+   "id": "15969_v1",
+   "title": "Closing the reference gap for Australo-Papuan rodents: a 431-mitogenome library for environmental DNA and species discovery",
+   "url": "https://ecoevorxiv.org/repository/view/15969/",
+   "published": "2026-11-10T13:15:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 766 files: 568 data, 10 code, 6 documentation, 1 materials, 181 unknown.\n-  We found 71 tabular data files and extracted 319 columns from 16 of them.\n-  55 data files were not read. They belong to 2 groups of many data files of the same kind and similar size in one folder; we read 3 of each group, and as these had the same columns, we took the others to have the same.\n-  We grouped the files into 2 study groups (ex1, ex2), plus 2 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 319 columns; 58 columns have at least one potential issue (29 columns with inconsistent category casing; 16 columns with numeric values stored as text; 9 columns whose values look like personal information; 8 columns that look like geographic coordinates; 4 columns with no observed values (entirely empty); 2 columns whose name contains file-illegal characters or is excessively long; 2 columns with leading/trailing whitespace). We detected demographic column for Gender. 1 of 3 spreadsheet files has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "divergence_to_sister_based_on_time_cal_tree_Roycroft_etal_2022.csv",
+     "column": "number",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (1 value, 1%). Review before sharing."
+    },
+    {
+     "file": "metadata_U.xlsx",
+     "column": "voucher_number",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (16 values, 2%). Review before sharing."
+    },
+    {
+     "file": "metadata_U.xlsx",
+     "column": "tissue_number",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (16 values, 2%). Review before sharing."
+    },
+    {
+     "file": "metadata_U.xlsx",
+     "column": "voucher_or_tissue_number",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (16 values, 2%). Review before sharing."
+    },
+    {
+     "file": "metadata_U.xlsx",
+     "column": "institution_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Western Australian Museum/western australian museum"
+    },
+    {
+     "file": "metadata_U.xlsx",
+     "column": "access_rights",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: No restrictions/No Restrictions/no restrictions"
+    },
+    {
+     "file": "metadata_U.xlsx",
+     "column": "tissue_type",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Liver/liver; skin/Skin; tail/Tail; Toe Pad/toe pad; ear/Ear; muscle/Muscle; kidney/Kidney"
+    },
+    {
+     "file": "metadata_U.xlsx",
+     "column": "tissue_preservation",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Ethanol | Frozen/ethanol | frozen; dry/Dry; frozen/Frozen"
+    },
+    {
+     "file": "metadata_U.xlsx",
+     "column": "sample_quality",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: good/Good; degraded/Degraded"
+    },
+    {
+     "file": "metadata_U.xlsx",
+     "column": "common_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: cape York Rat/Cape York Rat; Moss-forest rat/moss-forest rat; black-tailed mosaic-tailed ratÂ /Black-tailed mosaic-tailed ratÂ ; Highland brush mouse/highland brush mouse; Lakeland Downs mouse/Lakeland Downs Mouse; Broad-toothed rat/Broad-toothed Rat; grassland mo…"
+    },
+    {
+     "file": "metadata_U.xlsx",
+     "column": "collector",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: WAM survey/WAM Survey"
+    },
+    {
+     "file": "metadata_U.xlsx",
+     "column": "collection_method",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Elliot Trap/Elliot trap; Elliott trap/Elliott Trap/elliott trap; pitfall trap/Pitfall trap"
+    },
+    {
+     "file": "metadata_U.xlsx",
+     "column": "wild_captive",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: wild/Wild; captive/Captive"
+    },
+    {
+     "file": "metadata_U.xlsx",
+     "column": "state_or_region",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Milne Bay Province/MILNE BAY PROVINCE; Maluku/MALUKU"
+    },
+    {
+     "file": "metadata_U.xlsx",
+     "column": "location_text",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: TANAMI DESERT/Tanami Desert; MOUNT KAINDI/Mount Kaindi; Pilliga scrub/Pilliga Scrub"
+    },
+    {
+     "file": "metadata_U.xlsx",
+     "column": "location_text",
+     "label": "Whitespace",
+     "detail": "6 values with leading/trailing whitespace: \"East Pilbara (S),SITE 1-E1.1 \", \"Halls Creek (S), N OF BUNGLE BUNGLE, NR OSMOND CREEK \", \"Exmouth (S),SITE 19 GIRALIA STATION EXMOUTH \", \"Exmouth (S), SITE 4 GIRALIA STATION EXMOUTH \", \"Ashburton (S), SITE 3 \", \"Ashburton (S), 1.5KM SE WARRAMBOO CREEK CRO…"
+    },
+    {
+     "file": "metadata_U.xlsx",
+     "column": "decimal_latitude",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "metadata_U.xlsx",
+     "column": "decimal_latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "metadata_U.xlsx",
+     "column": "decimal_longitude",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "metadata_U.xlsx",
+     "column": "decimal_longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "metadata_U.xlsx",
+     "column": "sex",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: female/Female; Male/male; Not determined/not determined"
+    },
+    {
+     "file": "metadata_U.xlsx",
+     "column": "life-stage",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: not determined/Not determined; Adult/adult; sub-adult/Sub-adult/Sub-Adult; juvenile/Juvenile"
+    },
+    {
+     "file": "metadata_U.xlsx",
+     "column": "ancillary_notes",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Approximate coordinates/approximate coordinates"
+    },
+    {
+     "file": "metadata_U.xlsx",
+     "column": "Sahul_region_inferrence_source",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: accepted species distribution/Accepted species distribution"
+    },
+    {
+     "file": "mitogenome_database_metadata.xlsx",
+     "column": "ID_number",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (6 values, 1%). Review before sharing."
+    },
+    {
+     "file": "mitogenome_database_metadata.xlsx",
+     "column": "institution_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Western Australian Museum/western australian museum"
+    },
+    {
+     "file": "mitogenome_database_metadata.xlsx",
+     "column": "decimal_latitude",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "mitogenome_database_metadata.xlsx",
+     "column": "decimal_latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "mitogenome_database_metadata.xlsx",
+     "column": "decimal_longitude",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "mitogenome_database_metadata.xlsx",
+     "column": "decimal_longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "mitogenome_database_metadata.xlsx",
+     "column": "avg_read_depth_excluding_enriched_loci",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "mitogenome_database_metadata.xlsx",
+     "column": "median_read_depth_excluding_enriched_loci",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "mitogenome_database_metadata.xlsx",
+     "column": "min_read_depth_excluding_enriched_loci",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "mitogenome_database_metadata.xlsx",
+     "column": "max_read_depth_excluding_enriched_loci",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S1. Full sample metadata]",
+     "column": "voucher_number",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (16 values, 2%). Review before sharing."
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S1. Full sample metadata]",
+     "column": "tissue_number",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (16 values, 2%). Review before sharing."
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S1. Full sample metadata]",
+     "column": "voucher_or_tissue_number",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (16 values, 2%). Review before sharing."
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S1. Full sample metadata]",
+     "column": "institution_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Western Australian Museum/western australian museum"
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S1. Full sample metadata]",
+     "column": "tissue_type",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Liver/liver; skin/Skin; tail/Tail; Toe Pad/toe pad; ear/Ear; muscle/Muscle; kidney/Kidney"
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S1. Full sample metadata]",
+     "column": "tissue_preservation",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Ethanol | Frozen/ethanol | frozen; dry/Dry; frozen/Frozen"
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S1. Full sample metadata]",
+     "column": "sample_quality",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: good/Good; degraded/Degraded"
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S1. Full sample metadata]",
+     "column": "collector",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: WAM survey/WAM Survey"
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S1. Full sample metadata]",
+     "column": "wild_captive",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: wild/Wild; captive/Captive"
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S1. Full sample metadata]",
+     "column": "state_or_region",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Maluku/MALUKU; Milne Bay Province/MILNE BAY PROVINCE"
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S1. Full sample metadata]",
+     "column": "location_text",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: TANAMI DESERT/Tanami Desert; MOUNT KAINDI/Mount Kaindi; Pilliga scrub/Pilliga Scrub"
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S1. Full sample metadata]",
+     "column": "location_text",
+     "label": "Whitespace",
+     "detail": "6 values with leading/trailing whitespace: \"Ashburton (S), 1.5KM SE WARRAMBOO CREEK CROSSING, NORTH WEST COASTAL HIGHWAY \", \"Exmouth (S),SITE 19 GIRALIA STATION EXMOUTH \", \"Exmouth (S), SITE 4 GIRALIA STATION EXMOUTH \", \"East Pilbara (S),SITE 1-E1.1 \", \"Halls Creek (S), N OF BUNGLE BUNGLE, NR OSMON…"
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S1. Full sample metadata]",
+     "column": "decimal_latitude",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S1. Full sample metadata]",
+     "column": "decimal_latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S1. Full sample metadata]",
+     "column": "decimal_longitude",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S1. Full sample metadata]",
+     "column": "decimal_longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S1. Full sample metadata]",
+     "column": "sex",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: female/Female; Male/male; Not determined/not determined"
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S1. Full sample metadata]",
+     "column": "life-stage",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: not determined/Not determined; Adult/adult; sub-adult/Sub-adult/Sub-Adult; juvenile/Juvenile"
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S1. Full sample metadata]",
+     "column": "ancillary_notes",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Approximate coordinates/approximate coordinates"
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S1. Full sample metadata]",
+     "column": "sahul_region_inferrence_source",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: accepted species distribution/Accepted species distribution"
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S2. Mitogenome statistics]",
+     "column": "ID_number",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (6 values, 1%). Review before sharing."
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S2. Mitogenome statistics]",
+     "column": "institution_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Western Australian Museum/western australian museum"
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S2. Mitogenome statistics]",
+     "column": "decimal_latitude",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S2. Mitogenome statistics]",
+     "column": "decimal_latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S2. Mitogenome statistics]",
+     "column": "decimal_longitude",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S2. Mitogenome statistics]",
+     "column": "decimal_longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S2. Mitogenome statistics]",
+     "column": "avg_read_depth_excluding_enriched_loci",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S2. Mitogenome statistics]",
+     "column": "median_read_depth_excluding_enriched_loci",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S2. Mitogenome statistics]",
+     "column": "min_read_depth_excluding_enriched_loci",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S2. Mitogenome statistics]",
+     "column": "max_read_depth_excluding_enriched_loci",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S2. Mitogenome statistics]",
+     "column": "...30",
+     "label": "Empty column",
+     "detail": "Column is empty: all 431 values are missing."
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S2. Mitogenome statistics]",
+     "column": "# Read depths are estimates reported by MitoZ's annotation module and therefore sometimes underestimate the original depth of a position at assembly - particularly when an alternative assembler has been used or manual correction has prevented original reads from realigning. Ambiguous nucleotides (Ns) usually report a depth of 0",
+     "label": "Empty column",
+     "detail": "Column is empty: all 431 values are missing."
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S2. Mitogenome statistics]",
+     "column": "# Read depths are estimates reported by MitoZ's annotation module and therefore sometimes underestimate the original depth of a position at assembly - particularly when an alternative assembler has been used or manual correction has prevented original reads from realigning. Ambiguous nucleotides (Ns) usually report a depth of 0",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 329 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S3. Gene level statistics]",
+     "column": "...11",
+     "label": "Empty column",
+     "detail": "Column is empty: all 14271 values are missing."
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S3. Gene level statistics]",
+     "column": "# Read depths are estimates reported by MitoZ's annotation module and therefore sometimes underestimate the original depth of a position at assembly - particularly when an alternative assembler has been used or manual correction has prevented original reads from realigning. Ambiguous nucleotides (Ns) usually report a depth of 0",
+     "label": "Empty column",
+     "detail": "Column is empty: all 14271 values are missing."
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx [Table S3. Gene level statistics]",
+     "column": "# Read depths are estimates reported by MitoZ's annotation module and therefore sometimes underestimate the original depth of a position at assembly - particularly when an alternative assembler has been used or manual correction has prevented original reads from realigning. Ambiguous nucleotides (Ns) usually report a depth of 0",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 329 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx",
+     "column": null,
+     "label": "Table S2. Mitogenome statistics",
+     "detail": "1 merged range (AE1:AE7) breaks the rectangular grid."
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx",
+     "column": null,
+     "label": "Table S2. Mitogenome statistics",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx",
+     "column": null,
+     "label": "Table S3. Gene level statistics",
+     "detail": "1 merged range (L1:L7) breaks the rectangular grid."
+    },
+    {
+     "file": "Supplementary_Tables_S1-S3_S5.xlsx",
+     "column": null,
+     "label": "Table S3. Gene level statistics",
      "detail": "1 column is empty or has a blank header."
     }
    ]
