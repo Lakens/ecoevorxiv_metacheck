@@ -1,0 +1,1990 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Ecological and evolutionary significance of
+bark feeding: implications for mammal and plant</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: Ecological and evolutionary significance of bark feeding: implications for mammal and plant">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/psyarxiv_metacheck/15983_v1/">
+<meta property="og:image" content="https://lakens.github.io/psyarxiv_metacheck/15983_v1/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: Ecological and evolutionary significance of bark feeding: implications for mammal and plant">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Ecological and evolutionary significance of bark feeding: implications
+for mammal and plant
+</p>
+<p class="meta">
+2026-12-22 · Metacheck 0.6.1.10
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to fix</span></span><span class="count improve zero"><b>0</b><span>to check</span></span><span class="count decide zero"><b>0</b><span>to decide by
+hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>17</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="na">Not applicable <span class="n">(17)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Scale Check</p>
+</div>
+<div class="d">
+<p>We found no columns in the shared data that could be the items of a
+scale.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-17">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found no method part, no sample description and no
+statistical results, and at most one sign that the authors collected
+data), so we do not expect an ethics statement.</p>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 120 of 127 references; 7 had no DOI. No references with
+comments in PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 120 of 127 references; 7 had no DOI. No citations to
+articles in the RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-17">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 120 of 127 references; 7 had no DOI. No citations to
+articles in the FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The module also finds the registration numbers of other study
+registries in the text and links of the article
+(<code>registration_ids()</code>): ClinicalTrials.gov, ISRCTN, the EU
+registers (EudraCT, CTIS), the WHO’s primary clinical trial registries
+(ANZCTR, ChiCTR, DRKS, CTRI, jRCT and UMIN, PACTR, IRCT, the Netherlands
+Trial Register, ReBEC, CRiS, TCTR and others), PROSPERO and INPLASY, the
+AEA RCT Registry, EGAP, RIDIE, PreclinicalTrials.eu and the Animal Study
+Registry. These are named in the report with a link to the record where
+one can be made, and returned as <code>registrations</code>; they are
+not counted in <code>preregistration</code>. The summary table gives
+their number (<code>registrations_other</code>) and the numbers
+themselves (<code>registration_ids</code>). The study’s own
+registrations on ClinicalTrials.gov (<code>ctgov_info()</code>, up to
+100 in one request), ISRCTN (<code>isrctn_info()</code>, up to 40 in one
+request), DRKS (<code>drks_info()</code>, one request every 10 seconds),
+the EU Clinical Trials Register (<code>euctr_info()</code>, up to 5 in
+one request), CTIS (<code>ctis_info()</code>, one request each), the AEA
+RCT Registry (<code>aea_info()</code>, one request each),
+PreclinicalTrials.eu (<code>pcte_info()</code>, all in one request), the
+Animal Study Registry (<code>asr_info()</code>, its DataCite metadata),
+INPLASY (<code>inplasy_info()</code>, the protocol’s PDF) , PROSPERO
+(<code>prospero_info()</code>, one request each) and, from a snapshot of
+the WHO ICTRP when there is one (<code>ictrp_info()</code>, no
+requests), the other registries of the WHO network (ANZCTR, ChiCTR,
+CRiS, CTRI, jRCT and UMIN, IRCT, PACTR, the Dutch register and others)
+are read. For ClinicalTrials.gov the report gives when each was
+registered and the study started, the sample size and the primary
+outcomes; ClinicalTrials.gov gives the current version of a
+registration, which may have been changed since the study started. For
+ISRCTN, which keeps the earlier text of a changed item, it gives when
+the trial was registered and recruitment started, which items have
+changed, and the primary outcomes as registered. For PROSPERO, which
+keeps every version, it gives when the review was registered and
+started, how far the review was when it was registered, which items have
+changed since, and the main outcomes as registered. They are returned as
+<code>registration_info</code>, and <code>registered_after_start</code>
+in the summary table counts those registered after the study started
+(for a review on PROSPERO: after data extraction had started), which
+makes the check yellow. The content of the other registries is not read
+yet.</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>In the table, <code>sample_size_text</code> is the answer about the
+sample size as it was written, and <code>sample_size</code> the sample
+size as a whole number only when the whole answer is one (“120”,
+“1,200”; not “14 people”), as the other registries give it.</p>
+<p>If you want to extend the package to be able to download information
+from other registries, reach out to the Metacheck development team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module’s language model steps (file types, column concepts and
+measurement levels, study groups) are blocked for now, whatever
+<code>llm_use()</code> or the <code>llm</code> argument says: they do
+not add enough to run them currently (#893), so everything described
+below as done with <code>llm_use(TRUE)</code> is done by the rules
+alone.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>The language model steps that FIND scales (the instruments the paper
+names, matching groups of columns to them, and scales the model makes up
+from the columns) are blocked for now, whatever <code>llm_use()</code>
+or the <code>llm</code> argument says: measured on 2026-12-13, the model
+found scales no better than the rules. Naming the scales the rules found
+still uses the model, with <code>llm_use(TRUE)</code>,
+<code>llm = TRUE</code> or <code>llm_scale_names = TRUE</code>.</p>
+<p><strong>Finding and naming scales: what works.</strong> What authors
+can do so that the scales in their data are found and named
+(<code>extract_scales = TRUE</code>), with how often each worked on
+1,361 scales labelled by hand in 303 shared data files (measured
+2026-12-13 with <code>scale_method = &quot;rule&quot;</code> and no LLM; the
+selection rule’s weights were fitted on these files, so the rates are
+somewhat optimistic; scienceverse-database,
+work/scale_eval/35_best_practices.R):</p>
+<ul>
+<li>Name the item columns of a scale with one shared start and the item
+number (<code>DASS_1</code> to <code>DASS_21</code>, <code>pi1</code> to
+<code>pi7</code>). Such scales were found 84% of the time, other scales
+43%.</li>
+<li>Give the wording of each item: as variable labels in the data file
+(SPSS .sav, Stata .dta, jamovi .omv, JASP .jasp), in a codebook, or in
+the Qualtrics .qsf file. With numbered columns, 94% of the scales were
+found, against 78% without the wording.</li>
+<li>Define the instrument in the paper with its abbreviation (“the
+Depression Anxiety Stress Scales (DASS-21)”), and begin the item columns
+with that same abbreviation. Only then does metacheck name a scale
+without an LLM: 81% of such scales with numbered columns were found and
+named correctly, 25% of those without numbered columns (16 scales), and
+1% or less of the scales the paper gives no abbreviation for. With the
+item wording as well, 10 of 10 scales (in 4 data files) were found and
+named, too few to promise it.</li>
+<li>A subscale’s columns can add its name after the abbreviation
+(<code>DASS_Stress_1</code>): an English word there is added to the
+scale’s name (“Depression Anxiety Stress Scales: Stress”). Not measured
+yet.</li>
+<li>Without the paper’s abbreviation, a scale is named, with low
+confidence, by the English words its column names begin with
+(<code>National_Identification_1</code>: “National Identification”); 9%
+of all scales were found and named correctly that way.</li>
+</ul>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Scale Check works
+</summary>
+<div class="fold">
+<p>This module reports the scales in the shared data: the sets of
+columns that are the items of one questionnaire. It lists the scales it
+recognised, and the columns that could be a scale but that it could not
+recognise as one, with what the authors can do so that they are
+recognised. When the data files hold columns but no scale and no
+experimental task was found, it gives general advice on how to make
+scales and tasks findable. It says nothing when there are no data
+files.</p>
+<p>The scales are found by <code>codebook_check</code> (its
+<code>extract_scales = TRUE</code>), from the columns and files of
+<code>data_check</code>: the names of the columns, their answers, the
+labels of a codebook, the authors’ scripts and stored scores propose
+sets of columns, and a selection rule keeps the likely scales (see
+<code>codebook_check</code> for what makes a scale easy to find and
+name). When <code>codebook_check</code> ran with
+<code>extract_scales = TRUE</code> before this module in the same run
+(<code>report()</code>, <code>report_module_run()</code>), its results
+are used and nothing is read again; give it
+<code>scale_report = FALSE</code> there, so that the scales are reported
+once, by this module. Otherwise this module runs
+<code>codebook_check</code> itself, which reads the data again.</p>
+<p>The result is “na” when no set of columns could be a scale (“info”,
+with the general advice, when the data files hold columns and
+<code>codebook_check</code> also saw no file with the columns of an
+experimental task), green when every scale found was matched with high
+confidence to a named instrument and no file has rating columns left
+over, and yellow when something could be a scale but was not recognised
+as one: a set of columns without a name or with a name of medium or low
+confidence, a set named after what the paper says it measures and not
+after an instrument (scale_source “topic”), a score without its items,
+or a file with five or more rating columns that are in no scale.</p>
+<p>Returns the scales as <code>scales_osd</code> (OpenScales records,
+OSD 1.1.0), which [repo_file_metadata()] writes into the RO-Crate,
+<code>table</code> (one row per scale), <code>scale_unassigned</code>
+(per data file, the rating columns in no scale) and
+<code>scale_groups_dropped</code> (sets of columns proposed and
+rejected).</p>
+<p>Under the scales, the module reports the experimental tasks that
+<code>codebook_check</code> found in the trial-level data files (its
+<code>extract_tasks</code>): the name of each task and where it comes
+from, its files, its response-time and accuracy columns and its phases,
+and feedback on the names of the files: files that do not say which task
+they hold, files of one folder that only their names keep apart
+(possibly one task), files with the same trials as another (raw and
+processed versions), and files in which only a column tells tasks or
+experiments apart. The first two make the result yellow. No numbers of
+participants or trials are given, as a report does not download every
+file of a task. The tasks are returned as <code>tasks</code> (one row
+per task) and <code>task_feedback</code> (one row per finding).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-scale-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+scale_check module have unknown error rates. Carefully evaluate the
+output of this module.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>metacheck looks for a newer FLoRA once a day (see
+<code>FLoRA()</code>), and <code>FLoRA_update()</code> looks at once.
+For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Bark feeding is a widespread but under-reported form of mammalian herbivory that can buffer herbivores against seasonal food shortages while imposing disproportionate damage on woody plants. Despite its ecological significance, the drivers and adaptations underlying bark feeding remain poorly understood. Here we synthesise evidence for the ecological and evolutionary significance of bark feeding for both mammals and plants, and compile a global inventory of bark-feeding mammals to evaluate patterns across body size, dietary guild, biogeographic distribution and biome. We identify 215 bark-feeding mammal species (45 families, 10 orders), nearly half of which are large herbivores (≥ 5 kg), representing up to 20% of large mammals and 21% of woody plant feeders within those clades. Both current richness and estimated prehuman relative prevalence of bark feeders peak in seasonal systems, especially woodlands/shrublands, subtropical deserts and tropical seasonal forests/savannas. Although bark typically contributes a small fraction of annual intake, consumption often increases during resource bottlenecks, consistent with a fallback-resource strategy; available studies also link bark use to improved physiological condition in some herbivores. For plants, bark feeding can girdle stems, cause mortality, alter regeneration and canopy structure, and shift vegetation composition and openness, with consequences that can cascade to community and ecosystem dynamics. Taken together, bark feeding links seasonal scarcity to selection for dietary plasticity and foraging innovation in mammals, with downstream consequences for niche partitioning and community assembly, while recurrent debarking can impose strong selection on stem traits (e.g., bark structure) and, by filtering recruitment and survival, promote heterogeneous (&#x27;mosaic&#x27;) vegetation structure.</p>
+<h3>I. Introduction</h3>
+<p>Traditionally, animal feeding behaviours have been classified according to the food items that dominate the diet, with research largely focused on the most frequent resources such as woody plant folivory, frugivory, and grazing (Bodmer &amp; Ward, 2006; Venter, Vermeulen &amp; Brooke, 2019). These behaviours are known to fundamentally shape terrestrial ecosystems, influencing plant population dynamics, vegetation structure, and nutrient cycling (Wardle &amp; Bardgett, 2004; Schmitz, 2008; Sobral et al., 2017; Lacher et al., 2019). While this focus on primary food sources offers a pragmatic, majority-rule perspective, it tends to overlook the ecological significance of fallback resources-items consumed less frequently, but which become disproportionately important when preferred foods are scarce and mammalian fitness is challenged, such as during seasonal shortages, climatic anomalies, or anthropogenic disturbances. These fallback strategies may not optimise performance in typical yearsunless harsh seasonal conditions are the norm-but they can be essential for survival during critical periods. As adaptive buffers against ecological bottlenecks, fallback mechanisms may exert outsized influence on community resilience and long-term ecosystem dynamics, especially under growing environmental variability and climate change.</p>
+<p>In this review, we examine whether bark feeding (Fig. 1)-a relatively overlooked behaviour involving the removal and ingestion of tree bark-should be recognised as both a key fallback strategy for mammals and a significant driver of vegetation evolution. Though often regarded as marginal or opportunistic, bark feeding may play a critical role during resource bottlenecks by providing essential nutrients and may exert lasting ecological effects through its impact on plant survival and ecosystem structure.</p>
+<p>Bark feeding has been documented across diverse mammalian clades and ecosystems (Gill, 1992a, b; Baxter &amp; Hansson, 2001; Di Bitetti, 2019). Although bark often represents a minor component of annual intake, it can induce significant ecological effect over particular species targeted for their bark, during harsh seasons, or in specific environmental contexts favourable to bark feeding. In some mammals, such as elephants and porcupines, bark can be consumed year-round in minor proportion of their diet but can become a major food resource during specific periods (Pradhan et al., 2008; Akram, Ilyas &amp; Haleem, 2017), whereas in other species, bark feeding appears to be more occasional or strictly seasonal, as observed in deer and primates (Verheyden et al., 2006; Di Bitetti, 2019). Nevertheless, bark-feeding intensity has been shown to increase in response to seasonal or episodic food shortages (Marshall et al., 2009), particularly in ecosystems with pronounced seasonality or high herbivore densities, where access to preferred resources becomes temporarily restricted (Khan et al., 1994; Akashi &amp; Terazawa, 2005; Jiang et al., 2005; Harrison &amp; Marshall, 2011).</p>
+<p>Therefore, while bark is often regarded as nutritionally poor or unpalatable and is relatively rare in the diets of many mammals, it remains available year-round and may play, at least episodically, a disproportionate role in mammalian ecology and evolution by helping maintain performance during periods of food stress.</p>
+<p>Beyond its role in herbivore survival, bark feeding can have substantial ecological impacts. Unlike foliage that can become inaccessible for ground mammals, bark is reachable to both small and large mammals, and even modest bark removalespecially in the form of ring debarking, which severs the continuous cambial connection between roots and crown-can lead to tree mortality. Debarking directly impairs plant physiological function, growth, reproduction, and survival (Noel, 1970; Scogings &amp; Macanda, 2005), contributing to broader shifts in forest structure and composition, and altering successional trajectories (Miquelle &amp; Van Ballenberghe, 1989; Gill, 1992c; Mountford, 1997; Akashi &amp; Nakashizuka, 1999; Yokoyama et al., 2001; Ihwagi et al., 2009). Additionally, bark damage can increase susceptibility to fire (Helm et al., 2011), wind (Shibata &amp; Torazawa, 2008), pathogens (Kranjec Orlović et al., 2024), and insect outbreaks (Wigley et al., 2019), potentially promoting vegetation openness and influencing broader ecosystem assembly.</p>
+<p>Despite this ecological relevance, bark feeding remains poorly studied. It is typically treated in ecological syntheses as a residual or marginal dietary behaviour (Kissling et al., 2014; Gainsbury, Tallowin &amp; Meiri, 2018), and has been largely excluded from models of mammal community composition and vegetation dynamicseven though it likely played a more prominent role in past ecosystems, when large herbivores and megafauna were more diverse and globally widely distributed. To address this gap, we reviewed existing literature to explore key questions:</p>
+<p>For mammalian herbivores: • Is bark feeding widespread across Mammalian herbivore groups, or restricted to a few specialized species?</p>
+<p>• What ecological, physiological, or dietary traits make certain mammal species more likely to adopt bark feeding?</p>
+<p>• Can bark feeding function as a fallback resource for mammalian herbivores? If so, how does it contribute to maintaining or improving mammal fitness?</p>
+<p>• If bark feeding function as a fallback resource, is it associated with biomes characterized by seasonal resource scarcity?</p>
+<p>For woody plants: • How does bark feeding translate into tree mortality?</p>
+<p>Is it sufficient to drive vegetation replacement and community restructuring?</p>
+<p>• Under what environmental conditions does bark feeding lead to tree mortality, and can these observations inform broader ecological trends?</p>
+<p>• Are there plant adaptations preventing bark feeding suggesting that it could have acted as a selective pressure?</p>
+<p>• Is there evidence that bark feeding could have been historically an important evolutionary driver?</p>
+<h3>II. Diversity, ecology, and biogeography of mammalian bark feeders</h3>
+<p>Despite being generally overlooked, bark feeding is taxonomically widespread across mammal groups and its high representativeness in clades that suffered severe extinctions suggest that it could also have played an important ecological role in the past.</p>
+<p>Based on a compilation of scientific literature and the IUCN database (IUCN, 2022; see Supplementary material for the method), we identified 215 wild extant terrestrial mammalian species-spanning 45 families and 10 orders-that feed on bark at least occasionally (Tab. S1). In absolute numbers, many bark-feeding species belong to highly speciose orders (Fig. 2; Tab. S2), particularly Rodentia (85/2236; 3.8%), Primates (61/439; 13.9%), Artiodactyla (25/233; 10.7%), followed by Diprotodontia (15/139; 10.8%) and Lagomorpha (11/91; 12.1%). However, when considering the relative representation within each order, bark feeding is most frequent in clades with few extant species, such as Perissodactyla (7 out of 16 species; 43.8%) and Proboscidea (3 out of 3 species; 100%), groups that were dominant in the past and present globally (Bai, Wang &amp; Meng, 2018; Cantalapiedra et al., 2021), suggesting that bark feeding could have been common among the past megafaunas. Other groups such as Carnivora (6/287; 2.1%), Didelphimorphia (1/96; 1%), and Hyracoidea (1/5; 20.0%) contribute only marginally to the overall total. The number of species doing debarking is probably underestimated as debarking is not considered an important diet (absent from many databases), is less likely to be observed if this occurs during a particular season, and since there are few studies globally describing food uptake during harsh season.</p>
+<p>While bark feeding occurs across a broad taxonomic range, it is particularly prevalent in medium-to large-bodied mammals (Fig. 2; Tab. S3, S4, and S5). Of the 215 bark-feeding species identified, 99 exceed 5 kg in body mass when adult. When excluding Carnivora, bark feeders make up 20% of all extant medium-to large-bodied herbivorous mammals in the corresponding clades (94 out of 470 species). This includes most species in Perissodactyla and Proboscidea, where all known bark feeders are large-bodied. In comparison, only 4.1% of small-bodied herbivores (115 out of 2788 species) are documented as bark feeding. This size-related pattern likely reflects physiological and ecological constraints: large species generally exhibit longer gut retention times, greater digestive efficiency, and higher tolerance for fibrous, lowquality forage (Owen-Smith, 1988), making them likely better suited to exploit bark as a food resource. (Faurby et al., 2018 (Faurby et al., , 2020)).</p>
+<p>Mammals with a generalist diet (including fruits or seeds), browser diet (leaf specialist) or mixed-feeder diet (consuming both leaf and grass) are more likely to perform bark feeding (Fig. 3; Tab. S6 and S7). Across all medium-to large-bodied bark feeders from those clades, bark feeding is found in 32% of browsers, 21% of generalists, and 17% of mixed-feeders, representing up to 21% of woody plant feeders (browser, generalist, mixed-feeder). In contrast, obligate grazers, which specialize on grasses and herbaceous plants, show lower bark-feeding incidence-9%. However, bark feeding is not entirely absent in grazers, suggesting that some species within this guild may opportunistically consume bark. These patterns suggest that bark feeding is most likely to occur in species with either regular woody vegetation consumption or a flexible diet. Kissling et al., (2014), who define food items as primary (dominant), secondary (intermediate), rare, or not consumed. Here, only primary and secondary food sources were considered, and weighted equally, to allow some flexibility in the feeding mode (see Supplementary materials for method). Mammals were categorised as browsers (leaf specialists), grazers (grass specialists), mixed-feeders (consume both grasses and leaves), or generalists (include fruits or seeds). Bark feeders are distributed across all continents and climatic zones, with a predominance in seasonal environments (Fig. 4 and 5), particularly in vegetation with high seasonal variation in food availability. Both the current species richness and the present-natural pre-human impact relative prevalence of bark feeders suggest a greater relevance of bark feeding in tropical seasonal forest/savanna, subtropical desert, and woodland/shrubland. These environments are characterized by pronounced seasonality, with distinct dry periods during which preferred food sources-such as leaves, fruits, and grasses-are often scarce, suggesting that bark feeding may give an ad-vantage in these environments. This is consistent with broader theory linking dietary flexibility to environmental variability (Illius &amp; O&#x27;Connor, 1999; Staver &amp; Hempson, 2020) and with observations that bark intake increases during seasonal or episodic shortages (Jiang et al., 2005; Ihwagi et al., 2009; Harrison &amp; Marshall, 2011). The prominence of bark feeding in such environments underscores its potential role in supporting persistence and stability in herbivore communities facing fluctuating resource availability.</p>
+<p>Despite its broad ecological and taxonomic distribution, the current understanding of bark feeding is likely shaped by uneven research effort across regions.</p>
+<p>Although the absolute number of bark-feeding species is highest in tropical ecosystems, relative prevalence appears disproportionately higher in temperate regions, suggesting that bark feeding may also play a role in temperate ecosystems. This discrepancy may also reflect the greater concentration of ecological studies in temperate areas, where bark feeding may have been more likely systematically recorded across medium-to large-bodied mammals. In contrast, the behaviour is likely underreported in tropical regions, where species richness is high, but dedicated studies remain limited.</p>
+<p>As a result, the role of bark feeding in the foraging ecology of many tropical species may be underestimated. Improving the recognition and reporting of this feeding mode, especially in trait databases and conservation assessments, could provide valuable insights into mammalian responses to food scarcity, habitat disturbance, and long-term environmental change.</p>
+<p>Together, these patterns indicate that bark feeding is a widespread but underdocumented foraging strategy that is likely shaped by body size, diet, and environmental context. Its association with large-bodied, generalist, and woody-vegetationfeeding species suggests that it may play a key role in supporting mammalian herbivores under resource-limited conditions, whereas its prevalence among large-bodied animals and clades with extinct megafauna may highlight its possible implication in driving vegetation structure. Given its likely ecological importance and current underrepresentation in trait datasets, bark feeding should be more systematically recorded and integrated into studies of herbivore ecology, especially in tropical systems where it may be most relevant but least documented.</p>
+<h3>B) Present-natural pre-human impact relative richness distribution of medium-</h3>
+<p>and large-bodied herbivorous mammal bark feeders. The relative richness was computed per raster cell as the proportion of present-natural species richness distribution of herbivorous mammal bark feeders and the present-natural species richness distribution of herbivorous mammals for the same orders (Fig. S1 and S2). Mammal distributions were extracted from the PHYLACINE 1.2 database (Faurby et al., 2018 (Faurby et al., , 2020)). Although often perceived as nutritionally poor and of low quality, the inner bark may nonetheless play a critical ecological role for mammals. Particularly during periods of resource scarcity, it may serve as an alternative or supplementary food source that supports performance and survival (Ueda, Takatsuki &amp; Takahashi, 2002; Jiang et al., 2005; Min et al., 2012). The outer bark-composed of dead cells rich in lignin, suberin, and other structural compounds (Leite &amp; Pereira, 2017)-is generally indigestible and nutritionally limited, making it unappealing to most mammalian herbivores. In contrast, the inner bark (i.e., the phloem) can have substantial nutritional value, as it contains non-structural carbohydrates (e.g., starch and sugars), proteins, essential minerals, and moisture (Seki et al., 2019). These nutrients are often available yearround, positioning the inner bark as a potentially important fallback resource-such as during seasonal shortages, climatic extremes, or restricted habitat access-for mammalian species. Accessibility further requires that species are capable of overcoming the mechanical and physiological challenges of accessing and digesting inner bark.</p>
+<p>There is considerable evidence that bark functions as a fallback resourceconsumed when preferred food sources become scarce. Numerous species across var-ious mammalian orders-including Proboscidea (Pradhan et al., 2008; Ihwagi et al., 2009), Perissodactyla (Pradhan et al., 2008; Klich, 2015), Artiodactyla (Verheyden et al., 2006; Klich, 2015), Primates (Di Bitetti, 2019), and Rodentia (Baxter &amp; Hansson, 2001)-increase their bark consumption when access to leaves, grasses, fruits, or seeds become limited (Baxter &amp; Hansson, 2001; Verheyden et al., 2006; Campbell-Smith et al., 2011; Di Bitetti, 2019).</p>
+<p>For example, in Japan, sika deer (Cervus nippon) intensify bark feeding during snowy winters-periods marked by both increased energetic demands and reduced forage availability (Ueda et al., 2002; Jiang et al., 2005). Likewise, sambar deer (Cervus unicolor) in India&#x27;s tropical deciduous forests relies heavily on bark during drought conditions (Khan et al., 1994). In Nepal, bark comprises up to 51% of the Asian elephant (Elephas maximus) diet annually, peaking at 73% during the cool-dry season (Pradhan et al., 2008). Even smaller mammals, such as the Indian crested porcupine (Hystrix indica), demonstrate increased bark consumption when primary resources decline (Akram et al., 2017).</p>
+<p>Bark may thus form part of the broader suite of fallback resources that become particularly important when preferred foods are scarce, buffering animals against seasonal or unpredictable periods of resource limitation (Constantino &amp; Wright, 2009; Marshall et al., 2009). In primates, repeated reliance on fallback foods has been hypothesized to shape food-processing adaptations, including jaw robustness, enamel thickness, specialized molar morphology, and digestive capacity, while also influencing foraging and ranging patterns, grouping behaviour, and broader socioecological organization (Marshall &amp; Wrangham, 2007; Marshall et al., 2009; Harrison &amp; Marshall, 2011). By affecting access to food during periods of scarcity, fallback resources may also modify competitive interactions and potentially influence reproductive and other life-history outcomes (Marshall &amp; Wrangham, 2007; Marshall et al., 2009; Harrison &amp; Marshall, 2011). Fallback resources, including bark, may therefore mediate short-term ecological responses to food scarcity while also acting as longer-term selective pressures on mammalian morphology, physiology, and behaviour. However, bark-feeding behaviour is not limited to fallback resource and can varies substantially among species and environments leading to different degrees of importance in the mammal diet. This variability is influenced by multiple factors, including primary productivity, climate (e.g., snow or drought), herbivore population density, and habitat type and use (Anderson, Hawke &amp; Moore, 1985; Khan et al., 1994; Yokoyama et al., 2001; Verheyden et al., 2006; Ligot et al., 2013; Candaele et al., 2021). While bark consumption generally increases during periods of scarcity, mammals can also consume bark even when more nutritious resources are available (e.g., deer or elephant), indicating that other drivers-such as the need for dietary fibre (Gill, 1992a), mineral supplementation (Ando, Yokota &amp; Shibata, 2004 , Ando et al., 2005), pharmacological effects (Freymann et al., 2024), or hydration (Ciani et al., 2001)-might also contribute to this behaviour. Assessing the frequency and intensity of bark feeding within and across mammalian clades, using clear and reproducible methods across environments, would greatly improve our understanding of how bark feeding intensity relates to mammalian taxonomy, body size, diet, morphology, digestive physiology and ecological context.</p>
+<p>(2) Physiological effects of bark consumption in mammals Only a few studies have investigated the physiological benefits of bark consumption on animal performance and survival, limiting the ability to generalize findings across species. Nonetheless, available experimental evidence suggests that bark can positively affect mammalian condition, particularly during periods of food scarcity. Bergeron (1996) investigated whether the protein content of the regular diet affected bark use by meadow voles (Microtus pennsylvanicus). Three groups were maintained on 15%, 8%, and 4% protein diets supplemented with red oak seedlings for two weeks. Voles maintained on the lowest-protein diet gained body mass during the experiment, whereas those receiving the other diets lost mass, and apparent protein digestibility did not differ significantly among treatments. These results suggest that bark may contribute to nutritional balance when dietary protein availability is limited. This benefit may have resulted from a combination of bark protein intake and vole adaptations allowing them to tolerate or process bark secondary compounds, such as tannin-binding salivary proteins or microbial degradation in the gut (Shimada, 2006; Dai et al., 2014). Voles also showed changes in faecal recovery of nonstructural carbohydrates, with a higher concentration of phenolics and non-structural carbohydrates than those from the 15% treatment. Overall, these results suggest that bark may serve as a nutritionally viable supplementary or fallback resource under protein-limited conditions.</p>
+<p>A comprehensive study by Min et al., (2012) further demonstrated the physiological value of bark under controlled conditions. Domestic goats fed with up to 30% pine bark (Pinus taeda) supplementation exhibited a range of benefits, including improved growth rates, greater energy efficiency, and reduced parasite loads. These effects were linked to favourable changes in rumen fermentation, particularly due to the condensed tannins in bark, which reduced ruminal protein degradation. This increased the flow of undegraded dietary protein-or &quot;bypass protein&quot;-to the small intestine, improving nitrogen retention and overall protein efficiency. Importantly, blood chemistry and organ function parameters remained within normal ranges across all treatment groups, supporting the safety and nutritional potential of bark for herbivores.</p>
+<p>Together, these studies highlight the role of bark not only as an emergency food during periods of scarcity but also as a strategic dietary component that can enhance physiological resilience. This may be especially relevant for species with digestive adaptations-such as tannin-binding salivary proteins, specialized gut microbiota, or fermentation chambers-that allow them to tolerate or detoxify bark&#x27;s secondary compounds. However, the physiological mechanisms underlying effective bark use remain poorly understood and likely vary by context. Key factors may include the concentration and chemical nature of condensed tannins, the nutritional quality of bark tissue, and species-specific traits such as gut morphology, enzymatic systems, and detoxification capacities. In particular, the roles of salivary proteins, rumen or hindgut microbiota, and microbial enzymatic potential deserve further investigation.</p>
+<p>Physiological studies evaluating the effects of bark on mammalian performance re-384 main scarce and are needed across different body sizes, feeding guilds, and phyloge-385 netic lineages.</p>
+<h3>386</h3>
+<p>(3) Determinants of tree selection for bark feeding 387 Tree selection for bark feeding by mammals is influenced by a complex interplay of 388 animal physiology, nutritional requirements, tree structural and chemical characteris-389 tics, and broader ecosystem factors influencing local food availability and quality 390 (Tab 1). Although empirical evidence varies significantly across taxa and habitats, 391 two primary determinants appear central: (1) the physical ability of animals to access 392 inner bark tissues for a given plant species and (2) the nutritional payoff derived from 393 bark consumption.</p>
+<h3>394</h3>
+<p>Table 1: Plant and mammal factors affecting the mammal tree feeding choice to 395 feed on bark.</p>
+<h3>396</h3>
+<h3>Characteristics Factors References</h3>
+<p>Tree characteristics Physical Attractive Inner bark thickness Kenward &amp; Parish, 1986; van Rooyen &amp; du Toit, 1993; Whitten &amp; Whitten, 1987; Wigley et al., 2019; Gill, 1992b Deterrent Outer bark thickness Jiang et al., 2005; Månsson &amp; Jarnemo, 2013; Whitten &amp; Whitten, 1987; Gill, 1992a, b Outer bark hardness Jiang et al., 2005; Ando et al., 2003 Outer bark roughness Kuiters et al., 2006; Jiang et al., 2005; Whitten &amp; Whitten, 1987; Gill, 1992a Outer bark detachability Klich, 2017; Ando et al., 2003; Whitten &amp; Whitten, 1987; Gill, 1992a, b Number of main stems O&#x27;Connor et al., 2007 Number of branches Månsson &amp; Jarnemo, 2013; Anderson et al., 1985; Gill, 1992a Trunk spines Lefebvre et al., 2022 Nutritional Attractive Crude protein Shimada &amp; Moriya, 2018; Hansson, 1994; Heroldová et al., 2009 Na Au et al., 2017; Snyder, 1992; Stephens et al., 2006 Ca Stephens et al., 2006; Randveer &amp; Heikkilä, 1996 P Randveer &amp; Heikkilä, 1996 K Randveer &amp; Heikkilä, 1996; Stephens et al., 2006 Total non-structural carbohydrate Snyder, 1992; Tamura &amp; Ohara, 2005 Soluble sugar Kurek et al., 2019; Page et al., 2013 Water Ciani et al., 2001; Wigley et al., 2019 Sap flow Kenward &amp; Parish, 1986; Beeson, 1987; Gill, 1992b Deterrent Terpene Bucyanayandi et al., 1990; Snyder, 1992 Total phenol Shimada &amp; Moriya, 2018 Hydrolysable tannins Whitten &amp; Whitten, 1987 Crude fibre Hansson, 1994; Heroldová et al., 2009 Fe, Hg Snyder, 1992</p>
+<h3>Mammal characteristics Dexterity</h3>
+<p>Ability to separate outer from inner bark Ando et al., 2004; van Rooyen &amp; du Toit, 1993; Jiang et al., 2005; Rogers et al., 1994 (a) Physical determinants influencing bark feeder preferences</p>
+<p>The ability of animals to access inner bark hinges on both animal and tree morphologies. Outer bark characteristics-including thickness, hardness, roughness, and ease of detachment-may affect tree selection by influencing the animal ability to break the outer bark barrier and reach the inner bark (Ando, Yokota &amp; Shibata, 2003; Jiang et al., 2005; Kuiters, van der Sluijs &amp; Wytema, 2006; Månsson &amp; Jarnemo, 2013; Klich, 2017). Trees possessing thick, hard, rough, or tightly adherent bark might be debarked less frequently, whereas those with thinner, softer, or easily detached bark might be more vulnerable, depending on the animal&#x27;s dexterity (Gill, 1992a, b; Whitten &amp; Whitten, 1987). For instance, porcupines prefer large trees with thick outer bark because they can efficiently separate and discard the outer bark to consume the more digestible thick inner layers (van Rooyen &amp; du Toit, 1993). Together, these observations suggest that animals may select particular tree species and size or age classes partly according to how easily the inner bark can be accessed and how much can be obtained for a given handling effort.</p>
+<p>Tree architectural traits may also influence accessibility to bark. Fluted stems, as seen in species such as Balanites maughamii, protect up to 70% of bark surfaces from large herbivores (Williams, Balkwill &amp; Witkowski, 2007). The difficulty to access trunk areas from trees due to their shape may partly explain the survival of heavily debarked large Ceiba pentandra trees reported utilized by chimpanzees in Ivory Coast (Lapuente et al., 2020). Additional structural attributes, such as branching architecture, stem multiplicity, and trunk spines may also further deter accessibility (Anderson et al., 1985; Gill, 1992a; Månsson &amp; Jarnemo, 2013; O&#x27;Connor, Goodman &amp; Clegg, 2007; Lefebvre, Charles-Dominique &amp; Tomlinson, 2022). These structural attributes can be interpreted as physical barriers that alter the costs and feasibility of bark feeding by either decreasing access to inner bark or increasing the time and difficulty required to extract the resource. For example, dense branching or long spines may reduce an animal&#x27;s ability to position its head, mouth, tusks, or forelimbs close to the trunk. Small conical trunk spines or thick outer bark may reduce the ability of mammals to insert their teeth and reach the inner bark. The effect of trunk spines on bark feeders still requires experimental testing (Lefebvre et al., 2022), but observational evidence suggests that hard conical trunk spines, such as those produced at the base of the trunk by Bombax ceiba, may deter well-known specialized bark feeders such as Hystrix indica (Greaves &amp; Khan, 1978). Similarly, low bark detachability, or strong adhesion to the trunk, may reduce the amount of edible tissue that can be removed during a single feeding event. For example, Klich (2017) showed that selective bark stripping by Polish primitive horses was related to bark detachability, with the relative force required to detach bark influencing the selection of different tree species. However, the defensive value of these traits should depend on the morphology and behaviour of the bark feeder. Traits that deter gnawing mammals, for instance, may not deter large herbivores capable of breaking or peeling bark with tusks, incisors, trunks, or strong forelimbs. Although many structural traits may also have other functions, such as protection against fire or insect damage, they may nevertheless reduce losses to mammalian bark feeders and could therefore contribute to the evolutionary interplay between mammalian feeding strategies and plant structural defences.</p>
+<h3>(b) Nutritional needs influencing bark feeder preferences</h3>
+<p>In addition to physical accessibility, the nutritional payoff of bark consumption likely plays a key role in tree selection. Animals may target specific trees based on a complex interplay between attractive nutrients-such as non-structural carbohydrates (sugars and starches), proteins, minerals, and moisture-and deterrent secondary metabolites, including phenolics, terpenoids, and alkaloids, as well as their own physiological capacity to cope with these compounds (Tab 1). The quantity of edible bark available may also partly influence these choices (Kenward &amp; Parish, 1986; Whitten &amp; Whitten, 1987; Wigley et al., 2019; Gill, 1992b), especially when alternative forages become scarce.</p>
+<p>While folivory is strongly shaped by plant secondary compounds-affecting taste, nutrient availability, and animal health (Robbins et al., 1987; Bryant et al., 1991; Dearing, Foley &amp; McLean, 2005; Iason, 2005)-their role in bark feeding remains less clear. Bark is often rich in tannins, phenolics, and terpenoids, which typically deter herbivores. Indeed, some studies have reported negative correlations between bark feeding and levels of phenols, hydrolysable tannins, or monoterpenes (Whitten &amp; Whitten, 1987; Bucyanayandi, Bergeron &amp; Menard, 1990; Shimada &amp; Moriya, 2018).</p>
+<p>Nevertheless, their effect should be considered together with the detoxification strategies that mammals possess. Some species secrete tannin-binding salivary proteins that precipitate tannins in the mouth, preventing them from interfering with digestion or binding dietary proteins (Hagerman &amp; Robbins, 1993). Others host gut microbes capable of degrading phenolics and tannins (McSweeney et al., 2001), or employ behavioural tactics such as discarding tannin-rich outer bark (van Rooyen &amp; du Toit, 1993).</p>
+<p>These biochemical, microbial, and behavioural defences allow mammals to tolerate chemically defended tissues while minimizing anti-nutritional costs.</p>
+<p>While outer bark has high concentrations of secondary compounds that reduce digestibility, inner bark offers various nutritional benefits. Non-structural carbohydrates (NSCs)-vital for plant growth, defence, and energy storage (Hartmann &amp; Trumbore, 2016)-are abundant in inner bark. For instance, trees in seasonally deciduous tropical forest showed the highest total NSC concentrations in the inner bark, as high as 417.2 mg/g dry mass, while mean NSC concentration was highest in savanna compared to seasonally deciduous tropical forest and tropical rainforest (Rosell et al., 2021). Several studies suggest that mammals favour bark rich in sugars (Snyder, 1992; Faber, 1996), though it has been argued that sap volume may be more relevant than sugar concentration (Kenward &amp; Parish, 1986; Page et al., 2013). Moreover, bark sugar levels often increase after mechanical damage (Saint-Andrieux et al., 2009), potentially partly explaining why previously debarked trees are preferentially targeted (Vospernik, 2006). Advances in analytical techniques, such as near-infrared reflectance (NIR) spectroscopy, may also improve future NSC quantification and improve comparability across studies (Li et al., 2022).</p>
+<p>Bark may also provide protein, though typically at lower levels than foliage and possibly less accessible due to the associated higher condensed tannins content that limit absorption. Proteins can accumulate in the phloem and parenchyma during late summer and autumn, and are later remobilized for spring growth (Wetzel, Demmers &amp; Greenwood, 1989). Despite the high tannin content found in bark, these reserves may provide an advantage during food shortages. For example, meadow voles were able to maintain their body mass while feeding on red oak (Quercus rubra) bark, rich in both tannins and protein (Bergeron, 1996), likely due to salivary proteins or gut microbes (Shimada, 2006; Dai et al., 2014). Likewise, goats fed pine bark diets exhibited reduced ruminal protein degradation, increased amino acid flow to the small intestine, and improved growth and feed efficiency (Min et al., 2012). Some field studies also report correlations between bark protein content and tree selection (Hansson, 1994; Heroldová et al., 2009; Shimada &amp; Moriya, 2018), though findings are inconsistent.</p>
+<p>Minerals and moisture may further influence bark selection. Koalas and ringtail possums appear to target trees rich in calcium, sodium, or potassium (Stephens, Salas &amp; Dierenfeld, 2006; Au et al., 2017). However, mineral-driven bark selection is not always supported by physiological evidence. For example, deer showed no apparent mineral benefits from bark consumption when preferred foods were available (Ando et al., 2005). Similarly, the hypothesis that bark is consumed for calcium was not supported by a study showing that squirrels appear unable to assimilate the calcium stored in bark, because it occurs mainly in the form of calcium oxalate (Nichols et al., 2018). Water content may also drive bark feeding, especially in arid environments: elephants prefer bark with high moisture levels (Wigley et al., 2019), and Moroccan macaques have been reported debarking trees to access water (Ciani et al., 2001).</p>
+<p>While several studies have examined tree selection during debarking, evidence that this is linked to nutritional availability differences among tree species remains unresolved. This may partly reflect the need to consider methodological approaches in a more integrative and comparative way. Tree selection and bark function may vary across animal species and ecological contexts, highlighting the need for standardized approaches that allow comparisons across studies. On the plant side, this requires standardized assays that quantify nutrients, secondary metabolites, plant physical traits, and environmental context, thereby helping to link selection with function. On the animal side, it requires identifying the mammal&#x27;s manipulative strategy, since some animals can discard the highly unpalatable outer bark, as well as its physiological strategy, including gut type and dietary guild. Deterrents should therefore be interpreted relative to each species&#x27; detoxification capacity, including tannin-binding sali-vary proteins, gut microbial communities, and gut passage time, rather than in isolation.</p>
+<p>These two-sided characterizations are important because they determine an animal&#x27;s ability to extract energy from plant tissues. This ability is not determined only by the absolute amount of any single compound, but also by interactions among compounds and by the animal&#x27;s capacity to deal with deterrent plant parts. For instance, non-structural carbohydrates can reduce tannin-induced precipitation of salivary proteins and thereby diminish the anti-nutritional effects of tannins (Soares, Mateus &amp; De Freitas, 2012). Similarly, tannin-binding proteins, such as proline-rich proteins, can shield dietary protein from complexation (Hagerman &amp; Robbins, 1993), and in some ruminants, condensed tannins may even improve protein digestibility by reshaping rumen microbial communities (Min et al., 2012). High-throughput profiling, such as near-infrared spectroscopy and metabolomics, together with a multidimensional framework that evaluates nutritional and deterrent compounds simultaneously, would make such comparisons more tractable and transferable across systems. This integrative approach should help clarify why mammals feed on bark, predict which trees and tissues are selected, and connect feeding behaviour to its ecological and evolutionary consequences for woody plants and vegetation structure.</p>
+<h3>IV. Influence of bark feeding on trees and vegetation</h3>
+<p>(1) Effects of bark feeding on individual plants Bark feeding by mammals directly compromises the vascular integrity of woody plants and can be fatal to trees. Unlike foliar herbivory-which typically reduces photosynthesis or growth without causing immediate mortality (Grubb, 1992)-debarking affects the main stem or trunk, disrupting the phloem that transports carbohydrates from the canopy to the roots. This interruption impairs root metabolism and resource allocation, suppresses growth, reduces reproductive output, alters foliar chemistry and defence production, and may ultimately result in tree death (Noel, 1970; Scogings &amp; Macanda, 2005). Ring debarking, involving the complete removal of bark and cambium around the trunk, usually leads to mortality by fully severing vascular connections (Noel, 1970). However, even partial bark loss can be lethal (Akashi &amp; Nakashizuka, 1999), particularly in young trees. Effect of debarking is therefore different from foliar browsing, which rarely kills mature trees unless canopy leaves are reachable, and damages are both severe and repeated.</p>
+<p>Tree vulnerability to debarking is shaped by a complex set of interacting factors that influence both exposure to damage and recovery capacity. Some individuals may survive for years following complete ring debarking (Noel, 1970), suggesting variation in resilience strategies across species and life stages. Some trees can regenerate bark tissue, compartmentalize wounds, or resprout from the base, reducing physiological stress and improving survival chances. However, these responses are highly context dependent. Environmental stressors such as drought, insect outbreaks, nutrient limitations, and fire can severely limit regenerative capacity. Fire is particularly damaging to debarked trees, as exposed tissues increase flammability and reduce thermal protection (Yeaton, 1988; Vanak et al., 2012).</p>
+<p>Two primary axes-likelihood of damage (covered in the previous section) and resilience following injury-may be governed by species-specific traits, tree size and age, herbivore behaviour and body size, and prevailing environmental conditions.</p>
+<p>Small-diameter trees are generally more vulnerable, due to their thinner bark and reduced structural defences, which make them easier to ringbark and more prone to rapid mortality (Yokoyama et al., 2001). In contrast, larger trees are less likely to be fully debarked in a single event and can harbour more structural defences, but they may accumulate damage over time, especially where herbivore pressure is sustained.</p>
+<p>Moreover, trees already debarked are more likely to be revisited after initial damage (Akashi &amp; Nakashizuka, 1999; Vospernik, 2006; Månsson &amp; Jarnemo, 2013; Nagaike, 2020), possibly due to increased NSC concentrations in the phloem following injury (Vospernik, 2006; Saint-Andrieux et al., 2009).</p>
+<p>In summary, tree responses to debarking depend not only on species traits and ontogenetic stage but also on damage extent and frequency, physiological resilience, and broader environmental conditions. Understanding this interplay is critical for predicting tree mortality risk and evaluating how bark feeding shapes vegetation structure and ecosystem dynamics over time.</p>
+<p>(2) Broader impacts on vegetation dynamics and ecosystems Bark feeding affects not only individual tree physiology but also broader vegetation dynamics by influencing tree survival, recruitment, and interspecific competition.</p>
+<p>Mortality induced by debarking can change plant communities by altering species composition and creating canopy gaps.</p>
+<p>The influence of bark feeding on vegetation dynamics depends strongly on both temporal and spatial scales. At short temporal scales, severe debarking can kill individual trees rapidly, especially when stems are small and completely ring-barked (Akashi &amp; Nakashizuka, 1999; Yokoyama et al., 2001). At longer temporal scales, repeated seasonal bark feeding may gradually suppress recruitment, accumulate damage on surviving trees, and shift age structure or canopy composition (Miquelle &amp; Van Ballenberghe, 1989; Mountford, 1997; Akashi &amp; Nakashizuka, 1999; Yokoyama et al., 2001). Bark feeding can also occur as episodic pulses (Khan et al., 1994; Jiang et al., 2005; Verheyden et al., 2006; Candaele et al., 2021), such as during droughts or snowy winters, producing sudden mortality events rather than continuous annual pressure.</p>
+<p>Spatially, these effects may differ according to mammalian social structure and movement behaviour. Solitary or less social herbivores may affect vegetation more locally and relatively homogeneously, whereas social herbivores may generate more patchy impacts through aggregation and repeated use of particular areas of the landscape. For example, baobab damage by elephants was found to increase closer to perennial water sources, and lower baobab density and basal area near water were interpreted as consistent with elephant-induced disturbance (Ndoro et al., 2016). These spatial and temporal patterns are likely further shaped by the bark-feeding regime, such as whether feeding is regular, seasonal, or episodic, as well as by herbivore movement behaviour, aggregation around limiting resources, population density, and the seasonality of bark feeding. However, direct comparisons among bark-feeding mammals with different social and spatial behaviours remain scarce.</p>
+<p>The direction and magnitude of such changes depend on herbivore selectivity and the traits and composition of local plant communities (Akashi &amp; Terazawa, 2005; Verheyden et al., 2006; Kiffner et al., 2008; Ligot et al., 2013; Iijima &amp; Nagaike, 2015; Candaele et al., 2021). In temperate forests, selective bark feeding by large herbivores such as moose and deer can reduce tree diversity by repeatedly targeting preferred species (Miquelle &amp; Van Ballenberghe, 1989). Conversely, in Canadian hemlock forests, porcupine activity has increased woody species richness by creating regeneration opportunities for subordinate species following the death of dominants leading to a mixed forest (Woods &amp; Zeglen, 2003). The preference of small bark feeders like squirrels can even result in species composition shifts over decades (Mountford, 1997).</p>
+<p>Tree size preferences further shape these ecological effects. Bark feeders often disproportionately impact saplings, which are more likely to be fully girdled in a single event due to their thin bark and limited reserves. High sapling mortality can suppress regeneration, skew age structures, and eventually lead to canopy loss, increased light availability, and community turnover (Yokoyama et al., 2001). Larger trees, while less vulnerable to single debarking events, can still succumb to cumulative damage over time, contributing to changes in canopy structure (Akashi &amp; Nakashizuka, 1999). This capacity to cause mortality in mature canopy trees sets bark feeding apart from most other plant-animal interactions.</p>
+<p>For example, in a cool-temperate mixed forest in Japan, Akashi &amp; Nakashizuka (1999) showed that intensive bark stripping by sika deer affected forest dynamics through both recruitment failure and mortality of established trees. Small Abies homolepis stems were often completely girdled in a single event and died soon after, whereas larger stems accumulated bark damage gradually and died only when girdling became complete; trees larger than 20 cm DBH were also girdled and killed. Over 15 years, the density of small trees declined, and recruitment eventually ceased, while mortality of bark-stripped species increased, especially during the final five years of monitoring. Thus, bark feeding can contribute to canopy opening not only by preventing sapling replacement, but also by causing cumulative mortality of larger trees, thereby accelerating gap formation and potentially shifting mixed forest towards more open vegetation.</p>
+<p>These effects are often compounded when bark feeding interacts with other stressors, amplifying its ecological impact. Open wounds provide entry points for fungal pathogens (Vasiliauskas, 1998; Čermák et al., 2004; Arhipova et al., 2015; Burneviča et al., 2016; Cukor et al., 2019a, b; Kranjec Orlović et al., 2024) and insects (Tanaka &amp; Nakamura, 2015; Wigley et al., 2019), and increase susceptibility to windthrow (Shibata &amp; Torazawa, 2008). Damage to the cambial and vascular tissues can exacerbate drought sensitivity, while bark removal also raises tree vulnerability to fire (Yeaton, 1988; Helm et al., 2011; Vanak et al., 2012; Wigley et al., 2019). In fireprone systems such as savannas and woodlands, repeated burning after debarking may prevent tree maturation and favour a persistent mosaic of grasslands and scattered woody patches (Yeaton, 1988; Vanak et al., 2012).</p>
+<p>Together, these dynamics highlight the dual role of bark feeding-as both a selective filter shaping species composition and a disturbance agent restructuring vegetation. Depending on context, bark feeding can promote either homogenization or diversification of plant communities, while influencing vegetation structure. However, its effects in high-diversity, closed-canopy systems-such as tropical forests or ecotonal mosaics-remain largely unexplored. This represents a critical gap in ecological understanding. Clarifying the broader consequences of bark feeding might be essential for understanding long-term vegetation establishment, especially in ecosystems with high mammal diversity and under climatic stress.</p>
+<p>(3) Mammal bark feeding in past ecosystems</p>
+<p>Although contemporary bark-feeding mammals can still have marked local effects on vegetation succession, tree diversity, abundance and canopy structure (Miquelle &amp; Van Ballenberghe, 1989; Mountford, 1997; Akashi &amp; Nakashizuka, 1999; Yokoyama et al., 2001), modern herbivore assemblages represent a strongly defaunated subset of the large-mammal communities that characterized many terrestrial ecosystems before the late-Quaternary extinctions and subsequent historical declines (Malhi et al., 2016; Galetti et al., 2018; Svenning et al., 2024). Before these losses, richer and functionally broader assemblages of large-bodied browsers and mixed feeders-including nonruminant megaherbivores-occurred across most continents (Svenning et al., 2024; Pringle, 2020). These animals influenced woody-plant recruitment, nutrient cycling, seed dispersal, fire regimes and the maintenance of open or heterogeneous vegetation (Owen-Smith, 1987; Bakker et al., 2016; Malhi et al., 2016; Trepel et al., 2024). Yet their effects on vegetation are usually interpreted primarily through grazing, folivory, and the browsing of shoots and saplings, whereas bark feeding has received comparatively little attention. The greater taxonomic and functional diversity of large herbivores in past faunas, together with the diversity patterns collected in this review as well as the modern evidence that debarking can cause tree mortality and alter vegetation composition and structure, therefore provides a strong basis for the hypothesis that bark feeding was formerly a more widespread and influential component of woody-plant herbivory, with consequences for plant evolution, community composition, vegetation dynamics and structural heterogeneity.</p>
+<p>Before global defaunation, many ecosystems supported a broader array of large herbivores, including numerous browsers, non-ruminants and megaherbivores.</p>
+<p>Many of these animals possessed the body size, digestive physiology and dietary flexibility required to process fibrous and comparatively low-quality forage, making the occasional exploitation of bark physiologically plausible. Dental mesowear and microwear analyses, for instance, support the long-held view that chalicotheres-which were widely distributed during the late Miocene-as well as gomphotheres such as Platybelodon grangeri were primarily browsers and may have included bark in their diets (Semprebon, Sise &amp; Coombs, 2011 , Semprebon et al., 2016; Wood &amp; Ridgwell, 2015). Chalicotheres included large European species such as Anisodon grande, which reached several hundred kilograms and may have exploited bark (Coombs &amp; Göhlich, 2020).</p>
+<p>The composition of Pliocene African mammal communities further illustrates how strongly past herbivore assemblages differed from those observed today. Around four million years ago in Kenya, for example, the diversity of mammal species exceeding 1,000 kg was approximately three times greater than at present, and megaherbivores were predominantly non-ruminants-the inverse of the modern pattern (Pringle, 2020). Given that the diversity patterns identified in this review show a higher prevalence of bark feeding among large-bodied mammals and woody-plant feeders, such communities probably contained a larger and more functionally diverse pool of potential bark feeders. This does not demonstrate that all extinct browsers regularly consumed bark, but it suggests that the behaviour may have been more widespread and ecologically important in past ecosystems.</p>
+<p>High megafaunal diversity persisted across continents into the late Quaternary, including elephantids, gomphotheres, mastodons, stegodonts, rhinocerotids and other large browsing or mixed-feeding taxa. Bark feeding may therefore have remained an ecologically relevant process across broad geographical areas until relatively recently.</p>
+<p>Among extant species, elephants provide the clearest evidence of the vegetation consequences that this behaviour can generate when applied by particularly large mammals: selective debarking can increase tree mortality, alter woody-plant abundance and modify vegetation structure (Ihwagi et al., 2009). When proboscideans were widespread across Afro-Eurasia and the Americas, comparable effects may have occurred over much larger geographical areas. Other recently extinct megaherbivores, including browsing ground sloths such as Megatherium in South America (Boscaini et al., 2025), may also have incorporated bark into their diets. Collectively, these species probably exerted stronger and more varied pressures on woody vegetation than those observed today, marking a recent and profound shift in mammal-vegetation interactions and a likely reduction in bark feeding as an ecological function.</p>
+<p>Although bark-feeding megaherbivores were likely to have exerted substantial effects on vegetation, smaller mammals may also have contributed to vegetation dynamics and plant evolution through bark feeding. Unlike foliar herbivory, whose effects generally increase with the quantity of photosynthetic tissue removed, bark feeding can severely damage or kill a tree through the removal of relatively little biomass.</p>
+<p>Circumferential bark removal can girdle a stem, meaning that even small-bodied mammals, particularly rodents, can cause substantial mortality among saplings and small trees, as is still observed in contemporary ecosystems. Rodents were already taxonomically and ecologically diverse in past ecosystems, having undergone repeated evolutionary radiations and occupied a wide range of dietary and ecological niches (Fabre et al., 2012). Some past faunas also contained extinct rodent lineages and body-size classes with no direct contemporary equivalents, particularly among South American caviomorphs (Vucetich et al., 2015). Bark feeding may consequently have represented a low-biomass but high-impact form of herbivory operating across a broad range of mammalian body sizes, allowing even occasional or seasonal consumption to influence tree survival and vegetation dynamics.</p>
+<p>These effects were probably especially pronounced in seasonal environments because bark frequently functions as a fallback resource during periods of food scarcity. Past bark-feeding pressure may therefore have combined a persistent background effect produced by regular bark feeders with intense, intermittent pulses during seasonal or episodic resource bottlenecks. In the richer herbivore assemblages of the past, synchronised dietary shifts towards bark could have produced concentrated episodes of stem damage involving mammals of different body sizes and affecting both young and mature trees. Such damage may also have been spatially concentrated around specific areas, such as remaining water sources, seasonal refuges and other areas where mammals aggregated during periods of scarcity.</p>
+<p>The resulting effects could have been amplified by secondary stressors such as fire, insects and pathogens. By increasing tree mortality, creating canopy gaps and delaying woody recovery, bark feeding may have contributed to the maintenance of open or semi-open habitats, including savannas, woodlands and forest-grassland mosaics. Its historical influence was therefore probably strongest where several conditions coincided: pronounced climatic seasonality, prolonged or intense periods of food scarcity, high mammal abundance or diversity, spatial aggregation around limiting resources and recurrent disturbances such as fire. These environments may consequently retain particularly strong ecological and evolutionary signatures of past interactions with bark-feeding mammals.</p>
+<p>Over evolutionary timescales, the persistent interaction between woody plants and megafauna likely imposed selective pressures favouring structural defences (e.g., thick bark or fluted trunks, trunk spines) and regeneration strategies such as bark healing or basal resprouting. Recognizing the historical role of bark feeding provides a valuable perspective for understanding long-term vegetation patterns, community assembly processes, and the evolution of plant defences. It also offers insight into future ecosystem trajectories under conservation and rewilding strategies. Reintroducing large herbivores may help restore lost ecological processes-including bark feedingthat once maintained landscape heterogeneity. Anticipating how these pressures will interact with modern vegetation and climate conditions is essential for guiding biodiversity and ecosystem management into the future.</p>
+<h3>V Conclusions and perspectives</h3>
+<p>This review highlights bark feeding as a widespread but underappreciated mammalian behaviour with significant ecological and evolutionary implications. Despite its rarity in global trait databases and its marginal treatment in conservation and animal/vegetation studies, the evidence synthesized here suggests that bark feeding should be more fully integrated into ecological theory and management frameworks.</p>
+<p>We identify five central insights from the available literature: 1.</p>
+<p>Bark feeding is widespread among medium-to large-bodied mammalian herbivores across multiple taxonomic groups and biogeographic regions.</p>
+<p>2. It serves as a critical fallback resource, supporting herbivore survival during resource-scarce seasons, likely affecting individual fitness and potentially population dynamics.</p>
+<p>3. The behaviour can cause lethal damage to both small and large trees, influencing regeneration patterns, altering canopy structure, and contributing to shifts in vegetation composition and landscape openness.</p>
+<p>4. Bark feeding is associated with distinctive plant traits, including bark characteristics and trunk morphology, suggesting a role as a selective pressure in plant evolution. 5. Historically, bark feeding was likely a more prominent ecological force, especially during the pre-Anthropocene era of megafaunal abundance, when nonruminant species with broad dietary niches likely exerted stronger barkfeeding pressure.</p>
+<p>These findings point to bark feeding as an under-recognized driver of both animal and plant strategies. Expanding our understanding of this interaction could reshape our interpretations of vegetation dynamics, particularly in systems where herbivory, fire, and climate intersect, as well as how survival strategies could affect mammal adaptation/resilience, speciation, and community composition.</p>
+<p>We propose several priorities for future research. First, bark feeding should be systematically recorded in mammal dietary databases, including its seasonality, frequency, and the tree species targeted. Second, trait-based approaches linking mammalian morphology, digestive physiology, and foraging strategy with bark-feeding behaviour could reveal broader ecological rules. Similarly, comparative analyses of bark chemistry and structure across ecosystems would help explain tree-level vulnerability and patterns of selection. Third, bark feeding should be explicitly modelled in reconstructions of historical vegetation dynamics and scenarios of ecosystem rewilding. As conservation efforts increasingly focus on restoring trophic interactions, bark feeding may represent a missing component of herbivory regimes that once shaped the openness and turnover of woodlands and savannas. Integrating this behaviour into assessments of ecosystem resilience could improve predictions of vegetation response to megafaunal reintroduction or defaunation reversal.</p>
+<p>Moreover, the fallback resource framework provides an important lens for understanding how mammals buffer themselves against seasonal or stochastic resource shortages (Illius &amp; O&#x27;Connor, 1999; Marshall et al., 2009). Although bark typically contributes little to annual dietary biomass for most mammals, its availability during critical bottlenecks may disproportionately influence fitness. As climate change and ecosystem fragmentation may intensify the frequency and severity of food stress events, understanding the role of fallback behaviours-such as bark feeding-will be essential for anticipating herbivore vulnerability and adaptive capacity.</p>
+<p>Finally, debarking intensity may serve as an ecological indicator of both herbivore stress and habitat condition. High rates of bark feeding may signal insufficient availability of primary resources, while shifts in bark-feeding patterns could flag changes in herbivore density, health, or vegetation composition. Monitoring this behaviour could thus offer a practical tool for evaluating thresholds of herbivore pressure, forest regeneration potential, and ecosystem stability under novel environmental regimes.</p>
+<p>In sum, bark feeding represents a complex but ecologically meaningful interaction that bridges herbivore foraging ecology, plant defence evolution, and long-term vegetation dynamics. Its integration into ecological monitoring, historical interpretation, and conservation planning holds significant potential for advancing our understanding of herbivory in a changing world.</p>
+<h3>References</h3>
+<p>Akashi, N. &amp; Nakashizuka, T. (1999). Effects of bark-stripping by sika deer (Cervus nippon) on population dynamics of a mixed forest in Japan. Forest Ecology and Management 113, 75-82. https://doi.org/10.1016/S0378-1127(98)00415-0</p>
+<p>Akashi, N. &amp; Terazawa, K. (2005). Bark stripping damage to conifer plantations in relation to the abundance of sika deer in Hokkaido, Japan. Forest Ecology and Management 208, 77-83. https://doi.org/10.1016/j.foreco.2004.10.073</p>
+<p>Akram, F., Ilyas, O. &amp; Haleem, A. (2017). Food and feeding habits of Indian crested porcu- pine in Pench Tiger Reserve, Madhya Pradesh, India. Ambient Science 4, 62-66. https://doi.org/10.21276/ambi.2017.04.1.ra02</p>
+<p>Anderson, G. W., Hawke, M. &amp; Moore, R. W. (1985). Pine needle consumption and bark stripping by sheep grazing annual pastures in young stands of widely spaced Pinus radiata and P. pinaster. Agroforestry Systems 3, 37-45. https://doi.org/10.1007/BF00045737</p>
+<p>Ando, M., Yokota, H.-O. &amp; Shibata, E. (2003). Bark stripping preference of sika deer, Cervus nippon, in terms of bark chemical contents. Forest Ecology and Management 177, 323-331. https://doi.org/10.1016/S0378-1127(02)00336-5</p>
+<p>Ando, M., Yokota, H. &amp; Shibata, E. (2004). Why do sika deer, Cervus nippon, debark trees in summer on Mt. Ohdaigahara, central Japan? Mammal Study 29, 73-83. https://doi.org/10.3106/mammalstudy.29.73</p>
+<p>Ando, M., Kondo, M., Yokota, H. &amp; Shibata, E. (2005). Effects of bark on in vitro digestibil- ity and blood plasma profiles in sika deer, Cervus nippon, on summer. Mammal Study 30, 93-100. https://doi.org/10.3106/1348-6160(2005)30[93:EOBOIV]2.0.CO;</p>
+<p>Arhipova, N., Jansons, A., Zaluma, A., Gaitnieks, T. &amp; Vasaitis, R. (2015). Bark stripping of Pinus contorta caused by moose and deer: Wounding patterns, discoloration of wood, and associated fungi. Canadian Journal of Forest Research 45, 1434-1438. https://doi.org/10.1139/cjfr-2015-0119</p>
+<p>Au, J., Youngentob, K. N., Clark, R. G., Phillips, R. &amp; Foley, W. J. (2017). Bark chewing re- veals a nutrient limitation of leaves for a specialist folivore. Journal of Mammalogy 98, 1185-1192. https://doi.org/10.1093/jmammal/gyx045</p>
+<p>Bai, B., Wang, Y.-Q. &amp; Meng, J. (2018). The divergence and dispersal of early perissodactyls as evidenced by early Eocene equids from Asia. Communications Biology 1, 115. https://doi.org/10.1038/s42003-018-0116-5</p>
+<p>Bakker, E. S., Gill, J. L., Johnson, C. N., Vera, F. W. M., Sandom, C. J., Asner, G. P. &amp; Sven- ning, J.-C. (2016). Combining paleo-data and modern exclosure experiments to assess the impact of megafauna extinctions on woody vegetation. Proceedings of the Na- tional Academy of Sciences 113, 847-855. https://doi.org/10.1073/pnas.1502545112</p>
+<p>Baxter, R. &amp; Hansson, L. (2001). Bark consumption by small rodents in the northern and southern hemispheres. Mammal Review 31, 47-59. https://doi.org/10.1046/j.1365-2907.2001.00078.x</p>
+<p>Beeson, M. (1987). The origins of bark-stripping by blue monkeys (Cercopithecus mitis): Im- plications for management. Zoological Journal of the Linnean Society 91, 265-291. https://doi.org/10.1111/j.1096-3642.1987.tb01511.x</p>
+<p>Bergeron, J.-M. (1996). The use of seedling bark by voles sustained by high proteinic content of food. Annales Zoologici Fennici 33, 259-266.</p>
+<p>Bodmer, R. &amp; Ward, D. (2006). Frugivory in large mammalian herbivores. In Large Herbi- vore Ecology, Ecosystem Dynamics and Conservation (eds K. Danell, R. Bergström, P. Duncan and J. Pastor), pp. 232-260. Cambridge University Press, Cambridge. https://doi.org/10.1017/CBO9780511617461.010</p>
+<p>Boscaini, A., Casali, D. M., Toledo, N., Cantalapiedra, J. L., Bargo, M. S., De Iuliis, G., Gaudin, T. J., Langer, M. C., Narducci, R., Pujos, F., Soto, E. M., Vizcaíno, S. F. &amp; Soto, I. M. (2025). The emergence and demise of giant sloths. Science 388, 864-868. https://doi.org/10.1126/science.adu0704</p>
+<p>Bryant, J. P., Provenza, F. D., Pastor, J., Reichardt, P. B., Clausen, T. P. &amp; Du Toit, J. T. (1991). Interactions between woody plants and browsing mammals mediated by sec- ondary metabolites. Annual Review of Ecology and Systematics 22, 431-446. https://doi.org/10.1146/annurev.es.22.110191.002243</p>
+<p>Bucyanayandi, J.-D., Bergeron, J.-M. &amp; Menard, H. (1990). Preference of meadow voles (Mi- crotus pennsylvanicus) for conifer seedlings: Chemical components and nutritional quality of bark of damaged and undamaged trees. Journal of Chemical Ecology 16, 2569-2579. https://doi.org/10.1007/BF01017479</p>
+<p>Burneviča, N., Jansons, Ā., Zaļuma, A., Kļaviņa, D., Jansons, J. &amp; Gaitnieks, T. (2016). Fungi inhabiting bark stripping wounds made by large game on stems of Picea abies (L.) Karst. In Latvia. Baltic Forestry 22, 2-7.</p>
+<p>Campbell-Smith, G., Campbell-Smith, M., Singleton, I. &amp; Linkie, M. (2011). Raiders of the lost bark: orangutan foraging strategies in a degraded landscape. PLoS ONE 6, e20962. https://doi.org/10.1371/journal.pone.0020962</p>
+<p>Cantalapiedra, J. L., Sanisidro, Ó., Zhang, H., Alberdi, M. T., Prado, J. L., Blanco, F. &amp; Saari- nen, J. (2021). The rise and fall of proboscidean ecological diversity. Nature Ecology &amp; Evolution 5, 1266-1272. https://doi.org/10.1038/s41559-021-01498-w</p>
+<p>Candaele, R., Lejeune, P., Licoppe, A., Malengreaux, C., Brostaux, Y., Morelle, K. &amp; Latte, N. (2021). Mitigation of bark stripping on spruce: The need for red deer population control. European Journal of Forest Research 140, 227-240. https://doi.org/10.1007/s10342-020-01326-z</p>
+<p>Čermák, P., Jankovský, L., Lička, D., Beránek, J. &amp; Glogar, J. (2004). Damage to spruce stands by deer barking and subsequent rots in Forest Range Proklest, the Křtiny Train- ing Forest Enterprise &quot;Masaryk Forest&quot; (the Drahany Upland). Acta Universitatis Agriculturae et Silviculturae Mendelianae Brunensis 52, 165-174. https://doi.org/10.11118/actaun200452020165</p>
+<p>Ciani, A. C., Martinoli, L., Capiluppi, C., Arahou, M. &amp; Mouna, M. (2001). Effects of water availability and habitat quality on bark-stripping behavior in Barbary macaques. Con- servation Biology 15, 259-265. https://doi.org/10.1111/j.1523-1739.2001.99019.x</p>
+<p>Constantino, P. J. &amp; Wright, B. W. (2009). The importance of fallback foods in primate ecolo- gy and evolution. American Journal of Physical Anthropology 140, 599-602. https://doi.org/10.1002/ajpa.20978</p>
+<p>Coombs, M. C. &amp; Göhlich, U. B. (2020). Anisodon (Perissodactyla, Chalicotheriinae) from the middle Miocene locality Gračanica (Bugojno Basin, Gornji Vakuf, Bosnia and Herzegovina). Palaeobiodiversity and Palaeoenvironments 100, 363-372. https://doi.org/10.1007/s12549-018-0357-9</p>
+<p>Cukor, J., Vacek, Z., Linda, R., Vacek, S., Marada, P., Šimůnek, V. &amp; Havránek, F. (2019a). Effects of bark stripping on timber production and structure of Norway spruce forests in relation to climatic factors. Forests 10, 320. https://doi.org/10.3390/f10040320</p>
+<p>Cukor, J., Vacek, Z., Linda, R., Sharma, R. P. &amp; Vacek, S. (2019b). Afforested farmland vs. forestland: Effects of bark stripping by Cervus elaphus and climate on production po- tential and structure of Picea abies forests. PLOS ONE 14, e0221082. https://doi.org/10.1371/journal.pone.0221082</p>
+<p>Dai, X., Zhang, B., Wu, X., Jiang, L., Zou, Z., Wang, A., Wei, W. &amp; Yang, S. (2014). Identifi- cation of tannin-degrading microorganisms in the gut of plateau pikas (Ochotona cur- zoniae) and root voles (Microtus oeconomus). Symbiosis 63, 1-9. https://doi.org/10.1007/s13199-014-0282-2</p>
+<p>Dearing, M. D., Foley, W. J. &amp; McLean, S. (2005). The influence of plant secondary metabo- lites on the nutritional ecology of herbivorous terrestrial vertebrates. Annual Review of Ecology, Evolution, and Systematics 36, 169-189. https://doi.org/10.1146/annurev.ecolsys.36.102003.152617</p>
+<p>Di Bitetti, M. S. (2019). Primates bark-stripping trees in forest plantations -A review. Forest Ecology and Management 449, 117482. https://doi.org/10.1016/j.foreco.2019.117482</p>
+<p>Faber, W. E. (1996). Bark stripping by moose on young Pinus sylvestris in south-central Swe- den. Scandinavian Journal of Forest Research 11, 300-306. https://doi.org/10.1080/02827589609382939</p>
+<p>Fabre, P.-H., Hautier, L., Dimitrov, D. &amp; Douzery, E. J. P. (2012). A glimpse on the pattern of rodent diversification: a phylogenetic approach. BMC Evolutionary Biology 12, 88. https://doi.org/10.1186/1471-2148-12-88</p>
+<p>Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A. &amp; Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecolo- gy 99, 2626-2626. https://doi.org/10.1002/ecy.2443</p>
+<p>Faurby, S., Pedersen, R. Ø., Davis, M., Schowanek, S. D., Jarvie, S., Antonelli, A. &amp; Sven- ning, J.-C. (2020). MegaPast2Future/PHYLACINE_1.2: PHYLACINE Version 1.2.1. Zenodo. https://doi.org/10.5281/ZENODO.3690867</p>
+<p>Freymann, E., Badihi, G., Hobaiter, C., Huffman, M. A., Muhumuza, G., Orbell, S., Sempeb- wa, D., Yikii, E. R., Zuberbühler, K. &amp; Carvalho, S. (2024). The adaptive role of bark in the diet of budongo chimpanzees (Pan troglodytes schweinfurthii). International Journal of Primatology 45, 1229-1263. https://doi.org/10.1007/s10764-024-00445-3</p>
+<p>Gainsbury, A. M., Tallowin, O. J. S. &amp; Meiri, S. (2018). An updated global data set for diet preferences in terrestrial mammals: Testing the validity of extrapolation. Mammal Re- view 48, 160-167. https://doi.org/10.1111/mam.12119</p>
+<p>Galetti, M., Moleón, M., Jordano, P., Pires, M.M., Guimarães, P.R., Jr., Pape, T., Nichols, E., Hansen, D., Olesen, J.M., Munk, M., de Mattos, J.S., Schweiger, A.H., Owen-Smith, N., Johnson, C.N., Marquis, R.J. &amp; Svenning, J.-C. (2018). Ecological and evolution- ary legacy of megafauna extinctions. Biological Reviews 93, 845-862. https://doi.org/10.1111/brv.12374</p>
+<p>Gill, R. M. A. (1992a). A review of damage by mammals in north temperate forests: 1. Deer. Forestry 65, 145-169. https://doi.org/10.1093/forestry/65.2.145</p>
+<p>Gill, R. M. A. (1992b). A review of damage by mammals in north temperate forests. 2. Small mammals. Forestry 65, 281-308. https://doi.org/10.1093/forestry/65.3.281</p>
+<p>Gill, R. M. A. (1992c). A review of damage by mammals in North Temperate Forests: 3. Im- pact on trees and forests. Forestry 65, 363-388. https://doi.org/10.1093/forestry/65.4.363-a</p>
+<p>Greaves, J. H. &amp; Khan, A. A. (1978). The status and control of porcupines, genus Hystrix as forest pests. The Commonwealth Forestry Review 57, 25-32.</p>
+<p>Grubb, P. J. (1992). Presidential address: A positive distrust in simplicity -lessons from plant defences and from competition among plants and among animals. The Journal of Ecology 80, 585-610. https://doi.org/10.2307/2260852</p>
+<p>Hagerman, A. E. &amp; Robbins, C. T. (1993). Specificity of tannin-binding salivary proteins rela- tive to diet selection by mammals. Canadian Journal of Zoology 71, 628-633. https://doi.org/10.1139/z93-085</p>
+<p>Hansson, L. (1994). Bark consumption by voles in relation to geographical origin of tree spe- cies. Scandinavian Journal of Forest Research 9, 288-296. https://doi.org/10.1080/02827589409382842</p>
+<p>Harrison, M. E. &amp; Marshall, A. J. (2011). Strategies for the use of fallback foods in apes. In- ternational Journal of Primatology 32, 531-565. https://doi.org/10.1007/s10764-010-9487-2</p>
+<p>Hartmann, H. &amp; Trumbore, S. (2016). Understanding the roles of nonstructural carbohydrates in forest trees -from what we can measure to what we want to know. New Phytolo- gist 211, 386-403. https://doi.org/10.1111/nph.13955</p>
+<p>Helm, C., Wilson, G., Midgley, J., Kruger, L. &amp; Witkowski, E. T. F. (2011). Investigating the vulnerability of an African savanna tree (Sclerocarya birrea ssp. caffra) to fire and herbivory. Austral Ecology 36, 964-973. https://doi.org/10.1111/j.1442-9993.2010.02232.x</p>
+<p>Heroldová, M., Jánová, E., Suchomel, J., Purchart, L. &amp; Homolka, M. (2009). Bark chemical analysis explains selective bark damage by rodents. Beskydy 2, 137-140.</p>
+<p>Iason, G. (2005). The role of plant secondary metabolites in mammalian herbivory: Ecologi- cal perspectives. Proceedings of the Nutrition Society 64, 123-131. https://doi.org/10.1079/PNS2004415</p>
+<p>Ihwagi, F. W., Vollrath, F., Chira, R. M., Douglas-Hamilton, I. &amp; Kironchi, G. (2009). The impact of elephants, Loxodonta africana, on woody vegetation through selective de- barking in Samburu and Buffalo Springs National Reserves, Kenya. African Journal of Ecology 48, 87-95. https://doi.org/10.1111/j.1365-2028.2009.01089.x</p>
+<p>Iijima, H. &amp; Nagaike, T. (2015). Susceptible conditions for debarking by deer in subalpine coniferous forests in central Japan. Forest Ecosystems 2, 33. https://doi.org/10.1186/s40663-015-0059-y</p>
+<p>Illius, A. W. &amp; O&#x27;Connor, T. G. (1999). On the relevance of nonequilibrium concepts to arid and semiarid grazing systems. Ecological Applications 9, 798-813. https://doi.org/10.1890/1051-0761(1999)009[0798:OTRONC]2.0.CO;</p>
+<p>IUCN. (2022). The IUCN Red List of Threatened Species. Version 2022-2. https://www.iucnredlist.org.</p>
+<p>Jiang, Z., Ueda, H., Kitahara, M. &amp; Imaki, H. (2005). Bark stripping by sika deer on veitch fir related to stand age, bark nutrition, and season in northern Mount Fuji district, central Japan. Journal of Forest Research 10, 359-365. https://doi.org/10.1007/s10310-005-0155-x Kenward, R. E. &amp; Parish, T. (1986). Bark-stripping by grey squirrels (Sciurus carolinensis). The Zoological Society of London 210, 473-481.</p>
+<p>Khan, J. A., Rodgers, W. A., Johnsingh, A. J. T. &amp; Mathur, P. K. (1994). Tree and shrub mor- tality and debarking by sambar Cervus unicolor (kerr) in Gir after a drought in Guja- rat, India. Biological Conservation 68, 149-154. https://doi.org/10.1016/0006-3207(94)90346-8</p>
+<p>Kiffner, C., Rössiger, E., Trisl, O., Schulz, R. &amp; Rühe, F. (2008). Probability of recent bark stripping damage by red deer (Cervus elaphus) on Norway spruce (Picea abies) in a low mountain range in Germany -a preliminary analysis. Silva Fennica 42, 125-134. https://doi.org/10.14214/sf.269</p>
+<p>Kissling, W. D., Dalby, L., Fløjgaard, C., Lenoir, J., Sandel, B., Sandom, C., Trøjelsgaard, K. &amp; Svenning, J. (2014). Establishing macroecological trait datasets: Digitalization, ex- trapolation, and validation of diet preferences in terrestrial mammals worldwide. Ecology and Evolution 4, 2913-2930. https://doi.org/10.1002/ece3.1136</p>
+<p>Klich, D. (2015). Similarities in foraging patterns of wisent, red deer and various breeds of European primitive horses. European Bison Conservation Newsletter 8, 41-52.</p>
+<p>Klich, D. (2017). Selective bark stripping of various tree species by Polish horses in relation to bark detachability. Forest Ecology and Management 384, 65-71. https://doi.org/10.1016/j.foreco.2016.10.019</p>
+<p>Kranjec Orlović, J., Diminić, D., Ištok, I., Volenec, I., Hodak, L., Grubešić, M. &amp; Tomljanov- ić, K. (2024). Fungal presence and changes of wood structure in bark stripping wounds made by red deer (Cervus elaphus L.) on stems of Fraxinus angustifolia (Vahl). Forests 15, 314. https://doi.org/10.3390/f15020314</p>
+<p>Kuiters, A. T., van der Sluijs, L. A. M. &amp; Wytema, G. A. (2006). Selective bark-stripping of beech, Fagus sylvatica, by free-ranging horses. Forest Ecology and Management 222, 1-8. https://doi.org/10.1016/j.foreco.2005.09.019</p>
+<p>Kurek, T., Todys, J., Pazdrowski, W., Szymański, M. &amp; Łukowski, A. (2019). Intensity of stripping and sugar content in the bark and the bast of European beech (Fagus sylvati- ca). Open Life Sciences 14, 19-28. https://doi.org/10.1515/biol-2019-0003</p>
+<p>Lacher, T. E., Davidson, A. D., Fleming, T. H., Gómez-Ruiz, E. P., McCracken, G. F., Owen- Smith, N., Peres, C. A. &amp; Vander Wall, S. B. (2019). The functional roles of mammals in ecosystems. Journal of Mammalogy 100, 942-964. https://doi.org/10.1093/jmammal/gyy183</p>
+<p>Lapuente, J., Arandjelovic, M., Kühl, H., Dieguez, P., Boesch, C. &amp; Linsenmair, K. E. (2020). Sustainable peeling of kapok tree (Ceiba pentandra) bark by the chimpanzees (Pan troglodytes verus) of Comoé National Park, Ivory Coast. International Journal of Primatology 41, 962-988. https://doi.org/10.1007/s10764-020-00152-9</p>
+<p>Lefebvre, T., Charles-Dominique, T. &amp; Tomlinson, K. W. (2022). Trunk spines of trees: A physical defence against bark removal and climbing by mammals? Annals of Botany 129, 541-554. https://doi.org/10.1093/aob/mcac025</p>
+<p>Leite, C. &amp; Pereira, H. (2017). Cork-containing barks-a review. Frontiers in Materials 3, 63. https://doi.org/10.3389/fmats.2016.00063</p>
+<p>Li, Y., Sun, H., De Paula Protásio, T., Hein, P. R. G. &amp; Du, B. (2022). The mechanisms and prediction of non-structural carbohydrates accretion and depletion after mechanical wounding in slash pine (Pinus elliottii) using near-infrared reflectance spectroscopy. Plant Methods 18, 107. https://doi.org/10.1186/s13007-022-00939-2</p>
+<p>Ligot, G., Gheysen, T., Lehaire, F., Hébert, J., Licoppe, A., Lejeune, P. &amp; Brostaux, Y. (2013). Modeling recent bark stripping by red deer (Cervus elaphus) in South Belgium conif- erous stands. Annals of Forest Science 70, 309-318. https://doi.org/10.1007/s13595-012-0253-9</p>
+<p>Malhi, Y., Doughty, C. E., Galetti, M., Smith, F. A., Svenning, J.-C. &amp; Terborgh, J. W. (2016). Megafauna and ecosystem function from the Pleistocene to the Anthropocene. Pro- ceedings of the National Academy of Sciences 113, 838-846. https://doi.org/10.1073/pnas.1502540113</p>
+<p>Månsson, J. &amp; Jarnemo, A. (2013). Bark-stripping on Norway spruce by red deer in Sweden: Level of damage and relation to tree characteristics. Scandinavian Journal of Forest Research 28, 117-125. https://doi.org/10.1080/02827581.2012.701323</p>
+<p>Marshall, A. J., Boyko, C. M., Feilen, K. L., Boyko, R. H. &amp; Leighton, M. (2009). Defining fallback foods and assessing their importance in primate ecology and evolution. American Journal of Physical Anthropology 140, 603-614. https://doi.org/10.1002/ajpa.21082</p>
+<p>Marshall, A. J. &amp; Wrangham, R. W. (2007). Evolutionary consequences of fallback foods. International Journal of Primatology 28, 1219-1235. https://doi.org/10.1007/s10764-007-9218-5</p>
+<p>McSweeney, C. S., Palmer, B., McNeill, D. M. &amp; Krause, D. O. (2001). Microbial interac- tions with tannins: Nutritional consequences for ruminants. Animal Feed Science and Technology 91, 83-93. https://doi.org/10.1016/S0377-8401(01)00232-2</p>
+<p>Min, B. R., Solaiman, S., Gurung, N., Behrends, J., Eun, J.-S., Taha, E. &amp; Rose, J. (2012). Effects of pine bark supplementation on performance, rumen fermentation, and car- cass characteristics of Kiko crossbred male goats. Journal of Animal Science 90, 3556-3567. https://doi.org/10.2527/jas.2011-4931</p>
+<p>Miquelle, D. G. &amp; Van Ballenberghe, V. (1989). Impact of bark stripping by moose on aspen- spruce communities. The Journal of Wildlife Management 53, 577-586. https://doi.org/10.2307/3809179</p>
+<p>Mountford, E. (1997). A decade of grey squirrel bark-stripping damage to beech in Lady Park Wood, UK. Forestry 70, 17-29. https://doi.org/10.1093/forestry/70.1.17</p>
+<p>Nagaike, T. (2020). Bark stripping by deer was more intensive on new recruits than on ad- vanced regenerants in a subalpine forest. Forests 11, 490. https://doi.org/10.3390/f11050490</p>
+<p>Ndoro, O., Mashapa, C., Kativu, S. &amp; Gandiwa, E. (2016). Impact of African elephant on ba- obab along a surface water availability gradient in Mana Pools National Park, Zimba- bwe. Tropical Ecology 57, 333-340.</p>
+<p>Nichols, C. P., Gregory, N. G., Goode, N., Gill, R. M. A. &amp; Drewe, J. A. (2018). Regulation of bone mineral density in the grey squirrel, Sciurus carolinensis: Bioavailability of cal- cium oxalate, and implications for bark stripping. Journal of Animal Physiology and Animal Nutrition 102, 330-336. https://doi.org/10.1111/jpn.12740</p>
+<p>Noel, A. R. A. (1970). The girdled tree. The Botanical Review 36, 162-195. https://doi.org/10.1007/BF02858959</p>
+<p>O&#x27;Connor, T. G., Goodman, P. S. &amp; Clegg, B. (2007). A functional hypothesis of the threat of local extirpation of woody plant species by elephant in Africa. Biological Conserva- tion 136, 329-345. https://doi.org/10.1016/j.biocon.2006.12.014</p>
+<p>Owen-Smith, N. (1987). Pleistocene extinctions: The pivotal role of megaherbivores. Paleo- biology 13, 351-362. https://doi.org/10.1017/S0094837300008927</p>
+<p>Owen-Smith, R. N. (1988). Megaherbivores: The Influence of Very Large Body Size on Ecol- ogy. Cambridge University Press. Cambridge. https://doi.org/10.1017/CBO9780511565441</p>
+<p>Page, D. E., Close, D., Beadle, C. L., Wardlaw, T. J. &amp; Mohammed, C. L. (2013). Seasonal dynamics in understorey abundance and carbohydrate concentration in relation to browsing and bark stripping of Tasmanian Pinus radiata plantations. Forest Ecology and Management 296, 98-107. https://doi.org/10.1016/j.foreco.2013.02.002</p>
+<p>Pradhan, N. M. B., Wegge, P., Moe, S. R. &amp; Shrestha, A. K. (2008). Feeding ecology of two endangered sympatric megaherbivores: Asian elephant Elephas maximus and greater one-horned rhinoceros Rhinoceros unicornis in lowland Nepal. Wildlife Biology 14, 147-154. https://doi.org/10.2981/0909-6396(2008)14[147:FEOTES]2.0.CO;</p>
+<p>Pringle, R. M. (2020). Paleoecology: The functional uniqueness of ancient megafauna. Cur- rent Biology 30, R32-R35. https://doi.org/10.1016/j.cub.2019.11.017</p>
+<p>Randveer, T. &amp; Heikkilä, R. (1996). Damage caused by moose (Alces alces L.) by bark strip- ping of Picea abies. Scandinavian Journal of Forest Research 11, 153-158. https://doi.org/10.1080/02827589609382923</p>
+<p>Robbins, C. T., Hanley, T. A., Hagerman, A. E., Hjeljord, O., Baker, D. L., Schwartz, C. C. &amp; Mautz, W. W. (1987). Role of tannins in defending plants against ruminants: Reduc- tion in protein availability. Ecology 68, 98-107. https://doi.org/10.2307/1938809</p>
+<p>Rogers, M. E., Tutin, C. E. G., Williamson, E. A., Parnell, R. J., Voysey, B. C., Fernandez, M., Thierry, B., Anderson, J. R., Roeder, N. &amp; Herrenschmidt, N. (1994). Seasonal feed- ing on bark by gorillas: An unexpected keystone food? In Current Primatology, Vol- ume 1: Ecology and Evolution (eds B. Thierry, J. R. Anderson, J.J. Roeder and N. Herrenschmidt), pp. 37-43. Université Louis Pasteur, Strasbourg.</p>
+<p>Rosell, J. A., Piper, F. I., Jiménez-Vera, C., Vergílio, P. C. B., Marcati, C. R., Castorena, M. &amp; Olson, M. E. (2021). Inner bark as a crucial tissue for non-structural carbohydrate storage across three tropical woody plant communities. Plant, Cell &amp; Environment 44, 156-170. https://doi.org/10.1111/pce.13903</p>
+<p>Saint-Andrieux, C., Bonenfant, C., Toïgo, C., Basille, M. &amp; Klein, F. (2009). Factors affecting beech Fagus sylvatica bark stripping by red deer Cervus elaphus in a mixed forest. Wildlife Biology 15, 187-196. https://doi.org/10.2981/07-100</p>
+<p>Schmitz, O. J. (2008). Herbivory from individuals to ecosystems. Annual Review of Ecology, Evolution, and Systematics 39, 133-152. https://doi.org/10.1146/annurev.ecolsys.39.110707.173418</p>
+<p>Scogings, P. &amp; Macanda, M. (2005). Acacia karroo responses to early dormant season defoli- ation and debarking by goats in a semi-arid subtropical savanna. Plant Ecology 179, 193-206. https://doi.org/10.1007/s11258-004-7809-1</p>
+<p>Seki, K., Orihashi, K., Saito, N., Kita, K. &amp; Nakata, K. (2019). Relationship between the composition and distribution of nutritional substances, secondary metabolites, and in- ternal secretory structures in the bark tissues of Larix gmelinii var. Japonica, L. kaempferi, and their F1 hybrid and susceptibility to vole herbivory. Journal of Forest Research 24, 292-302. https://doi.org/10.1080/13416979.2019.1658279</p>
+<p>Semprebon, G. M., Sise, P. J. &amp; Coombs, M. C. (2011). Potential bark and fruit browsing as revealed by stereomicrowear analysis of the peculiar clawed herbivores known as Chalicotheres (Perissodactyla, Chalicotherioidea). Journal of Mammalian Evolution 18, 33-55. https://doi.org/10.1007/s10914-010-9149-3</p>
+<p>Semprebon, G. M., Tao, D., Hasjanova, J. &amp; Solounias, N. (2016). An examination of the die- tary habits of Platybelodon grangeri from the Linxia Basin of China: Evidence from dental microwear of molar teeth and tusks. Palaeogeography, Palaeoclimatology, Palaeoecology 457, 109-116. https://doi.org/10.1016/j.palaeo.2016.06.012</p>
+<p>Shibata, E. &amp; Torazawa, Y. (2008). Effects of bark stripping by sika deer, Cervus nippon, on wind damage to coniferous trees in subalpine forest of central Japan. Journal of For- est Research 13, 296-301. https://doi.org/10.1007/s10310-008-0080-x</p>
+<p>Shimada, T. (2006). Salivary proteins as a defense against dietary tannins. Journal of Chemi- cal Ecology 32, 1149-1163. https://doi.org/10.1007/s10886-006-9077-0</p>
+<p>Shimada, T. &amp; Moriya, S. (2018). Preference of Japanese field voles (Microtus montebelli) for apple rootstock genotypes: Correlations with bark characteristics. Crop Protection 112, 239-245. https://doi.org/10.1016/j.cropro.2018.06.007</p>
+<p>Snyder, M. A. (1992). Selective herbivory by Abert&#x27;s squirrel mediated by chemical variabil- ity in ponderosa pine. Ecology 73, 1730-1741. https://doi.org/10.2307/1940025</p>
+<p>Soares, S., Mateus, N. &amp; De Freitas, V. (2012). Carbohydrates inhibit salivary proteins precip- itation by condensed tannins. Journal of Agricultural and Food Chemistry 60, 3966- 3972. https://doi.org/10.1021/jf3002747</p>
+<p>Sobral, M., Silvius, K. M., Overman, H., Oliveira, L. F. B., Raab, T. K. &amp; Fragoso, J. M. V. (2017). Mammal diversity influences the carbon cycle through trophic interactions in the Amazon. Nature Ecology &amp; Evolution 1, 1670-1676. https://doi.org/10.1038/s41559-017-0334-0</p>
+<p>Staver, A. C. &amp; Hempson, G. P. (2020). Seasonal dietary changes increase the abundances of savanna herbivore species. Science Advances 6, eabd2848. https://doi.org/10.1126/sciadv.abd2848</p>
+<p>Stefan, V. &amp; Levin, S. (2022). plotbiomes: Plot Whittaker biomes with ggplot2. R Package Version 0.0.0.9001.</p>
+<p>Stephens, S. A., Salas, L. A. &amp; Dierenfeld, E. S. (2006). Bark consumption by the painted ringtail (Pseudochirulus forbesi larvatus) in Papua New Guinea. Biotropica 38, 617- 624. https://doi.org/10.1111/j.1744-7429.2006.00197.x</p>
+<p>Svenning, J.-C., Lemoine, R. T., Bergman, J., Buitenwerf, R., Le Roux, E., Lundgren, E., Mungi, N. &amp; Pedersen, R. Ø. (2024). The late-Quaternary megafauna extinctions: Pat- terns, causes, ecological consequences and implications for ecosystem management in the Anthropocene. Cambridge Prisms: Extinction 2, e5. https://doi.org/10.1017/ext.2024.4</p>
+<p>Tamura, N. &amp; Ohara, S. (2005). Chemical components of hardwood barks stripped by the al- ien squirrel Callosciurus erythraeus in Japan. Journal of Forest Research 10, 429- 433. https://doi.org/10.1007/s10310-005-0162-y</p>
+<p>Tanaka, M. &amp; Nakamura, M. (2015). Spatially distinct responses within willow to bark strip- ping by deer: Effects on insect herbivory. The Science of Nature 102, 46. https://doi.org/10.1007/s00114-015-1296-1</p>
+<p>Trepel, J., le Roux, E., Abraham, A.J., Buitenwerf, R., Kamp, J., Kristensen, J.A., Tietje, M., Lundgren, E.J. &amp; Svenning, J.-C. (2024). Meta-analysis shows that wild large herbi- vores shape ecosystem properties and promote spatial heterogeneity. Nature Ecology &amp; Evolution 8, 705-716. https://doi.org/10.1038/s41559-024-02327-6</p>
+<p>Ueda, H., Takatsuki, S. &amp; Takahashi, Y. (2002). Bark stripping of hinoki cypress by sika deer in relation to snow cover and food availability on Mt Takahara, central Japan: Bark stripping of hinoki cypress by sika deer. Ecological Research 17, 545-551. https://doi.org/10.1046/j.1440-1703.2002.00513.x</p>
+<p>van Rooyen, A. F. &amp; du Toit, E. W. (1993). Porcupine damage to a syringa-White stinkwood forest. South African Journal of Wildlife Research 23, 71-73.</p>
+<p>Vanak, A. T., Shannon, G., Thaker, M., Page, B., Grant, R. &amp; Slotow, R. (2012). Biocomplexi- ty in large tree mortality: Interactions between elephant, fire and landscape in an Afri- can savanna. Ecography 35, 315-321. https://doi.org/10.1111/j.1600-0587.2011.07213.x</p>
+<p>Vasiliauskas, R. (1998). Patterns of wounding and decay in stems of Quercus robur due to bark peeling. Scandinavian Journal of Forest Research 13, 437-441. https://doi.org/10.1080/02827589809383004</p>
+<p>Venter, J. A., Vermeulen, M. M. &amp; Brooke, C. F. (2019). Feeding ecology of large browsing and grazing herbivores. In The Ecology of Browsing and Grazing II (eds I. J. Gordon and H. H. T. Prins), pp. 127-153. Springer, Cham. https://doi.org/10.1007/978-3-030-25865-8_5</p>
+<p>Verheyden, H., Ballon, P., Bernard, V. &amp; Saint-Andrieux, C. (2006). Variations in bark- stripping by red deer Cervus elaphus across Europe. Mammal Review 36, 217-234. https://doi.org/10.1111/j.1365-2907.2006.00085.x</p>
+<p>Vospernik, S. (2006). Probability of bark stripping damage by red deer (Cervus elaphus) in Austria. Silva Fennica 40, 589-601. https://doi.org/10.14214/sf.316</p>
+<p>Vucetich, M. G., Arnal, M., Deschamps, C. M., Pérez, M. E. &amp; Vieytes, E. C. (2015). A brief history of caviomorph rodents as told by the fossil record. In Biology of Caviomorph Rodents: Diversity and Evolution (eds A. I. Vassallo and D. Antenucci), pp. 11-62. Sociedad Argentina para el Estudio de los Mamiferos (SAREM), Mendoza.</p>
+<p>Wardle, D. A. &amp; Bardgett, R. D. (2004). Human-induced changes in large herbivorous mam- mal density: The consequences for decomposers. Frontiers in Ecology and the Envi- ronment 2, 145-153. https://doi.org/10.1890/1540- 9295(2004)002[0145:HCILHM]2.0.CO;</p>
+<p>Wetzel, S., Demmers, C. &amp; Greenwood, J. S. (1989). Seasonally fluctuating bark proteins are a potential form of nitrogen storage in three temperate hardwoods. Planta 178, 275- 281. https://doi.org/10.1007/bf00391854</p>
+<p>Whitten, J. E. J. &amp; Whitten, A. J. (1987). Analysis of bark eating in a tropical squirrel. Bio- tropica 19, 107-115. https://doi.org/10.2307/2388731</p>
+<p>Wigley, B. J., Coetsee, C., Kruger, L. M., Ratnam, J. &amp; Sankaran, M. (2019). Ants, fire, and bark traits affect how African savanna trees recover following damage. Biotropica 51, 682-691. https://doi.org/10.1111/btp.12683</p>
+<p>Williams, V. L., Balkwill, K. &amp; Witkowski, E. T. F. (2007). Stem diameter and bark surface area of the fluted trunk of Balanites maughamii (Balanitaceae). Bothalia 37, 211-214. https://doi.org/10.4102/abc.v37i2.321</p>
+<p>Wood, A. R. &amp; Ridgwell, N. M. (2015). The first Central American Chalicothere (Mammalia, Perissodactyla) and the paleobiogeographic implications for small-bodied schizothe- riines. Journal of Vertebrate Paleontology 35, e923893. https://doi.org/10.1080/02724634.2014.923893</p>
+<p>Woods, A. J. &amp; Zeglen, S. (2003). Impact of feeding damage by the porcupine on western hemlock Sitka spruce forests of north-coastal British Columbia: 15-year results. Ca- nadian Journal of Forest Research 33, 1983-1989. https://doi.org/10.1139/x03-122</p>
+<p>Yeaton, R. I. (1988). Porcupines, fires and the dynamics of the tree layer of the Burkea afri- cana savanna. The Journal of Ecology 76, 1017-1029. https://doi.org/10.2307/2260630</p>
+<p>Yokoyama, S., Maeji, I., Ueda, T., Ando, M. &amp; Shibata, E. (2001). Impact of bark stripping by sika deer, Cervus nippon, on subalpine coniferous forests in central Japan. Forest Ecology and Management 140, 93-99. https://doi.org/10.1016/S0378-1127(00)00279-6</p>
+<p>ContentsI. Introduction ................................................................................................................ II. Diversity, ecology, and biogeography of mammalian bark feeders .......................... III. Ecological significance of bark feeding for mammals .......................................... (1) Bark as a fallback and functional food in mammalian ecology ......................... (2) Physiological effects of bark consumption in mammals .................................... (3) Determinants of tree selection for bark feeding ................................................. (a) Physical determinants influencing bark feeder preferences ............................ (b) Nutritional needs influencing bark feeder preferences ................................... IV. Influence of bark feeding on trees and vegetation ................................................. (1) Effects of bark feeding on individual plants .......................................................(2) Broader impacts on vegetation dynamics and ecosystems ................................. (3) Mammal bark feeding in past ecosystems .......................................................... V Conclusions and perspectives ..................................................................................</p>
+<p>Figure 1: Pictures of trees debarked by mammals. A) Tree debarked by African bush elephant (Loxodonta africana) in a savanna of Kruger National Park (photo by Andrew Shiva). B) Ceiba pentandra tree debarked by Chimpanzees (Pan troglodytes verus) in Senegal (photo by Jill Pruetz, Fongoli Savanna Chimpanzee Project). (C) Shrub debarked by rabbit (Sylvilagus floridanus; photo by Mircea Costina, stock.abode.com). (D) trees debarked by porcupine (Hystrix indica) in an orchard from Kashmir (photo by Qayoom Khan). (E) Trees debarked by deer (Cervus nippon) in Japan (photo by Tatsuo Nakamura). (F) Trembling aspen (Populus tremuloides) with feeding damage by elk (Cervus canadensis) in Southern Rocky Mountains, Colorado, USA-the black parts below the fresh wounds are callused wounds from winter feeding in previous years (photo by Jim Worrall, forestpathology.org).</p>
+<p>Figure 2: A) Number of small and medium/large-bodied extant herbivorous mammals feeding on bark. B) Proportion of medium/large-bodied extant herbivorous mammals feeding on bark. Mammals are classified as small versus mediumto large-bodied using a 5-kg threshold, based on body-mass information reported in the PHYLACINE 1.2 database(Faurby et al., 2018 (Faurby et al., , 2020)).</p>
+<p>Figure 3. Proportion of medium-to large-bodied extant herbivorous mammals that feed on bark according to their main food source. Diet classifications follow</p>
+<p>Figure 4: A) Current global species richness distribution of medium-and largebodied herbivorous mammal bark feeders. The species richness was estimated by stacking binary presence rasters (0/1) of current range distribution of mammals that were identified feeding on bark, and by summing values per grid cell (0.25° × 0.25°).</p>
+<p>Figure 5: A) Current species richness of medium-to large-bodied herbivorous mammal bark feeders across biomes. B) Present-natural pre-human impact relative species richness of medium-to large-bodied herbivorous mammal bark feeders across biomes. Richness classes and relative richness proportion are shown as coloured kernel density estimation surfaces in Whittaker temperature-precipitation space (Stefan &amp; Levin, 2022). For each richness class and each 10% of relative richness proportion, a normalized two-dimensional kernel density was computed and split into six bands; the lowest band was omitted to avoid noisy areas with low occurrences and improve readability across richness layers. T = Tundra; BF = Boreal Forest; WS = Woodland/Shrubland; TempGD = Temperate Grassland/Desert; TempSF = Temperate Seasonal Forest; TempRF = Temperate Rain Forest; STropD = SubTropical Desert; TropSFS = Tropical Seasonal Forest/Savanna; TropRF = Tropical Rain Forest. III. Ecological significance of bark feeding for mammals (1) Bark as a fallback and functional food in mammalian ecology</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
