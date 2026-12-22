@@ -8,6 +8,7 @@
   "15963_v1",
   "15969_v1",
   "15983_v1",
+  "15986_v1",
   "15989_v1",
   "15998_v1",
   "15999_v1",
@@ -968,6 +969,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 14 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.",
+   "findings": []
+  },
+  {
+   "id": "15986_v1",
+   "title": "Evolutionary origins of a latitudinal plant height gradient",
+   "url": "https://ecoevorxiv.org/repository/view/15986/",
+   "published": "2026-11-09T21:52:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 7 R, 50 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  22 code files (create_trees.py, __init__.py, geo_to_kml.py, mcc_tree.py, __init__.py, tree_metrics.py, contrasts.py, contrasts_states.py, glm.py, gls.py, markov_state.py, multistate_state.py, simulations.py, bayes_phylogenies_passer.py, bayestaits_passer.py, geo_passer.py, map_csv.py, map_fabric_master.py, map_fabric_post_proccessed.py, pass_bayestraits_model.py, simulate_tree.py, vcv.py) had no comments.\n-  setwd() calls were found.\n-  Libraries/imports were loaded in multiple places in __init__.py, create_trees.py.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   }
  ]

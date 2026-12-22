@@ -8,6 +8,7 @@
   "15963_v1",
   "15969_v1",
   "15983_v1",
+  "15986_v1",
   "15989_v1",
   "15998_v1",
   "15999_v1",
@@ -16097,6 +16098,557 @@
      "column": null,
      "label": "Coding notes",
      "detail": "7 columns are empty or have a blank header."
+    }
+   ]
+  },
+  {
+   "id": "15986_v1",
+   "title": "Evolutionary origins of a latitudinal plant height gradient",
+   "url": "https://ecoevorxiv.org/repository/view/15986/",
+   "published": "2026-11-09T21:52:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 117 files: 51 data, 57 code, 5 documentation, 3 materials, 1 unknown.\n-  We found 28 tabular data files and extracted 790 columns from 24 of them.\n-  We grouped the files into 2 study groups (ex1, ex2), plus 2 collection-level files (README/ro-crate metadata).\n-  4 files read as a table but are not a usable rectangular dataset (Artiodactyl.txt.Log.txt: 100% of columns are free text, not variables; GeoOptFile.txt: 87% of columns are free text, not variables; Marsupials-001.txt.Log.txt: 100% of columns are free text, not variables; Marsupials-001.txt.VarRates.txt: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: Artiodactyl.txt.Log.txt, GeoOptFile.txt, Marsupials-001.txt.Log.txt, Marsupials-001.txt.VarRates.txt. We ran automated data-quality checks on 790 columns; 73 columns have at least one potential issue (39 columns whose name contains file-illegal characters or is excessively long; 24 columns with no observed values (entirely empty); 12 columns whose names become identical when special characters are removed; 9 columns with numeric values stored as text).",
+   "findings": [
+    {
+     "file": "BirdLarge.txt",
+     "column": "1",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"1\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "BirdLarge.txt",
+     "column": "1",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"1\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Carnivores-Meade-00.txt.VarRates.txt.csv",
+     "column": "Mean (Beta * BL)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-00.txt.VarRates.txt.csv",
+     "column": "SD (Beta * BL)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-00.txt.VarRates.txt.csv",
+     "column": "Mean (Beta * BL) NZ",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-00.txt.VarRates.txt.csv",
+     "column": "SD (Beta * BL) NZ",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-00.txt.VarRates.txt.csv",
+     "column": "P < 0",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"<\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-00.txt.VarRates.txt.csv",
+     "column": "P < 0",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"P___0\" when special characters are replaced, the same as \"P > 0\": tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Carnivores-Meade-00.txt.VarRates.txt.csv",
+     "column": "P > 0",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-00.txt.VarRates.txt.csv",
+     "column": "P > 0",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"P___0\" when special characters are replaced, the same as \"P < 0\": tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Carnivores-Meade-00.txt.VarRates.txt.csv",
+     "column": "P (Beta * BL)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-00.txt.VarRates.txt.csv",
+     "column": "Observed P (Beta * BL)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-00.txt.VarRates.txt.csv",
+     "column": "SD Observed P(Beta * BL)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-00.txt.VarRates.txt.csv",
+     "column": "Z (Beta * BL)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-00.txt.VarRates.txt.csv",
+     "column": "Sig (Beta * BL)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-00.txt.VarRates.txt.csv",
+     "column": "P < 1",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"<\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-00.txt.VarRates.txt.csv",
+     "column": "P < 1",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"P___1\" when special characters are replaced, the same as \"P > 1\": tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Carnivores-Meade-00.txt.VarRates.txt.csv",
+     "column": "P > 1",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-00.txt.VarRates.txt.csv",
+     "column": "P > 1",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"P___1\" when special characters are replaced, the same as \"P < 1\": tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "V4",
+     "label": "Empty column",
+     "detail": "Column is empty: all 444 values are missing."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "Mean (Beta * BL) NZ - Carnivores00.txt.VarRates.txt.csv",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "Mean (Beta * BL) NZ - Carnivores01.txt.VarRates.txt.csv",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "Mean (Beta * BL) NZ - Carnivores02.txt.VarRates.txt.csv",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "Mean (Beta * BL) NZ - Carnivores03.txt.VarRates.txt.csv",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "Mean (Beta * BL) NZ - Carnivores04.txt.VarRates.txt.csv",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "Mean (Beta * BL) NZ - Carnivores05.txt.VarRates.txt.csv",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "V11",
+     "label": "Empty column",
+     "detail": "Column is empty: all 444 values are missing."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "V18",
+     "label": "Empty column",
+     "detail": "Column is empty: all 444 values are missing."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "Z (Beta * BL) - Carnivores00.txt.VarRates.txt.csv",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "Z (Beta * BL) - Carnivores01.txt.VarRates.txt.csv",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "Z (Beta * BL) - Carnivores02.txt.VarRates.txt.csv",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "Z (Beta * BL) - Carnivores03.txt.VarRates.txt.csv",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "Z (Beta * BL) - Carnivores04.txt.VarRates.txt.csv",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "Z (Beta * BL) - Carnivores05.txt.VarRates.txt.csv",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "V25",
+     "label": "Empty column",
+     "detail": "Column is empty: all 444 values are missing."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "V32",
+     "label": "Empty column",
+     "detail": "Column is empty: all 444 values are missing."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "Mean (Beta * BL)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "SD (Beta * BL)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "Mean (Beta * BL) NZ",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "SD (Beta * BL) NZ",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "P < 0",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"<\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "P < 0",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"P___0\" when special characters are replaced, the same as \"P > 0\": tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "P > 0",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "P > 0",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"P___0\" when special characters are replaced, the same as \"P < 0\": tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "P (Beta * BL)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "Observed P (Beta * BL)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "SD Observed P(Beta * BL)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "Z (Beta * BL)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "Sig (Beta * BL)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "P < 1",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"<\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "P < 1",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"P___1\" when special characters are replaced, the same as \"P > 1\": tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "P > 1",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Carnivores-Meade-master.csv",
+     "column": "P > 1",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"P___1\" when special characters are replaced, the same as \"P < 1\": tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "FossilTetropod_longitude.latitude.csv",
+     "column": "-13.02",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"-\""
+    },
+    {
+     "file": "FossilTetropod_longitude.latitude.csv",
+     "column": "-15.54",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"-\""
+    },
+    {
+     "file": "HomininFeedingData.txt",
+     "column": "Time Feeding (%)",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"?\""
+    },
+    {
+     "file": "HomininFeedingData.txt",
+     "column": "Feeding (hrs/dy)",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"?\""
+    },
+    {
+     "file": "HomininFeedingData.txt",
+     "column": "Feeding (hrs/dy)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "HomininFeedingData.txt",
+     "column": "EndoCran Vol (cm3)",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"?\""
+    },
+    {
+     "file": "HomininsLongLat.txt",
+     "column": "V2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 19 values are missing."
+    },
+    {
+     "file": "Primates-Meade.txt",
+     "column": "1",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"-\""
+    },
+    {
+     "file": "Primates-Meade.txt",
+     "column": "1",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"1\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Primates-Meade.txt",
+     "column": "1",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"-\""
+    },
+    {
+     "file": "Primates-Meade.txt",
+     "column": "1",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"1\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Primates.txt",
+     "column": "1",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"-\""
+    },
+    {
+     "file": "Primates.txt",
+     "column": "1",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"1\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Primates.txt",
+     "column": "1",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"-\""
+    },
+    {
+     "file": "Primates.txt",
+     "column": "1",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"1\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "SED-GeoData.txt",
+     "column": "37-D-Weare_Giffard",
+     "label": "Empty column",
+     "detail": "Column is empty: all 210 values are missing."
+    },
+    {
+     "file": "SED-GeoData.txt",
+     "column": "37-D-Chawleigh",
+     "label": "Empty column",
+     "detail": "Column is empty: all 210 values are missing."
+    },
+    {
+     "file": "SED-GeoData.txt",
+     "column": "37-D-Gittisham",
+     "label": "Empty column",
+     "detail": "Column is empty: all 210 values are missing."
+    },
+    {
+     "file": "SED-GeoData.txt",
+     "column": "37-D-South_Zeal",
+     "label": "Empty column",
+     "detail": "Column is empty: all 210 values are missing."
+    },
+    {
+     "file": "SED-GeoData.txt",
+     "column": "37-D-Kennford",
+     "label": "Empty column",
+     "detail": "Column is empty: all 210 values are missing."
+    },
+    {
+     "file": "SED-GeoData.txt",
+     "column": "37-D-Peter_Tavy",
+     "label": "Empty column",
+     "detail": "Column is empty: all 210 values are missing."
+    },
+    {
+     "file": "SED-GeoData.txt",
+     "column": "37-D-Widecombe_in_the_Moor",
+     "label": "Empty column",
+     "detail": "Column is empty: all 210 values are missing."
+    },
+    {
+     "file": "SED-GeoData.txt",
+     "column": "37-D-Cornwood",
+     "label": "Empty column",
+     "detail": "Column is empty: all 210 values are missing."
+    },
+    {
+     "file": "SED-GeoData.txt",
+     "column": "37-D-Blackawton",
+     "label": "Empty column",
+     "detail": "Column is empty: all 210 values are missing."
+    },
+    {
+     "file": "SED-GeoData.txt",
+     "column": "32-W-Ashton_Keynes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 210 values are missing."
+    },
+    {
+     "file": "SED-GeoData.txt",
+     "column": "32-W-Sutton_Benger",
+     "label": "Empty column",
+     "detail": "Column is empty: all 210 values are missing."
+    },
+    {
+     "file": "SED-GeoData.txt",
+     "column": "32-W-Avebury",
+     "label": "Empty column",
+     "detail": "Column is empty: all 210 values are missing."
+    },
+    {
+     "file": "SED-GeoData.txt",
+     "column": "32-W-Burbage",
+     "label": "Empty column",
+     "detail": "Column is empty: all 210 values are missing."
+    },
+    {
+     "file": "SED-GeoData.txt",
+     "column": "32-W-Steeple_Ashton",
+     "label": "Empty column",
+     "detail": "Column is empty: all 210 values are missing."
+    },
+    {
+     "file": "SED-GeoData.txt",
+     "column": "32-W-Netheravon",
+     "label": "Empty column",
+     "detail": "Column is empty: all 210 values are missing."
+    },
+    {
+     "file": "SED-GeoData.txt",
+     "column": "32-W-Sutton_Veny",
+     "label": "Empty column",
+     "detail": "Column is empty: all 210 values are missing."
+    },
+    {
+     "file": "SED-GeoData.txt",
+     "column": "32-W-Fovant",
+     "label": "Empty column",
+     "detail": "Column is empty: all 210 values are missing."
+    },
+    {
+     "file": "SED-GeoData.txt",
+     "column": "32-W-Whiteparish",
+     "label": "Empty column",
+     "detail": "Column is empty: all 210 values are missing."
+    },
+    {
+     "file": "ToyTreeData.tsv",
+     "column": "2",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"2\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "ToyTreeData.tsv",
+     "column": "2",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"2\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "whale_data.txt",
+     "column": "PremaxSacFossa_68",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"?\""
+    },
+    {
+     "file": "whale_data.txt",
+     "column": "PostMigMax_77",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"?\""
     }
    ]
   }

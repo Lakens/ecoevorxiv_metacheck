@@ -8,6 +8,7 @@
   "15963_v1",
   "15969_v1",
   "15983_v1",
+  "15986_v1",
   "15989_v1",
   "15998_v1",
   "15999_v1",
@@ -5325,6 +5326,184 @@
     }
    ],
    "scripts": 9
+  },
+  {
+   "id": "15986_v1",
+   "title": "Evolutionary origins of a latitudinal plant height gradient",
+   "url": "https://ecoevorxiv.org/repository/view/15986/",
+   "published": "2026-11-09T21:52:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "BayesTraits model selection.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(con, \"r\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Environment growthform MCMCglmms.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"r\") : cannot open the connection",
+     "missing_files": "cacti_treepl_thh.tre, cactus_height_gf_bt_sample_july_correction_final_prue.txt, cacti_extant_temp_prec_geo_jorge.csv, cactecodb_latitude_summary_stats.csv"
+    },
+    {
+     "file": "Fabric regression with global trend shift taxonomic summaries.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "cactus_fabric_taxonomy.csv"
+    },
+    {
+     "file": "Fabric regression with global trend stats.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `map()`: ℹ In index: 1. Caused by error in `file()`: ! cannot open the connection",
+     "missing_files": "cactus_height_gf_bt_tree_july_correction_final.nex.prue.trees, cactus_height_fabric_reg_july_gt_master.csv, data-0000000.txt, res1.rds, res2.rds, res3.rds, res4.rds, res5.rds, res6.rds, cactus_height_fabric_reg_gt_vr_scaled_median.tre"
+    },
+    {
+     "file": "Pathwise temperature MCMCglmms.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"r\") : cannot open the connection",
+     "missing_files": "cacti_treepl_thh.tre, cactus_height_gf_bt_sample_july_correction_final_prue.txt, cacti_extant_temp_prec_geo_jorge.csv, cactecodb_latitude_summary_stats.csv"
+    },
+    {
+     "file": "Pathwise temperature and beta estimation.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"r\") : cannot open the connection",
+     "missing_files": "full_paleotemp_cacti.csv, cactus_height_gf_bt_tree_july_correction_final.nex.prue.trees, cactus_height_fabric_reg_july_gt_master.csv, data-0000000.txt"
+    },
+    {
+     "file": "Phylogenetic signal and height variation stats.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"r\") : cannot open the connection",
+     "missing_files": "cacti_treepl_thh.tre, cactus_height_no_gf_bt_sample_july_correction_final_prue.txt, cactus_height_gf_bt_sample_july_correction_final_prue.txt"
+    },
+    {
+     "file": "FabricUniversalPrior.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "GetTerminalBranchLength.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "PruneToUniqueData.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "create_trees.py",
+     "outcome": "errored",
+     "reason": "how_to_run",
+     "message": "ImportError: attempted relative import with no known parent package",
+     "missing_files": null
+    },
+    {
+     "file": "data.py",
+     "outcome": "errored",
+     "reason": "how_to_run",
+     "message": "ImportError: attempted relative import with no known parent package",
+     "missing_files": null
+    },
+    {
+     "file": "mcc_tree.py",
+     "outcome": "errored",
+     "reason": "how_to_run",
+     "message": "ImportError: attempted relative import with no known parent package",
+     "missing_files": null
+    },
+    {
+     "file": "contrasts.py",
+     "outcome": "errored",
+     "reason": "how_to_run",
+     "message": "ImportError: attempted relative import with no known parent package",
+     "missing_files": null
+    },
+    {
+     "file": "simulations.py",
+     "outcome": "errored",
+     "reason": "how_to_run",
+     "message": "ImportError: attempted relative import with no known parent package",
+     "missing_files": null
+    },
+    {
+     "file": "bayes_phylogenies_passer.py",
+     "outcome": "errored",
+     "reason": "how_to_run",
+     "message": "ImportError: attempted relative import with no known parent package",
+     "missing_files": null
+    },
+    {
+     "file": "bayestaits_passer.py",
+     "outcome": "errored",
+     "reason": "how_to_run",
+     "message": "ImportError: attempted relative import with no known parent package",
+     "missing_files": null
+    },
+    {
+     "file": "geo.py",
+     "outcome": "errored",
+     "reason": "how_to_run",
+     "message": "ImportError: attempted relative import with no known parent package",
+     "missing_files": null
+    },
+    {
+     "file": "map_csv.py",
+     "outcome": "errored",
+     "reason": "how_to_run",
+     "message": "ImportError: attempted relative import with no known parent package",
+     "missing_files": null
+    },
+    {
+     "file": "map_fabric_master.py",
+     "outcome": "errored",
+     "reason": "how_to_run",
+     "message": "ImportError: attempted relative import with no known parent package",
+     "missing_files": null
+    },
+    {
+     "file": "map_fabric_post_proccessed.py",
+     "outcome": "errored",
+     "reason": "how_to_run",
+     "message": "ImportError: attempted relative import with no known parent package",
+     "missing_files": null
+    },
+    {
+     "file": "var_rates_passer.py",
+     "outcome": "errored",
+     "reason": "how_to_run",
+     "message": "ImportError: attempted relative import with no known parent package",
+     "missing_files": null
+    },
+    {
+     "file": "simulate_tree.py",
+     "outcome": "errored",
+     "reason": "how_to_run",
+     "message": "ImportError: attempted relative import with no known parent package",
+     "missing_files": null
+    },
+    {
+     "file": "vcv.py",
+     "outcome": "errored",
+     "reason": "how_to_run",
+     "message": "ImportError: attempted relative import with no known parent package",
+     "missing_files": null
+    }
+   ],
+   "scripts": 56
   }
  ]
 }
