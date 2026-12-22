@@ -208,6 +208,7 @@
   "16816_v1",
   "16821_v1",
   "16822_v1",
+  "16848_v1",
   "16849_v1",
   "16857_v1",
   "16860_v1",
@@ -218,6 +219,30 @@
   "16896_v1"
  ],
  "papers": [
+  {
+   "id": "16848_v1",
+   "title": "Where Elements Move, Selection Follows: Opening the Loops of Zoogeochemical Niche Construction",
+   "url": "https://ecoevorxiv.org/repository/view/16848/",
+   "published": "2026-12-22T22:41:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "analysis_and_plots.R",
+     "outcome": "not_downloaded",
+     "reason": "download",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "guppy_animal_models.R",
+     "outcome": "not_parsed",
+     "reason": "syntax",
+     "message": null,
+     "missing_files": null
+    }
+   ],
+   "scripts": 3
+  },
   {
    "id": "16874_v1",
    "title": "Non-linear delayed thermal and rainfall effects on Aedes albopictus oviposition dynamics across Europe",
