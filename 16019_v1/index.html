@@ -1,0 +1,1961 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Spatial scale and site fidelity shape the
+correlation between blood and feather mercury in a riverine bird
+Authors</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: Spatial scale and site fidelity shape the correlation between blood and feather mercury in a riverine bird">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/psyarxiv_metacheck/16019_v1/">
+<meta property="og:image" content="https://lakens.github.io/psyarxiv_metacheck/16019_v1/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: Spatial scale and site fidelity shape the correlation between blood and feather mercury in a riverine bird">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Spatial scale and site fidelity shape the correlation between blood and
+feather mercury in a riverine bird Authors
+</p>
+<p class="meta">
+2026-12-22 · Metacheck 0.6.1.10
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to fix</span></span><span class="count improve zero"><b>0</b><span>to check</span></span><span class="count decide zero"><b>0</b><span>to decide by
+hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>16</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="info">For information <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag info">Info</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>You cited 1 reference with comments in PubPeer.</p>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(16)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Scale Check</p>
+</div>
+<div class="d">
+<p>We found no columns in the shared data that could be the items of a
+scale.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-17">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found: figures about groups or things), so we do not expect
+an ethics statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>In the population model, bird identity was the only random effect,
+giving the population-level correlation (rpop: do birds with higher
+blood Hg also have higher feather Hg across the study area?).</p>
+</blockquote>
+<blockquote>
+<p>Given the small sample, we estimated only the population-level
+correlation (Table A.2).</p>
+</blockquote>
+<blockquote>
+<p>Among birds that were not site-faithful, the population-level
+correlation was weak (rpop = 0.19), the among-river correlation was
+moderate but imprecise (rriver = 0.58 [-0.04, 1.00]; Table 2; Fig. 3A),
+and there was no evidence of a within-river correlation (Table 2; Fig.
+3A).</p>
+</blockquote>
+<p>Ethics statement:</p>
+<blockquote>
+<p>This work was conducted under permits from the C.R.B.P.O. (Personal
+Ringing Programme n° 655), DREAL (Isère and Savoie; authorisations
+38-2018-0601015, 2018-727, 38-2023-0807-00007, 74-2023-09-22-00007), and
+approved by the Université Lyon 1 ethical committee
+(APAFIS287292020121716192778 v4).</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 55 of 59 references; 4 had no DOI. You cited 1 reference
+with comments in PubPeer.</p>
+<p>Pubpeer is a platform for post-publication peer review. We have
+filtered out Pubpeer comments by ‘Statcheck’. You can check out the
+comments by visiting the URLs below:</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Reference</th><th class="dt-right">Comments</th><th>Commenters</th><th>PubPeer Link</th></tr></thead><tbody><tr><td>Vehtari, A., Gelman, A., &amp; Gabry, J. (2017). Practical Bayesian model evaluation using leave-one-out cross-validation and WAIC. Statistics and Computing, 27(5), 1413-1432. https://doi.org/10.1007/s11222-016-9696-4</td><td class="dt-right">2</td><td>Pariana parvispica, Mycale laxissima</td><td><a href="https://pubpeer.com/publications/7A547C33C337D7E0F921C0017BFB71" target="_blank">link</a></td></tr></tbody></table></div>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 55 of 59 references; 4 had no DOI. No citations to
+articles in the RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-17">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 55 of 59 references; 4 had no DOI. No citations to
+articles in the FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The module also finds the registration numbers of other study
+registries in the text and links of the article
+(<code>registration_ids()</code>): ClinicalTrials.gov, ISRCTN, the EU
+registers (EudraCT, CTIS), the WHO’s primary clinical trial registries
+(ANZCTR, ChiCTR, DRKS, CTRI, jRCT and UMIN, PACTR, IRCT, the Netherlands
+Trial Register, ReBEC, CRiS, TCTR and others), PROSPERO and INPLASY, the
+AEA RCT Registry, EGAP, RIDIE, PreclinicalTrials.eu and the Animal Study
+Registry. These are named in the report with a link to the record where
+one can be made, and returned as <code>registrations</code>; they are
+not counted in <code>preregistration</code>. The summary table gives
+their number (<code>registrations_other</code>) and the numbers
+themselves (<code>registration_ids</code>). The study’s own
+registrations on ClinicalTrials.gov (<code>ctgov_info()</code>, up to
+100 in one request), ISRCTN (<code>isrctn_info()</code>, up to 40 in one
+request), DRKS (<code>drks_info()</code>, one request every 10 seconds),
+the EU Clinical Trials Register (<code>euctr_info()</code>, up to 5 in
+one request), CTIS (<code>ctis_info()</code>, one request each), the AEA
+RCT Registry (<code>aea_info()</code>, one request each),
+PreclinicalTrials.eu (<code>pcte_info()</code>, all in one request), the
+Animal Study Registry (<code>asr_info()</code>, its DataCite metadata),
+INPLASY (<code>inplasy_info()</code>, the protocol’s PDF) , PROSPERO
+(<code>prospero_info()</code>, one request each) and, from a snapshot of
+the WHO ICTRP when there is one (<code>ictrp_info()</code>, no
+requests), the other registries of the WHO network (ANZCTR, ChiCTR,
+CRiS, CTRI, jRCT and UMIN, IRCT, PACTR, the Dutch register and others)
+are read. For ClinicalTrials.gov the report gives when each was
+registered and the study started, the sample size and the primary
+outcomes; ClinicalTrials.gov gives the current version of a
+registration, which may have been changed since the study started. For
+ISRCTN, which keeps the earlier text of a changed item, it gives when
+the trial was registered and recruitment started, which items have
+changed, and the primary outcomes as registered. For PROSPERO, which
+keeps every version, it gives when the review was registered and
+started, how far the review was when it was registered, which items have
+changed since, and the main outcomes as registered. They are returned as
+<code>registration_info</code>, and <code>registered_after_start</code>
+in the summary table counts those registered after the study started
+(for a review on PROSPERO: after data extraction had started), which
+makes the check yellow. The content of the other registries is not read
+yet.</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>In the table, <code>sample_size_text</code> is the answer about the
+sample size as it was written, and <code>sample_size</code> the sample
+size as a whole number only when the whole answer is one (“120”,
+“1,200”; not “14 people”), as the other registries give it.</p>
+<p>If you want to extend the package to be able to download information
+from other registries, reach out to the Metacheck development team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module’s language model steps (file types, column concepts and
+measurement levels, study groups) are blocked for now, whatever
+<code>llm_use()</code> or the <code>llm</code> argument says: they do
+not add enough to run them currently (#893), so everything described
+below as done with <code>llm_use(TRUE)</code> is done by the rules
+alone.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>The language model steps that FIND scales (the instruments the paper
+names, matching groups of columns to them, and scales the model makes up
+from the columns) are blocked for now, whatever <code>llm_use()</code>
+or the <code>llm</code> argument says: measured on 2026-12-13, the model
+found scales no better than the rules. Naming the scales the rules found
+still uses the model, with <code>llm_use(TRUE)</code>,
+<code>llm = TRUE</code> or <code>llm_scale_names = TRUE</code>.</p>
+<p><strong>Finding and naming scales: what works.</strong> What authors
+can do so that the scales in their data are found and named
+(<code>extract_scales = TRUE</code>), with how often each worked on
+1,361 scales labelled by hand in 303 shared data files (measured
+2026-12-13 with <code>scale_method = &quot;rule&quot;</code> and no LLM; the
+selection rule’s weights were fitted on these files, so the rates are
+somewhat optimistic; scienceverse-database,
+work/scale_eval/35_best_practices.R):</p>
+<ul>
+<li>Name the item columns of a scale with one shared start and the item
+number (<code>DASS_1</code> to <code>DASS_21</code>, <code>pi1</code> to
+<code>pi7</code>). Such scales were found 84% of the time, other scales
+43%.</li>
+<li>Give the wording of each item: as variable labels in the data file
+(SPSS .sav, Stata .dta, jamovi .omv, JASP .jasp), in a codebook, or in
+the Qualtrics .qsf file. With numbered columns, 94% of the scales were
+found, against 78% without the wording.</li>
+<li>Define the instrument in the paper with its abbreviation (“the
+Depression Anxiety Stress Scales (DASS-21)”), and begin the item columns
+with that same abbreviation. Only then does metacheck name a scale
+without an LLM: 81% of such scales with numbered columns were found and
+named correctly, 25% of those without numbered columns (16 scales), and
+1% or less of the scales the paper gives no abbreviation for. With the
+item wording as well, 10 of 10 scales (in 4 data files) were found and
+named, too few to promise it.</li>
+<li>A subscale’s columns can add its name after the abbreviation
+(<code>DASS_Stress_1</code>): an English word there is added to the
+scale’s name (“Depression Anxiety Stress Scales: Stress”). Not measured
+yet.</li>
+<li>Without the paper’s abbreviation, a scale is named, with low
+confidence, by the English words its column names begin with
+(<code>National_Identification_1</code>: “National Identification”); 9%
+of all scales were found and named correctly that way.</li>
+</ul>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Scale Check works
+</summary>
+<div class="fold">
+<p>This module reports the scales in the shared data: the sets of
+columns that are the items of one questionnaire. It lists the scales it
+recognised, and the columns that could be a scale but that it could not
+recognise as one, with what the authors can do so that they are
+recognised. When the data files hold columns but no scale and no
+experimental task was found, it gives general advice on how to make
+scales and tasks findable. It says nothing when there are no data
+files.</p>
+<p>The scales are found by <code>codebook_check</code> (its
+<code>extract_scales = TRUE</code>), from the columns and files of
+<code>data_check</code>: the names of the columns, their answers, the
+labels of a codebook, the authors’ scripts and stored scores propose
+sets of columns, and a selection rule keeps the likely scales (see
+<code>codebook_check</code> for what makes a scale easy to find and
+name). When <code>codebook_check</code> ran with
+<code>extract_scales = TRUE</code> before this module in the same run
+(<code>report()</code>, <code>report_module_run()</code>), its results
+are used and nothing is read again; give it
+<code>scale_report = FALSE</code> there, so that the scales are reported
+once, by this module. Otherwise this module runs
+<code>codebook_check</code> itself, which reads the data again.</p>
+<p>The result is “na” when no set of columns could be a scale (“info”,
+with the general advice, when the data files hold columns and
+<code>codebook_check</code> also saw no file with the columns of an
+experimental task), green when every scale found was matched with high
+confidence to a named instrument and no file has rating columns left
+over, and yellow when something could be a scale but was not recognised
+as one: a set of columns without a name or with a name of medium or low
+confidence, a set named after what the paper says it measures and not
+after an instrument (scale_source “topic”), a score without its items,
+or a file with five or more rating columns that are in no scale.</p>
+<p>Returns the scales as <code>scales_osd</code> (OpenScales records,
+OSD 1.1.0), which [repo_file_metadata()] writes into the RO-Crate,
+<code>table</code> (one row per scale), <code>scale_unassigned</code>
+(per data file, the rating columns in no scale) and
+<code>scale_groups_dropped</code> (sets of columns proposed and
+rejected).</p>
+<p>Under the scales, the module reports the experimental tasks that
+<code>codebook_check</code> found in the trial-level data files (its
+<code>extract_tasks</code>): the name of each task and where it comes
+from, its files, its response-time and accuracy columns and its phases,
+and feedback on the names of the files: files that do not say which task
+they hold, files of one folder that only their names keep apart
+(possibly one task), files with the same trials as another (raw and
+processed versions), and files in which only a column tells tasks or
+experiments apart. The first two make the result yellow. No numbers of
+participants or trials are given, as a report does not download every
+file of a task. The tasks are returned as <code>tasks</code> (one row
+per task) and <code>task_feedback</code> (one row per finding).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-scale-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+scale_check module have unknown error rates. Carefully evaluate the
+output of this module.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>metacheck looks for a newer FLoRA once a day (see
+<code>FLoRA()</code>), and <code>FLoRA_update()</code> looks at once.
+For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Blood and feathers are the non-lethal matrices most used to monitor mercury (Hg) in birds. Blood reflects recent intake at the sampling site, whereas feathers record exposure during moult, possibly elsewhere. Their correspondence should therefore vary with spatial scale and with site-fidelity. We tested this using 229 paired red blood cell and feather samples from 199 adult white-throated dippers (Cinclus cinclus) of mixed sex and age on eight rivers in the Chartreuse Mountains, France. Bivariate Bayesian mixed models estimated blood-feather correlations in Hg concentrations at the population level, among and within rivers, and by site fidelity. River explained about half the variance in both matrices, whereas territory explained more variance in blood than in feather Hg (intra-class correlation 0.24 vs. 0.03). Blood and feather Hg were moderately correlated (rpop = 0.45 [95% highest density interval 0.31, 0.59]), combining strong correspondence among rivers (rriver = 0.88 [0.60, 1.00]) with weak correspondence within rivers (rwithin-river = 0.09 [-0.07, 0.27]). Correspondence was stronger in site-faithful than in other birds (rpop = 0.67 vs. 0.19). Within rivers, breeding partners were strongly correlated in blood but not in feather Hg (rwithin-river = 0.70 vs. 0.14). Concentrations in blood Hg, but not feather Hg, declined by 56% within four months. Feathers suit comparisons among rivers or regions, particularly in site-faithful adults, whereas blood is better suited to territories and to birds of unknown moult location, provided that sampling date is standardised or modelled. Blood-feather correlations should be reported at the spatial scale of inference.</p>
+<h3>1. Introduction</h3>
+<p>Mercury (Hg) is a persistent environmental contaminant whose distribution has been profoundly altered by human activities (Panagos et al., 2021; Pompeani et al., 2018). Even environmentally relevant concentrations can disrupt oxidative balance, impair behaviour and reduce reproductive success (Ackerman et al., 2024; Chételat et al., 2020), and higher exposure can cause complete reproductive failure (Ackerman et al., 2016; Bjedov et al., 2025; Depew et al., 2012), reducing fitness and threatening population persistence (Chételat et al., 2020). Risks are greatest for animals feeding on aquatic resources, because microbial processes in aquatic systems convert inorganic Hg into methylmercury (MeHg), which biomagnifies through food webs (Chételat et al., 2020; Mahat et al., 2025). Monitoring Hg in biota is therefore a global priority and is required under the United Nations Minamata Convention on Mercury (UNEP, 2013).</p>
+<p>Birds are valuable bioindicators: many species occupy high trophic positions and show fitness costs of contamination (Albert et al., 2019; Bjedov et al., 2025; Rutkowska et al., 2018). Their Hg contamination can be measured in several matrices that integrate exposure over different time windows (Ackerman et al., 2024; Chételat et al., 2020; Eagles-Smith et al., 2008). Internal tissues have well-defined toxicity benchmarks (Chételat et al., 2020) but require destructive sampling, so avian biomonitoring increasingly relies on blood and feathers (Low et al., 2020; Zabala et al., 2019). Blood reflects dietary intake over the preceding days to weeks and thus Hg bioavailability at the bird&#x27;s most recent location (Furness et al., 1986).</p>
+<p>Its strong correlations with Hg in eggs and internal tissues make it the indicator of choice for health and reproductive risk (Ackerman et al., 2024).</p>
+<p>Feathers, in contrast, incorporate Hg during growth and are metabolically inert thereafter (Bottini et al., 2021; Furness et al., 1986), recording exposure during moult, including Hg remobilised from internal stores (Honda et al., 1986; Renedo et al., 2021). Simpler sampling, sample preparation, and storage make them attractive for biomonitoring (Peterson et al., 2019). Interpreting feather Hg, however, requires speciesspecific knowledge (Chételat et al., 2020; Low et al., 2020), because it depends on when and where the feather was grown (Bertram et al., 2022 (Bertram et al., , 2026)), on feather type (Bertram et al., 2026; Peterson et al., 2019) and on how Hg is transferred from blood into growing feathers (Bottini et al., 2021). Consequently, correlations between feather and blood Hg in adult birds have often been reported as weak or inconsistent (Ackerman et al., 2019; Low et al., 2020). Strong correlations do occur under some conditions. In captive song sparrows (Melospiza melodia), Hg in growing feathers closely tracked blood Hg (r ≈ 0.98; Bottini et al., 2021). In field studies, however, feathers are usually sampled months after moult, whereas blood reflects recent exposure (Furness et al., 1986), so strong correlations are expected mainly in species that have small home ranges and experience limited change in exposure (Ackerman et al., 2012; Chételat et al., 2020), as reported for California clapper rails (r ≈ 0.87; Rallus obsoletus; Ackerman et al., 2012) and Carolina wrens (r ≈ 0.94; Thryothorus ludovicianus; Jackson et al., 2011). However, in a closely related resident species, the marsh wren (Cistothorus palustris), Hartman et al. (2013) found correlations of r ≈ 0.10-0.63 across feather types and sexes in adult birds.</p>
+<p>Beyond the blood to feather transfer during growth, blood-feather correspondence depends on the circumstances of sampling, which we refer to collectively as the ecological context. Two aspects are central.</p>
+<p>The first is the spatial scale of comparison: local area means of blood and feather Hg can track the same geographic pattern even when individual values within a site correspond only weakly (Edmonds et al., 2010; Zabala et al., 2019). The second is whether a feather was grown at the same place as, and close in time to, the blood sample, which depends on whether a bird remained at its moult site until it was sampled, that is, on its site fidelity, a trait that can differ among individuals even within resident species (Bertram et al., 2026; Low et al., 2020; Peterson et al., 2019). Because environmental Hg exposure varies both spatially and seasonally (Hartman et al., 2017; Zabala et al., 2019), feathers grown elsewhere or months before sampling need not reflect current exposure. Partly for this reason, fully grown feathers were excluded when avian toxicity reference values were derived, as their Hg often reflects a temporal mismatch with the endpoint measured (Ackerman et al., 2024), and their exposure window must be considered before they are used to infer exposure at particular locations or times (e.g. Chételat et al., 2020; Low et al., 2020).</p>
+<p>To our knowledge, no field study has examined both factors together, partitioning blood-feather correlations across spatial scales while accounting for where the sampled feather was grown. It therefore remains unclear whether the weak correlations often reported in adult birds reflect an inherent limitation of feathers as indicators or, at least in part, a mismatch between the scale and context of sampling. The white-throated dipper (Cinclus cinclus) is well suited to test how the ecological context shapes blood-feather correspondence, that is, the strength of their correlation. Most dippers hold small, linear river territories year-round and are exposed to Hg through their aquatic diet (Silverthorn et al., 2018; Tyler &amp; Ormerod, 1994). Individuals differ in site fidelity (Galarza et al., 2023), and the river network provides a natural hierarchy of spatial scales. Breeding partners share a territory, which allows a test of whether a shared location produces similar exposure. In our study population in the Chartreuse Mountains, France, long-term monitoring of territory use, sex and age allows us to estimate where most birds grew the sampled feather, and so whether feather and blood reflect the same location.</p>
+<p>Using paired blood and feather samples from adult dippers of mixed sex and age (yearlings to ≥ 5 years), we asked under which conditions blood and feather Hg correspond. Because individual traits, seasonal timing and spatial structure can all influence Hg accumulation (Chételat et al., 2020), we first (i) quantified their contributions to variation in each matrix. We then (ii) estimated blood-feather correlations at the population level, among rivers and within rivers, predicting weaker correspondence within rivers. We tested whether correspondence was stronger (iii) in birds that remained site-faithful between moult and capture and (iv) for feathers grown in the moult after, rather than before, blood sampling. Finally, (v) we estimated correlations between breeding partners within each matrix, predicting greater similarity between partners in blood than in feather Hg if shared location drives exposure. Identifying these conditions indicates at which spatial scales and for which individuals the more easily collected feathers can complement blood in monitoring.</p>
+<h3>2. Methods</h3>
+<p>&gt;Methods</p>
+<h3>2.1 Study species and study area</h3>
+<p>White-throated dippers are small passerines (50-70 g; this study) living near fast-flowing rivers across Eurasia (Tyler &amp; Ormerod, 1994). They feed mainly on benthic macroinvertebrates, such as caddisfly, mayfly and stonefly larvae, and on small fish, and are widely used as indicators of river water quality (Silverthorn et al., 2018; Tyler &amp; Ormerod, 1994). Adults defend linear territories of 300-2500 m along rivers and remain highly faithful to them across seasons and years (Crowther et al., 2018; Tyler &amp; Ormerod, 1994).</p>
+<p>Young birds often leave their natal territory between June and October (Tyler &amp; Ormerod, 1994), and usually settle within a few kilometres of their natal site (Galarza et al., 2023). Moult differs between age classes (Jenni et al., 2020): adults undergo a complete post-breeding moult starting mid-June (B.D., personal observation), whereas juveniles undergo a partial post-juvenile moult (Jenni et al., 2020). Undertail coverts, the feathers sampled here, are replaced in both age classes.</p>
+<p>The study population in the Chartreuse Mountains, France (Fig. 1), has been monitored since 2014 by ringing adults and nestlings. The river network (200-1100 m a.s.l.) spans a gradient from formerly industrialised, now largely urbanised valleys to remote catchments. Capture locations were assigned to eight river units (hereafter rivers; 15-46 samples each; Fig. 1). The region has among the highest topsoil Hg concentrations in Europe, with legacy industrial sources contributing to small-scale variation in Hg bioavailability (Panagos et al., 2021).</p>
+<h3>2.2 Field methods</h3>
+<p>From mid-January to mid-May in 2024 and 2025, adult dippers were caught with mist nets at active territories. Birds were weighed and ringed with a metal ring provided by the French national ringing scheme (C.R.B.P.O., Muséum National d&#x27;Histoire Naturelle, Paris) and a unique colour-ring combination. Adults were sexed from body size and the presence of a brood patch (Tyler &amp; Ormerod, 1994), and aged as yearlings (born in the previous calendar year) or older adults from plumage (Jenni et al., 2020). Exact ages were determined from ringing records. At each bird&#x27;s first capture in a year, we collected 200-250 µl of blood from the metatarsal vein and plucked two undertail covert feathers for Hg analyses (sampling and storage details in Appendix A.1).</p>
+<p>Breeding pairs were identified from colour-ring combinations read on videos recorded during nest building and nestling feeding. From approximately 200 pairs monitored annually, about 55 per year were included in this study, selected to span ages and rivers. The final dataset comprised 229 paired blood and feather samples from 199 individuals (99 females, 100 males) on 109 territories in eight rivers. It is a mixed-sex, mixed-age sample covering different adult ages. Because 30 birds were sampled in both years, group sizes are given as n samples (N individuals).</p>
+<h3>2.3 Mercury analysis</h3>
+<p>We measured total Hg in red blood cells, which carry over 90% of Hg in avian blood (Bond &amp; Robertson, 2015), and in undertail coverts. Because MeHg accounts for most of the Hg in avian blood and feathers (84-99%; Mahat et al., 2025; Renedo et al., 2018), total Hg can be used as a proxy for this most biologically active form (Chételat et al., 2020). We therefore refer to total Hg in our red blood cell and feather samples as blood Hg and feather Hg, and use &#x27;Hg&#x27; alone for mercury in general.</p>
+<p>For the laboratory analysis, about 15 µl of thawed red blood cells were dried on filter paper, and feathers were washed and oven-dried. Total Hg was quantified in dried blood strips and whole feathers with a Direct Mercury Analyser (DMA-80 evo, Milestone Srl, Sorisole, Italy) by thermal decomposition, gold amalgamation and atomic absorption spectrometry (U.S. EPA, 2007), and is reported in mg•kg -1 dry weight (dw). Duplicate analyses gave a coefficient of variation of 2.3 ± 2.6% (mean ± standard deviation (SD); n = 36) for blood and 14.6 ± 15.9% (n = 39) for feathers. Feather duplicates were two different feathers from the same bird, so their variation includes among-feather differences as well as analytical error. Sample preparation, instrument settings and quality control are given in Appendix A.1.</p>
+<h3>2.4 Statistical analysis</h3>
+<p>Analyses were run in R (version 4.6.1; R Core Team, 2026). Blood and feather Hg were natural logtransformed, and age and Julian capture date were standardised (mean = 0, SD = 1 across all 229 samples). All models were Bayesian Gaussian mixed models fitted with brms (Bürkner, 2017). Table A.2 lists the response, fixed and random effects and sample size of every main model. Models used the default weakly informative priors of brms (Bürkner, 2021) and four chains of 12,000 iterations (6,000 warm-up), thinned by a factor of 2, giving 12,000 posterior draws. We report posterior means with 95% highest density intervals (HDI) computed with bayestestR (Makowski, Ben-Shachar, &amp; Lüdecke, 2019) and the probability of direction (Pd), the proportion of the posterior with the same sign as its median (Makowski, Ben-Shachar, &amp; Lüdecke, 2019). Pd relates to a two-sided p-value as p ≈ 2 × (1 -Pd) (Makowski, Ben-Shachar, Chen, et al., 2019). We treated Pd ≥ 0.975 as evidence and0.95 ≤ Pd &lt; 0.975 as weak evidence for an effect.</p>
+<p>Model fit was summarised with conditional and marginal Bayesian R² (Gelman et al., 2019). Convergence and sampler behaviour were checked with R-hat, bulk and tail effective sample sizes, divergent transitions, and trace and posterior predictive plots from bayesplot (Gabry et al., 2019). For comparisons between correlations from different models, we computed the difference between the two correlations in each posterior draw, following Gerritsma et al. (2023).</p>
+<p>First, we assessed sources of variation in Hg measured in each matrix. For both blood and feathers, we fitted a univariate model including age (1 to ≥ 5 years), sex, year and capture date as fixed effects, and random intercepts for capture territory (109 levels) nested in river (8 levels) and for bird identity (199 levels).</p>
+<p>We compared this linear model with three extended models that added quadratic terms of age and date (quadratic model), their interactions with sex (interaction model), or both (full model; Table A.2).</p>
+<p>We compared the four candidate models by their expected log predictive density (ELPD), estimated with Pareto-smoothed importance-sampling leave-one-out cross-validation (PSIS-LOO) in the loo package (Vehtari et al., 2017). PSIS-LOO was unreliable (Pareto k &gt; 0.7) for 22-31 of the 229 observations in the blood models and for 3-6 in the feather models, depending on the candidate model. Most of these were birds sampled once or birds on territories sampled only once, whose individual or territory random effects each rest on a single observation. We therefore refitted each model once per problematic observation and replaced the approximate ELPD contributions of these observations with exact ones. An extended model was preferred over the linear model only if its ELPD was higher by more than 4 units and by more than twice the standard error of the difference (Sivula et al., 2025).</p>
+<p>Intra-class correlation coefficients (ICC), the proportion of variance at each random-effect level, were estimated for the selected model with the performance package (Lüdecke et al., 2021). Because 22 of the 30 birds sampled in both years were captured on the same territory, territory and individual variance were partly confounded (Ohse et al., 2026). We therefore refitted both models with one randomly chosen sample per bird (n = N = 199; Table A.3).</p>
+<h3>2.4.2 Blood-feather Hg correlations across scales and sampling contexts</h3>
+<p>To quantify how closely blood and feather Hg correspond when sampled from one bird, we fitted bivariate mixed models in which blood Hg and feather Hg were the two responses. Each response had its own fixed effects: those with at least weak evidence in the univariate models (Pd ≥ 0.95), plus year for both responses to account for interannual variation. Bird identity was fitted as a random intercept for each response.</p>
+<p>Because most birds were sampled only once, among-and within-individual covariance could not be separated (Dingemanse &amp; Dochtermann, 2013).</p>
+<p>The quantity of interest is the residual correlation between the two responses, i.e. the correlation that remains after the fixed and random effects have been accounted for. We separated spatial scales by fitting two versions of the model that differed only in their random effects (Table A.2). In the population model, bird identity was the only random effect, giving the population-level correlation (rpop: do birds with higher blood Hg also have higher feather Hg across the study area?). The river-structured model added correlated river intercepts for the two responses, which split the covariance into an among-river correlation (rriver: do rivers where mean blood Hg is high also have higher mean feather Hg?) and a within-river correlation (rwithinriver: within the same river, does a bird with higher blood Hg than expected also have higher feather Hg than expected?). We did not fit a random intercept for territory, because most territories held only one or two samples. Consequently, rpop combines covariance among rivers, territories and individuals, whereas rwithinriver combines covariance among territories and individuals within rivers . Because rriver is estimated from only eight rivers and is bounded at 1, we interpret it from its lower HDI limit. Finally, to estimate river-specific correlations, we reused the fitted river-structured model: for every posterior draw, we split the observationlevel residuals by river and computed the blood-feather correlation within each river (Table A.4).</p>
+<p>Next, we assessed whether site fidelity affects blood-feather correspondence by fitting the above models separately to site-faithful and not site-faithful birds. Where feathers were grown was not observed directly, so we used each bird&#x27;s last known location before the preceding moult as its presumed feather growth location (hereafter, moult location) and compared it with the capture location. The last known location was the breeding territory in the preceding year (older adults, n = 110 samples), the last capture in that year if no breeding attempt was recorded (n = 18), or the natal territory (n = 63; for one further yearling, its capture site as a juvenile). Birds captured within 1 km of this location, measured along the river network (OpenStreetMap Wiki contributors, 2026), were classified as site-faithful (n = 118, N = 103). All others, together with the 37 birds first ringed as yearlings, which had most likely hatched outside the exhaustively monitored population, were classified as not site-faithful (n = 111, N = 108). For yearlings, the natal territory only approximates the moult location, because the post-juvenile moult coincides with natal dispersal. Any misclassification would mix the two groups and thus reduce, rather than inflate, the difference between them. Because only three not site-faithful birds were sampled in both years, bird identity was omitted from the models of not site-faithful birds (Table A.2). The 1 km threshold approximates the mean territory length reported by Tyler and Ormerod (1994). To test whether our conclusions depended on the choice of this threshold, we refitted the models with alternative thresholds of 0.5, 2 and 5 km (Table A.5). Furthermore, because site fidelity and age class are strongly associated in dippers, we refitted the same models separately for older adults and yearlings (Table A.6).</p>
+<p>Finally, we tested whether the timing of feather growth relative to blood sampling affects the correspondence. Using the 30 birds sampled in both years, we correlated blood Hg in 2024 with (1) the feather collected at the same capture, grown in the 2023 moult, before the blood sample, and (2) the feather collected at the 2025 recapture, grown in the 2024 moult, after the blood sample but in the same year. We expected feather (2) to correspond more closely to blood, as it reflects exposure in the same year. Given the small sample, we estimated only the population-level correlation (Table A.2).</p>
+<h3>2.4.3 Correlations between breeding pair members within each matrix</h3>
+<p>To test the role of shared location, we correlated Hg between the members of 110 breeding pairs (96 females and 96 males; some birds bred in both years). For each matrix, we fitted a bivariate model with female and male Hg of the same pair as the two responses and estimated the correlation at the same three spatial scales as in Section 2.4.2, assigning rivers by nest location. Fixed effects were selected as in Section 2.4.2 (Pd ≥ 0.95 in the univariate models), with year included for both responses (Table A.2). Random intercepts for female and male identity accounted for birds sampled in both years. The pair identity was not modelled because only five pairs were sampled twice. To identify pairs in which both pair members had grown their feathers at the same location, we recorded whether their moult locations (Section 2.4.2) lay within 1 km of each other. Again, birds first ringed as yearlings were assumed to have moulted outside the study area and thus at a different location from their partner. To assess whether the correlation strengths differ based on the choice of the threshold, we refitted the models with alternative thresholds of 1, 2, 5 km for bird that moulted within the same river (Table A.7).</p>
+<h3>3. Results</h3>
+<p>We analysed 229 simultaneously collected blood and feather samples from 199 individual dippers across the two study years. Mean ± SD blood Hg was 0.48 ± 0.25 mg•kg -1 dw (range 0.12-1.59) and feather Hg was 1.82 ± 1.04 mg•kg -1 dw (range 0.40-7.23).</p>
+<h3>3.1 Sources of variation in blood and feather Hg</h3>
+<p>For both matrices, no extended model had clearly higher predictive accuracy than the linear model, and the full blood model had clearly lower predictive accuracy (∆ELPD = -4.4 ± 1.7; Appendix A.2), so the linear models were retained. Blood Hg did not differ detectably between the sexes, whereas there was weak evidence that feather Hg was lower in males than in females (Pd = 0.96, Table 1). Neither blood nor feather Hg showed a detectable trend with age (Table 1).</p>
+<p>Blood Hg showed pronounced temporal variation, decreasing linearly on a log scale over the four-month sampling season: blood Hg fell by 56% [42, 66]. Blood was also a further 12% [4, 19] lower in 2025 than in 2024 (Table 1). Feather Hg, by contrast, varied neither within the sampling season nor between years (Table 1).</p>
+<p>Spatial structure captured by the random effects accounted for the largest share of variation in both matrices, reflected in conditional Bayesian R² values far exceeding the marginal values (Table 1). Variation in blood Hg was structured by both river (ICC = 0.55) and territory (ICC = 0.24), whereas feather Hg was structured mainly by river (ICC = 0.50), with little additional territory-level variation (ICC = 0.03). Bird identity accounted for little variance in either matrix (ICC ≤ 0.05; Table 1). Including each bird only once gave a similar variance structure (Table A.3). (mg•kg -1 dw) log feather Hg (mg•kg -1 dw) Fixed effects Estimate 95% HDI Pd Estimate 95% HDI Pd Intercept -0.85 [-1.18, -0.52] 1.00 0.49 [0.13, 0.83] 0.99 age 0.03 [-0.02, 0.07] 0.89 0.01 [-0.05, 0.08] 0.66 sex [male] -0.05 [-0.13, 0.02] 0.91 -0.10 [-0.22, 0.01] 0.96 year [2025] -0.13 [-0.21, -0.05] 1.00 -0.09 [-0.21, 0.03] 0.93 date -0.17 [-0.23, -0.11] 1.00 0.02 [-0.05, 0.09] 0.73 Random effects SD 95% HDI ICC SD 95% HDI ICC river (N = 8) 0.42 [0.19, 0.72] 0.55 0.45 [0.20, 0.76] 0.50 territory (N = 109) 0.28 [0.22, 0.34] 0.24 0.11 [0.00, 0.22] 0.03 bird identity (N = 199) 0.08 [0.00, 0.17] 0.02 0.14 [0.00, 0.28] 0.05 Residual 0.25 [0.20, 0.29] 0.40 [0.33, 0.47] R² conditional / R² marginal 0.80 / 0.14 0.48 / 0.03</p>
+<h3>3.2 Blood-feather Hg correlations across scales and sampling contexts</h3>
+<p>The blood-feather correlation depended on spatial scale (Table 2; Fig. 2). It was moderate at the population level (rpop = 0.45 [0.31, 0.59]) and weak within rivers (rwithin-river = 0.09 [-0.07, 0.27]), whereas among rivers it was strong (rriver = 0.88 [0.60, 1.00]). When evaluating the correlation per river, we found that correlations ranged from -0.17 to 0.24 and were positive only in Morge (Table A.4).</p>
+<p>Correspondence depended strongly on site fidelity. Among site-faithful individuals, blood and feather Hg were strongly correlated at the population level and remained positively correlated within rivers (rpop = 0.67, rriver = 0.91 [0.68, 1.00], rwithin-river = 0.35; Table 2; Fig. 3A). Among birds that were not site-faithful, the population-level correlation was weak (rpop = 0.19), the among-river correlation was moderate but imprecise (rriver = 0.58 [-0.04, 1.00]; Table 2; Fig. 3A), and there was no evidence of a within-river correlation (Table 2; Fig. 3A). Posterior comparisons showed clearly stronger correlations in site-faithful than in not site-faithful birds at the population level (∆ = 0.48 [0.25, 0.71]) and within rivers (∆ = 0.36 [0.06, 0.65]), but not among rivers (Table 2). Repeating the analyses by age class, a grouping which is closely associated with site fidelity in this population, gave similar but slightly smaller differences (Table A.6). The contrast was also robust to the distance threshold used to define site fidelity: with thresholds of 0.5, 2 and 5 km, correlations remained higher in site-faithful than in not site-faithful birds at the population level (∆rpop = 0.47 to 0.58, Pd = 1.00 in all three cases) and, less clearly, within rivers (∆rwithin-river = 0.28 to 0.43, Pd = 0.97 to 0.99), whereas no differences among rivers were detected (Table A.5).</p>
+<p>The timing of feather growth relative to blood sampling had no strong effect on the correlation. In the 30 dippers sampled in both years, blood Hg showed only weak evidence of a correlation with Hg in the feather grown before the blood sample, in the 2023 moult (rpop = 0.35 [0.01, 0.66], Table 2; Fig. 3B), and was positively correlated with Hg in the feather grown after the blood sample, in the 2024 moult (rpop = 0.46 [0.16, 0.74]; Table 2; Fig. 3B). The difference ran in the predicted direction, with stronger correlation for feathers grown in the moult after, rather than before, blood sampling, yet the posterior comparison did not support it (∆ = -0.12 [-0.54, 0.35]; Table 2).</p>
+<p>and within rivers (rwithin-river). Upper block: blood-feather Hg correlations for all birds (aim ii), by site fidelity (aim iii) and by the timing of feather 309 growth relative to blood sampling (aim iv). Lower block: correlations between the male and female member of a breeding pair within each 310 matrix (aim v). ∆ is the difference between the two rows above it (site-faithful -not site-faithful; grown before -grown after; blood -feather), computed in each posterior draw.</p>
+<p>Values in bold indicate Pd ≥ 0.975. n = number of samples; N = number of individuals; f = female; m = male. 312 Correlations (r) Population level (rpop) Among rivers (rriver) Within-river (rwithin-river) Aim n (N) mean [95% HDI] Pd mean [95% HDI] Pd mean [95% HDI] Pd Blood-feather Hg correlations (ii) all birds 229 (199) 0.45 [0.31, 0.59] 1.00 0.88 [0.60, 1.00] 1.00 0.09 [-0.07, 0.27] 0.87 (iii) site fidelity site-faithful 118 (103) 0.67 [0.54, 0.81] 1.00 0.91 [0.68, 1.00] 1.00 0.35 [0.12, 0.56] 1.00 not site-faithful 111 (108) 0.19 [0.01, 0.37] 0.98 0.58 [-0.04, 1.00] 0.94 -0.01 [-0.20, 0.18] 0.55 difference ∆ 0.48 [0.25, 0.71] 1.00 0.33 [-0.19, 1.09] 0.90 0.36 [0.06, 0.65] 0.99 (iv) feather growth timing relative to blood grown before (2023 moult) 30 (30) 0.35 [0.01, 0.66] 0.97 grown after (2024 moult) 30 (30) 0.46 [0.16, 0.74] 1.00 difference ∆ -0.12 [-0.54, 0.35] 0.70 Between breeding pair members (v) same breeding location blood 110 (f, m = 96) 0.79 [0.67, 0.94] 1.00 0.84 [0.48, 1.00] 0.99 0.70 [0.52, 0.87] 1.00 feather 110 (f, m = 96) 0.50 [0.25, 0.76] 1.00 0.77 [0.29, 1.00] 0.99 0.14 [-0.12, 0.40] 0.85 difference ∆ 0.29 [0.01, 0.58] 0.98 0.07 [-0.49, 0.76] 0.60 0.57 [0.25, 0.89] 1.00 313 3.3 Correlations between breeding pair members within each matrix 314 Correlations between the two breeding pair members differed between the matrices and with spatial scale 315 (Table 2; Fig 4). At the population level, pair member correlations were strong for blood (rpop = 0.79) and 316 moderate for feathers (rpop = 0.50). Among rivers, they were clearly positive in both matrices (rriver = 0.84 317 [0.48, 1.00] for blood and 0.77 [0.29, 1.00] for feathers). Within rivers, blood Hg remained strongly correlated 318 between pair members (rwithin-river = 0.70), whereas feather Hg did not (rwithin-river = 0.14). Partner similarity 319 was therefore higher in blood than in feather Hg at the population level (∆ = 0.29 [0.01, 0.58]) and, most 320 markedly, within rivers (∆ = 0.57 [0.25, 0.89]), but not among rivers. Restricting the analysis to pairs whose 321 moult locations lay within 0.5 to 5 km of each other, or in the same river, did not increase the similarity of 322 partners&#x27; feather Hg (rpop = 0.34 to 0.42; rwithin-river = -0.07 to 0.10; Table A.7).</p>
+<h3>4. Discussion</h3>
+<p>Blood and feather Hg corresponded closely in white-throated dippers under two ecological conditions: when birds were compared across rivers rather than within one, and when feathers had grown where the blood was sampled. Spatial structure, and river in particular, accounted for most of the variation in both matrices, with an additional territory-level component mainly in blood. Accordingly, the two matrices identified the same rivers as having higher Hg, but not the same birds within a river. Within-river correspondence was low overall but increased when comparisons were restricted to site-faithful birds. Blood Hg was also strongly correlated between breeding pair members sharing a territory, even within rivers. Taken together, these results indicate that where a bird lives and feeds, rather than its age or sex, accounts for most of the variation in its Hg exposure in this system, and that blood resolves this spatial variation at a finer resolution than feathers.</p>
+<h3>4.1 Spatial structure, not age or sex, accounts for most Hg variation</h3>
+<p>Spatial structure accounted for most of the variation in Hg in both matrices, whereas age and sex contributed comparatively little (Table 1). Blood Hg varied strongly among rivers and also among territories within rivers, despite the close proximity of neighbouring territories, whereas feather Hg was structured mainly at the river level. Blood Hg therefore reflected both broad-and fine-scale spatial heterogeneity in exposure, whereas feather Hg in our sample reflected mainly the broader, river-specific pattern. This is consistent with the spatial structuring reported in other avian biomonitoring studies (Hartman et al., 2013; Zabala et al., 2019) and with capture location predicting blood but not feather Hg in Forster&#x27;s terns (Sterna forsteri, Ackerman et al., 2008).</p>
+<p>The weak territory signal in feathers probably reflects the composition of our sample. In adult females aged two years or more from the same population, which had mostly moulted on their established territory, feather Hg did vary among territories, although less than among individuals and rivers (Ohse et al., 2026).</p>
+<p>Our mixed-sex, mixed-age sample from the same population, in contrast, included 101 samples from yearlings, most of which were classed as not site-faithful (Section 2.4.2). Because these feathers probably record exposure elsewhere, they reduce any territory signal.</p>
+<p>In addition to the strong spatial signal, blood Hg declined substantially across the sampling period, falling by more than half over four months. A similar decline of about 60% from spring to autumn was reported in grebes, in which sampling date predicted blood Hg more strongly than moult (Hartman et al., 2017). Feather Hg showed no seasonal variation, consistent with feathers recording exposure during a discrete moulting period independent of capture date (Bottini et al., 2021; Chételat et al., 2020). The absence of a date trend in feathers also makes it unlikely that the blood decline is an artefact of sampling less contaminated rivers later in the season. The most obvious explanations for blood Hg declines, depuration through moult and through maternal transfer to eggs (Bottini et al., 2021; Chételat et al., 2020), are unlikely here: all individuals were sampled before moult, and most females before egg laying. A more likely explanation is seasonal change in Hg intake or physiological processes such as redistribution of Hg from blood to internal tissues as body condition changes (Chételat et al., 2020; Eagles-Smith et al., 2008; Zabala et al., 2019).</p>
+<p>Resampling dippers early and late within a single season, combined with measurements of Hg bioavailability on the same territories, would help separate a within-individual decline from differences between the individuals sampled, and changes in intake from physiological redistribution (Anderson et al., 2009; Chételat et al., 2020). For monitoring, this decline means that blood Hg can be compared among individuals, territories or rivers only if sampling dates are standardised or modelled.</p>
+<p>Neither blood nor feather Hg showed a detectable trend with age, and only feather Hg showed weak evidence of a sex difference, being slightly lower in males than in females. This contrasts with the age-and sex-related patterns often reported in birds, in which Hg burdens increase with age and are lower in females that offload Hg during egg laying (Beccardi et al., 2025; Bertram et al., 2024; Chételat et al., 2020). In this population, age and sex therefore added little to the spatial signal. For monitoring, this means that samples need to be stratified by location, but pooling males and females is unlikely to bias the comparison of exposure much.</p>
+<h3>4.2 Blood-feather correlations depend on spatial scale</h3>
+<p>The moderate population-level blood-feather correlation in dippers (rpop = 0.45; Table 2) falls within the range reported for other resident or territorial species: weaker than in Carolina wrens (r ≈ 0.94; Jackson et al., 2011) and common loons (Gavia immer, r ≈ 0.59; Scheuhammer et al., 1998), but stronger than the lowest estimates for marsh wrens (r ≈ 0.10; Hartman et al., 2013). These comparisons are approximate, for two reasons. First, the estimates were obtained with different approaches: other studies typically report simple correlations or regressions of (log-transformed) concentrations, whereas rpop is the residual correlation after accounting for the fixed effects and bird identity (Section 2.4.2). Second, a blood-feather correlation is not a fixed property of a species. It expresses the size of the shared exposure signal relative to all other sources of variation, and therefore depends also on the exposure range sampled (Goodwin and Leech, 2006). That range usually widens with the spatial scale of sampling, although not necessarily: contamination may be uniform across a whole catchment, or vary steeply over a few hundred metres around a point source.</p>
+<p>In our population, river was the largest single source of variance in both matrices (ICC = 0.55 and 0.50; Table 1), although about half of the variance still lay within rivers. As predicted, the two matrices corresponded among rivers but only weakly within them: river means of blood and feather Hg were strongly correlated (rriver = 0.88, lower HDI limit 0.60), whereas within a river a bird&#x27;s blood and feather Hg corresponded only weakly (rwithin-river = 0.09; Fig. 2; Table 2). Averaging over the 15-46 samples of a river cancels most of the variation specific to one matrix, such as among-feather variation in feather Hg or shortterm dietary variation in blood Hg, and leaves the exposure signal that both matrices share; in a single bird, this shared signal is weakened by matrix-specific variation. The same pattern was reported in great egret nestlings (Zabala et al., 2019), in which colony means of Hg correlated closely among albumen, blood and feathers (R² &gt; 0.53), whereas concentrations from the same individual did not (R² &lt; 0.23). For biomonitoring, a population-level blood-feather correlation therefore has to be interpreted at the spatial scale at which it was obtained: in our system, it supports feather Hg for comparisons among rivers and regions, whereas inference about the current exposure of individual birds within a river requires blood or knowledge of where the feather grew.</p>
+<h3>4.3 Site fidelity shapes blood-feather correspondence</h3>
+<p>As predicted, site fidelity, and hence a shared location for feather growth and blood sampling, was associated with stronger blood-feather correspondence. Correlations were substantially higher in sitefaithful than in not site-faithful birds, both at the population level (rpop = 0.67 vs. 0.19; Fig. 3A; Table 2) and within rivers (rwithin-river = 0.35 vs. -0.01; Table 2). This classification assumes that each bird moulted at its last known location; birds that moved before or during moult would have been misclassified, which would weaken rather than inflate the contrast, so the true difference may be larger. The clearly positive withinriver correlation in site-faithful birds indicates that the two matrices remain correlated even at this fine spatial scale when both reflect the same location, so the weak overall within-river estimate is not an intrinsic limit of feather Hg. In birds that were not site-faithful, capture and moult locations probably differed, so the two samples integrated exposure at two places and the correspondence was weak. Nevertheless, even without a shared location, correlations may arise. For example, through consistent individual foraging, as in migratory common terns, in which body feathers grown in the wintering area correlated with breedingseason blood Hg (Bertram et al., 2026).</p>
+<p>In dippers, site fidelity is closely linked to age. Young birds commonly leave their natal area after fledging (Galarza et al., 2024; Tyler &amp; Ormerod, 1994), so the undertail coverts of yearlings had often grown far from where the birds were later captured. Older adults, by contrast, typically remain on the same territory across years (110 of 128 samples from older adults in this study were site-faithful) and replace all their feathers in a complete post-breeding moult, thus feathers and blood reflect exposure at the territory they defend. Site fidelity and age class were accordingly strongly overlapping in our population. Repeating the models by age class instead of site fidelity yielded similar but slightly smaller differences (Table A.6). In practice, this makes age a useful field proxy: age in dippers is far easier to determine than site fidelity, and it can identify the individuals, or the subsets of a population, in which feather Hg is most likely to reflect exposure at the sampling location. Such a proxy is species-specific, however. In marsh wrens, blood-feather correlations tended to be stronger in juveniles and adult females than in adult males (Hartman et al., 2013). Age is therefore informative only in combination with species-specific knowledge on for example dispersal, moult strategy and dietary preferences (Ackerman et al., 2008; Chételat et al., 2020).</p>
+<p>Feathers grown after blood sampling corresponded more closely to blood Hg than feathers from the previous moult (0.46 vs 0.35), but the difference was uncertain, so our data neither confirm nor rule out an effect of growth timing. One explanation for why both feathers tracked blood Hg is that 22 of the 30 recaptured birds stayed on the same territory in both years. Where territories differ consistently in exposure between years (Ohse et al., 2026), a feather from either moult reflects the same exposure, and growth timing should matter little. This is consistent with the stronger blood-feather correspondence in site-faithful birds. Growth timing should matter more in birds that move between moults, which were too few in our recapture sample to test.</p>
+<h3>4.4 Breeding pair members are highly similar in blood Hg</h3>
+<p>Breeding partners resembled each other strongly in blood Hg, and this similarity remained high within rivers (rpop = 0.79, rwithin-river = 0.70; Table 2). Because blood Hg reflects dietary intake over the preceding days to weeks (Bottini et al., 2021; Chételat et al., 2020), and dipper pair members forage on the same territory, a shared feeding area is the most parsimonious explanation for their similarity. In common terns, by contrast, partner similarity in blood Hg was much weaker (r ≈ 0.25) and was attributed to courtship feeding (Bertram et al., 2025). The similarity in dippers does not simply reflect partners being sampled at the same point in the seasonal decline of blood Hg, because each partner&#x27;s Hg was adjusted for its own capture date and for year, nor age-assortative mating, because Hg showed no detectable relationship with age (Table 1).</p>
+<p>Partners could also resemble each other if individuals of similar quality, for example as a result of favourable early-life conditions, paired with each other and settled on preferred territories (Bruinzeel et al., 2006). Such pairing, however, should then also make partners similar in feather Hg, which was less strongly the case in our sample (Table 2). Partner similarity in blood Hg is therefore consistent with current Hg exposure being set largely at the territory scale.</p>
+<p>As predicted, partners resembled each other less in feather than in blood Hg, most markedly within rivers (rwithin-river = 0.14 vs. 0.70; Table 2). Feathers record where each bird moulted, and only 39 of the 110 pairs had moulted within 1 km of each other. To test whether this explains the lower similarity of feathers, we restricted the analysis to pairs that had moulted within 0.5 to 5 km of each other, or in the same river. This did not raise the within-river correlation of their feather Hg (rwithin-river = -0.07 to 0.10; Table A.7), so differing moult locations alone do not explain the weak similarity of feathers within rivers. These subsets were small (36 to 67 pairs), and estimates showed large HDIs. Such correlation analyses would be interesting to repeat in a larger sample. Among rivers, the feather correlation remained positive and did not differ clearly from blood (rriver = 0.77 vs. 0.84; lower HDI limits 0.29 and 0.48; Table 2), consistent with both partners having moulted in the same river in 67 of the 110 pairs, which maintains the river-level signal. Within a river, the feather Hg of one partner is therefore only weakly informative about that of the other, beyond what is already known based on the river. In contrast, blood Hg differed among territories within the same river, which supports its use for monitoring at the territory scale.</p>
+<h3>5. Conclusion</h3>
+<p>Whether feather Hg corresponded to blood Hg depended on the ecological context: on the spatial scale of comparison and on whether the feather had grown where the blood was sampled. In white-throated dippers, blood and feather Hg identified the same rivers as more contaminated, but not the same birds within a river.</p>
+<p>Within rivers, correspondence was clearly stronger in site-faithful birds, whose feathers had grown near the place of blood sampling. Breeding partners, which share a territory, were strongly similar in blood Hg but not in feather Hg within rivers.</p>
+<p>These results lead to four recommendations for using blood and feathers as Hg indicators. First, feathers are well suited to comparing rivers or regions, preferably in birds that moulted where they were sampled.</p>
+<p>In species in which site fidelity increases with age, as in dippers, age class can serve as a field proxy to identify site-faithful birds. Second, blood is better suited to assessing recent exposure on a territory, particularly in birds of unknown moult location. Third, as blood Hg declined by more than half over four months in our study population, blood-based monitoring should standardise sampling dates or account for their effects statistically, as done in the present study. Where possible, analyses should also consider physiological state, including breeding stage and body condition. Fourth, blood-feather correlations should be reported at the spatial scale of inference, because a single population-level correlation combines strong correspondence among rivers with weak correspondence within them.</p>
+<p>Without Hg data from prey or the abiotic environment, we cannot determine how closely either matrix tracks environmental contamination. The correlation estimates themselves depend on the range of exposure sampled and should not be generalised to other systems, even for the same species. What remains valid is the pattern: site fidelity, moult and spatial scale determine when the two matrices carry the same information.</p>
+<p>Blood and feather Hg are therefore complementary rather than interchangeable. Their correspondence in other systems should be anticipated from a species&#x27; site fidelity, moult pattern and the exposure range sampled, rather than assumed. Knowing when feathers can complement blood, and when they cannot, will improve avian Hg monitoring and its contribution to evaluating the Minamata Convention on Mercury (UNEP, 2013). r pop = 0.45 -1.0 -0.5 0.0 0.5 1.0 -1.0 -0.5 0.0 0.5 1.0 Residual log feather Hg (mg•kg -1 , dw) Residual log blood Hg (mg•kg -1 , dw) A r river = 0.88 [0.60, 1.00] Guiers Vif Guiers Mort Central area Hyères Morge Ainan Tier Fure -1.0 -0.5 0.0 0.5 1.0 River random intercept: log Hg (mg•kg -1 , dw) Blood Feather B r within-river = 0.03 r within-river = 0.01 r within-river = 0.24 r within-river = 0.22 Guiers Vif Central area Morge Fure -1 0 1 -1 0 1 -1 0 1 -1 0 1 -1.0 -0.5 0.0 0.5 1.0 Residual log feather Hg (mg•kg -1 , dw) Residual log blood Hg (mg•kg -1 , dw) 749 females and 96 males). Axes show residual log-transformed Hg (mg•kg -1 dw) of the female (x-axis) and the male (y-axis) of each pair, after 750 the fixed and random effects of the respective bivariate model (population model: female and male identity as random effects) have been 751 accounted for, in (A) for blood and in (B) for feathers. Points and convex hulls are coloured by the river unit of the nest. All correlations are 752 reported in Table 2.</p>
+<h3>Figures and Legends</h3>
+<p>753 site-faithful: r pop = 0.67 not site-faithful: r pop = 0.19 -1.5 -1.0 -0.5 0.0 0.5 1.0 1.5 -1.0 -0.5 0.0 0.5 1.0 Residual log feather Hg (mg•kg -1 , dw) Residual log blood Hg (mg•kg -1 , dw) A blood 2024 vs. feather 2023 moult: r pop = 0.35 blood 2024 vs. feather 2024 moult: r pop = 0.46 -1.5 -1.0 -0.5 0.0 0.5 1.0 1.5 -1.0 -0.5 0.0 0.5 1.0 Residual log feather Hg (mg•kg -1 , dw) Residual log blood Hg (mg•kg -1 , dw) B r pop = 0.79, r within-river = 0.70 -1.0 -0.5 0.0 0.5 1.0 -1.0 -0.5 0.0 0.5 1.0 Residual female log blood Hg (mg•kg -1 , dw) Residual male log blood Hg (mg•kg -1 , dw) A r pop = 0.50, r within-river = 0.14 -1.0 -0.5 0.0 0.5 1.0 -1.0 -0.5 0.0 0.5 1.0 Residual female log feather Hg (mg•kg -1 , dw) Residual male log feather Hg (mg•kg -1 , dw) River Guiers Vif Guiers Mort Central area Hyères Morge Ainan Tier Fure B</p>
+<h3>A.1 Sample collection, mercury analysis details and conversion of toxicity benchmarks</h3>
+<p>Blood was collected with a 27G 3/4″ single-use needle into a 300 µl Microvette® capillary tube (CB 300 LH, SARSTEDT, Nürnberg, Germany), kept on ice and processed within 17 h; plasma and red blood cells were separated by centrifugation and stored at -20 °C. Feathers were stored in sealed plastic bags in the dark at room temperature. For analysis, about 15 µl of thawed red blood cells were pipetted onto filter paper strips (Whatman™ Grade 4) and dried for 16 h in a desiccator at room temperature. Feathers were rinsed twice with deionised water, ultrasonicated in a 2% alkaline solution (RBS-50) for 5 min, rinsed again and dried overnight at 65 °C. Dry weights of both sample types were recorded before analysis. Samples were thermally decomposed at 950 °C; volatilised Hg was captured on a gold amalgamator and quantified by atomic absorption spectrometry at 253.7 nm.</p>
+<p>Total mercury (Hg) concentrations were measured using the Direct Mercury Analyser (DMA-80 evo, Milestone Srl, Sorisole, Italy) at the cLab, Institute of Geography, University of Bern. The instrument is subject to regular maintenance, calibration, and performance checks according to institutional quality control procedures. Each analytical run comprised 30 samples and included analytical blanks at the beginning and end of the run. After every 10 biological samples, an empty sample boat, a certified reference material (CRM), and, for blood samples, a boat containing filter paper only were analysed to monitor potential contamination and analytical drift. For feather analyses conducted in 2024, we used lobster hepatopancreas (TORT-3), yielding a mean ± standard deviation (SD) recovery of 98.4 ± 5.5% (n = 42). In 2025, we used human hair (ERM-DB001) as CRM, with a recovery of 92.7 ± 3.9% (n = 20). All blood samples were analysed in 2025, and we used mussel tissue (NIST® 2976) as CRM, resulting in a recovery of 97.5 ± 4.0% (n = 30). Analytical methods differed between the two sample matrices. Feather samples were analysed in nickel boats using the standard DMA method for solid materials (Table A.1). Blood samples were analysed in quartz boats, which are commonly used to improve analytical accuracy and precision. Method settings were adapted from protocols developed for the analysis of human and avian dried blood spots (González-Rubio et al., 2023; Perkins &amp; Basu, 2018). The Hg contribution of the filter paper was subtracted from the total Hg measured in blood samples.</p>
+<p>Aim Dataset n (N) Response Fixed effects Random effects i all birds 229 (199) blood Hg or feather Hg Linear: age + date + sex + year Quad: age 2 + date 2 + sex + year Ixn: (age + date) × sex + year Full: (age 2 + date 2 ) × sex + year river | territory + ring Population River-structured ii all birds 229 (199) feather Hg blood Hg sex + year date + year ring ring river + ring river + ring iii site-faithful 118 (103) feather Hg blood Hg sex + year date + year ring ring river + ring river + ring not site-faithful 111 (108) feather Hg blood Hg sex + year date + year river river older adults 128 (108) feather Hg blood Hg sex + year date + year ring ring river + ring river + ring yearlings 101 (101) feather Hg blood Hg sex + year date + year river river iv recaptured individuals 30 (30) feather Hg (2023 moult) blood Hg 2024 sex date 2024 30 (30) feather Hg (2024 moult) blood Hg 2024 sex date 2024 Population River-structured v breeding pairs 110 (f, m = 96) blood Hg female blood Hg male date female + year date male + year ring f ring m river + ring f river + ring m 110 (f, m = 96) feather Hg female feather Hg male year year ring f ring m river + ring f river + ring m moult location where it was known; for birds without a known distance, the class of the main analysis was kept. The 1 km rows are the main 119 analysis (Table 2). Values in bold indicate Pd ≥ 0.975. n = number of samples; N = number of individuals. Bird identity was included as a 120 random effect only in groups with at least ten birds sampled in both years, i.e. in all site-faithful groups (13, 15, 19 and 24 birds at 0.5, 1, 2 and 121 5 km) but in none of the not site-faithful groups (5, 3, 1 and 0 birds). 122 Correlations (r) Population level (rpop) Among rivers (rriver) Within-river (rwithin-river) Threshold n (N) mean [95% HDI] Pd mean [95% HDI] Pd mean [95% HDI] Pd 0.5 km site-faithful 101 (88) 0.68 [0.54, 0.82] 1.00 0.90 [0.62, 1.00] 1.00 0.33 [0.05, 0.58] 0.98 not site-faithful 128 (123) 0.22 [0.05, 0.38] 1.00 0.63 [0.05, 1.00] 0.96 0.00 [-0.18, 0.18] 0.52 difference ∆ 0.47 [0.24, 0.68] 1.00 0.27 [-0.27, 1.02] 0.85 0.32 [-0.01, 0.64] 0.97 1 km site-faithful 118 (103) 0.67 [0.54, 0.81] 1.00 0.91 [0.68, 1.00] 1.00 0.35 [0.12, 0.56] 1.00 not site-faithful 111 (108) 0.19 [0.01, 0.37] 0.98 0.58 [-0.04, 1.00] 0.94 -0.01 [-0.20, 0.18] 0.55 difference ∆ 0.48 [0.25, 0.71] 1.00 0.33 [-0.19, 1.09] 0.90 0.36 [0.06, 0.65] 0.99 2 km site-faithful 137 (118) 0.63 [0.51, 0.76] 1.00 0.91 [0.65, 1.00] 1.00 0.29 [0.10, 0.50] 1.00 not site-faithful 92 (91) 0.15 [-0.05, 0.35] 0.93 0.36 [-0.36, 0.95] 0.82 0.02 [-0.19, 0.24] 0.56 difference ∆ 0.48 [0.24, 0.72] 1.00 0.54 [-0.11, 1.39] 0.95 0.28 [-0.01, 0.56] 0.97 5 km site-faithful 165 (141) 0.63 [0.50, 0.75] 1.00 0.93 [0.72, 1.00] 1.00 0.30 [0.12, 0.49] 1.00 not site-faithful 64 (64) 0.05 [-0.20, 0.29] 0.65 0.35 [-0.39, 1.00] 0.80 -0.13 [-0.39, 0.13] 0.82 difference ∆ 0.58 [0.30, 0.85] 1.00 0.57 [-0.07, 1.45] 0.96 0.43 [0.11, 0.75] 0.99</p>
+<h3>Acknowledgements</h3>
+<p>We thank all the students, volunteers, and field assistants who contributed to the extensive long-term monitoring of white-throated dippers through the annual fieldwork coordinated by B. D., and in particular A.</p>
+<p>Cillard and M. Bastianelli for their participation in adult catching and sampling in 2024-2025. We are grateful for having access to the mercury analyser in the cLab at the Institute of Geography, University of Bern. We especially thank Eva Anthamatten for her invaluable support and assistance with the mercury measurements.</p>
+<h3>Funding information</h3>
+<p>This research was funded by the Swiss National Science Foundation (grant no. 212971 to P.B.), the Centre National de la Recherche Scientifique (CNRS; Interdisciplinary Office MITI, AAP &quot;Long term monitoring&quot; 2024 to B.D.), the Chartreuse Fund, via the Association du Réseau Rivières Sauvages and the Chartreuse Regional Nature Park (2023-2024 to B.D.), and the Association for the Study of Animal Behaviour (ASAB, 2024 to B.D.). This work is part of the &quot;Sites Rivières Sauvages&quot; (&quot;Wild rivers site&quot;) label awarded to the Guiers Mort, one of the study rivers, since 2019. L.H. was additionally supported by a scholarship from Science Alumni UZH. The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.</p>
+<h3>Declaration of generative AI and AI-assisted technologies in the manuscript preparation process</h3>
+<p>During the preparation of this work, the authors used Scite.ai (Research Solutions Company) in order to identify relevant papers for the literature review and discussion. The authors also used Claude (Anthropic, Sonnet and Opus) in order to improve the language and readability of the text, to assist with debugging R code, and to prepare the shared data and code repository. After using these tools, the authors reviewed and edited the content as needed and take full responsibility for the content of the published article.</p>
+<p>CRediT authorship contribution statement L.H.: Conceptualization, Methodology, Validation, Formal analysis, Investigation, Data Curation, Writing -Original Draft, Writing -Review &amp; Editing, Visualization, Funding acquisition (supporting). M.O.: Conceptualization, Methodology (supporting), Validation, Formal analysis (supporting), Investigation, Data Curation (supporting), Writing -Review &amp; Editing, Supervision, Project administration (supporting). P.B.: Conceptualization, Methodology (supporting), Validation, Formal analysis (supporting), Investigation, Resources, Writing -Review &amp; Editing, Supervision, Project administration (supporting), Funding acquisition. B.D.: Conceptualization, Methodology (supporting), Validation, Formal analysis (supporting), Resources, Data Curation, Writing -Review &amp; Editing, Supervision, Project administration, Funding acquisition.</p>
+<h3>Ethics statement</h3>
+<p>This work was conducted under permits from the C.R.B.P.O. (Personal Ringing Programme n° 655), DREAL (Isère and Savoie; authorisations 38-2018-0601015, 2018-727, 38-2023-0807-00007, 74-2023-09-22-00007), and approved by the Université Lyon 1 ethical committee (APAFIS287292020121716192778 v4).</p>
+<h3>Open data and code</h3>
+<p>The data and R code supporting this study will be archived in the Vogelwarte.ch Open Repository and Archive on Zenodo and assigned a DOI upon acceptance.</p>
+<p>For peer review, the data and code are available in an anonymised repository: https://anonymous.4open.science/r/Dipper_BF_data_code-B6FA after the fixed and random effects of the respective model have been accounted for. (A) Population level: residual blood Hg against residual 732 feather Hg for all samples (population model). (B) Among rivers: posterior distributions of the river-level random intercepts of the river-structured 733 model for blood (darker shading) and feather Hg (lighter shading), expressed as deviations from the population mean; colours identify rivers, 734 which are ordered by their mean intercept. (C) Within rivers: residual blood Hg against residual feather Hg of the river-structured model, after 735 river-level structure has been removed, for four rivers (Guiers Vif, Central area, Morge, Fure) chosen to span low to high mean Hg; the value 736 in each panel is that river&#x27;s own within-river correlation (Table A.4), whereas the estimate pooled across all eight rivers is rwithin-river = 0.09. All 737 correlations are reported in Table 2 and, for each river, in Table A.4. Appendix A. Supplementary data for Spatial scale and site fidelity shape the correlation between blood and feather mercury in a riverine bird Blood Feathers Sample type Dried red blood cells on filter paper Washed undertail covert feather Sample weights (mean ± standard deviation) Paper: 20.2 ± 1.4 mg; dried blood: 5.0 ± 0.9 mg Feather: 3.2 ± 1.1 mg Sample boat material Quartz Nickel Maximum start temperature 200 °C 400 °C Drying time 1 min -Temperature ramp 1 min 1 s Decomposition temperature 950 °C 950 °C Decomposition time 1.5 min 4 min Purge time 1 min 1 min Amalgamator time 12 s 12 s Signal recording time 24 s 30 s Total time 5 min 6 s 5 min 43 s Table A.2 presents all Bayesian univariate (one response variable; i) and bivariate (two response variables; 57 ii-v) mixed models used in this study. Models are ordered according to the study aims, which are indicated in the first column. Models met the convergence criteria (R-hat ≤ 1.01, bulk and tail effective sample sizes59 ≥ 400 of 12,000 draws). For aim i, ∆ELPD (± standard error) relative to the model with the highest predictive accuracy was -0.9 ± 1.2 (interaction), -1.2 ± 0.7 (quadratic) and -4.4 ± 1.7 (full) for blood, where the linear model ranked first.</p>
+<p>For feathers, the quadratic model ranked first, followed by the linear (-0.3 ± 2.7), 62 interaction (-1.5 ± 3.0) and full model (-2.6 ± 1.6). ELPD values for observations with Pareto k &gt; 0.7 were obtained from exact refits (Section 2.4.1).</p>
+<p>Table A.2. Overview of Bayesian models used to investigate log total mercury (Hg) concentrations in blood and feathers of white-65 throated dippers. The table shows all main models used in the manuscript. For bivariate models, the random-effects column is divided into two columns: the left column shows the random effects in the population model used to estimate correlations at the population level, whereas the right column shows the random effects of the river-structured model used to estimate correlations among and within rivers. n = number of samples; N = number of individuals; f = female; m = male; ring = bird identity; × = interaction; Ixn = interaction model; Quad = quadratic model.</p>
+<p>We repeated the univariate models (aim i) with each bird included only once (n = N = 199). For each of the 30 birds sampled in both years, one of its two samples was selected at random; all other birds contributed their single sample. The bird-identity random effect could therefore be dropped, and territory variance could not be inflated by repeated sampling of the same bird. The variance structure closely matched that of the full dataset (Table 1). River and territory each accounted for a substantial share of the variance in blood Hg (ICC = 0.54 and 0.23, vs. 0.55 and 0.24 in the full dataset). Feather Hg, in contrast to blood, was structured mainly by river (ICC = 0.46 vs. 0.50), with little territory-level variance (ICC = 0.06 vs. 0.03;</p>
+<p>Table A.3). Table A.3. Sources of variation in blood and feather Hg in a restricted dataset (aim i). Parameter estimates (posterior mean, 95% highest density interval [HDI] and probability of direction [Pd]) from univariate Bayesian mixed-effects models of blood and feather total Hg, fitted to one randomly chosen sample per bird (n = N = 199; 105 territories, because four territories were represented only by samples that were not selected). The upper block reports fixed-effect posterior means with 95% HDI and Pd; the lower block reports random-effect standard deviations 81 (SD) with 95% HDI, intra-class correlation coefficients (ICC) and Bayesian R². Values in bold indicate Pd ≥ 0.975.82 log blood Hg (mg•kg -1 dw) log feather Hg (mg•kg -1 dw) Fixed effects Estimate 95% HDI Pd Estimate 95% HDI Pd Intercept -0.86 [-1.18, -0.53] 1.00 0.49 [0.15, 0.83] 1.00 age 0.04 [-0.01, 0.09] 0.95 0.02 [-0.05, 0.08] 0.71 sex [male] -0.07 [-0.15, 0.02] 0.94 -0.10 [-0.23, 0.02] 0.95 year [2025] -0.10 [-0.20, 0.00] 0.97 -0.06 [-0.20, 0.08] 0.81 date -0.17 [-0.23, -0.11] 1.00 0.02 [-0.06, 0.09] 0.67 Random effects SD 95% HDI ICC SD 95% HDI ICC river (N = 8) 0.42 [0.18, 0.72] 0.54 0.42 [0.19, 0.73] 0.46 territory (N = 105) 0.27 [0.21, 0.33] 0.23 0.15 [0.00, 0.26] 0.06 Residual 0.27 [0.23, 0.31] 0.44 [0.38, 0.49] R² conditional / R² marginal 0.76 / 0.14 0.40 / 0.03</p>
+<p>The within-river correlation in Table 2 is a single estimate pooled across all eight rivers (rwithin-river = 0.09).</p>
+<h3>85</h3>
+<p>To examine how it varied among rivers, we took the observation-level residuals of the same model (river-86 structured model, Section 2.4.2) and, in every posterior draw, computed the blood-feather correlation 87 separately within each river. For these computations no models were refitted. River-specific estimates were imprecise and ranged from -0.17 (Ainan) to 0.24 (Morge;</p>
+<p>Table A.4). Only Morge reached our evidence threshold for a positive within-river correlation (Pd = 0.98), and Fure provided weak evidence (Pd = 0.97); 90 the remaining six rivers showed no clear evidence of a correlation in either direction. All river-specific HDIs included the pooled estimate, so we found no clear evidence that the correlation differed among rivers; with only eight rivers, these comparisons are descriptive. Table A.4. River-specific mercury concentrations and within-river blood-feather Hg correlations (aim ii). For each river, the table gives mean blood and feather Hg (raw data, mg•kg -1 dw) and the within-river correlation (r) between blood and feather Hg. Correlations are posterior means [95% highest density interval, HDI] with probability of direction (Pd), obtained by splitting the observation-level residuals of the river-96 structured mode (aim iii)l, rather than by refitting the model for each river. SD blood and SD feather are the within-river residual standard deviations of log-transformed Hg (posterior means). Rivers are ordered by increasing r. Values in bold indicate Pd ≥ 0.975. n = number of samples; N = number of individuals. 99 Raw data (mg•kg -1 dw) Model data River n (N) Blood Hg Feather Hg rwithin-river [95% HDI] Pd SD blood SD feather Ainan 26 (21) 0.60 1.75 -0.17 [-0.50, 0.21] 0.82 0.23 0.33 Guiers Mort 15 (15) 0.27 1.16 -0.06 [-0.43, 0.32] 0.64 0.31 0.32 Hyères 18 (18) 0.32 1.58 -0.04 [-0.40, 0.35] 0.58 0.25 0.34 Central area 41 (35) 0.40 1.26 0.01 [-0.20, 0.22] 0.52 0.35 0.40 Guiers Vif 19 (16) 0.20 1.04 0.03 [-0.28, 0.30] 0.59 0.26 0.50 Tier 26 (20) 0.59 2.54 0.10 [-0.15, 0.34] 0.81 0.32 0.45 Fure 46 (39) 0.67 2.48 0.22 [0.01, 0.40] 0.97 0.34 0.37 Morge 38 (35) 0.51 1.94 0.24 [0.02, 0.43] 0.98 0.34 0.49 Site-faithful birds were defined as birds captured within 1 km along the river of their moult location (Section 102 2.4.2). To test whether the contrast between site-faithful and not site-faithful birds depended on this 103 threshold, we repeated the classification with thresholds of 0.5, 2 and 5 km and refitted the bivariate models 104 (aim iii) to each group (Table A.5). Birds were reclassified by their distance along the river where this distance was known; birds without a proxy for the moult location, or whose locations were not connected along the mapped rivers, remained not site-faithful, as in the main analysis. Correlations in site-faithful birds were stable across thresholds (rpop = 0.63 to 0.68), and the population-level correlation was higher in site-108 faithful than in not site-faithful birds at every threshold (∆ = 0.47 to 0.58, Pd = 1.00). Within rivers, the difference had the same direction (∆ = 0.28 to 0.43, Pd = 0.97 to 0.99), but its interval included zero at 0.5 and 2 km, and among rivers the difference remained uncertain (Pd = 0.85 to 0.96). With increasing threshold, the not site-faithful group became smaller (n = 128, 111, 92 and 64 for 0.5, 1, 2 and 5 km) and consisted increasingly of birds without a proxy for the moult location (44 of 64 samples at 5 km), so that its estimates at high thresholds are less informative about birds that moulted far away. Table A.5. Sensitivity of the blood-feather correlations of site-faithful and not site-faithful birds to the distance threshold defining site fidelity (aim iii). Correlations (r; posterior mean [95% HDI]) and probability of direction (Pd) of each correlation and of the difference ∆ (site-faithful minus not site-faithful) from bivariate Bayesian mixed-effects models at three spatial scales, fitted separately to each group (population level, rpop; among rivers, rriver; within rivers, rwithin-river). Birds were classed by their distance along the river between capture and Site fidelity and age class were closely linked in our population: 110 of the 118 samples from site-faithful 125 birds came from older adults, and 93 of the 101 yearling samples came from birds that were not site-faithful. To test whether age class can serve as a field proxy for site fidelity, we repeated the bivariate models (aim iii) with age class instead of site fidelity. Yearlings were in their first breeding season and were therefore sampled only once (n = N = 101), so bird identity was omitted from their models; all other settings were as in Section 2.4.2. Correlations were stronger in older adults than in yearlings at the population level (rpop = 0.60 vs. 0.22; ∆ = 0.37 [0.13, 0.60]) and within rivers (rwithin-river = 0.29 vs. -0.01; ∆ = 0.30 [0.01, 0.59]), but not clearly among rivers (∆ = 0.30 [-0.27, 1.08]; Table A.6). These differences were slightly smaller than those between site-faithful and not site-faithful birds (Table 2). Because the two classifications differed for only 26 samples (18 older adults that were not site-faithful and 8 site-faithful yearlings), this analysis cannot show whether age or site fidelity underlies the pattern. It does show, however, that age class reproduces the contrast and can therefore serve as a practical field proxy where moult locations are unknown. Table A.6. Blood-feather Hg correlations in age class groups (aim iii). Correlations (r; posterior mean [95% HDI]) and probability of direction (Pd) from bivariate Bayesian mixed-effects models at three spatial scales, fitted separately for older adults and yearlings. ∆ is older adults minus yearlings. Values in bold indicate Pd ≥ 0.975. n = number of samples; N = number of individuals. Correlations (r) Population level (rpop) Among rivers (rriver) Within-river (rwithin-river) Aim n (N) mean [95% HDI] Pd mean [95% HDI] Pd mean [95% HDI] Pd Blood-feather Hg correlations (iii) age groups older adults 128 (108) 0.60 [0.46, 0.74] 1.00 0.90 [0.63, 1.00] 1.00 0.29 [0.08, 0.49] 1.00 yearlings 101 (101) 0.22 [0.02, 0.40] 0.99 0.60 [0.01, 1.00] 0.95 -0.01 [-0.22, 0.19] 0.53 difference ∆ 0.37 [0.13, 0.60] 1.00 0.30 [-0.27, 1.08] 0.87 0.30 [0.01, 0.59] 0.98 distance between their moult locations 142 Feathers record where each bird moulted, and the partners of many pairs had moulted apart (Section 4.4). If this explains why partners resemble each other less in feather than in blood Hg, the feather correlation should rise in pairs that had moulted close together. To test this, we refitted the feather models (aim v) to subsets of pairs whose moult locations lay within 1, 2 or 5 km of each other along the river, and to pairs whose moult locations lay in the same river (Table A.7). Pairs for which the moult location of one partner was unknown, or the two locations were not connected along the mapped rivers, were not included in any subset. Individual random effects were omitted because fewer than ten females or fewer than ten males per subset were sampled in both years. All other settings were as in Section 2.4.3. The correlations did not increase in the subsets: the population-level correlation was not higher (rpop = 0.34 to 0.42, against 0.50 for all pairs), and the within-river correlation remained close to zero even for pairs that had moulted within 1 km of each other (rwithin-river = -0.07 [-0.42, 0.29]).</p>
+<p>The subsets were small (39 to 67 pairs), so their intervals are wide, and the among-river correlations, which rest on eight rivers, were imprecise.</p>
+<p>Table A.7. Feather Hg correlation between the two members of a breeding pair in subsets of pairs defined by the distance between the partners&#x27; moult locations (aim v). Correlations (r; posterior mean [95% HDI]), probability of direction (Pd) from bivariate Bayesian mixed-156 effects models at three spatial scales (population level, rpop; among rivers, rriver; within rivers, rwithin-river). Rivers refer to the pair&#x27;s nest location. Subsets are nested (0.5 km within 1 km within 2 km within 5 km) and were fitted without individual random effects. The first row (all pairs) is the analysis from the main models (Table 2), which include individual random effects. n: number of samples, N: number of individuals (f = females, m = males). Values in bold indicate Pd ≥ 0.975.160 Correlations (r) Population level (rpop) Among rivers (rriver) Within-river (rwithin-river) Subset n (N) mean [95% HDI] Pd mean [95% HDI] Pd mean [95% HDI] Pd All pairs 110 (f = m = 96) 0.50 [0.25, 0.76] 1.00 0.77 [0.29, 1.00] 0.99 0.14 [-0.12, 0.40] 0.85 1 km 39 (f = 35, m = 34) 0.35 [0.06, 0.62] 0.99 0.73 [0.16, 1.00] 0.97 -0.02 [-0.36, 0.32] 0.55 2 km 51 (f = m = 45) 0.37 [0.13, 0.61] 1.00 0.78 [0.26, 1.00] 0.98 0.05 [-0.24, 0.35] 0.64 5 km 62 (f = 55, m = 54) 0.41 [0.19, 0.61] 1.00 0.79 [0.30, 1.00] 0.99 0.09 [-0.18, 0.35] 0.75 Same river 67 (f = 58, m = 57) 0.42 [0.22, 0.62] 1.00 0.80 [0.34, 1.00] 0.99 0.10 [-0.15, 0.35] 0.79</p>
+<h3>References</h3>
+<p>Ackerman, J. T., Eagles-Smith, C. A., Herzog, M. P., Hartman, C. A., Peterson, S. H., Evers, D. C., Jackson, A. K., Elliott, J. E., Vander Pol, S. S., &amp; Bryan, C. E. (2016). Avian mercury exposure and toxicological risk across western North America: A synthesis. Science of The Total Environment, 568, 749-769. https://doi.org/10.1016/j.scitotenv.2016.03.071</p>
+<p>Ackerman, J. T., Eagles-Smith, C. A., Takekawa, J. Y., Bluso, J. D., &amp; Adelsbach, T. L. (2008). Mercury concentrations in blood and feathers of prebreeding Forster&#x27;s terns in relation to space use of San Francisco Bay, California, USA, habitats. Environmental Toxicology and Chemistry, 27(4), 897-908. https://doi.org/10.1897/07-230.1</p>
+<p>Ackerman, J. T., Hartman, C. A., &amp; Herzog, M. P. (2019). Mercury contamination in resident and migrant songbirds and potential effects on body condition. Environmental Pollution, 246, 797-810. https://doi.org/10.1016/j.envpol.2018.11.060</p>
+<p>Ackerman, J. T., Overton, C. T., Casazza, M. L., Takekawa, J. Y., Eagles-Smith, C. A., Keister, R. A., &amp; Herzog, M. P. (2012). Does mercury contamination reduce body condition of endangered California clapper rails? Environmental Pollution, 162, 439-448. https://doi.org/10.1016/j.envpol.2011.12.004</p>
+<p>Ackerman, J. T., Peterson, S. H., Herzog, M. P., &amp; Yee, J. L. (2024). Methylmercury effects on birds: A review, meta-analysis, and development of toxicity reference values for injury assessment based on tissue residues and diet. Environmental Toxicology and Chemistry, 43(6), 1195-1241. https://doi.org/10.1002/etc.5858</p>
+<p>Albert, C., Renedo, M., Bustamante, P., &amp; Fort, J. (2019). Using blood and feathers to investigate large- scale Hg contamination in Arctic seabirds: A review. Environmental Research, 177, 108588. https://doi.org/10.1016/j.envres.2019.108588</p>
+<p>Anderson, O., Phillips, R., McDonald, R., Shore, R., McGill, R., &amp; Bearhop, S. (2009). Influence of trophic position and foraging range on mercury levels within a seabird community. Marine Ecology Progress Series, 375, 277-288. https://doi.org/10.3354/meps07784</p>
+<p>Beccardi, M., Bertram, J., Bouwhuis, S., Salmón, P., Schupp, P. J., &amp; Vedder, O. (2025). Experimental evidence for maternal offloading of mercury pollution via reproduction. Environmental Pollution, 385, 127121. https://doi.org/10.1016/j.envpol.2025.127121</p>
+<p>Bertram, J., Bichet, C., Moiron, M., Kürten, Nathalie, Schupp, P. J., &amp; Bouwhuis, S. (2025). Parental blood mercury levels are correlated, and predictive of those in eggs in a long-lived seabird. Environmental Research, 275, 121437. https://doi.org/10.1016/j.envres.2025.121437</p>
+<p>Bertram, J., Bichet, C., Moiron, M., Schupp, P. J., &amp; Bouwhuis, S. (2024). Sex-and age-specific mercury accumulation in a long-lived seabird. Science of The Total Environment, 927, 172330. https://doi.org/10.1016/j.scitotenv.2024.172330</p>
+<p>Bertram, J., Garsi, E., Bichet, C., Kürten, N., Schupp, P. J., &amp; Bouwhuis, S. (2026). Differential mercury accumulation and links to blood mercury levels across feather types in a long-lived seabird. Environmental Monitoring and Assessment, 198(5), 460. https://doi.org/10.1007/s10661-026-15310-4</p>
+<p>Bertram, J., Kürten, N., Bichet, C., Schupp, P. J., &amp; Bouwhuis, S. (2022). Mercury contamination level is repeatable and predicted by wintering area in a long-distance migratory seabird. Environmental Pollution, 313, 120107. https://doi.org/10.1016/j.envpol.2022.120107</p>
+<p>Bjedov, D., Sudarić Bogojević, M., Bernal-Alviz, J., Klobučar, G., Bourdineaud, J.-P., Aarif, K. M., &amp; Mikuška, A. (2025). An integrative approach to assessing the impact of mercury (Hg) on avian behaviour: From molecule to movement. Journal of Xenobiotics, 15(4), 117. https://doi.org/10.3390/jox15040117</p>
+<p>Bond, A. L., &amp; Robertson, G. J. (2015). Mercury concentrations in multiple tissues of Arctic Iceland Gulls (Larus glaucoides) wintering in Newfoundland. Arctic Science, 1(1). https://doi.org/10.1139/as-2015-0004</p>
+<p>Bottini, C. L. J., MacDougall-Shackleton, S. A., Branfireun, B. A., &amp; Hobson, K. A. (2021). Feathers accurately reflect blood mercury at time of feather growth in a songbird. Science of The Total Environment, 775, 145739. https://doi.org/10.1016/j.scitotenv.2021.145739</p>
+<p>Bruinzeel, L. W., van de Pol, M., &amp; Trierweiler, C. (2006). Competitive abilities of oystercatchers (Haematopus ostralegus) occupying territories of different quality. Journal of Ornithology, 147(3), 457-463. https://doi.org/10.1007/s10336-005-0037-1</p>
+<p>Bürkner, P.-C. (2017). brms: An R package for Bayesian multilevel models using Stan. Journal of Statistical Software, 80(1), 1-28. https://doi.org/10.18637/jss.v080.i01</p>
+<p>Bürkner, P.-C. (2021). Bayesian item response modeling in R with brms and Stan. Journal of Statistical Software, 100(5), 1-54. https://doi.org/10.18637/jss.v100.i05</p>
+<p>Chételat, J., Ackerman, J. T., Eagles-Smith, C. A., &amp; Hebert, C. E. (2020). Methylmercury exposure in wildlife: A review of the ecological and physiological processes affecting contaminant concentrations and their interpretation. Science of The Total Environment, 711, 135117. https://doi.org/10.1016/j.scitotenv.2019.135117</p>
+<p>Crowther, W., Magoolagan, L., Mawby, P. J., Whitehead, F. A., Wright, P. M., &amp; Sharp, S. P. (2018). Winter territoriality and its implications for the breeding ecology of white-throated dippers Cinclus cinclus. Bird Study, 65(4), 471-477. https://doi.org/10.1080/00063657.2018.1541963</p>
+<p>Depew, D. C., Basu, N., Burgess, N. M., Campbell, L. M., Evers, D. C., Grasman, K. A., &amp; Scheuhammer, A. M. (2012). Derivation of screening benchmarks for dietary methylmercury exposure for the common loon (Gavia immer): Rationale for use in ecological risk assessment. Environmental Toxicology and Chemistry, 31(10), 2399-2407. https://doi.org/10.1002/etc.1971</p>
+<p>Dingemanse, N. J., &amp; Dochtermann, N. A. (2013). Quantifying individual variation in behaviour: Mixed- effect modelling approaches. Journal of Animal Ecology, 82(1), 39-54. https://doi.org/10.1111/1365-2656.12013</p>
+<p>Eagles-Smith, C. A., Ackerman, J. T., Adelsbach, T. L., Takekawa, J. Y., Miles, A. K., &amp; Keister, R. A. (2008). Mercury correlations among six tissues for four waterbird species breeding in San Francisco Bay, California, USA. Environmental Toxicology and Chemistry, 27(10), 2136-2153. https://doi.org/10.1897/08-038.1</p>
+<p>Edmonds, S. T., Evers, D. C., Cristol, D. A., Mettke-Hofmann, C., Powell, L. L., McGann, A. J., Armiger, J. W., Lane, O. P., Tessler, D. F., Newell, P., Heyden, K., &amp; O&#x27;Driscoll, N. J. (2010). Geographic and seasonal variation in mercury exposure of the declining rusty blackbird. The Condor, 112(4), 789- 799. https://doi.org/10.1525/cond.2010.100145</p>
+<p>Furness, R. W., Muirhead, S. J., &amp; Woodburn, M. (1986). Using bird feathers to measure mercury in the environment: Relationships between mercury content and moult. Marine Pollution Bulletin, 17(1), 27-30. https://doi.org/10.1016/0025-326X(86)90801-5</p>
+<p>Gabry, J., Simpson, D., Vehtari, A., Betancourt, M., &amp; Gelman, A. (2019). Visualization in Bayesian workflow. Journal of the Royal Statistical Society Series A: Statistics in Society, 182(2), 389-402. https://doi.org/10.1111/rssa.12378</p>
+<p>Galarza, A., Betanzos-Lejarraga, L., &amp; Arizaga, J. (2024). Apparent survival and dispersal in a White- throated Dipper (Cinclus cinclus) population from northern Iberia. Ornis Fennica, 00-00. https://doi.org/10.51812/of.142115</p>
+<p>Galarza, A., Betanzos-Lejarraga, L., &amp; Rodriguez, P. (2023). Natal and breeding dispersal of the White- throated Dipper Cinclus cinclus in coastal rivers of the northern Iberian Peninsula. Ringing &amp; Migration, 38(1-2), 38-43. https://doi.org/10.1080/03078698.2023.2287559</p>
+<p>Gelman, A., Goodrich, B., Gabry, J., &amp; Vehtari, A. (2019). R-squared for Bayesian Regression Models. The American Statistician, 73(3), 307-309. https://doi.org/10.1080/00031305.2018.1549100</p>
+<p>Gerritsma, Y. H., Driessen, M. M. G., &amp; Verhulst, S. (2023). Zebra finch behaviour differs consistently between individuals but is not affected by early life adversity. Animal Behaviour, 199, 79-94. https://doi.org/10.1016/j.anbehav.2023.02.014</p>
+<p>Goodwin, L. D., &amp; Leech, N. L. (2006). Understanding Correlation: Factors That Affect the Size of r. The Journal of Experimental Education, 74(3), 249-266. https://doi.org/10.3200/JEXE.74.3.249-266</p>
+<p>Hartman, C. A., Ackerman, J. T., Herring, G., Isanhart, J., &amp; Herzog, M. (2013). Marsh wrens as bioindicators of mercury in wetlands of Great Salt Lake: Do blood and feathers reflect site-specific exposure risk to bird reproduction? Environmental Science &amp; Technology, 47(12), 6597-6605. https://doi.org/10.1021/es400910x</p>
+<p>Hartman, C. A., Ackerman, J. T., Herzog, M. P., &amp; Eagles-Smith, C. A. (2017). Season, molt, and body size influence mercury concentrations in grebes. Environmental Pollution, 229, 29-39. https://doi.org/10.1016/j.envpol.2017.05.058</p>
+<p>Honda, K., Nasu, T., &amp; Tatsukawa, R. (1986). Seasonal changes in mercury accumulation in the black- eared kite, Milvus migrans lineatus. Environmental Pollution Series A, Ecological and Biological, 42(4), 325-334. https://doi.org/10.1016/0143-1471(86)90016-4</p>
+<p>Jackson, A. K., Evers, D. C., Etterson, M. A., Condon, A. M., Folsom, S. B., Detweiler, J., Schmerfeld, J., &amp; Cristol, D. A. (2011). Mercury exposure affects the reproductive success of a free-living terrestrial songbird, the Carolina Wren (Thryothorus ludovicianus). The Auk, 128(4), 759-769. https://doi.org/10.1525/auk.2011.11106</p>
+<p>Jenni, L., Winkler, R., &amp; Degen, T. (2020). Moult and ageing of European passerines (2nd ed.). Helm.</p>
+<p>Low, K. E., Ramsden, D. K., Jackson, A. K., Emery, C., Robinson, W. D., Randolph, J., &amp; Eagles-Smith, C. A. (2020). Songbird feathers as indicators of mercury exposure: High variability and low predictive power suggest limitations. Ecotoxicology, 29(8), 1281-1292. https://doi.org/10.1007/s10646-019-02052-y</p>
+<p>Lüdecke, D., Ben-Shachar, M., Patil, I., Waggoner, P., &amp; Makowski, D. (2021). performance: An R package for assessment, comparison and testing of statistical models. Journal of Open Source Software, 6(60), 3139. https://doi.org/10.21105/joss.03139</p>
+<p>Mahat, S., Almasi, B., Ingrid S. Kjelsen, Marmet, D. S., Heckel, G., Roulin, A., Buser, A. M., &amp; Mestrot, A. (2025). Mercury accumulation and biomagnification in the barn owl (Tyto alba) food chain. Journal of Hazardous Materials, 492, 138269. https://doi.org/10.1016/j.jhazmat.2025.138269</p>
+<p>Makowski, D., Ben-Shachar, M., &amp; Lüdecke, D. (2019). bayestestR: Describing effects and their uncertainty, existence and significance within the Bayesian framework. Journal of Open Source Software, 4(40), 1541. https://doi.org/10.21105/joss.01541</p>
+<p>Makowski, D., Ben-Shachar, M. S., Chen, S. H. A., &amp; Lüdecke, D. (2019). Indices of Effect Existence and Significance in the Bayesian Framework. Frontiers in Psychology, 10, 2767. https://doi.org/10.3389/fpsyg.2019.02767</p>
+<p>Ohse, M., Hinninger, L., Norton, G., Doligez, B., &amp; Bize, P. (2026). Repeated measures of mercury concentrations demonstrate persistent territory-level contamination and stable individual differences in exposure in a riverine bird predator. In Review. https://doi.org/10.21203/rs.3.rs-10804699/v1. OpenStreetMapcontributors. (2026). OpenStreetMap [Data set]. Retrieved October 10, 2026, from https://www.openstreetmap.org</p>
+<p>Panagos, P., Jiskra, M., Borrelli, P., Liakos, L., &amp; Ballabio, C. (2021). Mercury in European topsoils: Anthropogenic sources, stocks and fluxes. Environmental Research, 201, 111556. https://doi.org/10.1016/j.envres.2021.111556</p>
+<p>Peterson, S. H., Ackerman, J. T., Toney, M., &amp; Herzog, M. P. (2019). Mercury concentrations vary within and among individual bird feathers: A critical evaluation and guidelines for feather use in mercury monitoring programs. Environmental Toxicology and Chemistry, 38(6), 1164-1187. https://doi.org/10.1002/etc.4430</p>
+<p>Pompeani, D. P., Cooke, C. A., Abbott, M. B., &amp; Drevnick, P. E. (2018). Climate, fire, and vegetation mediate mercury delivery to midlatitude lakes over the Holocene. Environmental Science &amp; Technology, 52(15), 8157-8164. https://doi.org/10.1021/acs.est.8b01523</p>
+<p>R Core Team. (2026). R: a language and environment for statistical computing [Manual].</p>
+<p>R Foundation for Statistical Computing. https://doi.org/10.32614/R.manuals</p>
+<p>Renedo, M., Amouroux, D., Duval, B., Carravieri, A., Tessier, E., Barre, J., Bérail, S., Pedrero, Z., Cherel, Y., &amp; Bustamante, P. (2018). Seabird tissues as efficient biomonitoring tools for Hg isotopic investigations: Implications of using blood and feathers from chicks and adults. Environmental Science &amp; Technology, 52(7), 4227-4234. https://doi.org/10.1021/acs.est.8b00422</p>
+<p>Renedo, M., Pedrero, Z., Amouroux, D., Cherel, Y., &amp; Bustamante, P. (2021). Mercury isotopes of key tissues document mercury metabolic processes in seabirds. Chemosphere, 263, 127777. https://doi.org/10.1016/j.chemosphere.2020.127777</p>
+<p>Rutkowska, M., Plotka-Wasylka, J., Lubinska-Szczygel, M., Różańska, A., Możejko-Ciesielska, J., &amp; Namieśnik, J. (2018). Birds&#x27; feathers-Suitable samples for determination of environmental pollutants. TrAC Trends in Analytical Chemistry, 109, 97-115. https://doi.org/10.1016/j.trac.2018.09.022</p>
+<p>Scheuhammer, A. M., Atchison, C. M., Wong, A. H. K., &amp; Evers, D. C. (1998). Mercury exposure in breeding Common loons (Gavia immer) in central Ontario, Canada. Environmental Toxicology and Chemistry, 17(2), 191-196. https://doi.org/10.1002/etc.5620170208</p>
+<p>Silverthorn, V. M., Bishop, C. A., Jardine, T., Elliott, J. E., &amp; Morrissey, C. A. (2018). Impact of flow diversion by run-of-river dams on American dipper diet and mercury exposure. Environmental Toxicology and Chemistry, 37(2), 411-426. https://doi.org/10.1002/etc.3961</p>
+<p>Sivula, T., Magnusson, M., &amp; Vehtari, A. (2025). Uncertainty in Bayesian Leave-One-Out Cross-Validation Based Model Comparison. Bayesian Analysis, 1. https://doi.org/10.1214/25-BA1569</p>
+<p>Tyler, S., &amp; Ormerod, S. (1994). The Dippers. Bloomsbury Publishing Plc. UNEP. (2013, January 11). Global Mercury Assessment 2013: Sources, emissions, releases, and environmental transport | UNEP -UN Environment Programme. https://www.unep.org/resources/report/global-mercury-assessment-2013-sources-emissions- releases-and-environmental</p>
+<p>S. EPA. (2007). Method 7473: Mercury in solids and solutions by thermal decomposition, amalgamation, and atomic absorption spectrophotometry. U.S. EPA. https://www.epa.gov/sites/default/files/2015-12/documents/7473.pdf</p>
+<p>Vehtari, A., Gelman, A., &amp; Gabry, J. (2017). Practical Bayesian model evaluation using leave-one-out cross-validation and WAIC. Statistics and Computing, 27(5), 1413-1432. https://doi.org/10.1007/s11222-016-9696-4</p>
+<p>Zabala, J., Rodriguez-Jorquera, I. A., Orzechowski, S. C., &amp; Frederick, P. (2019). Non-lethal sampling of avian indicators reveals reliable geographic signals of mercury despite highly dynamic patterns of exposure in a large wetland. Environmental Pollution, 247, 577-585. https://doi.org/10.1016/j.envpol.2019.01.057 References</p>
+<p>González-Rubio, J. M., Domínguez-Morueco, N., Pedraza-Díaz, S., Cañas Portilla, A., Lucena, M. Á., Rodriguez, A., Castaño, A., &amp; Esteban-López, M. (2023). A simple method for direct mercury analysis in dried blood spots (DBS) samples for human biomonitoring studies. Environment International, 177, 107958. https://doi.org/10.1016/j.envint.2023.107958</p>
+<p>Perkins, M., &amp; Basu, N. (2018). Dried blood spots for estimating mercury exposure in birds. Environmental Pollution, 236, 236-246. https://doi.org/10.1016/j.envpol.2018.01.036</p>
+<p>Fig 1. Spatial variation in blood Hg in white-throated dippers across the study area (n = 229 samples from N = 199 birds, 2024-2025). (A) Blood Hg (mg•kg -1 dry weight, dw) by river (Ainan, Central area, Fure, Guiers Mort, Guiers Vif, Hyères, Morge and Tier), with rivers ordered by increasing median blood Hg; violins show the distribution of concentrations and are shaded by the river median, and points show individual samples. (B) Capture locations in the Chartreuse Mountains, France, coloured by blood Hg class; points are slightly displaced to reduce overlap. The inset shows the location of the study area in France, with Paris and Grenoble for reference. The map was created in QGIS (sources: Ministère de la Culture France | Esri | Earthstar Geographics | TomTom | Garmin | NASA | NGA | USGS | METI/NASA | IGNF). Map lines do not necessarily depict accepted national boundaries.</p>
+<p>Fig 2. Blood-feather Hg correlations at three spatial scales (aim ii; n = 229 samples from N = 199 birds). All panels show log-transformed</p>
+<p>Fig 4. Correlations in blood and feather Hg between the male and female member of a breeding pair (aim v; n = 110 pairs, N = 96</p>
+<p>Table 1 . Sources of variation in blood and feather Hg (aim i). Univariate Bayesian mixed-effects models were fitted separately to log-275 transformed blood and feather Hg (mg•kg -1 dw; n = 229 samples from N = 199 birds). Upper block: fixed-effect posterior means with 95% 276 highest density intervals (HDI) and probability of direction (Pd); age and capture date were standardised (mean 0, SD 1). Lower block: random-277 effect standard deviations (SD) with their 95% HDI, intra-class correlation coefficients (ICC) and Bayesian R² . Values in bold indicate Pd ≥</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
