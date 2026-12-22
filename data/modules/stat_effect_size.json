@@ -7,6 +7,7 @@
   "15959_v1",
   "15963_v1",
   "16020_v1",
+  "16021_v1",
   "16023_v1",
   "16024_v1",
   "16025_v1",
@@ -538,6 +539,27 @@
     {
      "sentence": "With 14 degrees of freedom, the test statistic was t = 8.31 and the p-value was < 0.001.",
      "mark": "t = 8.31",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "16021_v1",
+   "title": "Between Hill evenness and Hill diversity: how fixed-range evenness indices disagree",
+   "url": "https://ecoevorxiv.org/repository/view/16021/",
+   "published": "2026-11-11T13:27:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "For t > 0 the bracket is ∼ eS t, so D ∼ e 1/t S; for t < 0, S t → 0 and D → (1 -e) 1/t .",
+     "mark": "t < 0",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "For t < 0, S t → 0; if D → ∞ also D t → 0 and E → 1, whereas D → c gives E → 1 -c t.",
+     "mark": "t < 0",
      "note": "No effect size reported with this test."
     }
    ]
