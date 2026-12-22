@@ -197,9 +197,46 @@
   "16860_v1",
   "16870_v1",
   "16874_v1",
-  "16880_v1"
+  "16880_v1",
+  "16896_v1"
  ],
  "papers": [
+  {
+   "id": "16896_v1",
+   "title": "RARE SPECIES CONTRIBUTE MORE THAN EXPECTED TO FUNCTIONAL DIVERSITY, BUT ONLY MODESTLY",
+   "url": "https://ecoevorxiv.org/repository/view/16896/",
+   "published": "2026-12-22T04:19:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 5 imprecise *p* values out of 23 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "A greater contribution of rare species to functional diversity than expected by chance was supported for a particular functional metric when μ < 0 and the adjusted p < 0.05.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "A pattern was considered general when μ < 0 with an adjusted p < 0.05 and the whole prediction interval lay below zero, indicating that a greater contribution of rare species would be expected in practically any new dataset.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "It was considered consistent but heterogeneous when μ < 0 with an adjusted p < 0.05 but the prediction interval included zero, meaning that the pattern holds on average but not in a substantial share of datasets.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "For FSpe and FOri, no biological moderator was significant after correction (all adjusted p ≥ 0.138).",
+     "mark": "p ≥ 0.138",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "No technical moderator was associated with the effect on FRic (all p ≥ 0.21).",
+     "mark": "p ≥ 0.21",
+     "note": "imprecise"
+    }
+   ]
+  },
   {
    "id": "16475_v1",
    "title": "Survival effects of body size and condition across replicate wild populations of dwarf Arctic charr (Salvelinus alpinus)",
