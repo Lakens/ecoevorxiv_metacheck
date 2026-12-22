@@ -9,6 +9,7 @@
   "15969_v1",
   "15983_v1",
   "15989_v1",
+  "16003_v4",
   "16008_v1",
   "16009_v1",
   "16019_v1",
@@ -945,6 +946,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://github.com/caordonezparra/cerrado_germination_ecology (could not be listed: invalid or inaccessible GitHub repository).",
+   "findings": []
+  },
+  {
+   "id": "16003_v4",
+   "title": "NAHPU: An integrated approach to natural history data acquisition and management in the extended specimen era",
+   "url": "https://ecoevorxiv.org/repository/view/16003/",
+   "published": "2026-11-09T22:36:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 2 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   }
  ]
