@@ -7,6 +7,7 @@
   "15959_v1",
   "15963_v1",
   "16020_v1",
+  "16023_v1",
   "16024_v1",
   "16025_v1",
   "16026_v1",
@@ -5236,6 +5237,51 @@
     }
    ],
    "scripts": 1
+  },
+  {
+   "id": "16023_v1",
+   "title": "Which camera-trap images to review? Estimating occupancy from a small part of a survey",
+   "url": "https://ecoevorxiv.org/repository/view/16023/",
+   "published": "2026-11-11T13:37:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "fetch_cct_occupancy.py",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "RuntimeError: download failed: https://storage.googleapis.com/public-datasets-lila/caltechcameratraps/labels/caltech_camera_traps.json.zip: <urlopen error [Errno -3] Temporary failure in name resolution>",
+     "missing_files": "truth.csv"
+    },
+    {
+     "file": "fetch_nkhotakota_occupancy.py",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "RuntimeError: download failed: https://lilawildlife.blob.core.windows.net/lila-wildlife/nkhotakota-camera-traps/nkhotakota_camera_traps.json.zip: <urlopen error [Errno -3] Temporary failure in name resolution>",
+     "missing_files": "truth.csv"
+    },
+    {
+     "file": "fetch_snapshot_occupancy.py",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "RuntimeError: download failed: https://storage.googleapis.com/public-datasets-lila/snapshot-safari-2024-expansion/snapshot_safari_2024_metadata.zip: <urlopen error [Errno -3] Temporary failure in name resolution>",
+     "missing_files": "truth.csv"
+    },
+    {
+     "file": "fetch_wsu_lynx_occupancy.py",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "RuntimeError: download failed: https://lilawildlife.blob.core.windows.net/lila-wildlife/wsu-lynx/wsu-lynx.26.02.13.1705.zip: <urlopen error [Errno -3] Temporary failure in name resolution>",
+     "missing_files": "truth.csv"
+    },
+    {
+     "file": "export_wildobserve.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'wildobserve'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 20
   }
  ]
 }
