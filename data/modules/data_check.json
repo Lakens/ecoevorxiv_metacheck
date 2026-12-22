@@ -10,6 +10,7 @@
   "15983_v1",
   "15989_v1",
   "15998_v1",
+  "15999_v1",
   "16003_v4",
   "16008_v1",
   "16009_v1",
@@ -16069,6 +16070,35 @@
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://github.com/caordonezparra/cerrado_germination_ecology (could not be listed: invalid or inaccessible GitHub repository).",
    "findings": []
+  },
+  {
+   "id": "15999_v1",
+   "title": "30×30 Is Not Enough: Indigenous Governance Literature Reveals Conditions for Effective and Equitable Conservation",
+   "url": "https://ecoevorxiv.org/repository/view/15999/",
+   "published": "2026-11-09T22:21:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 1 file: 1 data.\n-  We found 1 tabular data file and extracted 29 columns from 1 of them.\n-  We grouped the files into 1 study group (ex1). We ran automated data-quality checks on 29 columns; 1 column has at least one potential issue (1 column with numeric values stored as text). 1 of 1 spreadsheet file has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "Supplementary Data S1_29oct.xlsx",
+     "column": "Ecological negative category",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 7 values cannot be parsed: \"Sustainable resource use\", \"Habitat conservation,Ecosystem services provision\", \"Species conservation\", \"Habitat conservation, Ecosystem services provision\", \"Species conservation, Habitat conservation\", \"Habitat conservation\", \"Habitat conserva…"
+    },
+    {
+     "file": "Supplementary Data S1_29oct.xlsx",
+     "column": null,
+     "label": "Coding notes",
+     "detail": "1 merged range (A2:G2) breaks the rectangular grid."
+    },
+    {
+     "file": "Supplementary Data S1_29oct.xlsx",
+     "column": null,
+     "label": "Coding notes",
+     "detail": "7 columns are empty or have a blank header."
+    }
+   ]
   }
  ]
 }
