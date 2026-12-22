@@ -206,6 +206,7 @@
   "16804_v1",
   "16807_v1",
   "16810_v1",
+  "16811_v1",
   "16816_v1",
   "16821_v1",
   "16822_v1",
@@ -220,6 +221,52 @@
   "16896_v1"
  ],
  "papers": [
+  {
+   "id": "16811_v1",
+   "title": "Global species-habitat networks reveal potential extinction cascades beyond conventional conservation assessments",
+   "url": "https://ecoevorxiv.org/repository/view/16811/",
+   "published": "2026-12-22T22:59:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 7 imprecise *p* values out of 31 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Betweenness caused more local extirpations per removal than random removal at every K for θ ≥ 0.3 (p ≤ 0.004), but at no K for θ = 0.1 (p ≥ 0.11).",
+     "mark": "p ≤ 0.004",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Betweenness caused more local extirpations per removal than random removal at every K for θ ≥ 0.3 (p ≤ 0.004), but at no K for θ = 0.1 (p ≥ 0.11).",
+     "mark": "p ≥ 0.11",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "After 5,000 removals at η = 3, ten of the thirteen strategies caused more local extirpations per removal than random removal (Holm-adjusted p < 0.05) at one or more of the 9 values of θ: betweenness (8 of 9); degree (8 of 9); in-degree on the backbone ( 8 of 9 H2.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Within country-habitat units, pooled over 5,724 units, Red List status showed nominal assortativity r = 0.0452 (z = 7.53, p ≤ 0.005) and ordinal assortativity r = 0.114 (z = 6.26, p ≤ 0.005).",
+     "mark": "p ≤ 0.005",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Within country-habitat units, pooled over 5,724 units, Red List status showed nominal assortativity r = 0.0452 (z = 7.53, p ≤ 0.005) and ordinal assortativity r = 0.114 (z = 6.26, p ≤ 0.005).",
+     "mark": "p ≤ 0.005",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Both pooled values are significant (p ≤ 0.005 is the smallest p that 199 permutations can give): each unit holds few links, but pooling adds up the departures of all units from their own nulls, so a small tendency shared by many units becomes detectable even though no single unit has enough links to show it.",
+     "mark": "p ≤ 0.005",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "corrected p (across the strategies of the floor) is below 0.05. (ii) Rank following ubiquity: the Spearman ρ between the position of a species in the removal order and its ubiquity; flagged if ρ > 0.15 (rarer species first) and the Holm-corrected p < 0.05. (iii) Proxy for ubiquity: flagged if |ρ| > 0.8. A strategy passes if none of the three flags it. The floor η = 3 is the main analysis; the others (1, 10, 25, 50) are the sensitivity analysis, without the random baseline; η = 1 shows what happens without a floor.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
   {
    "id": "16896_v1",
    "title": "RARE SPECIES CONTRIBUTE MORE THAN EXPECTED TO FUNCTIONAL DIVERSITY, BUT ONLY MODESTLY",
