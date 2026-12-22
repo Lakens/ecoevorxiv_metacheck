@@ -1,0 +1,1885 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: ANÁLISIS ESPACIAL DE LOS GRANDES INCENDIOS DE
+COBERTURA VEGETAL DE 2026: IMPACTO SOCIOECOLÓGICO EN EL DEPARTAMENTO DEL
+TOLIMA SPATIAL ANALYSIS OF LARGE-SCALE VEGETATION FIRES IN 2026:
+SOCIO-ECOLOGICAL IMPACT IN THE DEPARTMENT OF TOLIMA</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: SPATIAL ANALYSIS OF LARGE-SCALE VEGETATION FIRES IN 2026: SOCIO-ECOLOGICAL IMPACT IN THE DEPARTMENT OF TOLIMA">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/psyarxiv_metacheck/15989_v1/">
+<meta property="og:image" content="https://lakens.github.io/psyarxiv_metacheck/15989_v1/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: SPATIAL ANALYSIS OF LARGE-SCALE VEGETATION FIRES IN 2026: SOCIO-ECOLOGICAL IMPACT IN THE DEPARTMENT OF TOLIMA">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+ANÁLISIS ESPACIAL DE LOS GRANDES INCENDIOS DE COBERTURA VEGETAL DE 2026:
+IMPACTO SOCIOECOLÓGICO EN EL DEPARTAMENTO DEL TOLIMA SPATIAL ANALYSIS OF
+LARGE-SCALE VEGETATION FIRES IN 2026: SOCIO-ECOLOGICAL IMPACT IN THE
+DEPARTMENT OF TOLIMA
+</p>
+<p class="meta">
+2026-12-22 · Metacheck 0.6.1.11
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to
+fix</span></span><a class="count improve" href="#improve"><b>1</b><span>to
+check</span></a><span class="count decide zero"><b>0</b><span>to decide
+by hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>16</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="improve">To check <span class="n">(1)</span></h2>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Ethics Approval Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>For 1 of 1 paper we could not tell whether it reports data about
+people or animals, and found no ethics statement.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>We could not tell whether this paper reports data about people or
+animals: the signs we look for were missing or pointed both ways. If it
+does, it needs an ethics statement, and we found none.</p>
+</div>
+</details>
+</div>
+<h2 id="na">Not applicable <span class="n">(16)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Scale Check</p>
+</div>
+<div class="d">
+<p>We found no columns in the shared data that could be the items of a
+scale.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-17">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 34 of 46 references; 12 had no DOI. No references with
+comments in PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 34 of 46 references; 12 had no DOI. No citations to
+articles in the RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-17">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 34 of 46 references; 12 had no DOI. No citations to
+articles in the FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The module also finds the registration numbers of other study
+registries in the text and links of the article
+(<code>registration_ids()</code>): ClinicalTrials.gov, ISRCTN, the EU
+registers (EudraCT, CTIS), the WHO’s primary clinical trial registries
+(ANZCTR, ChiCTR, DRKS, CTRI, jRCT and UMIN, PACTR, IRCT, the Netherlands
+Trial Register, ReBEC, CRiS, TCTR and others), PROSPERO and INPLASY, the
+AEA RCT Registry, EGAP, RIDIE, PreclinicalTrials.eu and the Animal Study
+Registry. These are named in the report with a link to the record where
+one can be made, and returned as <code>registrations</code>; they are
+not counted in <code>preregistration</code>. The summary table gives
+their number (<code>registrations_other</code>) and the numbers
+themselves (<code>registration_ids</code>). The study’s own
+registrations on ClinicalTrials.gov (<code>ctgov_info()</code>, up to
+100 in one request), ISRCTN (<code>isrctn_info()</code>, up to 40 in one
+request), DRKS (<code>drks_info()</code>, one request every 10 seconds),
+the EU Clinical Trials Register (<code>euctr_info()</code>, up to 5 in
+one request), CTIS (<code>ctis_info()</code>, one request each), the AEA
+RCT Registry (<code>aea_info()</code>, one request each),
+PreclinicalTrials.eu (<code>pcte_info()</code>, all in one request), the
+Animal Study Registry (<code>asr_info()</code>, its DataCite metadata),
+INPLASY (<code>inplasy_info()</code>, the protocol’s PDF) , PROSPERO
+(<code>prospero_info()</code>, one request each) and, from a snapshot of
+the WHO ICTRP when there is one (<code>ictrp_info()</code>, no
+requests), the other registries of the WHO network (ANZCTR, ChiCTR,
+CRiS, CTRI, jRCT and UMIN, IRCT, PACTR, the Dutch register and others)
+are read. For ClinicalTrials.gov the report gives when each was
+registered and the study started, the sample size and the primary
+outcomes; ClinicalTrials.gov gives the current version of a
+registration, which may have been changed since the study started. For
+ISRCTN, which keeps the earlier text of a changed item, it gives when
+the trial was registered and recruitment started, which items have
+changed, and the primary outcomes as registered. For PROSPERO, which
+keeps every version, it gives when the review was registered and
+started, how far the review was when it was registered, which items have
+changed since, and the main outcomes as registered. They are returned as
+<code>registration_info</code>, and <code>registered_after_start</code>
+in the summary table counts those registered after the study started
+(for a review on PROSPERO: after data extraction had started), which
+makes the check yellow. The content of the other registries is not read
+yet.</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>In the table, <code>sample_size_text</code> is the answer about the
+sample size as it was written, and <code>sample_size</code> the sample
+size as a whole number only when the whole answer is one (“120”,
+“1,200”; not “14 people”), as the other registries give it.</p>
+<p>If you want to extend the package to be able to download information
+from other registries, reach out to the Metacheck development team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module’s language model steps (file types, column concepts and
+measurement levels, study groups) are blocked for now, whatever
+<code>llm_use()</code> or the <code>llm</code> argument says: they do
+not add enough to run them currently (#893), so everything described
+below as done with <code>llm_use(TRUE)</code> is done by the rules
+alone.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>The language model steps that FIND scales (the instruments the paper
+names, matching groups of columns to them, and scales the model makes up
+from the columns) are blocked for now, whatever <code>llm_use()</code>
+or the <code>llm</code> argument says: measured on 2026-12-13, the model
+found scales no better than the rules. Naming the scales the rules found
+still uses the model, with <code>llm_use(TRUE)</code>,
+<code>llm = TRUE</code> or <code>llm_scale_names = TRUE</code>.</p>
+<p><strong>Finding and naming scales: what works.</strong> What authors
+can do so that the scales in their data are found and named
+(<code>extract_scales = TRUE</code>), with how often each worked on
+1,361 scales labelled by hand in 303 shared data files (measured
+2026-12-13 with <code>scale_method = &quot;rule&quot;</code> and no LLM; the
+selection rule’s weights were fitted on these files, so the rates are
+somewhat optimistic; scienceverse-database,
+work/scale_eval/35_best_practices.R):</p>
+<ul>
+<li>Name the item columns of a scale with one shared start and the item
+number (<code>DASS_1</code> to <code>DASS_21</code>, <code>pi1</code> to
+<code>pi7</code>). Such scales were found 84% of the time, other scales
+43%.</li>
+<li>Give the wording of each item: as variable labels in the data file
+(SPSS .sav, Stata .dta, jamovi .omv, JASP .jasp), in a codebook, or in
+the Qualtrics .qsf file. With numbered columns, 94% of the scales were
+found, against 78% without the wording.</li>
+<li>Define the instrument in the paper with its abbreviation (“the
+Depression Anxiety Stress Scales (DASS-21)”), and begin the item columns
+with that same abbreviation. Only then does metacheck name a scale
+without an LLM: 81% of such scales with numbered columns were found and
+named correctly, 25% of those without numbered columns (16 scales), and
+1% or less of the scales the paper gives no abbreviation for. With the
+item wording as well, 10 of 10 scales (in 4 data files) were found and
+named, too few to promise it.</li>
+<li>A subscale’s columns can add its name after the abbreviation
+(<code>DASS_Stress_1</code>): an English word there is added to the
+scale’s name (“Depression Anxiety Stress Scales: Stress”). Not measured
+yet.</li>
+<li>Without the paper’s abbreviation, a scale is named, with low
+confidence, by the English words its column names begin with
+(<code>National_Identification_1</code>: “National Identification”); 9%
+of all scales were found and named correctly that way.</li>
+</ul>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Scale Check works
+</summary>
+<div class="fold">
+<p>This module reports the scales in the shared data: the sets of
+columns that are the items of one questionnaire. It lists the scales it
+recognised, and the columns that could be a scale but that it could not
+recognise as one, with what the authors can do so that they are
+recognised. When the data files hold columns but no scale and no
+experimental task was found, it gives general advice on how to make
+scales and tasks findable. It says nothing when there are no data
+files.</p>
+<p>The scales are found by <code>codebook_check</code> (its
+<code>extract_scales = TRUE</code>), from the columns and files of
+<code>data_check</code>: the names of the columns, their answers, the
+labels of a codebook, the authors’ scripts and stored scores propose
+sets of columns, and a selection rule keeps the likely scales (see
+<code>codebook_check</code> for what makes a scale easy to find and
+name). When <code>codebook_check</code> ran with
+<code>extract_scales = TRUE</code> before this module in the same run
+(<code>report()</code>, <code>report_module_run()</code>), its results
+are used and nothing is read again; give it
+<code>scale_report = FALSE</code> there, so that the scales are reported
+once, by this module. Otherwise this module runs
+<code>codebook_check</code> itself, which reads the data again.</p>
+<p>The result is “na” when no set of columns could be a scale (“info”,
+with the general advice, when the data files hold columns and
+<code>codebook_check</code> also saw no file with the columns of an
+experimental task), green when every scale found was matched with high
+confidence to a named instrument and no file has rating columns left
+over, and yellow when something could be a scale but was not recognised
+as one: a set of columns without a name or with a name of medium or low
+confidence, a set named after what the paper says it measures and not
+after an instrument (scale_source “topic”), a score without its items,
+or a file with five or more rating columns that are in no scale.</p>
+<p>Returns the scales as <code>scales_osd</code> (OpenScales records,
+OSD 1.1.0), which [repo_file_metadata()] writes into the RO-Crate,
+<code>table</code> (one row per scale), <code>scale_unassigned</code>
+(per data file, the rating columns in no scale) and
+<code>scale_groups_dropped</code> (sets of columns proposed and
+rejected).</p>
+<p>Under the scales, the module reports the experimental tasks that
+<code>codebook_check</code> found in the trial-level data files (its
+<code>extract_tasks</code>): the name of each task and where it comes
+from, its files, its response-time and accuracy columns and its phases,
+and feedback on the names of the files: files that do not say which task
+they hold, files of one folder that only their names keep apart
+(possibly one task), files with the same trials as another (raw and
+processed versions), and files in which only a column tells tasks or
+experiments apart. The first two make the result yellow. No numbers of
+participants or trials are given, as a report does not download every
+file of a task. The tasks are returned as <code>tasks</code> (one row
+per task) and <code>task_feedback</code> (one row per finding).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-scale-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+scale_check module have unknown error rates. Carefully evaluate the
+output of this module.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>metacheck looks for a newer FLoRA once a day (see
+<code>FLoRA()</code>), and <code>FLoRA_update()</code> looks at once.
+For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Los regímenes de fuego en los Andes colombianos han experimentado alteraciones extremas por el cambio climático. Ante el vacío institucional de cartografía oficial detallada que dimensione este desastre, la presente investigación realizó un análisis espacial de la temporada de grandes incendios de cobertura vegetal de 2026 para cuantificar su extensión e incidencia socioecológica en el Tolima. Utilizando imágenes Sentinel-2, se cartografiaron cicatrices mayores a 0,5 hectáreas (julioseptiembre). Los resultados se contrastaron con la línea base histórica de MapBiomas Fuego (2000-2025) y se evaluó la asimetría espacial mediante distribución estadística. Se identificaron 985 incendios que afectaron 87957,5 ha, cifra que superó en un 1791 % la media estacional histórica. El análisis evidenció que el 88,7 % de las igniciones fueron menores a 100 hectáreas; no obstante, apenas el 1,8 % de los eventos (&gt;1000 ha) concentró el 55,7 % del área total quemada. Este comportamiento asimétrico se ajustó a un modelo de Ley de Potencia (α = 0,87), reflejando un estado de criticidad autoorganizada y un escalamiento hacia grandes incendios, con máximos individuales de 7204 ha. Territorialmente, el 71,5 % del área quemada correspondió a la matriz agropecuaria, abarcando cultivos transitorios, infraestructuras ganaderas y ecotonos. Asimismo, se vulneró el patrimonio biocultural, impactando el 6,01 % de los resguardos indígenas y extensas zonas de reserva campesina. A nivel ecosistémico, se constató la afectación del Bosque Seco Tropical, perdiendo el 6 % de su cobertura remanente, además de alterar prioridades nacionales de conservación estricta (RUNAP). Se concluye que los umbrales históricos de resiliencia paisajística han sido rebasados, exigiendo una transición urgente desde el enfoque de supresión reactiva hacia un manejo preventivo del territorio frente al cambio global.</p>
+<h3>1. INTRODUCCIÓN</h3>
+<p>Durante las últimas décadas, los regímenes de fuego a nivel global han experimentado alteraciones impulsadas por la sinergia entre el cambio climático, la variabilidad climática extrema y las modificaciones antropogénicas en el uso del suelo (Bowman et al., 2020; Kelly et al., 2020). El incremento en la temperatura media global, sumado a sequías más prolongadas y recurrentes, han extendido las temporadas de riesgo de incendios forestales, facilitando la ocurrencia de eventos de mayor magnitud, severidad y frecuencia (Jolly et al., 2015). Esta transición hacia un mundo más favorable para el fuego no solo compromete la dinámica del ciclo global del carbono, sino que representa una amenaza directa para la resiliencia de múltiples ecosistemas y la estabilidad socioeconómica de las poblaciones humanas vulnerables (Chuvieco et al., 2021; IPCC, 2023). En este contexto de cambio ambiental global, la cuantificación espacial y temporal de las áreas afectadas por los incendios forestales se ha convertido en una prioridad para la gestión ambiental, la mitigación del riesgo y la formulación de políticas públicas de adaptación (Chuvieco et al., 2019).</p>
+<p>En la región del Neotrópico y particularmente en Sudamérica, la dinámica del fuego está fuertemente acoplada a fenómenos macroclimáticos como El Niño-Oscilación del Sur (ENOS) y a patrones expansivos de deforestación y frontera agropecuaria (Chen et al., 2017). Colombia, debido a su posición ecuatorial y su compleja orografía andina, presenta un régimen bimodal de precipitaciones que definen ventanas estacionales críticas para la ocurrencia de incendios, típicamente de diciembre a marzo y de julio a septiembre (Armenteras-Pascual et al., 2011). En los Andes colombianos, el fuego es predominantemente de origen antrópico y actúa como un factor de perturbación exógeno en ecosistemas que, evolutivamente, no están adaptados a ciclos frecuentes de quema, lo que resulta en procesos severos de degradación ambiental y pérdida de biodiversidad (Armenteras, 2024).</p>
+<p>Para comprender y mitigar estos impactos, la teledetección satelital es una herramienta eficaz para el monitoreo de las cicatrices de fuego a gran escala. Históricamente, productos globales derivados de sensores como MODIS (MCD64A1) a 500 metros o VIIRS a 375 metros han sido fundamentales para entender los patrones continentales del fuego (Giglio et al., 2018; Schroeder et al., 2014). Sin embargo, su resolución espacial es insuficiente para detectar incendios de pequeña magnitud, los cuales son altamente prevalentes en paisajes andinos fragmentados y en zonas de transición agropecuaria. Para superar esta limitación, iniciativas como MapBiomas Fuego Colombia han construido líneas base históricas de alta relevancia utilizando imágenes Landsat a 30 metros de resolución espacial. Este esfuerzo ha permitido una caracterización sin precedentes del historial de quemas en el país (MapBiomas, 2026).</p>
+<p>No obstante, para la respuesta operativa a desastres, la evaluación post-evento y la gestión de umbrales de afectación es necesario dar un salto hacia resoluciones aún más finas. En este sentido, la constelación de satélites Sentinel-2 (del programa Copernicus), con sus bandas multiespectrales a 10 metros de resolución y su alta tasa de revisita, ofrece una capacidad técnica importante para cartografiar cicatrices de fuego de pequeña extensión con alta precisión geométrica y radiométrica, reduciendo los errores de omisión presentes en sensores de mediana resolución (Chuvieco et al., 2019; Roteta et al., 2019).</p>
+<p>Más allá de la precisión en la detección satelital, comprender la distribución y el tamaño de las cicatrices es un concepto central para la ecología del fuego y la planeación del riesgo.</p>
+<p>La evidencia global demuestra que, si bien los incendios de pequeña extensión son numéricamente más frecuentes, son los eventos de gran magnitud los que dominan la proporción del área total quemada, generando impactos desproporcionados sobre la severidad del daño ecológico, las emisiones de carbono y el desbordamiento de las capacidades operativas de supresión (Hantson et al., 2014; Linley et al., 2022). Tras temporadas meteorológicamente extremas, resulta prioritario evaluar de manera espacialmente explícita cómo estos grandes eventos inciden sobre el territorio. Este enfoque analítico post-fuego ha demostrado ser fundamental en otros ecosistemas latinoamericanos severamente afectados, sirviendo como referente directo para esta investigación (Naval Fernandez et al., 2023).</p>
+<p>En el territorio colombiano, el departamento del Tolima representa un microcosmos de esta complejidad socioecológica frente al fuego. Estratégicamente ubicado en el centro del país, su gradiente altitudinal abarca desde el valle cálido del río Magdalena hasta las cumbres nevadas de la Cordillera Central (Cortolima, 2014). Esta heterogeneidad topográfica y climática alberga áreas de un alto valor ecológico que actualmente se encuentran bajo constante presión. Entre estos ecosistemas destacan los Bosques Secos Tropicales (BsT) en el piedemonte y valle del Magdalena y los complejos de páramos en la alta montaña, ecosistemas que, sumados a las Áreas Protegidas del orden nacional y regional, constituyen el núcleo de la infraestructura ecológica del departamento.</p>
+<p>La temporada seca de mediados de año (julio a septiembre) de 2026 representó un período crítico para el departamento del Tolima. Las anomalías térmicas y el déficit histórico de precipitaciones, aumentadas por la consolidación de un fenómeno de El Niño de alta severidad, configuraron condiciones meteorológicas extremas para la ignición y rápida propagación del fuego (IDEAM, 2026). En consecuencia, esta coyuntura desencadenó una de las temporadas de incendios forestales más severas y extensas registradas en la historia reciente de la región andina. Durante este trimestre, las alertas tempranas evidenciaron múltiples focos en ecosistemas sensibles, desbordando en muchos casos la capacidad de respuesta operativa de las autoridades locales y territoriales (UNGRD, 2026), y generando una alerta técnica por la alteración irreversible de coberturas vegetales estratégicas. A pesar de la gravedad de estos eventos, actualmente existe un vacío de conocimiento respecto a la extensión real de las cicatrices de estos incendios a nivel de detalle más fino y más importante aún, una carencia de evaluaciones que crucen estas afectaciones recientes con la línea base histórica y con las variables tanto ecológica como socioeconómicas.</p>
+<p>Por lo tanto, debido a la necesidad de generar insumos técnicos que trasciendan el inventario de focos de calor, el presente estudio como objetivo realizar un análisis espacial de la temporada de grandes incendios forestales de 2026, con el fin de cuantificar su extensión y determinar su incidencia directa sobre las áreas de valor ecológico y socioeconómico del departamento del Tolima. Para alcanzar esta meta, se plantean tres objetivos específicos: (1) cartografiar y caracterizar los incendios de 0,5 hectáreas o más (establecido como el umbral operativo por la UNGRD) ocurridos entre julio y septiembre de 2026 utilizando imágenes multiespectrales Sentinel-2; (2) comparar las anomalías y extensión de estos eventos frente a la línea base histórica de 2000 a 2025 proporcionada por MapBiomas Fuego Colombia para la misma ventana estacional y (3) cuantificar la incidencia del fuego en áreas de alto valor ecológico, así como en áreas de interés socioeconómico. Los resultados de esta investigación aportarán una base de evidencia científica para orientar la recuperación ecológica, la planificación territorial y la adaptación climática en los Andes colombianos.</p>
+<h3>2. MATERIALES Y MÉTODOS</h3>
+<p>&gt;MATERIALES Y MÉTODOS</p>
+<h3>2.1 Área de estudio</h3>
+<p>Corresponde al departamento del Tolima, ubicado en la región andina central de Colombia, con una extensión territorial de 23562 km² distribuidos en 47 municipios. Desde una perspectiva geomorfológica, el territorio está dominado por el flanco occidental de la Cordillera Central, el cual desciende hacia la planicie aluvial del valle del río Magdalena, e incluye en su extremo suroriental la vertiente occidental de la Cordillera Oriental (Cortolima, 2014). Como resultado de esta heterogeneidad topográfica, el departamento presenta una alta diversidad de coberturas vegetales y condiciones bioclimáticas, desde remanentes de Bosque Seco Tropical (BsT) en las zonas bajas y cálidas del valle, pasando por bosques andinos en las vertientes intermedias de clima templado, hasta complejos de páramo y nieves perpetuas en las zonas de alta montaña con condiciones frías y de páramo (Cortolima, 2024).</p>
+<p>En el contexto normativo y operativo colombiano, se adopta el concepto de &#x27;incendio de la cobertura vegetal&#x27; como una categoría macro que engloba la propagación no controlada del fuego sobre cualquier tipo de vegetación, abarcando tanto ecosistemas naturales (bosques, herbazales) como matrices antrópicas (pastos, cultivos transitorios) (UNGRD, 2019). Dada la alta fragmentación del paisaje andino en el Tolima y la continuidad de los combustibles vegetales en las zonas de ecotono, resulta técnica y ecológicamente inviable aislar la dinámica del fuego estrictamente a las coberturas forestales. Por consiguiente, en esta investigación se cartografían las cicatrices de fuego como perturbaciones a nivel de paisaje.</p>
+<h3>2.2 Cartografía de las cicatrices de 2026</h3>
+<p>La cartografía de las áreas quemadas ocurridas entre el 1 de julio y el 30 de septiembre de 2026 se realizó mediante interpretación visual y digitalización manual sobre mosaicos de imágenes Sentinel-2, procesados con el apoyo de la herramienta BAMT (Burned Area Mapping Tools) (Roteta et al., 2021). Para la identificación de las cicatrices de fuego, se emplearon composiciones en falso color que integran las bandas del infrarrojo de onda corta (SWIR) y del infrarrojo cercano (NIR), a partir de productos con nivel de procesamiento L2A (reflectancia en superficie). Los polígonos correspondientes a las áreas quemadas fueron digitalizados en ArcGIS 10.8 a una escala de trabajo menor a 1:10000. Cabe señalar que, debido a la disponibilidad temporal de las imágenes y a la dinámica de los eventos ígneos, los polígonos trazados representan las cicatrices detectables en cada escena analizada y no necesariamente el perímetro consolidado final de cada incendio. Se aplicó una unidad mínima de mapeo de 0,5 ha (5.000 m²), alineado con la definición operativa de incendio de la cobertura vegetal establecida por la UNGRD, (2019) (Resolución 0373 de 2020). Esta exclusión de áreas menores se justifica para mitigar errores de clasificación con otras coberturas y porque su aporte a la superficie quemada total resulta marginal (Argañaraz et al., 2015). Para optimizar la digitalización frente a la persistente nubosidad de la región andina, se utilizaron los registros de anomalías térmicas (focos de calor) de los sensores MODIS, VIIRS y GOES-19 como guía preliminar de búsqueda. Es imperativo señalar que, al estar la cartografía parcialmente condicionada por estas detecciones térmicas activas, existe una susceptibilidad a errores de omisión en aquellas cicatrices que no generaron focos de calor detectables. Esto puede deberse a interferencia por nubosidad durante el sobrevuelo satelital, a la rápida extinción del frente de avance, o a eventos de baja energía radiativa térmica.</p>
+<h3>2.3 Clases de tamaño e incendios de gran extensión</h3>
+<p>Clasificamos los incendios según su superficie en menores de 100 ha, de 100 a menos de 1000 ha y de 1000 ha o más. En Colombia no existe una definición nacional de incendios de gran extensión, por lo que los definimos como los incendios de 1000 ha o más. Para cada clase calculamos el número y el porcentaje de incendios y la superficie y el porcentaje del área quemada total.</p>
+<h3>2.4 Línea base de MapBiomas fuego Colombia</h3>
+<p>Se utilizó la Colección 1 de MapBiomas Fuego Colombia, un conjunto de datos espaciales derivado de mosaicos anuales de la serie Landsat a 30 m de resolución y clasificado mediante algoritmos de aprendizaje profundo (Alencar et al., 2022; MapBiomas, 2026). El procesamiento de esta serie temporal se ejecutó en la plataforma Google Earth Engine (Gorelick et al., 2017), utilizando el producto mensual de área quemada. Para garantizar la comparabilidad estadística con el evento extremo de 2026, los datos históricos para el Tolima se estructuraron en dos frentes de análisis. Primero, se estimó la distribución de tamaños y el área quemada acumulada para la ventana estacional conjunta de julio a septiembre y segundo, con el fin de evaluar la dinámica intra-estacional de la perturbación, se extrajeron las series de área quemada desagregadas por mes (julio, agosto y septiembre), lo que permitió identificar la contribución individual de cada mes al impacto trimestral, así como determinar la media mensual histórica y el máximo histórico (peor escenario) documentado en los 26 años previos.</p>
+<h3>2.5 Análisis estadístico de la distribución de tamaños</h3>
+<p>Para evaluar cuantitativamente la asimetría espacial del régimen de fuego durante la temporada 2026, se analizó la distribución de frecuencias de los tamaños de las cicatrices cartografiadas usando el software R y el paquete poweRlaw. Siguiendo enfoques metodológicos estandarizados en la ecología del fuego para la evaluación de eventos extremos (Malamud et al., 1998), se calculó la Función de Probabilidad Acumulada Inversa (CCDF, por sus siglas en inglés) de la superficie afectada. Posteriormente, la distribución empírica se proyectó en una escala logarítmica (Log-Log) con el fin de examinar el comportamiento estadístico de la &quot;cola&quot; superior de los datos (Clauset et al., 2009). Este procedimiento analítico permite determinar si la dinámica de propagación del fuego bajo condiciones meteorológicas anómalas mantiene una escala geométrica característica (ej., una distribución Log-Normal), o si el paisaje experimenta un estado de criticidad autoorganizada modelado por distribuciones asimétricas de cola pesada o Ley de Potencia (Cui &amp; Perera, 2008). Para comprobar esta hipótesis, se aplicó un ajuste de regresión sobre los datos transformados logarítmicamente correspondientes a los incendios mayores a 100 hectáreas, permitiendo derivar el exponente de escalamiento (α) y su ajuste (R² ). Desde esta perspectiva, la obtención de un exponente α &lt; 1 en la función acumulada confirma empíricamente que la varianza espacial del fuego pierde su límite finito, demostrando que el régimen de afectación territorial está gobernado casi exclusivamente por la ocurrencia de los incendios de gran tamaño.</p>
+<h3>2.6 Áreas de valor ecológico y socioeconómico</h3>
+<p>Para cuantificar el impacto de los grandes incendios forestales de la temporada 2026, se ejecutó un análisis de superposición espacial (intersección cartográfica), cruzando los polígonos vectorizados de las cicatrices de fuego con un conjunto de capas geoespaciales oficiales disponibles por entidades gubernamentales (Tabla 1). Este análisis de incidencia se estructuró en dos dimensiones de evaluación territorial. En primera instancia, para calcular la afectación sobre las áreas de valor ecológico y en segunda instancia, para determinar la afectación de las áreas con valor socioeconómico. Este procedimiento permitió extraer el total de hectáreas afectadas al interior de cada figura legal y ecosistema, consolidando los indicadores base para discutir la magnitud del desastre.</p>
+<p>Tabla 1. Capas y fuentes institucionales empleadas en la evaluación de áreas afectadas Áreas de valor Capas Fuente Áreas protegidas y ecosistemas estratégicos Relictos de bosque seco tropical (2018) Instituto de Investigación de Recursos Biológicos Alexander von Humboldt (IAvH) Límites áreas protegidas RUNAP Parques Nacionales Naturales de Colombia (PNN) Prioridades de conservación nacional CONPES 3680 Ministerio de Ambiente y Desarrollo Sostenible (MADS) / Departamento Nacional de Planeación (DNP) Mapa de Ecosistemas Continental, Costero y Marino de Colombia Instituto de Hidrología, Meteorología y Estudios Ambientales (IDEAM) Áreas con valor socioeconómico Resguardos Indígenas Agencia Nacional de Tierras (ANT) Zonas de reserva campesina Cobertura del suelo 2024 Instituto de Hidrología, Meteorología y Estudios Ambientales (IDEAM) 3. Resultados 3.1. Cartografía de cicatrices y distribución de tamaños Durante la ventana estacional (julio a septiembre) de 2026, la interpretación espacial detallada sobre mosaicos multiespectrales de Sentinel-2 permitió mapear un total de 985 cicatrices de incendios Tolima, que en conjunto sumaron una superficie afectada de 87957,5 ha (3,7 % del total del departamento) (Figura 1). El análisis de la distribución de tamaños evidenció el marcado patrón característico de regímenes alterados de fuego. Los incendios de pequeña magnitud (&lt; 100 ha) dominaron en términos de frecuencia, representando el 88,7 % de las cicatrices detectadas (n=874) con un tamaño promedio de 19,63 ha por evento; no obstante, su contribución a la superficie total quemada se limitó al 19,5 % (17160,7 ha).</p>
+<p>Por el contrario, los grandes incendios forestales (≥ 1000 ha) demostraron tener un impacto sobre la configuración del paisaje. Aunque constituyeron apenas el 1,8 % de los eventos registrados (n=18), esta clase de tamaño fue responsable de quemar el 55,7 % del área total durante la temporada (48991,3 ha), registrándose solo un área quemada de magnitud extrema que alcanzó las 7204,0 hectáreas. Los incendios de tamaño intermedio (100 a &lt;1000 ha) agruparon el 9,4 % de las ocurrencias (n=93) y abarcaron el 24,8 % del área (21805,5 ha).</p>
+<p>La distribución espacial de las cicatrices de fuego durante la temporada 2026 exhibió un patrón geográfico heterogéneo y altamente concentrado, el cual estuvo fuertemente condicionado por la topografía del relieve andino. El mapa de áreas quemadas reveló que la mayor densidad y extensión de los incendios se aglomeró en el eje central y suroriental del departamento, dominando las tierras bajas, planicies y lomeríos adyacentes al valle del río Magdalena (Figura 1A). Espacialmente, se identifican extensos clústeres de incendios de gran tamaño que impactaron de manera crítica la jurisdicción de municipios del centro y sur como Natagaima, Coyaima, Ataco, Ortega y San Luis, así como sectores de Cunday, Prado y Villarrica hacia el oriente.</p>
+<p>Al contrastar la extensión de la temporada de 2026 frente a la serie de tiempo histórica provista por MapBiomas Fuego Colombia (2000-2025) para el mismo trimestre, se corroboró cuantitativamente la magnitud anómala del evento (120912,81 ha en toda la serie), la mayor área quemada se encuentra en la parte centro y centro sur del Tolima (Figura 1B). El promedio histórico de área quemada departamental para los meses de julio a septiembre se situó en 4650,5 ha anuales, con un máximo previo de 10955,8 ha.</p>
+<p>Figura 1. Áreas quemadas en el Tolima. A) temporada 2026 y B) histórico 2020-2026</p>
+<p>En este contexto, la superficie arrasada en 2026 superó en un 1791 % la media de los últimos 26 años y multiplicó por ocho el peor escenario histórico registrado (Figura 2).</p>
+<p>Resulta particularmente notable la transición en el régimen de tamaño de las igniciones. De acuerdo con el registro satelital de los últimos 26 años, el territorio no reportaba eventos individuales de fuego superiores a las 1000 hectáreas durante este trimestre (el máximo histórico individual documentado fue de 606,9 ha). La irrupción de 18 eventos de gran extensión en una sola temporada constata un salto hacia un comportamiento del fuego que desborda los umbrales históricos de mapeados para el departamento. La comparación entre la temporada 2026 y la línea base histórica (2000-2025) reveló una alteración en el régimen de fuego, caracterizada por una profunda asimetría espacial (Figura 3). En términos de frecuencia (A), aunque los incendios pequeños (&lt; 100 ha) mostraron una reducción frente a la media histórica (de 1175 a 874 eventos), se documentó un incremento exponencial en las igniciones de mayor magnitud. Los incendios de tamaño intermedio (100 -1000 ha) ascendieron de un promedio histórico de 2 a 93 eventos, acompañados por la irrupción inédita de 18 grandes incendios forestales (&gt; 1000 ha). Esta transición en el tamaño de los incendios se tradujo en un impacto territorial desproporcionado (B). Mientras que en la serie histórica la superficie afectada dependía de la acumulación de múltiples fuegos pequeños (3977 ha en promedio), durante 2026 los 18 grandes eventos concentraron la mayor proporción del daño ecológico, arrasando 48991 ha. En conjunto, los incendios medianos (21805 ha) y grandes abarcaron más del 80 % de la superficie total quemada de la temporada.</p>
+<h3>3.2. Dinámica intra-estacional histórica del fuego</h3>
+<p>El análisis retrospectivo de la serie temporal (2000-2025) evidenció una marcada asimetría en la distribución temporal del fuego durante el segundo trimestre seco. La progresión mensual de la superficie quemada presentó un patrón de escalada, reflejando la acumulación progresiva del déficit hídrico en los combustibles vegetales (Figura 4).</p>
+<p>Históricamente, el mes de julio opera como una fase de transición, aportando únicamente el 13,4 % (623,9 ha) de la afectación trimestral promedio. Durante agosto, el impacto territorial se duplica, concentrando el 27,8 % (1292,6 ha) de las áreas quemadas.</p>
+<p>Finalmente, septiembre se consolida de manera sistemática como el clímax estacional de perturbación ecológica, aglomerando el 55,8 % (2734,0 ha) del daño histórico y registrando históricamente los escenarios de mayor magnitud (con picos mensuales de hasta 8457,2 ha en el peor escenario). 3.3 Distribución de probabilidad acumulada La distribución de tamaños graficada en escala logarítmica (Log-Log) evidenció un comportamiento estadístico de cola pesada (Figura 5). El ajuste a la distribución empírica para eventos mayores a 100 hectáreas confirmó un patrón regido por una Ley de Potencia, con un exponente de escalamiento α = 0,87 (R² = 0,97). Este exponente inferior a 1 demuestra que la varianza de la superficie afectada tiende al infinito bajo condiciones meteorológicas extremas, constituyendo la comprobación empírica de que el paisaje andino experimentó un estado de criticidad autoorganizada donde los grandes incendios dominaron el régimen de fuego en 2026. Figura 5. Distribución de probabilidad acumulada inversa del tamaño de los incendios forestales de la temporada 2026 en escala logarítmica (Log-Log). Los puntos representan los datos observados y la línea continua indica el ajuste empírico a un modelo de Ley de Potencia para eventos mayores a 100 hectáreas. 3.4 Incidencia del fuego en áreas de valor ecológico 3.4.1 Sistema de Áreas Protegidas (RUNAP)</p>
+<p>La superposición espacial de las cicatrices de fuego evidenció una afectación altamente focalizada sobre el RUNAP en el departamento. En términos absolutos, el impacto se cuantificó en 26,14 ha (0,03 % del área quemada). Esta pérdida recayó específicamente sobre dos figuras de conservación estratégica, 20,48 ha en el Distrito de Conservación de Suelos De Los Cerros del Norte de Ibagué, y 5,67 ha en la Reserva Forestal Protectora Regional San Cristóbal Alto de la Motañuela, ubicada en el municipio de Rovira.</p>
+<h3>3.4.2 Relictos de bosque seco tropical</h3>
+<p>El impacto de la temporada sobre los relictos de BsT representa uno de los hallazgos más críticos a nivel ecosistémico. De la línea base de 43539,69 ha de BsT mapeadas para el Tolima, los incendios de la temporada de 2026 afectaron de alguna forma 2609,81 ha. Esto significa que, en un solo evento trimestral, se quemó aproximadamente el 6% de la cobertura forestal remanente.</p>
+<h3>3.4.3 Prioridades de conservación nacional (CONPES 3680)</h3>
+<p>El cruce cartográfico con CONPES 3680 demostró una incidencia sobre áreas que ya presentan un déficit histórico de gestión. Se registró un total de 9808,38 ha quemadas dentro de este portafolio (3,38 % del área quemada). Resulta particularmente alarmante que el 97,5% del total de las áreas CONPES ocurrió sobre ecosistemas catalogados con prioridad de &quot;alta insuficiencia y urgente&quot;. Las categorías de &quot;baja insuficiencia y urgente&quot; (127,80 ha) y &quot;omisiones, urgentes, naturales y sin oportunidad&quot; (113,90 ha) obtuvieron la afectación restante.</p>
+<h3>3.4.4 Distribución por tipos de ecosistema</h3>
+<p>Se observó que la dinámica del fuego está fuertemente acoplada a la matriz agropecuaria y sus zonas de ecotono (Figura 6).</p>
+<p>Los agroecosistemas dominaron la estadística de afectación, liderados por el Agroecosistema Ganadero (20,73%), seguido por el Agroecosistema Arrocero (12,42%) y los mosaicos de pastos con espacios naturales (11,07%). En cuanto a las coberturas naturales, el fuego consumió extensas áreas de vegetación de transición y ecosistemas secos, destacándose el Herbazal Basal Húmedo (11,01%), áreas en sucesión de Vegetación Secundaria (8,99%) y Subxerofitia Basal (6,87%). Es crítica también la afectación de 3964 ha del ecosistema bosques de galería (basal húmedo y seco combinados). Figura 6. Distribución de la superficie quemada desagregada por principales tipos de ecosistemas 3.5 Incidencia de fuego en áreas de valor socioeconómico 3.5.1 Resguardos Indígenas La propagación de los incendios generó una severa perturbación sobre los territorios étnicos legalmente constituidos, afectando directamente los medios de vida y el patrimonio biocultural de las comunidades. De los 107 resguardos indígenas identificados en el departamento del Tolima, 46 registraron cicatrices de fuego en su interior, lo que implica que estos territorios experimentaron algún grado de afectación. En términos espaciales, se afectaron 1744,82 ha, cifra que representa el 6,01% del área total acumulada de estos territorios (2903271,28 ha). La afectación fue en su mayoría en el Resguardo Indígena Pijao de Putucnila, en el cual el fuego afectó 375,86 ha, seguido por el Resguardo Indígena Pijao de Lomas de Hilarco (217,55 ha), Zanja Honda (167,99 ha) y El Tambo (141,04 ha).</p>
+<h3>3.5.2 Zonas de reserva campesina</h3>
+<p>Las Zonas de Reserva Campesina, figuras territoriales clave para la estabilización de la economía parcelaria y la seguridad alimentaria regional, también sufrieron pérdidas considerables. Sobre una extensión total departamental de 126099,87 ha designadas bajo esta figura, los incendios afectaron 3317,48 hectáreas (2,63%). La afectación se concentró casi en su totalidad en la ZRC Chaparral &quot;Tierra, Vida y Paz&quot;, donde el fuego afectó 2967,75 ha. Otras áreas impactadas, aunque en menor magnitud, incluyeron la ZRC Rovira &quot;Tierra Fértil y Resistente&quot; (328,94 ha) y el polígono correspondiente a Santa Isabel -Anzoátegui (20,78 ha).</p>
+<h3>3.5.3 Afectación por cobertura del suelo</h3>
+<p>El desglose de la superficie quemada corroboró un alto nivel de impacto económico sobre la matriz agropecuaria del Tolima (Figura 7). Los cultivos transitorios, específicamente el cultivo de Arroz, constituyeron la cobertura más castigada por la temporada de incendios, concentrando 13370,58 ha (15,21% de la afectación total departamental). La infraestructura ganadera sufrió una fuerte presión, con la pérdida de 11343,57 hade pastos limpios, 9922,94 hectáreas de mosaicos de pastos con espacios naturales, y 5933,27 hectáreas de pastos enmalezados. Simultáneamente, las coberturas de transición y protección hídrica sufrieron daños sustanciales, incluyendo 11118,20 hectáreas de herbazal denso de tierra firme no arbolado, 6264,51 hectáreas de vegetación secundaria baja y 4962,05 hectáreas de bosques de galería, comprometiendo tanto la productividad primaria como la regulación hídrica de los sistemas agrícolas adyacentes. En conjunto las coberturas representan el 71,5 % de la superficie total afectada por incendios durante la temporada 2026.</p>
+<p>Figura 7. Superficie agrupada por las principales coberturas del suelo afectadas en 2026.</p>
+<h3>4. Discusión</h3>
+<p>Los resultados de la temporada 2026 evidenciaron una alteración en el régimen de fuego del departamento del Tolima, impulsada por la convergencia de vulnerabilidades estructurales y el forzamiento meteorológico del fenómeno de El Niño (Minambiente, 2026).</p>
+<p>La magnitud del área quemada, que superó en un 1791 % la media histórica , esto constata que los umbrales de resiliencia del paisaje han sido sobrepasados. El hallazgo relevante de este estudio es la comprobación empírica de una asimetría espacial, ya que tan solo el 1,8 % de las áreas quemadas (eventos ≥ 1000 ha) fueron responsables del 55,7 % del área total afectada. Este comportamiento, donde la distribución de tamaños pierde su escala característica, demuestra que bajo condiciones de sequía extrema, el paisaje andino experimentó un estado de criticidad autoorganizada.</p>
+<p>Estos hallazgos concuerdan con la investigación de Naval et al. (2023) en Argentina, quienes evidenciaron que, bajo forzamientos meteorológicos extremos, las barreras topográficas pierden eficacia y una inferior proporción de igniciones concentra casi toda la superficie afectada. Esta propagación no lineal desborda la capacidad de extinción operativa, exigiendo un cambio urgente hacia el manejo preventivo del territorio. Dicha vulnerabilidad está intrínsecamente ligada al forzamiento macroclimático de El Niño (ENOS); tal como lo demostraron Neger et al. (2022) en México, donde la génesis de estos megaincendios está fuertemente correlacionada con anomalías negativas de precipitación, ocurriendo invariablemente bajo la convergencia de sequías prolongadas, altas temperaturas y vientos intensos.</p>
+<p>Es en este contexto analítico, cobra relevancia el concepto global de &quot;megaincendio&quot; (megafires, en inglés). Aunque en la literatura científica global este término es común, la ecología del fuego suele asociarlo a eventos catastróficos que, además de desbordar la capacidad de supresión, superan el umbral de las 10000 ha (Linley et al., 2022). Por otro lado, la incidencia espacial sobre la infraestructura ecológica reveló un escenario de afectación, particularmente en el BsT. La afectación de más de 2600 ha, equivalentes a un 6 % del total remanente en el Tolima en un solo trimestre, representa un impacto ecosistémico. Esta severidad fomenta un ciclo de retroalimentación positiva (fuego-pasto), donde la apertura del dosel arbóreo facilita la rápida colonización de gramíneas altamente inflamables (Hoffmann et al., 2003; Vilá et al., 2001). Esto agrava esta situación la distribución espacial del impacto respecto a los portafolios de conservación nacional. El hecho de que el 97,5 % de las 9808 ha dentro de CONPES (3,38 % del área quemada total) coincida con las prioridades del CONPES 3680 sobre zonas de &quot;alta insuficiencia y urgente necesidad de gestión&quot;, esto subraya una desconexión entre las declaratorias de protección de papel las prioridades territoriales.</p>
+<p>Si bien la afectación en el RUNAP (26,14 ha) parece marginal en términos absolutos, esta cifra debe interpretarse con cautela debido al histórico déficit de representatividad que sufre el BsT en el sistema de conservación colombiano (Corzo et al., 2023). Dado que la inmensa mayoría de los relictos de BsT carecen de figuras de protección estricta, la baja afectación nominal dentro del RUNAP no refleja una contención exitosa del fuego, sino la desprotección jurídica del ecosistema que arden masivamente en su matriz exterior (Corzo et al., 2023; Mejía &amp; Mendieta, 2016). Aun así, la mera ocurrencia de fuegos al interior de los pocos Distritos de Conservación y Reservas Forestales Protectoras existentes, indica que incluso estos escasos núcleos de conservación estricta no están exentos del escape de igniciones circundantes (Cardil et al., 2026).</p>
+<p>Asimismo, el análisis detallado de las coberturas del suelo confirma que la dinámica del fuego en el Tolima está intrínsecamente ligada a la frontera agropecuaria (Armenteras, 2024). La masiva concentración del impacto en agroecosistemas ganaderos, arroceros y mosaicos de pastos, que en conjunto sumaron el 71,5 % de la afectación total del área quemada, apunta que el origen del fuego sigue un patrón cultural de quema para limpieza de terrenos y renovación de pasturas (Armenteras et al., 2018). Bajo las condiciones anómalas de 2026, estas igniciones escaparon del control local, utilizando los ecotonos de herbazales y vegetación secundaria como vectores de propagación hacia ecosistemas naturales contiguos. Este desbordamiento generó una profunda crisis socioeconómica en las áreas de protección cultural y campesina (Cortolima, 2026). La afectación de casi el 6,01 % de los resguardos indígenas del Tolima (destacando el impacto en comunidades Pijao como Putucnila y Lomas de Hilarco), compromete no solo la base de sus medios de vida y soberanía alimentaria, sino su patrimonio biocultural. Del mismo modo, la afectación de 2967 ha al interior de la Zona de Reserva Campesina Chaparral &quot;Tierra, Vida y Paz&quot; representa un retroceso directo en los procesos de estabilización socioambiental e implementación de acuerdos agrarios en el posconflicto (Santaella, 2017).</p>
+<p>Desde una perspectiva geomática, la principal contribución de este estudio radicó en demostrar la necesidad estricta de transitar hacia resoluciones espaciales finas (10 m) para el diagnóstico de incendios forestales en ecosistemas andinos fragmentados. La capacidad de la constelación Sentinel-2 para cartografiar con alta fidelidad geométrica los 874 incendios menores a 100 hectáreas (88,7 % de la frecuencia total) reduce drásticamente el sesgo histórico de omisión inherente a los productos globales derivados de sensores térmicos o multiespectrales de mediana resolución como MODIS o VIIRS (Chuvieco et al., 2019). Este nivel de detalle probó ser indispensable para revelar la verdadera asimetría espacial del régimen de fuego y cuantificar con exactitud la infiltración del daño en infraestructuras ecológicas críticas (Colonna et al., 2026).</p>
+<p>No obstante, el enfoque presente estudio presenta limitaciones inherentes a la teledetección óptica pasiva. La persistencia de la cobertura nubosa, característica de la compleja orografía andina y la presencia de densas plumas de humo durante la fase activa de los grandes incendios, restringieron temporalmente la disponibilidad de mosaicos libres de ruido atmosférico. Sumado a esto, la rápida regeneración fenológica (rebrote post-fuego) de los pastizales y la vegetación secundaria en ambientes neotropicales tiende a difuminar la señal radiométrica de las cicatrices en un lapso corto de tiempo (López, 2020).</p>
+<p>En consecuencia, al estar el mapeo parcialmente condicionado por detecciones activas previas (focos de calor), el inventario es susceptible a errores de omisión sistemáticos en incendios de sotobosque superficiales de baja energía radiativa o en frentes de avance rápidamente extinguidos bajo nubes. Todo esto implica que las 87957 ha totales reportadas deben interpretarse como una estimación conservadora frente a la magnitud real del desastre temporal. Desde una perspectiva de escala espacial, resulta necesario evitar sesgos de interpretación frente a la magnitud del impacto departamental. Si bien áreas quemadas representan el 3,7 % de la superficie total del Tolima, este valor regional enmascara la severidad local del desastre ecológico. Al analizar la incidencia a una escala ecosistémica más fina, se evidencia que el fuego no se distribuyó de manera homogénea en el territorio, sino que se localizó en zonas específicas (Figura 1).</p>
+<p>Asimismo, es necesario reflexionar sobre la naturaleza de la línea base histórica utilizada para la comparativa estacional. La Colección 1 de MapBiomas Fuego Colombia constituye un esfuerzo analítico y representa el único insumo geoespacial continuo disponible para Colombia que permite evaluar la trayectoria del fuego a nivel departamental a lo largo de las últimas dos décadas y media (2000-2025) (MapBiomas, 2026). Sin embargo, al tratarse de una primera versión del producto basada en mosaicos de la serie Landsat (30 metros de resolución espacial), es probable que exista una subestimación intrínseca del área quemada histórica, particularmente en la detección de cicatrices menores a 100 hectáreas que dominan la frecuencia de igniciones en los paisajes andinos fragmentados (Alencar et al., 2022; Roteta et al., 2019).</p>
+<p>Para superar estas barreras analíticas, los estudios futuros en la ecología del fuego colombiana deberán evolucionar hacia la fusión sinérgica de múltiples sensores. La integración de imágenes satelitales de Radar de Apertura Sintética (SAR), capaces de penetrar la interferencia atmosférica y el humo, resulta prioritaria para garantizar auditorías territoriales continuas (Hadj-Rabah, 2026). Asimismo, resulta necesario automatizar los flujos de extracción de cicatrices mediante arquitecturas de aprendizaje profundo acopladas a constelaciones de muy alta cadencia temporal (como PlanetScope), agilizando los tiempos de respuesta operativa post-desastre (Martins et al., 2022). Finalmente, la cartografía detallada consolidada en esta investigación constituye el insumo empírico ideal para futuras líneas de trabajo orientadas a evaluar el fenómeno de coalescencia espacial de los grandes incendios en los BsT, validar modelos predictivos de susceptibilidad y adaptar marcos metodológicos que permitan evaluar y comparar la incertidumbre de los inventarios (registros) institucionales de incendios forestales frente a la evidencia satelital.</p>
+<h3>5. Conclusiones</h3>
+<p>La temporada seca de 2026 marcó un punto de inflexión en la dinámica del fuego en el departamento del Tolima. El análisis espacial comprobó que el fenómeno de El Niño no solo aumentó la magnitud superficial de las quemas, alcanzando un estimado conservador de 87957 ha (un incremento superior al 1.700 % frente al promedio trimestral histórico), sino que alteró fundamentalmente el régimen local. La irrupción de 18 grandes incendios mayores a 1000 ha, históricamente ausentes en los registros satelitales del departamento, evidenciaron la transición hacia un estado de criticidad autorganizada.</p>
+<p>El impacto sobre el patrimonio natural y sociocultural demanda una reevaluación urgente de la política ambiental territorial. La afectación trimestral de aproximadamente el 6 % de la cobertura departamental remanente de BsT, sumada a la fuerte concentración de cicatrices en ecosistemas con alta insuficiencia de gestión (CONPES 3680) y la afectación directa del RUNAP, expone el avance de la frontera agropecuaria y la aceleración del ciclo fuegopasto. Paralelamente, la penetración del fuego en el 6,01 % de los resguardos indígenas Pijao y la severa afectación de Zonas de Reserva Campesina demuestran que los eventos de incendios amenazan de manera directa los medios de vida, la soberanía alimentaria y la estabilización socioeconómica regional.</p>
+<p>Finalmente, la materialización estadística de igniciones cercanas al umbral internacional de los grandes incendios confirma que el escenario de riesgo extremo ha dejado de ser una proyección climática distante, lo que exige el abandono del paradigma reactivo de extinción en favor de estrategias proactivas de gobernanza territorial y manejo preventivo de combustibles vegetales. Ante el presnete vacío de información institucional, la presente investigación constituye un primer esfuerzo por mapear y dimensionar este fenómeno, proporcionando la primera evidencia empírica de los impactos territoriales atribuidos a esta temporada de grandes incendios en el departamento.</p>
+<h3>References</h3>
+<p>Referencias</p>
+<p>Alencar, A. A. C., Arruda, V. L. S., da Silva, W. V., Conciani, D. E., Costa, D. P., Crusco, N., Duverger, S. G., Ferreira, N. C., Franca-Rocha, W., Hasenack, H., Martenexen, L. F. M., Piontekowski, V. J., Ribeiro, N. V., Rosa, E. R., Rosa, M. R., Dos Santos, S. M. B., Shimbo, J. Z., &amp; Vélez-Martin, E. (2022). Long-Term Landsat-Based Monthly Burned Area Dataset for the Brazilian Biomes Using Deep Learning. Remote Sensing, 14(11), 1-29. https://doi.org/10.3390/rs14112510</p>
+<p>Andela, N., Morton, D. C., Giglio, L., Chen, Y., Van Der Werf, G. R., Kasibhatla, P. S., DeFries, R. S., Collatz, G. J., Hantson, S., Kloster, S., Bachelet, D., Forrest, M., Lasslop, G., Li, F., Mangeon, S., Melton, J. R., Yue, C., &amp; Randerson, J. T. (2017). A human-driven decline in global burned area. Science, 356(6345), 1356-1362. https://doi.org/10.1126/science.aal4108</p>
+<p>Argañaraz, J. P., Pizarro, G. G., Zak, M., &amp; Bellis, L. M. (2015). Fire regime, climate, and vegetation in the Sierras de Córdoba, Argentina. Fire Ecology, 11(1), 55-73. https://doi.org/10.4996/fireecology.1101055</p>
+<p>Armenteras-Pascual, D., Retana-Alumbreros, J., Molowny-Horas, R., Roman-Cuesta, R. M., Gonzalez-Alonso, F., &amp; Morales-Rivas, M. (2011). Characterising fire spatial pattern interactions with climate and vegetation in Colombia. Agricultural and Forest Meteorology, 151(3), 279-289. https://doi.org/10.1016/j.agrformet.2010.11.002</p>
+<p>Armenteras, D. (2024). Repensando la gestión de incendios forestales en Suramérica: un enfoque integrado en la era del cambio climático. Revista de La Academia Colombiana de Ciencias Exactas, Físicas y Naturales, 48(186), 210-215. https://doi.org/10.18257/raccefyn.2600</p>
+<p>Armenteras, D., González, T., Meza, M., Ramírez-Delgado, J. P., Cabrera, E., Galindo, G., &amp; Yepes, A. (2018). Causas de Degradación Forestal en Colombia: una primera aproximación. Universidad Nacional de Colombia Sede Bogotá, Instituto de Hidrología, Meteorología y Estudios Ambientales de Colombia-IDEAM, Programa ONU-REDD.</p>
+<p>Bowman, D. M. J. S., Kolden, C. A., Abatzoglou, J. T., Johnston, F. H., van der Werf, G. R., &amp; Flannigan, M. (2020). Vegetation fires in the Anthropocene. Nature Reviews Earth and Environment, 1(10), 500-515. https://doi.org/10.1038/s43017-020-0085-3</p>
+<p>Cardil, A., Rodrigues, M., Ascoli, D., Ortega, M., Quiñones, T., Erdozain, M., Oliveras, I., Spadoni, G. L., Rampirez, J., Molina, J. R., Mouillot, F., Silva, C. A., Mohan, M., Martínez-Bentué, C., &amp; De-Miguel, S. (2026). Protected areas influence fire regimes globally. Journal of Environmental Management, 398, 1-12. https://doi.org/10.1016/j.jenvman.2025.128285</p>
+<p>Chen, Y., Morton, D. C., Andela, N., Werf, G. R. Van Der, Giglio, L., &amp; Randerson, J. T. (2017). A pan-tropical cascade of fire driven by El Niño/Southern Oscillation. Nature Climate Change, 7, 906-911. https://doi.org/10.1038/s41558-017-0014-8</p>
+<p>Chuvieco, E., Mouillot, F., van der Werf, G. R., San Miguel, J., Tanasse, M., Koutsias, N., García, M., Yebra, M., Padilla, M., Gitas, I., Heil, A., Hawbaker, T. J., &amp; Giglio, L. (2019). Historical background and current developments for mapping burned area from satellite Earth observation. Remote Sensing of Environment, 225(November 2018), 45-64. https://doi.org/10.1016/j.rse.2019.02.013</p>
+<p>Chuvieco, E., Pettinari, M. L., Koutsias, N., Forkel, M., Hantson, S., &amp; Turco, M. (2021). Human and climate drivers of global biomass burning variability. Science of the Total Environment, 779, 1-11. https://doi.org/10.1016/j.scitotenv.2021.146361</p>
+<p>Clauset, A., Shalizi, C. R., &amp; Newman, M. E. (2009). Power-Law Distributions in Empirical Data * . SIAM Review, 51(4), 661-703.</p>
+<p>Colonna, R., Filizzola, C., Di Leo, V., Mancusi, I., Lisi, M., &amp; Tramutoli, V. (2026). High- Resolution Burned Area Mapping Using Sentinel-2 Imagery and Robust Satellite Techniques. Remote Sensing, 18, 1-27.</p>
+<p>Cortolima. (2014). Atlas ambiental del Tolima. Corporación Autónoma Regional del Valle del Tolima.</p>
+<p>Cortolima. (2024). Plan de gestión ambiental regional del Tolima 2024-2050. https://cortolima.gov.co/images/pgar/documentos/Cartilla_PGAR_2024_- _2050_v3.pdf</p>
+<p>Cortolima. (2026, August 22). Incendios forestales han afectado más de 22.000 hectáreas en el Tolima. https://cortolima.gov.co/sala-de-prensa/noticias/4598-incendios- forestales-han-afectado-mas-de-22-000-hectareas-en-el-tolima</p>
+<p>Corzo, G., Corral-Gómez, J. N., Castillo, L. S., Correa, C., &amp; Vargas, S. (2023). Efectividad de las áreas protegidas del bosque seco tropical. In L. A. Moreno &amp; G. Andrade (Eds.), Biodiversidad</p>
+<p>Cui, W., &amp; Perera, A. (2008). What do we know about forest fire size distribution, and why is this knowledge useful for forest management? International Journal OfWildland Fire, 17, 234-244.</p>
+<p>Giglio, L., Boschetti, L., Roy, D. P., Humber, M. L., &amp; Justice, C. O. (2018). The Collection 6 MODIS burned area mapping algorithm and product. Remote Sensing of Environment, 217, 72-85. https://doi.org/10.1016/j.rse.2018.08.005</p>
+<p>Gorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., &amp; Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. Remote Sensing of Environment, 202, 18-27. https://doi.org/10.1016/j.rse.2017.06.031</p>
+<p>Hadj-Rabah, R. (2026). Assessment of Dual-Polarization Sentinel-1 SAR Data for Improved Wildfire Burned Area Mapping: A Case Study of the Palisades Region, USA. Geomatics, 6, 1-20.</p>
+<p>Hantson, S., Pueyo, S., &amp; Chuvieco, E. (2014). Global fire size distribution is driven by human impact and climate. Global Ecology and Biogeography, 24, 1-10. https://doi.org/10.1111/geb.12246</p>
+<p>Hoffmann, W. A., Schroeder, W., &amp; Jackson, R. B. (2003). Regional feedbacks among fire, climate, and tropical deforestation. JOURNAL OF GEOPHYSICAL RESEARCH- ATMOSPHERES, 108(D23). https://doi.org/10.1029/2003JD003494WE -Science Citation Index Expanded (SCI-EXPANDED)</p>
+<p>IDEAM. (2026, September 14). Semana de contrastes en el país: Alertas activas por incendios y deslizamientos de tierra a mediados de septiembre. https://www.ideam.gov.co/sala-de-prensa/noticia/semana-de-contrastes-en-el-pais- alertas-activas-por-incendios-y-deslizamientos-de-tierra-mediados-de IPCC. (2023). Climate Change 2023: Synthesis Report. Contribution of Working Groups I, II and III to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change. https://www.ipcc.ch/report/ar6/syr/downloads/report/IPCC_AR6_SYR_FullVolume.pdf</p>
+<p>Jolly, W. M., Cochrane, M. A., Freeborn, P. H., Holden, Z. A., Brown, T. J., Williamson, G. J., &amp; Bowman, D. M. J. S. (2015). Climate-induced variations in global wildfire danger from 1979 to 2013. Nature Communications, 6(1), 1-11. https://doi.org/10.1038/ncomms8537</p>
+<p>Kelly, L. T., Giljohann, K. M., Duane, A., Aquilué, N., Archibald, S., Batllori, E., Bennett, A. F., Buckland, S. T., Canelles, Q., Clarke, M. F., Fortin, M., Hermoso, V., Herrando, S., Keane, R. E., Lake, F. K., Mccarthy, M. A., Morán-ordóñez, A., Parr, C. L., Pausas, J. G., … Brotons, L. (2020). Fire and biodiversity in the Anthropocene. Science, 370(929), 1-10. https://doi.org/10.1126/science.abb0355</p>
+<p>Linley, G. D., Jolly, C. J., Doherty, T. S., Geary, W. L., Armenteras, D., Belcher, C. M., Bliege Bird, R., Duane, A., Fletcher, M., Giorgis, M. A., Haslem, A., Jones, G. M., Kelly, L. T., Lee, C. K. F., Nolan, R. H., Parr, C. L., Pausas, J. G., Price, J. N., Regos, A., … Nimmo, D. G. (2022). What do you mean, &#x27;megafire&#x27;? Global Ecology and Biogeography, 31(10), 1906-1922. https://doi.org/10.1111/geb.13499</p>
+<p>López, A. (2020). de la vegetación del Bosque La Primavera, México, mediante imágenes LANDSAT 7. Revista Cartográfica, 101, 35-50.</p>
+<p>Malamud, B., Morein, G., &amp; Turcotte, D. (1998). Forest Fires: An Example of Self-Organized Critical Behavior. Science, 5384(1840-1842).</p>
+<p>MapBiomas. (2026). MapBiomas Fuego: Documento de base teórica sobre algoritmos (ATBD). MapBiomas</p>
+<p>Fuego Colombia, Colección 1. https://colombia.mapbiomas.org/wp-content/uploads/sites/9/2026/09/Apendice- General-MapBiomas-Fuego-Colombia-C1.0-ES.pdf</p>
+<p>Martins, V. S., Roy, D. P., Huang, H., Boschetti, L., Zhang, H. K., &amp; Yan, L. (2022). Deep learning high resolution burned area mapping by transfer learning from Landsat-8 to PlanetScope. Remote Sensing of Environment, 280, 1-20. https://doi.org/10.1016/j.rse.2022.113203</p>
+<p>Mejía, L., &amp; Mendieta, I. (2016). ¿Parques de papel? Áreas protegidas y deforestación en Colombia (No. 248; Documentos de Trabajo Sobre Economía Regional). https://www.banrep.gov.co/sites/default/files/publicaciones/archivos/dtser_248.pdf</p>
+<p>Minambiente. (2026, May 28). Minambiente activa medidas para actuar frente al fenómeno de El Niño. https://www.minambiente.gov.co/minambiente-activa-17-medidas-y- recomendaciones-para-actuar-frente-al-fenomeno-de-el-nino-en-colombia/</p>
+<p>Naval, M., Albornoz, J., Bellis, L., Baldini, C., Arcamone, J., Silvetti, L., Álvarez, M., &amp; Argañaraz, J. (2023). Megaincendios 2020 en Córdoba: Incidencia del fuego en áreas de valor ecológico y socioeconómico. Ecología Austral, 33, 136-151.</p>
+<p>Neger, C., León-Cruz, J., Sarmiento, L., &amp; Manzo-Delgado, L. (2022). Dinámica espaciotemporal, causas y efectos de los megaincendios forestales en México. Madera y Bosques, 28(2), 1-21. https://doi.org/10.21829/myb.2022.2822453</p>
+<p>Perea-Ardila, M. A., &amp; Murillo-Sandoval, P. J. (2025). Evaluación de las áreas quemadas durante el megaincendio de Natagaima, Tolima 2024 mediante teledetección satelital. VII Congreso Internacional de Ciencias Agrarias y Ambientales (CICAA 2025): Verde Digital: Innovación y Transformación Tecnológica. https://eventos.unad.edu.co/vii- congreso-internacional-de-ciencias-agrarias-y-ambientales-cicaa-2025-verde-digital- innovacion-y-transformacion-tecnologica</p>
+<p>Roteta, E., Bastarrika, A., Franquesa, M., &amp; Chuvieco, E. (2021). Landsat and Sentinel-2 Based Burned Area Mapping Tools in Google Earth Engine. Remote Sensing, 13, 1- 28.</p>
+<p>Roteta, E., Bastarrika, A., Padilla, M., Storm, T., &amp; Chuvieco, E. (2019). Development of a Sentinel-2 burned area algorithm : Generation of a small fi re database for sub-Saharan Africa. Remote Sensing of Environment, 222, 1-17. https://doi.org/10.1016/j.rse.2018.12.011</p>
+<p>Santaella, H. (2017). Acuerdo de Desarrollo Rural Integral y derecho agrario del posconflicto: mitos , verdades y desafíos de su materialización. Revista Digital de Derecho Administrativo, 17, 311-342.</p>
+<p>Schroeder, W., Oliva, P., Giglio, L., &amp; Csiszar, I. A. (2014). The New VIIRS 375m active fire detection data product: Algorithm description and initial assessment. Remote Sensing of Environment, 143, 85-96. https://doi.org/10.1016/j.rse.2013.12.008</p>
+<p>Tolima, G. del. (2026, August 14). Se declara la calamidad pública en el Tolima ante emergencia por incendios. https://tolima.gov.co/noticias/10190-se-declara-la- calamidad-publica-en-el-tolima-ante-emergencia-por-incendios UNEP. (2022). Spreading like Wildfire -The Rising Threat of Extraordinary Landscape Fires. A UNEP Rapid Response Assessment. In A. Sullivan, E. Baker, &amp; T. Kurvis (Eds.), United Nations Environment Programme. United Nations Environment Programme. https://doi.org/10.1038/news000413-8</p>
+<p>UNGRD. (2019). Lo que usted debe saber sobre incendios de cobertura vegetal. Unidad Nacional para la Gestión del Riesgo de Desastres. https://repositorio.gestiondelriesgo.gov.co/bitstream/handle/20.500.11762/28309/Carti lla_Incendios_2019-.pdf?sequence=4</p>
+<p>UNGRD. (2024, September 20). Incendios forestales: Natagaima y Aipe concentran el 83% de las operaciones aéreas en el país. https://portal.gestiondelriesgo.gov.co/Paginas/Noticias/2024/Incendios-forestales- Natagaima-y-Aipe-concentran-el-83-de-las-operaciones-aereas-en-el-pais.aspx UNGRD. (2026, October 6). En septiembre, UNGRD activó capacidades para apoyar la respuesta a incendios forestales. http://portal.gestiondelriesgo.gov.co/Paginas/Noticias/2026/En-septiembre-UNGRD- activo-capacidades-para-apoyar-la-respuesta-a-incendios-forestales.aspx</p>
+<p>Vilá, M., Lloret, F., Ogheri, E., &amp; Terradas, J. (2001). Positive fire-grass feedback in Mediterranean Basin woodlands. Forest Ecology and Management, 147, 1-14.</p>
+<p>Figura 2. Serie de tiempo del área quemada durante la temporada julio-septiembre 2000-2025</p>
+<p>Figura 3. Comparativa de asimetría espacial. (A) Frecuencia de ocurrencia y (B) superficie total afectada agrupada por clases de tamaño, contrastando la temporada 2026 frente a la media de la línea base histórica (2000-2025)</p>
+<p>Figura 4. Dinámica intra-estacional (línea base 2000-2025) de la perturbación por fuego</p>
+<p>En el contexto colombiano este término aún no cuenta con un consenso operativo estricto, si bien el incendio más grande mapeado en la temporada 2026 en el Tolima alcanzó las 7204 ha, su proximidad a dicho umbral y la comprobación empírica de una distribución de tamaños constituyen una alerta temprana indiscutible. Por lo tanto, la materialización de verdaderos megaincendios (&gt; 10000 ha) en los Andes durante futuras oscilaciones extremas de El Niño ha dejado de ser una especulación teórica para convertirse en un escenario probable, lo que exige una reingeniería urgente en la política nacional de gestión del riesgo de desastres, transitando de la supresión reactiva al manejo preventivo del paisaje (UNEP, 2022). Durante la temporada de 2024, el departamento del Tolima ya había experimentado un evento extremo de aproximadamente 8000 ha en el municipio de Natagaima (Perea-Ardila &amp; Murillo-Sandoval, 2025; UNGRD, 2024). Dicho evento debió operar como una alerta temprana sobre las consecuencias negativas de la sinergia entre el fenómeno de El Niño y la acumulación de combustibles secos en la región. No obstante, la irrupción de múltiples incendios de gran tamaño durante 2026 evidenciaron que las advertencias ecológicas de 2024 no se tradujeron en una adaptación estructural de las capacidades operativas e institucionales, permitiendo que las vulnerabilidades del territorio facilitaran una catástrofe a una escala aún mayor (Gobernación del Tolima, 2026).</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
