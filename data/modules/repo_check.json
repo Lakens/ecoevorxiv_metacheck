@@ -10,6 +10,7 @@
   "15983_v1",
   "15986_v1",
   "15989_v1",
+  "15992_v2",
   "15994_v1",
   "15998_v1",
   "15999_v1",
@@ -810,6 +811,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 117 files in 2 repositories.\n-  We found 2 README files and 0 repositories without READMEs.\n-  We could not classify 1 file.\n-  We found 10 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "15992_v2",
+   "title": "psmc-rs: fast PSMC inference that reproduces the reference implementation",
+   "url": "https://ecoevorxiv.org/repository/view/15992/",
+   "published": "2026-11-09T21:44:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 20735 files in 5 repositories. The paper cites https://github.com/lh3/psmc, https://github.com/tulerpetontidae/psmc-python only in its reference list; we checked them as the authors' deposit for this paper. Linking them in the data availability statement as well makes them easier to find.\n-  The paper links to or names a repository registered at re3data.org (1000 Genomes), which we list but cannot read.\n-  We found 44 README files and 0 repositories without READMEs.\n-  We found 28 archive files.\n-  We could not classify 1218 files.\n-  We found 36 file naming problems to fix.",
    "findings": []
   }
  ]

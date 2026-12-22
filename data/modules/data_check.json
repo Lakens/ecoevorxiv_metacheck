@@ -10,6 +10,7 @@
   "15983_v1",
   "15986_v1",
   "15989_v1",
+  "15992_v2",
   "15994_v1",
   "15998_v1",
   "15999_v1",
@@ -16650,6 +16651,281 @@
      "column": "PostMigMax_77",
      "label": "Numeric as text",
      "detail": "Column is 97% numeric but 1 value cannot be parsed: \"?\""
+    }
+   ]
+  },
+  {
+   "id": "15992_v2",
+   "title": "psmc-rs: fast PSMC inference that reproduces the reference implementation",
+   "url": "https://ecoevorxiv.org/repository/view/15992/",
+   "published": "2026-11-09T21:44:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 20712 files: 18700 data, 528 code, 156 documentation, 72 materials, 2 output, 1254 unknown.\n-  We found 280 tabular data files and extracted 3289 columns from 198 of them.\n-  64 data files were not read. They belong to 4 groups of many data files of the same kind and similar size in one folder; we read 3 of each group, and as these had the same columns, we took the others to have the same.\n-  We grouped the files into 5 study groups (ex1, ex2, ex3, ex4, pilot1), plus 42 collection-level files (README/ro-crate metadata).\n-  18 files read as a table but are not a usable rectangular dataset (experiment/runs/E1/tables/E1_mstep.csv: the file has no data rows or columns; experiment/runs/E3/tables/E3_environment.csv: 100% of columns are free text, not variables; tests/data/c_reference/PSMC_LICENSE.txt: 100% of columns are free text, not variables; tests/data/psmc_out/plot/cases.tsv: 100% of columns are free text, not variables; tests/data/route_a/expected/auto_depth.tsv: the file has no data rows or columns; tests/data/route_a/expected/option_sets.tsv: 75% of columns are free text, not variables; tests/data/route_a/expected/versions.txt: 100% of columns are free text, not variables; tests/data/route_a_keep_alts/expected/auto_depth.tsv: the file has no data rows or columns; tests/data/route_a_keep_alts/expected/versions.txt: 100% of columns are free text, not variables; larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/experiment/runs/E1/tables/E1_mstep.csv: the file has no data rows or columns; larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/experiment/runs/E3/tables/E3_environment.csv: 100% of columns are free text, not variables; larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/tests/data/c_reference/PSMC_LICENSE.txt: 100% of columns are free text, not variables; larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/tests/data/psmc_out/plot/cases.tsv: 100% of columns are free text, not variables; larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/tests/data/route_a/expected/auto_depth.tsv: the file has no data rows or columns; larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/tests/data/route_a/expected/option_sets.tsv: 75% of columns are free text, not variables; larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/tests/data/route_a/expected/versions.txt: 100% of columns are free text, not variables; larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/tests/data/route_a_keep_alts/expected/auto_depth.tsv: the file has no data rows or columns; larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/tests/data/route_a_keep_alts/expected/versions.txt: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: experiment/runs/E1/tables/E1_mstep.csv, experiment/runs/E3/tables/E3_environment.csv, tests/data/c_reference/PSMC_LICENSE.txt, tests/data/psmc_out/plot/cases.tsv, tests/data/route_a/expected/auto_depth.tsv, tests/data/route_a/expected/option_sets.tsv, tests/data/route_a/expected/versions.txt, tests/data/route_a_keep_alts/expected/auto_depth.tsv, tests/data/route_a_keep_alts/expected/versions.txt, larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/experiment/runs/E1/tables/E1_mstep.csv, larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/experiment/runs/E3/tables/E3_environment.csv, larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/tests/data/c_reference/PSMC_LICENSE.txt, larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/tests/data/psmc_out/plot/cases.tsv, larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/tests/data/route_a/expected/auto_depth.tsv, larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/tests/data/route_a/expected/option_sets.tsv, larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/tests/data/route_a/expected/versions.txt, larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/tests/data/route_a_keep_alts/expected/auto_depth.tsv, larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/tests/data/route_a_keep_alts/expected/versions.txt. We ran automated data-quality checks on 3289 columns; 44 columns have at least one potential issue (44 columns with no observed values (entirely empty)). We detected demographic column for Gender.",
+   "findings": [
+    {
+     "file": "experiment/crossplatform/control_repeat_laptop.csv",
+     "column": "ibex_files_match_provenance",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "experiment/crossplatform/control_repeat_laptop.csv",
+     "column": "loglike_first_diff_iter",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "experiment/crossplatform/control_repeat_laptop.csv",
+     "column": "psmc_first_diff_line",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "experiment/crossplatform/control_repeat_laptop.csv",
+     "column": "psmc_first_diff_round",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "experiment/crossplatform/control_repeat_laptop.csv",
+     "column": "psmc_first_diff_tag",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "experiment/crossplatform/control_rustc1.99_vs_rustc1.97_laptop.csv",
+     "column": "ibex_files_match_provenance",
+     "label": "Empty column",
+     "detail": "Column is empty: all 41 values are missing."
+    },
+    {
+     "file": "experiment/crossplatform/control_rustc1.99_vs_rustc1.97_laptop.csv",
+     "column": "loglike_first_diff_iter",
+     "label": "Empty column",
+     "detail": "Column is empty: all 41 values are missing."
+    },
+    {
+     "file": "experiment/crossplatform/control_rustc1.99_vs_rustc1.97_laptop.csv",
+     "column": "psmc_first_diff_line",
+     "label": "Empty column",
+     "detail": "Column is empty: all 41 values are missing."
+    },
+    {
+     "file": "experiment/crossplatform/control_rustc1.99_vs_rustc1.97_laptop.csv",
+     "column": "psmc_first_diff_round",
+     "label": "Empty column",
+     "detail": "Column is empty: all 41 values are missing."
+    },
+    {
+     "file": "experiment/crossplatform/control_rustc1.99_vs_rustc1.97_laptop.csv",
+     "column": "psmc_first_diff_tag",
+     "label": "Empty column",
+     "detail": "Column is empty: all 41 values are missing."
+    },
+    {
+     "file": "experiment/e7_pilot/stage1_chrom.tsv",
+     "column": "qc_fields_differing",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1144 values are missing."
+    },
+    {
+     "file": "experiment/e7_pilot/stage1_samples.tsv",
+     "column": "qc_sums_differing",
+     "label": "Empty column",
+     "detail": "Column is empty: all 52 values are missing."
+    },
+    {
+     "file": "experiment/runs/E1/tables/E1_table1.csv",
+     "column": "rmse_rs_capped_vs_c_per_interval_mean",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "experiment/runs/E1/tables/E1_table1.csv",
+     "column": "rmse_rs_capped_vs_c_per_interval_max",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "experiment/runs/E1/tables/E1_table1.csv",
+     "column": "rmse_truth_rs_capped_mean",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "experiment/runs/E2/tables/E2_bootstrap.csv",
+     "column": "main_fit_fields_differing",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "experiment/runs/E3/tables/E3_runs.csv",
+     "column": "power_source",
+     "label": "Empty column",
+     "detail": "Column is empty: all 95 values are missing."
+    },
+    {
+     "file": "experiment/runs/E3/tables/E3_runs.csv",
+     "column": "low_power_mode",
+     "label": "Empty column",
+     "detail": "Column is empty: all 95 values are missing."
+    },
+    {
+     "file": "experiment/runs/E3/tables/E3_table2.csv",
+     "column": "note",
+     "label": "Empty column",
+     "detail": "Column is empty: all 19 values are missing."
+    },
+    {
+     "file": "experiment/runs/E4/tables/E4_crosscheck.csv",
+     "column": "first_difference_row",
+     "label": "Empty column",
+     "detail": "Column is empty: all 50 values are missing."
+    },
+    {
+     "file": "experiment/runs/E5/tables/E5_datasets.csv",
+     "column": "skipped_replicates",
+     "label": "Empty column",
+     "detail": "Column is empty: all 20 values are missing."
+    },
+    {
+     "file": "experiment/runs/E7/tables/E7_bootstrap.csv",
+     "column": "main_fit_fields_differing",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3 values are missing."
+    },
+    {
+     "file": "larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/experiment/crossplatform/control_repeat_laptop.csv",
+     "column": "ibex_files_match_provenance",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/experiment/crossplatform/control_repeat_laptop.csv",
+     "column": "loglike_first_diff_iter",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/experiment/crossplatform/control_repeat_laptop.csv",
+     "column": "psmc_first_diff_line",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/experiment/crossplatform/control_repeat_laptop.csv",
+     "column": "psmc_first_diff_round",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/experiment/crossplatform/control_repeat_laptop.csv",
+     "column": "psmc_first_diff_tag",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/experiment/crossplatform/control_rustc1.99_vs_rustc1.97_laptop.csv",
+     "column": "ibex_files_match_provenance",
+     "label": "Empty column",
+     "detail": "Column is empty: all 41 values are missing."
+    },
+    {
+     "file": "larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/experiment/crossplatform/control_rustc1.99_vs_rustc1.97_laptop.csv",
+     "column": "loglike_first_diff_iter",
+     "label": "Empty column",
+     "detail": "Column is empty: all 41 values are missing."
+    },
+    {
+     "file": "larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/experiment/crossplatform/control_rustc1.99_vs_rustc1.97_laptop.csv",
+     "column": "psmc_first_diff_line",
+     "label": "Empty column",
+     "detail": "Column is empty: all 41 values are missing."
+    },
+    {
+     "file": "larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/experiment/crossplatform/control_rustc1.99_vs_rustc1.97_laptop.csv",
+     "column": "psmc_first_diff_round",
+     "label": "Empty column",
+     "detail": "Column is empty: all 41 values are missing."
+    },
+    {
+     "file": "larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/experiment/crossplatform/control_rustc1.99_vs_rustc1.97_laptop.csv",
+     "column": "psmc_first_diff_tag",
+     "label": "Empty column",
+     "detail": "Column is empty: all 41 values are missing."
+    },
+    {
+     "file": "larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/experiment/e7_pilot/stage1_chrom.tsv",
+     "column": "qc_fields_differing",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1144 values are missing."
+    },
+    {
+     "file": "larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/experiment/e7_pilot/stage1_samples.tsv",
+     "column": "qc_sums_differing",
+     "label": "Empty column",
+     "detail": "Column is empty: all 52 values are missing."
+    },
+    {
+     "file": "larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/experiment/runs/E1/tables/E1_table1.csv",
+     "column": "rmse_rs_capped_vs_c_per_interval_mean",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/experiment/runs/E1/tables/E1_table1.csv",
+     "column": "rmse_rs_capped_vs_c_per_interval_max",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/experiment/runs/E1/tables/E1_table1.csv",
+     "column": "rmse_truth_rs_capped_mean",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/experiment/runs/E2/tables/E2_bootstrap.csv",
+     "column": "main_fit_fields_differing",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/experiment/runs/E3/tables/E3_runs.csv",
+     "column": "power_source",
+     "label": "Empty column",
+     "detail": "Column is empty: all 95 values are missing."
+    },
+    {
+     "file": "larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/experiment/runs/E3/tables/E3_runs.csv",
+     "column": "low_power_mode",
+     "label": "Empty column",
+     "detail": "Column is empty: all 95 values are missing."
+    },
+    {
+     "file": "larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/experiment/runs/E3/tables/E3_table2.csv",
+     "column": "note",
+     "label": "Empty column",
+     "detail": "Column is empty: all 19 values are missing."
+    },
+    {
+     "file": "larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/experiment/runs/E4/tables/E4_crosscheck.csv",
+     "column": "first_difference_row",
+     "label": "Empty column",
+     "detail": "Column is empty: all 50 values are missing."
+    },
+    {
+     "file": "larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/experiment/runs/E5/tables/E5_datasets.csv",
+     "column": "skipped_replicates",
+     "label": "Empty column",
+     "detail": "Column is empty: all 20 values are missing."
+    },
+    {
+     "file": "larryivan/psmc-rs-v0.2.0.zip/larryivan-psmc-rs-d1121d3/experiment/runs/E7/tables/E7_bootstrap.csv",
+     "column": "main_fit_fields_differing",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3 values are missing."
     }
    ]
   }

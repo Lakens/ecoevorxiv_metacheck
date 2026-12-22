@@ -10,6 +10,7 @@
   "15983_v1",
   "15986_v1",
   "15989_v1",
+  "15992_v2",
   "15994_v1",
   "15998_v1",
   "15999_v1",
@@ -980,6 +981,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 7 R, 50 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  22 code files (create_trees.py, __init__.py, geo_to_kml.py, mcc_tree.py, __init__.py, tree_metrics.py, contrasts.py, contrasts_states.py, glm.py, gls.py, markov_state.py, multistate_state.py, simulations.py, bayes_phylogenies_passer.py, bayestaits_passer.py, geo_passer.py, map_csv.py, map_fabric_master.py, map_fabric_post_proccessed.py, pass_bayestraits_model.py, simulate_tree.py, vcv.py) had no comments.\n-  setwd() calls were found.\n-  Libraries/imports were loaded in multiple places in __init__.py, create_trees.py.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "15992_v2",
+   "title": "psmc-rs: fast PSMC inference that reproduces the reference implementation",
+   "url": "https://ecoevorxiv.org/repository/view/15992/",
+   "published": "2026-11-09T21:44:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 201 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  10 code files (psmcfile.py, run_e1.py, __init__.py, fig.py, plot.py, psmcfile.py, run_e1.py, __init__.py, fig.py, make_sn1.py) had no comments.\n-  Libraries/imports were loaded in multiple places in compare_e1.py, tiers_2026-10-07.py, e7_check.py, demography.py, e2.py, e3_run.py, e4.py, e5.py, e6.py, e6_analysis.py, e7.py, fig.py, art1_agreement.py, art2_performance.py, data.py, fig1.py, fig2.py, fig3.py, fig4.py, fig5.py, fig6.py, fig7.py, figs1.py, figs2.py, figs3.py, figs4.py, figs5.py, figs6.py, schemas.py, style.py, inputprep.py, kg1000.py, metrics.py, results.py, runner.py, simulate.py, fixtures.py, test_figures_draw.py, test_figures_jobs.py, test_figures_style.py, test_pipeline_e2.py, test_pipeline_e3_run.py, test_pipeline_e4.py, test_pipeline_e5.py, test_pipeline_kg1000.py, test_pipeline_runner.py, test_pipeline_tools.py, tiny_runs.py, make_numbers.py, simulate_high_depth.py, example-tskit.ipynb, compare_e1.py, tiers_2026-10-07.py, e7_check.py, demography.py, e2.py, e3_run.py, e4.py, e5.py, e6.py, e6_analysis.py, e7.py, fig.py, art1_agreement.py, art2_performance.py, data.py, fig1.py, fig2.py, fig3.py, fig4.py, fig5.py, fig6.py, fig7.py, figs1.py, figs2.py, figs3.py, figs4.py, figs5.py, figs6.py, style.py, inputprep.py, kg1000.py, metrics.py, results.py, runner.py, simulate.py, fixtures.py, test_figures_draw.py, test_figures_jobs.py, test_figures_style.py, test_pipeline_e2.py, test_pipeline_e3_run.py, test_pipeline_e4.py, test_pipeline_e5.py, test_pipeline_kg1000.py, test_pipeline_runner.py, test_pipeline_tools.py, tiny_runs.py, make_numbers.py, simulate_high_depth.py.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   }
  ]
