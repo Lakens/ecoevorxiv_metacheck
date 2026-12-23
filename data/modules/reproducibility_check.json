@@ -8,6 +8,7 @@
   "15554_v2",
   "15895_v1",
   "15907_v1",
+  "15908_v3",
   "15913_v1",
   "15920_v1",
   "15934_v1",
@@ -6660,6 +6661,107 @@
     }
    ],
    "scripts": 8
+  },
+  {
+   "id": "15908_v3",
+   "title": "Evaluating AI agents on the IUCN Red List assessor exam: Tradeoffs and opportunities for AI assistants in extinction risk assessments",
+   "url": "https://ecoevorxiv.org/repository/view/15908/",
+   "published": "2026-11-03T08:14:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "parse_pdf.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": null,
+     "missing_files": null
+    },
+    {
+     "file": "run_eval.py",
+     "outcome": "errored",
+     "reason": "settings",
+     "message": "error: CLAUDE_CODE_OAUTH_TOKEN not set. Run 'claude setup-token' to mint one, or add it to .env.",
+     "missing_files": null
+    },
+    {
+     "file": "build_all.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "OSError: [Errno 30] Read-only file system: '/ai-redlist-exam-paper'",
+     "missing_files": null
+    },
+    {
+     "file": "fig_accuracy.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "fig_generations.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "KeyError: 'Opus 4.5'",
+     "missing_files": null
+    },
+    {
+     "file": "fig_resources.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "ValueError: max() arg is an empty sequence",
+     "missing_files": null
+    },
+    {
+     "file": "table_agreement.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "ZeroDivisionError: division by zero",
+     "missing_files": null
+    },
+    {
+     "file": "table_errors.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "OSError: [Errno 30] Read-only file system: '/ai-redlist-exam-paper'",
+     "missing_files": null
+    },
+    {
+     "file": "table_results.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "OSError: [Errno 30] Read-only file system: '/ai-redlist-exam-paper'",
+     "missing_files": null
+    },
+    {
+     "file": "table_tools.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "OSError: [Errno 30] Read-only file system: '/ai-redlist-exam-paper'",
+     "missing_files": null
+    },
+    {
+     "file": "table_topics.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "statistics.StatisticsError: mean requires at least one data point",
+     "missing_files": null
+    },
+    {
+     "file": "table_votes.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "parse_gift_export.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/data/exam/raw_exports/default_export_20260604.txt'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 24
   }
  ]
 }
