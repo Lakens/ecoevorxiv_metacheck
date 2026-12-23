@@ -8,6 +8,7 @@
   "15895_v1",
   "15907_v1",
   "15913_v1",
+  "15936_v1",
   "15937_v1",
   "15942_v1",
   "15944_v1",
@@ -6479,6 +6480,93 @@
     }
    ],
    "scripts": 246
+  },
+  {
+   "id": "15936_v1",
+   "title": "Mixed evidence that protected areas slow declines of threatened plant species in Germany",
+   "url": "https://ecoevorxiv.org/repository/view/15936/",
+   "published": "2026-11-03T16:28:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "01-prepare-protected-areas.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `purrr::map()`: ℹ In index: 1. Caused by error: ! Cannot open \"./data/spatial/Protected_areas/WDPA_WDOECM_Jan2025_Public_DEU_shp/WDPA_WDOECM_Jan2025_Public_DEU_shp_0/WDPA_WDOECM_Jan2025_Public_DEU_shp-polygons.shp\"; The file doesn't seem to exist.",
+     "missing_files": null
+    },
+    {
+     "file": "02-figure-S1-pa-size.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in curl::curl_download(url, dest, handle = handle) : Couldn't resolve host name [fonts.gstatic.com]: Could not resolve host: fonts.gstatic.com",
+     "missing_files": null
+    },
+    {
+     "file": "01-build_grid_and_pa_coverage.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in eval(e, envir = env) : The following required input files are missing: ./data/raw/sMon/1875_9_1875_2_Modelled_OPs_incl_sd_pt_1.csv ./data/raw/sMon/1875_9_1875_2_Modelled_OPs_incl_sd_pt_2.csv ./data/raw/sMon/1875_9_1875_2_Modelled_OPs_incl_sd_pt_3.csv ./data/raw/sMon/1875_9_1875_2_Modelled_…",
+     "missing_files": null
+    },
+    {
+     "file": "02-exclude-urban-gridcells.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: file.exists(PATH_SPATIAL) is not TRUE",
+     "missing_files": null
+    },
+    {
+     "file": "03-build-range-dataset.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: all(file.exists(OP_FILES)) is not TRUE",
+     "missing_files": null
+    },
+    {
+     "file": "04-fit-range-models.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: file.exists(PATH_DATA) is not TRUE",
+     "missing_files": null
+    },
+    {
+     "file": "06-run-range-figures.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in eval(ei, envir) : Required figure input(s) are missing: ./data/derived/range_repro/models/range_lm_objects.rds ./data/derived/range_repro/range_spatial.gpkg ./data/derived/range_repro/grid_PA_coverage_present.rds ./data/derived/range_repro/grid_urban_1960.rds",
+     "missing_files": null
+    },
+    {
+     "file": "00-run-resurvey-pipeline.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in curl::curl_download(url, dest, handle = handle) : Couldn't resolve host name [fonts.gstatic.com]: Could not resolve host: fonts.gstatic.com",
+     "missing_files": null
+    },
+    {
+     "file": "00a-build-resurvey-change-table.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in fread(PATH_RS_VEGETATION) : File './data/raw/resurvey/ReSurveyGermany.csv' does not exist or is non-readable. getwd()=='/sandbox'",
+     "missing_files": null
+    },
+    {
+     "file": "99-check-resurvey-results.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in curl::curl_download(url, dest, handle = handle) : Couldn't resolve host name [fonts.gstatic.com]: Could not resolve host: fonts.gstatic.com",
+     "missing_files": null
+    },
+    {
+     "file": "01-taxonomic-harmonisation.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: Invalid multibyte sequence",
+     "missing_files": null
+    }
+   ],
+   "scripts": 24
   }
  ]
 }

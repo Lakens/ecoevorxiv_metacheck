@@ -8,6 +8,7 @@
   "15895_v1",
   "15907_v1",
   "15913_v1",
+  "15936_v1",
   "15937_v1",
   "15942_v1",
   "15944_v1",
@@ -36560,6 +36561,77 @@
      "column": "dv_mantel_p",
      "label": "Empty column",
      "detail": "Column is empty: all 1 value is missing."
+    }
+   ]
+  },
+  {
+   "id": "15936_v1",
+   "title": "Mixed evidence that protected areas slow declines of threatened plant species in Germany",
+   "url": "https://ecoevorxiv.org/repository/view/15936/",
+   "published": "2026-11-03T16:28:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 59 files: 17 data, 27 code, 5 documentation, 9 materials, 1 unknown.\n-  We found 7 tabular data files and extracted 76 columns from 7 of them.\n-  We grouped the files into 2 study groups (ex1, ex2), plus 2 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 76 columns; 10 columns have at least one potential issue (4 columns that look like geographic coordinates; 3 columns with values in a legacy (non-UTF-8) encoding; 2 columns with leading/trailing whitespace; 1 column with inconsistent category casing).",
+   "findings": [
+    {
+     "file": "resurvey_plot_classification.csv",
+     "column": "LONGITUDE",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "resurvey_plot_classification.csv",
+     "column": "LATITUDE",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "RS_base_wcvp.csv",
+     "column": "RS_PLOT",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: HEIDE/Heide"
+    },
+    {
+     "file": "RS_base_wcvp.csv",
+     "column": "LATITUDE",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "RS_base_wcvp.csv",
+     "column": "LONGITUDE",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "all_sMon_species.csv",
+     "column": "wcvp_name",
+     "label": "Mixed encoding",
+     "detail": "8 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "red_list_wcvp_matching.csv",
+     "column": "species",
+     "label": "Mixed encoding",
+     "detail": "207 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "red_list_wcvp_matching.csv",
+     "column": "species_without",
+     "label": "Whitespace",
+     "detail": "22 values with leading/trailing whitespace: \"Alchemilla glabricaulis \", \"Aphanes australis \", \"Carex chordorrhiza \", \"Carex heleonastes \", \"Crepis setosa \", \"Eleocharis mamillata \", \"Gagea bohemica \", \"Galanthus elwesii \", \"Galatella linosyris \", \"Geranium pyrenaicum \""
+    },
+    {
+     "file": "red_list_wcvp_matching.csv",
+     "column": "wcvp_authors",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"Milde \", \"M.P.Christ. & Wiinst. \""
+    },
+    {
+     "file": "smon_wcvp_matching.csv",
+     "column": "wcvp_name",
+     "label": "Mixed encoding",
+     "detail": "8 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
     }
    ]
   }
