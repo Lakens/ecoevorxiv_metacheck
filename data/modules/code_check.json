@@ -7,6 +7,7 @@
   "15895_v1",
   "15942_v1",
   "15951_v1",
+  "15955_v2",
   "15959_v1",
   "15962_v2",
   "15963_v1",
@@ -1046,6 +1047,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 201 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  10 code files (psmcfile.py, run_e1.py, __init__.py, fig.py, plot.py, psmcfile.py, run_e1.py, __init__.py, fig.py, make_sn1.py) had no comments.\n-  Libraries/imports were loaded in multiple places in compare_e1.py, tiers_2026-10-07.py, e7_check.py, demography.py, e2.py, e3_run.py, e4.py, e5.py, e6.py, e6_analysis.py, e7.py, fig.py, art1_agreement.py, art2_performance.py, data.py, fig1.py, fig2.py, fig3.py, fig4.py, fig5.py, fig6.py, fig7.py, figs1.py, figs2.py, figs3.py, figs4.py, figs5.py, figs6.py, schemas.py, style.py, inputprep.py, kg1000.py, metrics.py, results.py, runner.py, simulate.py, fixtures.py, test_figures_draw.py, test_figures_jobs.py, test_figures_style.py, test_pipeline_e2.py, test_pipeline_e3_run.py, test_pipeline_e4.py, test_pipeline_e5.py, test_pipeline_kg1000.py, test_pipeline_runner.py, test_pipeline_tools.py, tiny_runs.py, make_numbers.py, simulate_high_depth.py, example-tskit.ipynb, compare_e1.py, tiers_2026-10-07.py, e7_check.py, demography.py, e2.py, e3_run.py, e4.py, e5.py, e6.py, e6_analysis.py, e7.py, fig.py, art1_agreement.py, art2_performance.py, data.py, fig1.py, fig2.py, fig3.py, fig4.py, fig5.py, fig6.py, fig7.py, figs1.py, figs2.py, figs3.py, figs4.py, figs5.py, figs6.py, style.py, inputprep.py, kg1000.py, metrics.py, results.py, runner.py, simulate.py, fixtures.py, test_figures_draw.py, test_figures_jobs.py, test_figures_style.py, test_pipeline_e2.py, test_pipeline_e3_run.py, test_pipeline_e4.py, test_pipeline_e5.py, test_pipeline_kg1000.py, test_pipeline_runner.py, test_pipeline_tools.py, tiny_runs.py, make_numbers.py, simulate_high_depth.py.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "15955_v2",
+   "title": "A physics-forced spatial Ecopath with Ecosim model reproduces spring bloom timing in the Strait of Georgia",
+   "url": "https://ecoevorxiv.org/repository/view/15955/",
+   "published": "2026-11-06T10:45:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 3 R, 74 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://doi.org/10.5281/zenodo.20301932 (could not be listed: unfound).\n-  11 code files (ecospace_eval_3c_QU39_seasonal_check.py, ecospace_evaluation_master_pipeline.py, audit2.py, c09_vs_satellite.py, deseason.py, eupadult.py, fair_controls_check.py, sampling_summary_table.py, station_effects.py, towlevel.py, check_light_plot.py) had no comments.\n-  Libraries/imports were loaded in multiple places in ecosim_eval_2_seasonal_phyto.py, ecospace_eval_2a_mcewan_phyto_seas.py, ecospace_eval_2b_nemcek_phyto_match.py, ecospace_eval_2c_nemcek_vs_ecospace.py, ecospace_eval_3_QU39_match.py, ecospace_eval_3b_QU39_vs_ecospace.py, ecospace_eval_4a_bloomt_CSoG.py, ecospace_eval_4d_bloom_snapshot_maps.py, ecospace_eval_5_zoop_eval.py, ecospace_eval_5d_zoop_sampling_diagnostics.py, ecospace_eval_6b_nutrients.py, helpers_cartopy.py, explore_zoop.py, 1b_NEMO_dailyNEMO_to3dayASC_vPC.py.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   }
  ]

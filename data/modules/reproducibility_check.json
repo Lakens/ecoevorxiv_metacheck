@@ -7,6 +7,7 @@
   "15895_v1",
   "15942_v1",
   "15951_v1",
+  "15955_v2",
   "15959_v1",
   "15962_v2",
   "15963_v1",
@@ -5894,6 +5895,471 @@
     }
    ],
    "scripts": 122
+  },
+  {
+   "id": "15955_v2",
+   "title": "A physics-forced spatial Ecopath with Ecosim model reproduces spring bloom timing in the Strait of Georgia",
+   "url": "https://ecoevorxiv.org/repository/view/15955/",
+   "published": "2026-11-06T10:45:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "Data Prep - Zooplankton Time Series R Notebook Update 2025.Rmd",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "prep3a_zoop perry by stn.Rmd",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "prep1_nutrients_v3.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:/Users/Greig/Sync/6. SSMSP Model/Model Greig/Data/29. Oceanographic Atmospheric/\\\\\\\\CSOP Nutrients\\\\\\\\MODIFIED\\\\\\\\CitSci_Nutrients_2015-2023_justEwEDomain.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "prep2a _phyto_nemcek.py",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'mpl_toolkits.basemap'",
+     "missing_files": null
+    },
+    {
+     "file": "prep3b_zooplankton_linkto_survey_NEMO_3Day.py",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'mpl_toolkits.basemap'",
+     "missing_files": null
+    },
+    {
+     "file": "ecosim_dataprep_1_single_run_outputs.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '..//..//..//SOGEM-LTL-data//data//model_out_raw//SOGEM-LTL_ewe6_7_18858_v19//ecosim_Ecosim_SC300//biomass_monthly.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "ecosim_eval_2_seasonal_phyto.py",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ImportError: libtk8.6.so: cannot open shared object file: No such file or directory",
+     "missing_files": null
+    },
+    {
+     "file": "ecosim_eval_3_nutrients.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '..//..//..//SOGEM-LTL-data//data//evaluation//ecosim_SC300_onerun_B_dates_seasons.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "ecosim_eval_4_bloom_timing.py",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ImportError: libtk8.6.so: cannot open shared object file: No such file or directory",
+     "missing_files": null
+    },
+    {
+     "file": "ecosim_eval_5_zoop.py",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ImportError: libtk8.6.so: cannot open shared object file: No such file or directory",
+     "missing_files": null
+    },
+    {
+     "file": "ecosim_evaluation_master_pipeline.py",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ImportError: libtk8.6.so: cannot open shared object file: No such file or directory",
+     "missing_files": null
+    },
+    {
+     "file": "ecospace_eval_1a_ASC_to_NC.py",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'mpl_toolkits.basemap'",
+     "missing_files": null
+    },
+    {
+     "file": "ecospace_eval_1b_assessBspinup.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: Could not locate Ecospace NetCDF. Check NC_FILENAME / NC_PATH_OUT / ECOSPACE_SC in ecospace_eval_config.py.",
+     "missing_files": null
+    },
+    {
+     "file": "ecospace_eval_2a_mcewan_phyto_seas.py",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ImportError: libtk8.6.so: cannot open shared object file: No such file or directory",
+     "missing_files": null
+    },
+    {
+     "file": "ecospace_eval_2b_nemcek_phyto_match.py",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'mpl_toolkits.basemap'",
+     "missing_files": null
+    },
+    {
+     "file": "ecospace_eval_2c_nemcek_vs_ecospace.py",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ImportError: libtk8.6.so: cannot open shared object file: No such file or directory",
+     "missing_files": null
+    },
+    {
+     "file": "ecospace_eval_3_QU39_match.py",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'mpl_toolkits.basemap'",
+     "missing_files": null
+    },
+    {
+     "file": "ecospace_eval_3b_QU39_vs_ecospace.py",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ImportError: libtk8.6.so: cannot open shared object file: No such file or directory",
+     "missing_files": null
+    },
+    {
+     "file": "ecospace_eval_3c_QU39_seasonal_check.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '..//..//..//SOGEM-LTL-data//data//reference//phyto//QU39//MODIFIED/QU39_joined_matchtoEcospace_SC300.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "ecospace_eval_4a_bloomt_CSoG.py",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ImportError: libtk8.6.so: cannot open shared object file: No such file or directory",
+     "missing_files": null
+    },
+    {
+     "file": "ecospace_eval_4b_bloom_map.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/goldford/SOGEM-LTL-data/data/model_out_prepped/ecospace_SC300_1978-2018.nc'",
+     "missing_files": null
+    },
+    {
+     "file": "ecospace_eval_4c_bloom_map_vs_satellite.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/SOGEM-LTL-data/data/model_out_prepped/ecospace_SC300_1978-2018.nc'",
+     "missing_files": null
+    },
+    {
+     "file": "ecospace_eval_4d_bloom_snapshot_maps.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/goldford/SOGEM-LTL-data/data/model_out_prepped/ecospace_SC300_1978-2018.nc'",
+     "missing_files": null
+    },
+    {
+     "file": "ecospace_eval_4e_sat_chl_timeseries.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '../../../SOGEM-LTL-data/data/reference/analysis_domains_suchy.yml'",
+     "missing_files": null
+    },
+    {
+     "file": "ecospace_eval_5_zoop_eval.py",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'mpl_toolkits.basemap'",
+     "missing_files": null
+    },
+    {
+     "file": "ecospace_eval_5b_zoopskilltable_helper.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "ValueError: No matching ZC seasonal files with Group == 'Total' found for scenario SC215.",
+     "missing_files": null
+    },
+    {
+     "file": "ecospace_eval_5c_zoop_doy_adjusted.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Greig\\\\Documents\\\\GitHub\\\\SOGEM-LTL-data\\\\data\\\\evaluation/Zooplankton_matched_to_model_out_SC300.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "ecospace_eval_5d_zoop_sampling_diagnostics.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/goldford/SOGEM-LTL-data/data/reference/zoop/Zoop_Perryetal_2021/MODIFIED/Zoopl_SofG_1996-2018_EN_sizeclassesseparate.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "ecospace_eval_6a_nutrientsmatched.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '..//..//..//SOGEM-LTL-data//data//reference//nutr//prepped_combined//nutrients_ios_csop_combined_sampled.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "ecospace_eval_6b_nutrients.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Run ecospace_eval_6a_nutrientsmatched.py first.",
+     "missing_files": null
+    },
+    {
+     "file": "ecospace_evaluation_master_pipeline.py",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'mpl_toolkits.basemap'",
+     "missing_files": null
+    },
+    {
+     "file": "audit1.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Greig\\\\Documents\\\\GitHub\\\\SOGEM-LTL-data\\\\data\\\\reference\\\\zoop\\\\Zoop_Perryetal_2021\\\\MODIFIED/Zoopl_SofG_1996-2018_EN_sizeclassesseparate.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "audit2.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Greig\\\\Documents\\\\GitHub\\\\SOGEM-LTL-data\\\\data\\\\reference\\\\zoop\\\\Zoop_Perryetal_2021\\\\MODIFIED/Zoopl_SofG_1996-2018_EN_sizeclassesseparate.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "audit3.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Greig\\\\Documents\\\\GitHub\\\\SOGEM-LTL-data\\\\data\\\\evaluation/Zooplankton_matched_to_model_out_SC300.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "bloom_criteria_sensitivity.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/goldford/SOGEM-LTL-data/data/reference/analysis_domains_suchy.yml'",
+     "missing_files": null
+    },
+    {
+     "file": "bloom_suchy_reproduction.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/goldford/SOGEM-LTL-data/data/reference/analysis_domains_suchy.yml'",
+     "missing_files": null
+    },
+    {
+     "file": "deseason.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Greig\\\\Documents\\\\GitHub\\\\SOGEM-LTL-data\\\\data\\\\evaluation/Zooplankton_matched_to_model_out_SC300.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "eupadult.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Greig\\\\Documents\\\\GitHub\\\\SOGEM-LTL-data\\\\data\\\\reference\\\\zoop\\\\Zoop_Perryetal_2021\\\\MODIFIED\\\\Zoopl_SofG_1996-2018_EN_sizeclassesseparate.csv'",
+     "missing_files": "zoopl_sofg_1996-2018_en_sizeclassesseparate.csv"
+    },
+    {
+     "file": "explore_zoop.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/goldford/SOGEM-LTL-data/data/evaluation/Zooplankton_matched_to_model_out_SC300.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "export_model_window_index.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/goldford/SOGEM-LTL-data/data/evaluation/Zooplankton_matched_to_model_out_SC300.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "fair_controls_check.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/goldford/SOGEM-LTL-data/data/evaluation/Zooplankton_matched_to_model_out_SC300.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "overcorrection_check.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/goldford/SOGEM-LTL-data/data/evaluation/Zooplankton_matched_to_model_out_SC300.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "perry_audit.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/goldford/SOGEM-LTL-data/data/reference/zoop/Zoop_Perryetal_2021/MODIFIED/Zoopl_SofG_1996-2018_EN_sizeclassesseparate.csv'",
+     "missing_files": "perry2021_supp2_tab1.csv, pone.0245941.s002.xlsx"
+    },
+    {
+     "file": "phenology.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Greig\\\\Documents\\\\GitHub\\\\SOGEM-LTL-data\\\\data/evaluation/ecosim_bloom_timing_C09_SC300.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "recheck.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Greig\\\\Documents\\\\GitHub\\\\SOGEM-LTL-data\\\\data/reference/zoop/Zoop_Perryetal_2021/MODIFIED/Zooplankton_B_C_gm2_EWEMODELGRP_Wide_NEMO3daymatch.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "sampling_summary_table.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/goldford/SOGEM-LTL-data/data/evaluation/Zooplankton_matched_to_model_out_SC300.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "spring_doy_check.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Greig\\\\Documents\\\\GitHub\\\\SOGEM-LTL-data\\\\data\\\\evaluation/Zooplankton_matched_to_model_out_SC300.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "station_effects.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/goldford/SOGEM-LTL-data/data/evaluation/Zooplankton_matched_to_model_out_SC300.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "towlevel.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Greig\\\\Documents\\\\GitHub\\\\SOGEM-LTL-data\\\\data\\\\evaluation/Zooplankton_matched_to_model_out_SC300.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "zoop_annual_2015_2018.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/goldford/SOGEM-LTL-data/data/evaluation/Zooplankton_matched_to_model_out_SC300.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "sat_chl_tif_to_nc.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Greig\\\\Sync\\\\6. SSMSP Model\\\\Model Greig\\\\Data\\\\28. Phytoplankton\\\\Satellite Chl Costa 13 yrs 2021\\\\MODIS_Chla for Villy\\\\WEEK_TIF_NICOLE_03_16\\\\WEEK_TIF_NICOLE_03_16/Interpolated'",
+     "missing_files": null
+    },
+    {
+     "file": "1a_NEMO_dailyNEMO_to_3dayASC_vserver.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/project/6006412/mdunphy/nemo_results/SalishSea1500/SalishSea1500-RUN216/CDF/SalishSea1500-RUN216_1d_grid_T_y1980m01.nc'",
+     "missing_files": null
+    },
+    {
+     "file": "1b_NEMO_dailyNEMO_to3dayASC_vPC.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:/Users/Greig/Documents/GitHub/HOTSSea_v1_NEMOandSupportCode/desktop/data/mesh mask/mesh_mask_20210406.nc'",
+     "missing_files": null
+    },
+    {
+     "file": "1c_nutrients_3day_toEcosim3day.py",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'mpl_toolkits.basemap'",
+     "missing_files": null
+    },
+    {
+     "file": "1d_nutrients_ASC3day_to_Ecospace.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:/Users/Greig/Documents/GitHub/Ecosystem-Model-Data-Framework/data/basemap/ecospacedepthgrid.asc'",
+     "missing_files": null
+    },
+    {
+     "file": "2a_Light_toNEMOgrid_hourly.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/project/6006412/mdunphy/Forcing/RDRS_v2.1_fornemo/weights_bilin_RDRSv2.1.nc'",
+     "missing_files": null
+    },
+    {
+     "file": "3a_PAR3_VarK_VarZ_3day.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/project/6006412/goldford/ECOSPACE/DATA/SS1500-RUN216/ECOSPACE_in_3day_PAR3_Sal4m'",
+     "missing_files": null
+    },
+    {
+     "file": "3b_PAR3_VarK_VarZ_clima1980-2018.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/project/6006412/goldford/ECOSPACE/DATA/SS1500-RUN216/ECOSPACE_in_climayr_1980-2018_PAR3_Sal4m'",
+     "missing_files": null
+    },
+    {
+     "file": "4a_wind_RDRS_toNEMOgrid_hourly.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/project/6006412/goldford/ECOSPACE/DATA/wind_hourly/'",
+     "missing_files": null
+    },
+    {
+     "file": "4c_Data Prep - 1 Day to 3 Day Wind RDRS vPC.py",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'mpl_toolkits.basemap'",
+     "missing_files": null
+    },
+    {
+     "file": "6_Ecospace Data Prep - 1b - 3day ASC to NC.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:/Users/Greig/Documents/github/Ecosystem-Model-Data-Framework/data/basemap/ecospace_regions_3day.asc'",
+     "missing_files": null
+    },
+    {
+     "file": "8_Forcing_Climatol_Anoms_from3dayASC.py",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'mpl_toolkits.basemap'",
+     "missing_files": null
+    },
+    {
+     "file": "plot_spatial_mean_from_ASC.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "RuntimeError: No files found in C:/Users/Greig/Documents/GitHub/Ecosystem-Model-Data-Framework/data/forcing/ECOSPACE_in_3day_nutrld_fromASC_202601 matching prefix 'XLD_normalised_'",
+     "missing_files": null
+    },
+    {
+     "file": "Visual - Fig 1 - Map.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '..//..//..//..//HOTSSea_v1_NEMOandSupportCode//desktop//data//bathymetry//bathy_salishsea_1500m_20210706.nc'",
+     "missing_files": null
+    },
+    {
+     "file": "zoop_TPC_fitting_to_survey.py",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ImportError: libtk8.6.so: cannot open shared object file: No such file or directory",
+     "missing_files": null
+    }
+   ],
+   "scripts": 77
   }
  ]
 }
