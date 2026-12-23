@@ -247,9 +247,34 @@
   "16921_v1",
   "16930_v1",
   "16934_v1",
-  "16944_v1"
+  "16944_v1",
+  "16946_v1"
  ],
  "papers": [
+  {
+   "id": "16946_v1",
+   "title": "Survey on the perceptions and practices of research data reuse in ecology and evolutionary biology – why open data is not enough",
+   "url": "https://ecoevorxiv.org/repository/view/16946/",
+   "published": "2026-12-23T20:59:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "od_reuse_code.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in WDI::WDI(country = \"all\", indicator = \"SP.POP.TOTL\", start = 2025, : The following indicators could not be downloaded: SP.POP.TOTL. Please make sure that you are running the latest version of the `WDI` package, and that the arguments you are using in the `WDI()` function are valid. Sometim…",
+     "missing_files": null
+    },
+    {
+     "file": "001_email_compilation.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `map()`: i In index: 1. Caused by error in `.f()`: ! file not found",
+     "missing_files": null
+    }
+   ],
+   "scripts": 2
+  },
   {
    "id": "16918_v1",
    "title": "A high-resolution climate model for the Iberian Peninsula, the Pyrenees, and the Balearic Islands.",

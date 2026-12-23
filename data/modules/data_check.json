@@ -247,9 +247,105 @@
   "16921_v1",
   "16930_v1",
   "16934_v1",
-  "16944_v1"
+  "16944_v1",
+  "16946_v1"
  ],
  "papers": [
+  {
+   "id": "16946_v1",
+   "title": "Survey on the perceptions and practices of research data reuse in ecology and evolutionary biology – why open data is not enough",
+   "url": "https://ecoevorxiv.org/repository/view/16946/",
+   "published": "2026-12-23T20:59:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 579 files: 3 data, 2 code, 574 documentation.\n-  We found 3 tabular data files and extracted 151 columns from 3 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 151 columns; 12 columns have at least one potential issue (8 columns of free text that may contain personal detail; 6 columns with inconsistent category casing).",
+   "findings": [
+    {
+     "file": "01_od_reuse_data_complete_responses.sav",
+     "column": "G1q1_other",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Retired/retired"
+    },
+    {
+     "file": "01_od_reuse_data_complete_responses.sav",
+     "column": "G1q3_other",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Invasion ecology/Invasion Ecology; Landscape ecology/Landscape Ecology; Ecotoxicology/ecotoxicology; Urban Ecology/Urban ecology/urban ecology"
+    },
+    {
+     "file": "01_od_reuse_data_complete_responses.sav",
+     "column": "G2q9txt",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: none/None"
+    },
+    {
+     "file": "01_od_reuse_data_complete_responses.sav",
+     "column": "G2q9txt",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 204 characters, 100% distinct, 48% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "01_od_reuse_data_complete_responses.sav",
+     "column": "G3q11_other",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 49 characters, 100% distinct, 60% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "01_od_reuse_data_complete_responses.sav",
+     "column": "Q3q12txt",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 91 characters, 100% distinct, 78% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "01_od_reuse_data_complete_responses.sav",
+     "column": "G3q19",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 141 characters, 100% distinct, 66% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "02_od_reuse_data_all_responses.sav",
+     "column": "G1q1_other",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Retired/retired"
+    },
+    {
+     "file": "02_od_reuse_data_all_responses.sav",
+     "column": "G1q3_other",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Invasion ecology/Invasion Ecology; Landscape ecology/Landscape Ecology; Ecotoxicology/ecotoxicology; Urban Ecology/Urban ecology/urban ecology"
+    },
+    {
+     "file": "02_od_reuse_data_all_responses.sav",
+     "column": "G2q9txt",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: none/None"
+    },
+    {
+     "file": "02_od_reuse_data_all_responses.sav",
+     "column": "G2q9txt",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 198 characters, 100% distinct, 49% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "02_od_reuse_data_all_responses.sav",
+     "column": "G3q11_other",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 49 characters, 100% distinct, 60% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "02_od_reuse_data_all_responses.sav",
+     "column": "Q3q12txt",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 91 characters, 100% distinct, 78% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "02_od_reuse_data_all_responses.sav",
+     "column": "G3q19",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 141 characters, 100% distinct, 66% written in the first person) may contain names or other personal detail. Review before sharing."
+    }
+   ]
+  },
   {
    "id": "16921_v1",
    "title": "Life history tradeoffs across levels of biological organization distinguish sexual from asexual reproduction in highly modular bromeliads.",
