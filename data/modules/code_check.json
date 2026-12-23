@@ -5,6 +5,7 @@
   "15075_v1",
   "15448_v1",
   "15450_v1",
+  "15554_v2",
   "15895_v1",
   "15907_v1",
   "15913_v1",
@@ -1106,6 +1107,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 24 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in 00-preamble-resurvey.R.\n-  A pinned R/package environment was found (renv.lock).",
+   "findings": []
+  },
+  {
+   "id": "15554_v2",
+   "title": "The Illusion of Structural Gain: Identifiability and estimator calibration in a bounded energy-structure model",
+   "url": "https://ecoevorxiv.org/repository/view/15554/",
+   "published": "2026-11-03T08:37:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 7 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  1 code file (build_figures.py) had no comments.\n-  Libraries/imports were loaded in multiple places in verify_manuscript.py.\n-  A list of Python packages was found (requirements.txt, requirements.txt).",
    "findings": []
   }
  ]
