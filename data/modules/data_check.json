@@ -249,9 +249,20 @@
   "16930_v1",
   "16934_v1",
   "16944_v1",
-  "16946_v1"
+  "16946_v1",
+  "16948_v2"
  ],
  "papers": [
+  {
+   "id": "16948_v2",
+   "title": "PhenoBees: bridging phylogenetic practice and semantic data models in entomological research",
+   "url": "https://ecoevorxiv.org/repository/view/16948/",
+   "published": "2026-12-23T21:29:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  3 files are a Git LFS pointer: the repository holds a small text file in place of the file itself, which was not deposited, so the checks did not see them.\n-  We classified 546 files: 62 data, 91 code, 31 documentation, 349 materials, 13 unknown.\n-  We found 12 tabular data files and extracted 28 columns from 8 of them.\n-  We grouped the files into 6 study groups (ex1, ex2, ex3, ex4, ex5, ex6), plus 10 collection-level files (README/ro-crate metadata).\n-  4 files read as a table but are not a usable rectangular dataset (data/example/minimal.txt: 100% of columns are free text, not variables; data/examples/minimal.txt: 100% of columns are free text, not variables; tsrsilva/checker-v0.6.0.zip/tsrsilva-checker-e3cea2b/data/example/minimal.txt: 100% of columns are free text, not variables; tsrsilva/phylo-parser-v0.4.0.zip/tsrsilva-phylo-parser-bfd5ee6/data/examples/minimal.txt: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: data/example/minimal.txt, data/examples/minimal.txt, tsrsilva/checker-v0.6.0.zip/tsrsilva-checker-e3cea2b/data/example/minimal.txt, tsrsilva/phylo-parser-v0.4.0.zip/tsrsilva-phylo-parser-bfd5ee6/data/examples/minimal.txt. We ran automated data-quality checks on 28 columns and found no issues.",
+   "findings": []
+  },
   {
    "id": "16946_v1",
    "title": "Survey on the perceptions and practices of research data reuse in ecology and evolutionary biology – why open data is not enough",

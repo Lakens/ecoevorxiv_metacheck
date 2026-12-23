@@ -249,9 +249,34 @@
   "16930_v1",
   "16934_v1",
   "16944_v1",
-  "16946_v1"
+  "16946_v1",
+  "16948_v2"
  ],
  "papers": [
+  {
+   "id": "16948_v2",
+   "title": "PhenoBees: bridging phylogenetic practice and semantic data models in entomological research",
+   "url": "https://ecoevorxiv.org/repository/view/16948/",
+   "published": "2026-12-23T21:29:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "src/main.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "\"b''^b'version https://git-lfs.github.com/spec/v1\\noid sha256:3c9f79'...\"",
+     "missing_files": null
+    },
+    {
+     "file": "run_queries.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/app/config/config.yaml'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 14
+  },
   {
    "id": "16946_v1",
    "title": "Survey on the perceptions and practices of research data reuse in ecology and evolutionary biology – why open data is not enough",
