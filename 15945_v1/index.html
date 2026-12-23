@@ -1,0 +1,1963 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Seven myths about causal inference in ecology:
+clarifications and common ground</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: Seven myths about causal inference in ecology: clarifications and common ground">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/psyarxiv_metacheck/15945_v1/">
+<meta property="og:image" content="https://lakens.github.io/psyarxiv_metacheck/15945_v1/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: Seven myths about causal inference in ecology: clarifications and common ground">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Seven myths about causal inference in ecology: clarifications and common
+ground
+</p>
+<p class="meta">
+2026-12-23 · Metacheck 0.6.1.16
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to fix</span></span><span class="count improve zero"><b>0</b><span>to check</span></span><span class="count decide zero"><b>0</b><span>to decide by
+hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>17</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="na">Not applicable <span class="n">(17)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Scale Check</p>
+</div>
+<div class="d">
+<p>We found no columns in the shared data that could be the items of a
+scale.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-17">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found: simulations), so we do not expect an ethics
+statement.</p>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 67 of 120 references; 53 had no DOI. No references with
+comments in PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 67 of 120 references; 53 had no DOI. No citations to
+articles in the RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-17">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 67 of 120 references; 53 had no DOI. No citations to
+articles in the FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The module also finds the registration numbers of other study
+registries in the text and links of the article
+(<code>registration_ids()</code>): ClinicalTrials.gov, ISRCTN, the EU
+registers (EudraCT, CTIS), the WHO’s primary clinical trial registries
+(ANZCTR, ChiCTR, DRKS, CTRI, jRCT and UMIN, PACTR, IRCT, the Netherlands
+Trial Register, ReBEC, CRiS, TCTR and others), PROSPERO and INPLASY, the
+AEA RCT Registry, EGAP, RIDIE, PreclinicalTrials.eu and the Animal Study
+Registry. These are named in the report with a link to the record where
+one can be made, and returned as <code>registrations</code>; they are
+not counted in <code>preregistration</code>. The summary table gives
+their number (<code>registrations_other</code>) and the numbers
+themselves (<code>registration_ids</code>). The study’s own
+registrations on ClinicalTrials.gov (<code>ctgov_info()</code>, up to
+100 in one request), ISRCTN (<code>isrctn_info()</code>, up to 40 in one
+request), DRKS (<code>drks_info()</code>, one request every 10 seconds),
+the EU Clinical Trials Register (<code>euctr_info()</code>, up to 5 in
+one request), CTIS (<code>ctis_info()</code>, one request each), the AEA
+RCT Registry (<code>aea_info()</code>, one request each),
+PreclinicalTrials.eu (<code>pcte_info()</code>, all in one request), the
+Animal Study Registry (<code>asr_info()</code>, its DataCite metadata),
+INPLASY (<code>inplasy_info()</code>, the protocol’s PDF) , PROSPERO
+(<code>prospero_info()</code>, one request each) and, from a snapshot of
+the WHO ICTRP when there is one (<code>ictrp_info()</code>, no
+requests), the other registries of the WHO network (ANZCTR, ChiCTR,
+CRiS, CTRI, jRCT and UMIN, IRCT, PACTR, the Dutch register and others)
+are read. For ClinicalTrials.gov the report gives when each was
+registered and the study started, the sample size and the primary
+outcomes; ClinicalTrials.gov gives the current version of a
+registration, which may have been changed since the study started. For
+ISRCTN, which keeps the earlier text of a changed item, it gives when
+the trial was registered and recruitment started, which items have
+changed, and the primary outcomes as registered. For PROSPERO, which
+keeps every version, it gives when the review was registered and
+started, how far the review was when it was registered, which items have
+changed since, and the main outcomes as registered. They are returned as
+<code>registration_info</code>, and <code>registered_after_start</code>
+in the summary table counts those registered after the study started
+(for a review on PROSPERO: after data extraction had started), which
+makes the check yellow. The content of the other registries is not read
+yet.</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>In the table, <code>sample_size_text</code> is the answer about the
+sample size as it was written, and <code>sample_size</code> the sample
+size as a whole number only when the whole answer is one (“120”,
+“1,200”; not “14 people”), as the other registries give it.</p>
+<p>If you want to extend the package to be able to download information
+from other registries, reach out to the Metacheck development team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module checks the p-values in the running text of the manuscript
+and in the cells of its tables: a p-value written out in a cell, and the
+values in a column whose heading names a p-value. Tables for which no
+caption was found are skipped. The notes below a table are read as well;
+the module tries to leave them out (see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module checks the p-values in the running text of the manuscript
+and in the cells of its tables: a p-value written out in a cell, and the
+values in a column whose heading names a p-value. Tables for which no
+caption was found are skipped.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module’s language model steps (file types, column concepts and
+measurement levels, study groups) are blocked for now, whatever
+<code>llm_use()</code> or the <code>llm</code> argument says: they do
+not add enough to run them currently (#893), so everything described
+below as done with <code>llm_use(TRUE)</code> is done by the rules
+alone.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>The language model steps that FIND scales (the instruments the paper
+names, matching groups of columns to them, and scales the model makes up
+from the columns) are blocked for now, whatever <code>llm_use()</code>
+or the <code>llm</code> argument says: measured on 2026-12-13, the model
+found scales no better than the rules. Naming the scales the rules found
+still uses the model, with <code>llm_use(TRUE)</code>,
+<code>llm = TRUE</code> or <code>llm_scale_names = TRUE</code>.</p>
+<p><strong>Finding and naming scales: what works.</strong> What authors
+can do so that the scales in their data are found and named
+(<code>extract_scales = TRUE</code>), with how often each worked on
+1,361 scales labelled by hand in 303 shared data files (measured
+2026-12-13 with <code>scale_method = &quot;rule&quot;</code> and no LLM; the
+selection rule’s weights were fitted on these files, so the rates are
+somewhat optimistic; scienceverse-database,
+work/scale_eval/35_best_practices.R):</p>
+<ul>
+<li>Name the item columns of a scale with one shared start and the item
+number (<code>DASS_1</code> to <code>DASS_21</code>, <code>pi1</code> to
+<code>pi7</code>). Such scales were found 84% of the time, other scales
+43%.</li>
+<li>Give the wording of each item: as variable labels in the data file
+(SPSS .sav, Stata .dta, jamovi .omv, JASP .jasp), in a codebook, or in
+the Qualtrics .qsf file. With numbered columns, 94% of the scales were
+found, against 78% without the wording.</li>
+<li>Define the instrument in the paper with its abbreviation (“the
+Depression Anxiety Stress Scales (DASS-21)”), and begin the item columns
+with that same abbreviation. Only then does metacheck name a scale
+without an LLM: 81% of such scales with numbered columns were found and
+named correctly, 25% of those without numbered columns (16 scales), and
+1% or less of the scales the paper gives no abbreviation for. With the
+item wording as well, 10 of 10 scales (in 4 data files) were found and
+named, too few to promise it.</li>
+<li>A subscale’s columns can add its name after the abbreviation
+(<code>DASS_Stress_1</code>): an English word there is added to the
+scale’s name (“Depression Anxiety Stress Scales: Stress”). Not measured
+yet.</li>
+<li>Without the paper’s abbreviation, a scale is named, with low
+confidence, by the English words its column names begin with
+(<code>National_Identification_1</code>: “National Identification”); 9%
+of all scales were found and named correctly that way.</li>
+</ul>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Scale Check works
+</summary>
+<div class="fold">
+<p>This module reports the scales in the shared data: the sets of
+columns that are the items of one questionnaire. It lists the scales it
+recognised, and the columns that could be a scale but that it could not
+recognise as one, with what the authors can do so that they are
+recognised. When the data files hold columns but no scale and no
+experimental task was found, it gives general advice on how to make
+scales and tasks findable. It says nothing when there are no data
+files.</p>
+<p>The scales are found by <code>codebook_check</code> (its
+<code>extract_scales = TRUE</code>), from the columns and files of
+<code>data_check</code>: the names of the columns, their answers, the
+labels of a codebook, the authors’ scripts and stored scores propose
+sets of columns, and a selection rule keeps the likely scales (see
+<code>codebook_check</code> for what makes a scale easy to find and
+name). When <code>codebook_check</code> ran with
+<code>extract_scales = TRUE</code> before this module in the same run
+(<code>report()</code>, <code>report_module_run()</code>), its results
+are used and nothing is read again; give it
+<code>scale_report = FALSE</code> there, so that the scales are reported
+once, by this module. Otherwise this module runs
+<code>codebook_check</code> itself, which reads the data again.</p>
+<p>The result is “na” when no set of columns could be a scale (“info”,
+with the general advice, when the data files hold columns and
+<code>codebook_check</code> also saw no file with the columns of an
+experimental task), green when every scale found was matched with high
+confidence to a named instrument and no file has rating columns left
+over, and yellow when something could be a scale but was not recognised
+as one: a set of columns without a name or with a name of medium or low
+confidence, a set named after what the paper says it measures and not
+after an instrument (scale_source “topic”), a score without its items,
+or a file with five or more rating columns that are in no scale.</p>
+<p>Returns the scales as <code>scales_osd</code> (OpenScales records,
+OSD 1.1.0), which [repo_file_metadata()] writes into the RO-Crate,
+<code>table</code> (one row per scale), <code>scale_unassigned</code>
+(per data file, the rating columns in no scale) and
+<code>scale_groups_dropped</code> (sets of columns proposed and
+rejected).</p>
+<p>Under the scales, the module reports the experimental tasks that
+<code>codebook_check</code> found in the trial-level data files (its
+<code>extract_tasks</code>): the name of each task and where it comes
+from, its files, its response-time and accuracy columns and its phases,
+and feedback on the names of the files: files that do not say which task
+they hold, files of one folder that only their names keep apart
+(possibly one task), files with the same trials as another (raw and
+processed versions), and files in which only a column tells tasks or
+experiments apart. The first two make the result yellow. No numbers of
+participants or trials are given, as a report does not download every
+file of a task. The tasks are returned as <code>tasks</code> (one row
+per task) and <code>task_feedback</code> (one row per finding).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-scale-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+scale_check module have unknown error rates. Carefully evaluate the
+output of this module.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>metacheck looks for a newer FLoRA once a day (see
+<code>FLoRA()</code>), and <code>FLoRA_update()</code> looks at once.
+For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Identifying and quantifying causal relationships from data is a central goal in ecology and conservation. To achieve this goal, ecologists are increasingly applying frameworks and methods from the broader, multidisciplinary causal inference literature. These applications have generated both enthusiasm and skepticism. Here, we address seven common sources of skepticism that we see as myths. Much of this skepticism treats causal inference as a competing research paradigm. However, it is better understood as a set of ideas and practices that can sharpen ecological reasoning and strengthen empirical evidence. The value of causal inference lies in clarifying the assumptions required to interpret statistical associations causally and in encouraging researchers to state these assumptions explicitly, justifying them using prior knowledge and biological reasoning. In this sense, causal inference does not replace what ecologists already do well. Rather, it helps reveal, refine, and communicate the logic already underlying empirical research with causal aims. Across the seven concerns that we examine, a common message emerges: debates about causal inference should focus less on labels and techniques and more on whether the assumptions behind a causal claim are credible, clearly stated, and fit for purpose when making causal claims in ecology.</p>
+<h3>Introduction</h3>
+<p>As ecologists and conservation scientists, we seek to understand causal relationships in complex socio-ecological systems, including the mechanisms that underlie cause and effect relationships. One way to advance causal understanding is through empirical approaches, including observational studies and experiments, which draw on and complement theory, natural history, and process-based models and can be interwoven with other ways of knowing (Gazing Wolf et al. 2024).</p>
+<p>Ecologists increasingly draw on concepts and practices developed in other fields for obtaining causal inferences from data. These frameworks clarify the conditions under which correlations can be interpreted causally and provide a common language for performing, communicating, and evaluating causal investigations. Their applications span diverse topics across ecology, behavior, evolutionary biology, and conservation (e.g. Borger &amp; Ramesh 2025; Van Deynze et al. 2024; Dudney et al. 2025; Laubach et al. 2021; MacDonald et al. 2019; Schrodt et al. 2025; Simler-Williamson &amp; Germino 2022), and several causal inference approaches have been summarized in recent publications (e.g. Addicott et al. 2022; Arif &amp; MacNeil 2023; Butsic et al. 2017a; Correia et al. 2025 Correia et al. , 2026;; Franks et al. 2025; Grace &amp; Irvine 2020; Larsen et al. 2019a; Laubach et al. 2021; Siegel &amp; Dee 2025; Wauchope et al. 2021). Our premise is that these approaches can improve causal understanding of ecological systems when used appropriately in conjunction with ecological reasoning and knowledge of study systems.</p>
+<p>The application of causal inference approaches from outside of ecology, however, has been met with some concern (e.g. Grace et al. 2025). Our own discussions with peers have revealed fears that, while methods from other fields could be useful, those methods could be applied without regard for ecological knowledge, leading to erroneous causal claims. Others view any causal method with suspicion if it is not based on an experimental design, regardless of the field from which the approach originates. Similarly, others feel that advocates for the use of such approaches are dismissive of prior ecological research or alternative methods. Left unresolved, such misunderstandings risk discouraging engagement with methodological advances that can enhance ecological knowledge.</p>
+<p>Here, we aim to address these concerns and explain why empirical causal research from diverse fields offers opportunities to build on and complement -rather than compete withhow ecologists already do empirical research. Causal inference approaches are not a statistical panacea: they cannot yield credible conclusions without knowledge of the study system. Yet, they are also not inherently incompatible with ecological complexity and questions.</p>
+<p>Additionally, recognizing experiments as the gold standard for causal inference does not preclude the careful, transparent, and biologically informed use of causal analyses with observational data.</p>
+<p>We organize our discussion around seven common concerns that have surfaced in teaching, peer review, and a couple recent publications (Grace 2024; Grace et al. 2025). In Box 1, we summarize those concerns as a set of contrasting Myths and Clarifications, and then we elaborate on these clarifications in the rest of our essay. Throughout, we emphasize that causal inference is not a fundamental departure from, nor an attempt to reinvent, what ecologists already do; it formalizes and makes explicit reasoning that ecological research has long relied on. Our aim is not to advocate for a single method (sensu Wolkovich et al. 2026, page 6). In fact, causal inference is not a single method but rather a framework for structured thinking. Using a demonstrative example of wildfire and forest recovery (Figure 1), we illustrate some of the many pathways to causal understanding that leverage approaches from the causal inference literature and are used as part of an iterative, scientific process. We hope our clarification contributes to a more productive and transparent conversation about causal claims in ecology, while encouraging ecologists to engage more deeply with recent advances in empirical causal</p>
+<h3>Clarification:</h3>
+<p>The causal research literature provides a unifying framework for posing and answering causal questions. Rather than just describing statistics or a particular method, it provides a way of thinking about the assumptions that allow one to make specific causal claims from data. Myth 2. Experiments automatically permit causal claims, but observational studies cannot.</p>
+<p>Clarification: Causal claims from experimental data and observational data rely on variations of the same sets of untestable causal assumptions, and thus the validity of causal claims depends on the plausibility of these assumptions in a study context rather than whether the design is experimental or observational. Myth 3. Causal inference approaches are applied independent of mechanistic ecological knowledge.</p>
+<p>Clarification: Causal claims in ecology, regardless of the method, require mechanistic knowledge of the study system, and the stronger that mechanistic knowledge, the more credible are the causal claims. Myth 4. Causal inference approaches cannot contribute to new mechanistic knowledge.</p>
+<p>Clarification: Causal inference approaches can create new mechanistic knowledge through the quantification of causal relationships, through mediation analyses that decompose causal relationships into their constituent pathways, and through moderator analyses that elucidate the heterogeneity of causal relationships across contexts. Myth 5. Causal inference approaches require more demanding assumptions than other empirical approaches in ecology.</p>
+<p>Clarification: The assumptions required to make causal claims from data are not unique to causal inference approaches; every empirical approach used in ecology relies on them. What differs is that causal inference states these assumptions explicitly, whereas mainstream approaches simply leave them implicit. Myth 6. Causal inference approaches are limited in the types of causal relationships they can elucidate and the range of empirical settings in which they can be applied.</p>
+<p>Clarification: Ecologists are applying these approaches to diverse causal questions, contexts, and data structures at an increasing rate. Myth 7. Causal inference approaches require perfection.</p>
+<p>Clarification: Causal inference requires clarity and transparency, not perfection.</p>
+<h3>1. CLARIFICATION 1: Causal inference is a framework for clarifying causal questions and assumptions not a set of statistical methods</h3>
+<p>One common concern is that researchers adopting causal inference are advocating for a specific set of statistical methods, suggesting that experiments are no longer a pathway towards causal knowledge, or attempting to replace the incorporation of a priori biological and mechanistic knowledge with statistical tools. This is not the case.</p>
+<p>Causal inference is not a set of statistical techniques but rather a set of frameworks that share common principles: transparently stating assumptions, systematically eliminating rival explanations, and defining conditions under which causal claims are warranted. This overarching set of principles provides a structured approach for understanding how causal effects and their mechanisms can be defined, estimated, and interpreted -systematically, transparently, and in concert with existing knowledge (see Figure 2). Rather than aiming to replace ecological understanding with automated methods or statistical techniques alone, causal frameworks force us to think about the natural history of an ecological system and state our hypotheses about how the world works before deciding on a methodology to estimate causal effects. In this way, causal frameworks align with best practices in ecological research and provide processes for adhering to them.</p>
+<p>To elaborate, a central premise in causal inference is that data never speak for themselves (Correia et al. 2026): data alone cannot identify causal relationships. Different underlying processes and causal structures can generate the same patterns in data (Anscombe 1973; D&#x27;Agostino McGowan et al. 2024; Matejka &amp; Fitzmaurice 2017). We might never know the true underlying data-generating process, meaning the underlying mechanisms, system, or set of rules that create the data we observe. The data come from a combination of known and unknown variables, relationships, parameters, and inherent randomness. However, we can interpret these data by combining it with causal assumptions justified by natural history, domain-specific theory (including conceptual and mathematical models), and prior studies.</p>
+<p>A core challenge with empirical causal research is that we face many rival explanationsalternative, often non-causal explanations -for relationships observed from data. Rival explanations can arise from sampling variability, unmeasured confounding variables (Addicott et al. 2022; Dee et al. 2023), interference among units (Rosenbaum 2012), model misspecification, measurement error, colliders (Arif &amp; MacNeil 2023), and more. Rival explanations exist in experiments too (see Clarification #2 and Kimmel et al. 2021). Any of these rival explanations can obscure true causal relationships or result in spurious estimates of true relationships, leading to inaccurate conclusions about the sign and magnitude of causal relationships. For instance, if we observe a relationship between fire severity and forest regeneration, making a causal claim would involve ruling out that this observed relationship was due to other non-causal reasons, including measurement error of forest cover or greenness from satellites (Proctor et al. 2023) or confounding effects of topography or drought, which affect both fire severity and subsequent recovery potential (Littell et al. 2016; Stevens-Rumann et al. 2018).</p>
+<p>Grappling with, and attempting to systematically rule out, rival explanations is foundational to causal inference and interpretation. Causal inference provides a useful, unified vocabulary to discuss these rival explanations. This clarity of language can clarify concepts for students while enabling inter-researcher and inter-disciplinary transparency.</p>
+<p>In summary, causal inference frameworks are bound by a set of key principles, which include leveraging existing ecological knowledge, transparently working with assumptions, and systematically ruling out rival explanations. These principles can be applied using various methodologies and research designs, giving ecologists the freedom to select approaches that best align with their causal question(s) and data, and they do not exclude the value of experiments (e.g., the Rubin-Neyman model is itself rooted in experimental design thinking, extended to observational settings; Rubin 1974 Rubin , 2005)). Said another way, adopting causal inference frameworks does not mean advocating for a single method or research design, specific statistical methods, or a single thought process.</p>
+<p>In contrast, Grace (2024) and Grace et al. (2025) refer to this entire body of work as &quot;causal statistics,&quot; a term coined to contrast it with their &quot;mechanistic investigations&quot; (i.e., studies that characterize the structures and processes through which causes produce effects).</p>
+<p>We find the label misleading: it suggests a set of statistical techniques that are incompatible with understanding processes (see Clarification 3), when what unifies these approaches is a way of reasoning about assumptions and alternative explanations (Rubin 1974 (Rubin , 2005)). Rather than replacing best practices in ecological research, causal inference offers added opportunities and formalized processes for robust investigation of causal relationships, across a wide range of ecological contexts.</p>
+<h3>2. CLARIFICATION 2: Causal claims are not limited to experiments but depend on the same untestable assumptions in both experimental and observational designs.</h3>
+<p>A widespread misconception in ecological research is that experiments automatically yield causal estimates, whereas observational studies cannot. However, all research designs rely on causal assumptions, including randomized controlled experiments (reviewed in Kimmel et al. 2021 and more generally in Correia et al. 2026).</p>
+<p>To illustrate, one consideration for experiments is whether the treatment itself affects an outcome of interest through pathways other than the cause of interest that is attempting to be manipulated. The key assumption, called &quot;excludability,&quot; is that it does not (see Kimmel et al. 2021). As an example, consider an experiment using rainout shelters to simulate drought with the intent of studying the effects of drought on productivity. These rainout shelters could also alter light, temperature, or wind conditions, which means that the observed ecological responses may reflect more than just the effect of reduced precipitation. If so, the excludability assumption would be violated, and we cannot interpret the differences in productivity between sheltered and unsheltered plots as necessarily reflecting a causal relationship between drought and productivity. Researchers can use &quot;procedural controls&quot; to detect, quantify, and correct for the magnitude of the excludability assumption violation (Underwood 1986 (Underwood , 1996)). Using this approach, for instance, Kreyling et al. (2017) did not find evidence that rainout shelters introduce microclimatic artifacts that affect plant physiology through pathways other than reduced rainfall. In practice, however, final publications of experimental studies in ecology rarely address the validity of causal assumptions explicitly or report on the implications for the study&#x27;s causal claims if the assumptions were violated, even though these issues were likely considered by the researcher.</p>
+<p>When a procedural control is not available, or when other untestable causal assumptions besides excludability are in question, causal claims from experiments with potential violations of the excludability assumption rely on the same techniques used in observational studies. These include placebo tests (Ferraro &amp; Hanauer 2014; Naidoo et al. 2025), estimators that condition on observed or unobserved confounding variables (Dee et al. 2023), redefining the target causal effect that we seek to estimate to one the design can credibly identify (Kimmel et al. 2021a), or sensitivity analyses of the results to varying magnitudes of the potential violation (Andraczek et al. 2024; Brumberg et al. 2026; Cinelli &amp; Hazlett 2020; Guizar-Coutiño et al. 2026). Leveraging these approaches in ecological experimental contexts is rarely done but represents an opportunity to improve inferences from imperfect experiments (reviewed in Kimmel et al. 2021a).</p>
+<p>From the perspective of the causal inference literature, the line between an &quot;observational&quot; and an &quot;experimental&quot; study is blurry. The key issue is not whether a study is experimental or observational, but whether the assumptions required for causal interpretations are plausible and clearly articulated. These assumptions could be more plausible in experimental studies. Yet, acknowledging experiments as a gold standard for causal identification does not preclude causal claims from observational data when paired with the careful and transparent use of causal assumptions. In many cases, particularly when experiments are infeasible or unethical, observational data offers us the best shot at answering important causal questions (Figure 1). Well-designed observational studies with plausible, clearly articulated assumptions complement experiments and can also offer valuable a source of causal. Thus, valuing well-designed observational studies does not imply a movement away from valuing experiments.</p>
+<h3>3. CLARIFICATION 3: Causal inference approaches rely on mechanistic ecological knowledge and theory</h3>
+<p>A recent paper by Grace (2024) has mischaracterized the broader causal literature proposing that &quot;there is a key ingredient missing from standard causal statistical analysis, specifically a consideration of preexisting mechanistic knowledge&quot; (Grace 2024, page 1). Grace et al. (2025) then create a false dichotomy between established causal frameworks and studies that integrate mechanistic understanding. In truth, established causal frameworks rely, to varying degrees, on the integration of pre-existing mechanistic knowledge (Correia et al. 2026; Siegel &amp; Dee 2025; Figure 2). As stated by Pearl (2010), &quot;such questions require some knowledge of the data-generating process, and cannot be computed from the data alone, nor from the distributions that govern the data.&quot; This knowledge is essential for informing and satisfying the causal assumptions that allow researchers to interpret empirical relationships as causal (see Clarifications #1 and #2).</p>
+<p>Carrying out causal analyses without knowledge of the underlying system structure can lead to erroneous causal claims, as the correct causal interpretation depends on understanding how variables in a system are causally connected, including through underlying ecological mechanisms (Cunningham 2021; D&#x27;Agostino McGowan et al. 2024; Elwert &amp; Winship 2014; Pearl 2011). Whether it comes from formal theory, prior empirical work, or natural history observations, pre-existing mechanistic knowledge shapes the research question, study aims, hypotheses, study design, interpretation of estimated relationships, and evaluation of a study&#x27;s credibility (Figure 1).</p>
+<p>A clear example of how pre-existing mechanistic knowledge is integrated in causal analysis is in the use of causal diagrams. Causal diagrams draw on pre-existing mechanistic knowledge from diverse sources to visualize the hypothesized underlying causal structure of a system, providing researchers with a formal process for identifying and mitigating confounding and other sources of bias (Bollen &amp; Pearl 2013; Pearl 2009). These diagrams have become a foundational tool across disciplines and allow researchers to transparently communicate their assumptions about how variables may be causally connected within their study system including for dynamic, non-linear systems (Sugihara et al. 2012), or in the presence of latent confounding (Richardson &amp; Spirtes 2002; Spirtes et al. 2001). Many causal discovery methods exist and more continue to emerge; like other causal methods, each operate under a set of causal assumptions and data requirements (Correia et al. 2026; Glymour et al. 2019; Runge et al. 2019; Spirtes et al. 1993). Causal discovery still relies on a researcher&#x27;s pre-existing mechanistic knowledge to assess the credibility of causal assumptions (e.g., whether unmeasured confounders are assumed absent or allowed for, with corresponding implications for the strength of causal claims drawn); to constrain the possibilities of causal relationships; and to interpret and refine the resulting causal diagram (Correia et al. 2026).</p>
+<p>While causal discovery methods relax some assumptions required in causal inference (e.g. the causal graph is known), they provide weaker conclusions: they identify the existence of relationships rather than quantify them. In other words, causal discovery tackles a different causal task than causal inference: detecting the existence of plausible causal pathways, rather than estimating their magnitude (reviewed in Correia et al 2026). Because causal discovery primarily focuses on detecting the existence of plausible causal pathways rather than estimating their magnitude without bias, the mechanistic knowledge a researcher brings to the task is especially crucial, as it determines which proposed relationships are ecologically plausible and which can be ruled out before the data are even examined (Correia et al. 2026). When prior knowledge of a system or mechanism is limited, initial descriptive studies (e.g. systematic observation, descriptive statistics) remain essential (Figure 2). that &quot;the tenets of causal statistics and the apparent conflict with the norms in the natural sciences&quot; (page 2), and that causal effects estimates &quot;by themselves tell us little about the underlying processes&quot; (page 5), implying that approaches from causal inference are inappropriate for advancing our knowledge of ecological mechanisms. This perspective creates a false dichotomy that may unnecessarily limit the approaches that ecologists consider, potentially leaving mechanistic knowledge on the table. Indeed, the study from which Grace Approaches from causal inference can serve many different goals, one of which is to improve our understanding of ecological mechanisms (e.g., Correia et al. 2025; Morgan &amp; Winship 2015; Wiens et al. 1993). Causal mediation analyses advance mechanistic knowledge by quantifying the processes through which causal effects arise and decomposing total causal effects into their direct and indirect pathways via mediating variables (Fairchild &amp; MacKinnon 2009; Imai et al. 2010 Imai et al. , 2012;; Imai &amp; Yamamoto 2013; Morgan &amp; Winship 2015; Shpitser 2013; VanderWeele 2015 VanderWeele , 2010)). Mediation analysis offers a flexible suite of approaches that are appropriate for both ecological and management-focused questions (reviewed in (Correia et al. 2025). Here, too, causal assumptions are essential because a main goal is still to identify and eliminate rival explanations for observed correlations (Correia et al. 2025; Pearl 2011; Richiardi et al. 2013; Robins &amp; Greenland 1992; Shpitser 2013).</p>
+<p>Across all these approaches, the research questions and associated research designs determine whether a study can contribute mechanistic knowledge, not a specific method. A study asking &#x27;how large is this effect overall?&#x27; will not necessarily generate mechanistic knowledge, while one asking &#x27;through what processes does the effect operate?&#x27; is more likely to do so. This is essentially the distinction made in (Tilman 1987), who challenged whether his peers&#x27; experiments could test for the presence of interspecific competition. Tilman certainly did not discard experiments wholesale; instead, he challenged specific research designs (the choices of treatment and outcome variables). The same logic applies here: ecologists using tools from causal inference can generate mechanistic knowledge, but it is the specific research question and design that will determine whether a study does so.</p>
+<p>Still, we acknowledge that a better understanding of the effects of individual causes and their mediators (i.e., local causal dependencies) might not be sufficient to build a complete mechanistic theory of how an effect arises (i.e., a &quot;mechanism&quot; in the sense of (Craver &amp; Darden 2013), but we believe this understanding is a necessary condition for progress towards that goal.</p>
+<h3>5. CLARIFICATION 5: Causal inference requires assumptions shared with all empirical approaches for causal questions in ecology</h3>
+<p>An emerging concern about causal inference approaches is that they demand satisfaction of &quot;an extensive list of restrictions&quot; for verifying assumptions, characterized as a &quot;perfection standard&quot; (Grace et al. 2025, pages 2 and 4), rather than allowing expert judgment about bias based on mechanistic knowledge. This characterization mischaracterizes the goal of causal inference. The aim is not perfection in verifying assumptions, but transparency in stating them so that scientists can systematically assess their plausibility based on domain knowledge. Every research design makes causal assumptions, even carefully designed experiments (Kimmel et al. 2021b). Newer-to-ecology tools from causal inference do not introduce new assumptions where none existed before but rather make explicit the causal assumptions implicit in other commonly used techniques and encourage researchers to transparently present, probe, and justify them based on existing knowledge.</p>
+<p>To illustrate, Structural equation models (SEM), widely used in ecology to evaluate hypothesized causal pathways (Grace et al. 2010 (Grace et al. , 2012;; Shipley 2004 Shipley , 2009)), are a are a clear example of a familiar ecological tool that already relies on demanding causal assumptions (reviewed in (Bollen &amp; Pearl 2013; Grace et al. 2012; Grace &amp; Irvine 2020; Shipley 2004), whether or not researchers articulate them. Assumptions to guarantee unbiased estimates in SEMs include, but are not limited to, (1) all relevant causal relationships (&quot;paths&quot;) among included variables are correctly specified; (2) no important causal pathways are omitted; (3) no causal relationships are specified between variables that are not causally connected; (4) all paths through which X influences Y, whether direct or through mediating variables, are correctly and completely specified; (5) unobserved confounders are accounted for via specified correlations or other appropriate techniques (e.g. latent variables); and more (assumptions reviewed in Bollen &amp; Pearl 2012; Pearl 2014). When these assumptions are violated, the estimated relationships could differ from true causal relationships in both magnitude and sign (Bollen &amp; Pearl 2012, 2013; Grace et al. 2012; Grace &amp; Irvine 2020; Shipley 2004). Studies using SEM in ecology, however, rarely articulate these assumptions (but see Lefcheck &amp; Duffy 2015: Appendix B) or assess how plausible violations could alter the study conclusions.</p>
+<p>SEM is not unique in this regard: all approaches to causal analyses make assumptions.</p>
+<p>The broader causal literature has clarified the assumptions required for interpreting a relationship estimated from data as causal across a wide range of contexts and data structures.</p>
+<p>Expert knowledge, broadly defined, is then needed to assess the plausibility and validity of those assumptions for a particular study or context. This literature provides a principled approach and set of tools that can help ecologists more explicitly align research questions, assumptions, and analytical strategies when designing studies for observational data and experiments (e.g., Gerber &amp; Green 2012; Kimmel et al. 2021). The suitability and comparative advantages of each design depend on the research question, aim, data availability, plausibility of meeting the approach&#x27;s assumptions, and the extent of prior domain knowledge. In this light, we do not view any single statistical approach as universally superior for causal inference (e.g. two-way fixed effects vs. SEM vs. instrumental variable designs).</p>
+<p>In summary, rather than imposing new burdens on ecological research, the causal inference literature provides tools for making visible the assumptions that were always there, so that ecologists can assess, justify, and communicate their causal claims transparently. Consider first the objection of Grace et al. (2025) that causal inference tools cannot be applied to data pooled across study sites (Grace et al 2025, pages 9-11). In fact, many of the research designs underpinning these tools are specifically designed to address the confounding that arises when data are pooled across sites with different background conditions. Three quasi-experimental techniques illustrate this, using fire as an example. Propensity score approaches directly model how fire exposure relates to other site characteristics so that confounding effects of site differences can be removed through matching, reweighting, or regression adjustment (Butsic et al. 2017; Stuart 2010). Site effects in difference-in-differences designs adjust for static site characteristics, so that estimation relates changes in outcomes to changes in fire characteristics (e.g. Wauchope et al. 2021). Spatial regression discontinuity approaches leverage spatial discontinuities in fire exposure at fire boundaries, comparing outcomes at adjacent locations within sites so that multi-site datasets can be combined without cross-site differences confounding the comparison (Imbens &amp; Lemieux 2008).</p>
+<p>The second objection, that causal inference tools are restricted to binary treatments Moreover, in the presence of uncertainty, ecologists can also estimate bounds on effects using partial identification approaches, which relax the assumptions needed for point estimation of a causal effect in exchange for a less precise range of effect values (Kline &amp; Tamer 2023; Manski 1989). For example, when studying the effects of plantations on pine invasions, (McConnachie et al. 2015) assume plantations were placed in areas with greater counterfactual pine cover rather than randomly, replacing an equality assumption (exogeneity) with an inequality (e.g., the conditional mean of the error term is nonnegative). Bounds may also be more practically useful; for example, we may want to know if a pulse perturbation is strong enough to drive a population to local extinction, but beyond a critical threshold the exact effect strength is less important.</p>
+<p>As these examples illustrate, causal inference tools can be applied to data spanning many different empirical conditions (e.g., from different sites in ecological networks) and to estimate many different types of relationships (e.g. bounds, heterogeneous treatment effects), which is a far wider range than restrictive characterizations of causal inference suggest (Grace 2024; Grace et al 2025).</p>
+<h3>7. CLARIFICATION 7: Causal inference requires clarity and transparency, not perfection</h3>
+<p>Grace et al. (2025) claim that causal inference requires &quot;a perfection standard&quot; (page 4), i.e., assumptions that are impossible to meet in practice, and acceptance of this perfection standard &quot;places many scientific questions of importance for understanding ecological systems off limits to causal investigation&quot; (page 12). We disagree with this characterization, and with the alternative &quot;useful approximation standard&quot; proposed in place of causal assumptions (Box 2).</p>
+<p>We agree that perfection is unattainable. We lack infinite resources, face feasibility constraints, and collect noisy measurements, even when conducting randomized controlled experiments (Kimmel et al. 2021). If we required perfection, we would likely have to discard almost all ecological studies, including causal studies using observational data, experimental studies in messy field settings where implementation is not perfect, models that use approximations to reality, and descriptive studies by observers with incomplete system knowledge.</p>
+<p>Perfection is not, however, what causal inference requires. The causal literature uses hypothetical idealized study designs to clarify what perfection would look like, then asks us to be transparent about how our work departs from that ideal and about whether those departures would change our conclusions. In this way, a binary distinction between &#x27;causal&#x27; and &#x27;non-causal&#x27; analyses and claims is inappropriate. Instead, there is a spectrum from &#x27;more plausibly causal&#x27; to &#x27;less plausibly causal&#x27; that the causal inference paradigm establishes, with domain knowledge placing a study on that spectrum.</p>
+<p>Transparency -not perfection -is the goal. We all know no single study is perfect. It is the authors&#x27; transparency about what exactly they did that allows science to continue advancing. Transparency allows researchers to interpret and report their own results cautiously, enables others to assess whether they agree the causal assumptions hold, and invites future work to reduce the uncertainties that lead to different results (Dee et al. 2026).</p>
+<p>Transparency is important because empirical causal claims rarely come from direct observation of the true, underlying data generating process; they rest on a combination of data, pre-existing knowledge, and causal assumptions.</p>
+<p>Assessing and being transparent about how much weight those assumptions can bear proceeds in three steps. First, we envision the &quot;ideal experiment&quot; for a causal question of interest. This ideal experiment is often unattainable; for example, ethically we should not cause species extinctions, nor can we feasibly manipulate all possible combinations of species at relevant scales. Second, we seek to approximate the ideal experiment as best as possible with an alternate research design that can identify causal relationships under certain assumptions (Hernán &amp; Robins 2016; Hernan &amp; Robins 2024; Rubin 1974).</p>
+<p>Finally, because causal assumptions cannot be verified directly from data, the third step is to be our own critic: we assess the plausibility that our causal assumptions hold in our empirical setting, seek evidence consistent with violations of those assumptions, and ask how those violations would change our conclusions be (Hernán &amp; Robins 2016; Hernan &amp; Robins 2024). Collectively, these steps provide us with some insights into how far away from &quot;ideal&quot; we may so that we and others can assess what and how much we can learn from our study.</p>
+<p>Expecting imperfection, the third step in the pursuit of transparency asks about the consequences of imperfection. This third step warrants elaboration, because it is where our approach and that of Grace (2024) and Grace et al. (2025) diverge on what counts as adequate scrutiny. Probing the consequences of imperfection is a core part of the overall causal research process (see Clarification #1). To help understand the extent to which model specification decisions or potential violations of causal assumptions change inferences, we conduct robustness checks and formal sensitivity analyses (for useful examples of robustness checks, see Dee et al. 2023 and Dudney et al. 2025). In contrast, Grace et al. (2025) propose a &quot;useful approximation&quot; for defending causal claims, which requires assessing whether bias is likely smaller than the estimated causal effect. This asks the right question but offers no means of answering it: the criterion is fundamentally untestable, because assessing whether it holds requires quantifying the very unmeasured confounding we cannot observe (Box 2). Such an approach may be useful in cases of extraordinarily strong immediate effects and simple systems --for example in the question of whether airplane crashes cause deaths (Grace 2024). However, ecological systems are inherently complex, with ecological analyses often targeting effects of unknown size, and at various time and distance from a cause.</p>
+<p>Sensitivity analyses address the same question with concrete tools to ask, &quot;how strong would bias from an unmeasured confounder, measurement error, or other causal assumption violation have to be to overturn the result?&quot; Such tools include quantifying how strong an unmeasured confounder would need to be to nullify an estimated effect (Cinelli &amp; Hazlett 2020; Oster 2017); calculating bounds on how much estimates could shift under worst-case bias scenarios with partial identification (Manski 2020); and injecting simulated biases into datasets to observe how much conclusions change (Cinquini et al. 2025). By reporting these sensitivity analyses, researchers can show that any plausible bias is unlikely to exceed the estimated effect, even in the absence of perfect mechanistic knowledge or uncertainty (e.g. see ecological examples in Andraczek et al. 2024; Brumberg et al. 2026; Dee et al. 2023; Guizar-Coutiño et al. 2026; Naidoo et al. 2025).</p>
+<p>Taken together, we argue that transparently grappling with and presenting causal assumptions helps subject matter experts assess their plausibility given the data, analysis, context, and research question (also see Dee et al. 2026) . The plausibility of meeting assumptions, and thus the validity of results, can then be debated. Such disagreements can identify the uncertainties that matter most, informing future analyses (e.g. see Dee et al. 2026).</p>
+<p>Causal understanding thus accumulates not by certifying individual studies as causal or not, but by progressively narrowing what remains in doubt over time.</p>
+<h3>Outlook and Conclusions</h3>
+<p>In our essay, we have argued that engagement with the modern literature on empirical causal research is not a break from the way ecologists do science. In addressing seven myths that could falsely position causal inference at odds with the norms and practices of ecology, we have shown that this literature extends modes of causal, mechanistic reasoning that biologists and ecologists have long used, dating back to Darwin and Mendel. What the causal literature adds is a way of making the assumptions underlying that reasoning explicit and assessable. Therefore, encourage broader engagement of ecologists with this rapidly evolving, multi-disciplinary literature.</p>
+<p>This literature offers a flexible and growing set of approaches suited to many different research questions and inferential goals. We therefore envision an inclusive and collaborative future where theory, experiments, causal inference workflows for observational data, and causal discovery inform one another (e.g. (Correia et al. 2026; Runge et al. 2019; Schrodt et al. 2025). Several ecological studies already exemplify such integration (e.g., Arif &amp; MacNeil 2022; Arif &amp; Massey 2023; Suskiewicz et al. 2024). This integration is also reflected in high-stakes policy assessments. For example, the U.S. framework for assessing causal relationships between air pollution and effects on health and ecological welfare, for example, combines weight-of-evidence reasoning with counterfactual and quasi-experimental approaches (National Academies of Sciences 2022; i.e., see Appendix C).</p>
+<p>The approaches in this literature, however, are not a panacea, nor does they provide easy, off-the-shelf solutions to causal questions in every context. The concepts and methods offered in the causal literature can sharpen causal claims and contribute mechanistic understanding, but they are unlikely, by themselves, to provide a complete mechanistic account of ecological systems in the sense of Craver &amp; Darden (2013). Moreover, applying techniques from this literature without explicitly stating and critically evaluating their causal assumptions can lead to incorrect inferences while creating the appearance of progress in causal understanding. Practices that promote transparency and interrogate causal assumptions are therefore essential to the credibility and robustness of causal claims (Dee et al. 2026; National Academies of Sciences 2022). These practices include stating and justifying causal assumptions, performing sensitivity tests (Cinelli &amp; Hazlett 2020; Dee et al. 2023; Guizar-Coutiño et al. 2026), and assessing whether findings are consistent with process-based models or natural history knowledge. Indeed, causal claims are strengthened when multiple, divergent lines of evidence converge, an aim that frameworks for evidence triangulation can facilitate (Dee et al. 2026; Gutierrez et al. 2025; Lawlor et al. 2016; Matthay et al. 2020). The causal literature also provides guidance for specifying and interpreting what causal relationships can be estimated from our data (the &quot;estimand&quot;) and for assessing the populations and settings to which our empirical understandings can be generalized or transported (see Bareinboim &amp; Pearl 2016; Spake et al. 2025; Tabell et al. 2026). Crucially, engagement with the broader causal literature need not be a one-way transfer of methods into ecology. It can also enable ecologists to develop new causal frameworks and shape causal research in other disciplines. For example, convergent cross mapping, which was developed in ecology for causal discovery in dynamic and non-linear systems (Sugihara et al. 2012), has already been adopted across multiple disciplines (e.g., (Runge et al. 2019; Schiecke et al. 2015; Tsonis et al. 2018). Ecology&#x27;s rich history of creative experimental approaches can likewise offer lessons to other fields. Experimental economics, for example, may benefit from how ecologists have approached generalizability (i.e., &quot;external validity&quot;) of experimental evidence. Relevant practices include reporting standards that facilitate evidence synthesis and meta-analyses (e.g., Nakagawa et al. 2023; O&#x27;Dea et al. 2021), as well as coordinated research networks that apply comparable protocols across contexts to build cumulative knowledge and characterize context-dependence (Borer et al. 2014, 2023). By engaging with the broader literature on empirical causal research, ecologists can deepen causal understanding within our field while contributing distinctively ecological insights to a richer and more pluralistic understanding of causality. understanding for a variety of research questions, including about mechanisms. These frameworks draw on and complement theory, natural history observations, and process-based models and can be braided with other ways of knowing (Gazing Wolf et al. 2024). Approaches can be tailored to diverse research questions and goals and include methods for learning potential causal structures in data and for estimating average effects, heterogeneous effects (Athey &amp; Wager 2019; Jawadekar et al. 2023), mechanisms (Correia et al. 2025; Morgan &amp; Winship 2015; VanderWeele 2015, 2010), and more (e.g. Spake et al. 2025). Approaches can be used together and iteratively as part of the scientific process to enrich understanding of dynamic, complex ecosystems and to provide robust evidence for conservation and other interventions. For instance, a researcher could start with causal discovery to generate a causal graph and associated hypotheses (e.g. what is a plausible causal graph relating fire to forest recovery?), validate or reject those plausible graphs with domain knowledge, then progress to mediation analyses (e.g. to quantify how much fire severity mediates the effect of fires on postfire recovery trajectories or ecosystem transformations). thinking about, doing, interpreting, and reporting science in ways that are compatible with ecological research. This figure shows one potential workflow for causal analyses, illustrating that causal analysis is a structured but flexible process, inclusive of a variety of methods and frameworks, modified from Correia et al. (2026). Developing knowledge and theory prior to causal analyses, including about mechanisms, can draw on many sources (including but not limited to those included in the SI of Correia et al. 2026).</p>
+<p>Our emphasis on the transparent articulation of causal assumptions, and on methods that help satisfy them (for example, by reducing unmeasured confounding), is characterized by Grace (2024) and Grace et al. (2025) as an unrealistic &quot;perfection standard.&quot; Instead, they advocate for what they call a &quot;useful approximation standard.&quot; They argue that an estimate may be treated as causal so long as the causal component of an estimate is believed to exceed its bias component: |𝛽| &gt; |𝜓|, where 𝛽 is the unobserved true effect and 𝜓 the unobserved bias, and only their sum is identified by the data.</p>
+<p>We see four problems with this standard.</p>
+<p>First, the inequality is untestable, even with infinite data. Assessing whether it holds requires knowledge of the strength of unmeasured confounders or of other uncontrolled sources of bias, such as colliders or non-classical measurement error. But these quantities are unobserved.</p>
+<p>In the case of confounding, we may not even be able to name all relevant confounders. The standard therefore rests on an untestable and, in our view, very strong assumption about the magnitude of hidden biases.</p>
+<p>Second, in science and policy, the magnitudes of causal effects matter as much as their sign.</p>
+<p>Even if the useful approximation inequality held, a researcher could at best infer the correct sign of an effect. But in ecology, effect sizes are often as important as, or more important than, effect signs. For example, we may care less about whether temperature has a non-zero effect on vegetation productivity than about how the magnitude of that effect varies across different temperatures. Likewise, in coastal systems, the key question may not be whether coastal eutrophication has any effect on fisheries, but how much eutrophication can occur before oxygen depletion becomes critical. Errors in effect size estimation can have serious consequences for science and policy, especially when resources are limited.</p>
+<p>Third, ecologists do not need to choose between perfection and inaction. We have tools for reducing the influence of unmeasured confounding variables and for relaxing unrealistic assumptions. No analysis can be perfect, but that is precisely why we should use the best available tools to obtain the most credible estimates possible.</p>
+<p>Fourth, the useful approximation standard offers no procedure for translating prior knowledge into analytical decisions. Both Grace (2024, page 15) and Grace et al. (2025, page 9) state that the short-term goal of causal knowledge analysis is &quot;to inform decisions related to the statistical procedures appropriate for analyzing new data,&quot; but neither specifies which decisions prior knowledge should govern, or how. The broader causal literature does provide such guidance (see Correia et al. 2026; Siegel &amp; Dee 2025).</p>
+<p>No causal analysis is perfect. For that reason, we emphasize transparency about potential threats to causal interpretations and about the implications of possible violations of causal assumptions. Grace et al. (2025, page 2) describe their own paradigm as one &quot;not defined by rigid adherence to specific practices,&quot; in explicit contrast to the paradigm they attribute to causal statistics. But they mistake which practice is at issue. We do not urge rigid adherence to any particular method, study design, or threshold for acceptable bias. We instead urge a commitment to transparency about the plausibility of the causal assumptions that underlie causal claims, and about the degree to which these claims change under plausible violations of those assumptions. We believe this practice is essential for robust, credible empirical ecological science.</p>
+<h3>Acknowledgements</h3>
+<p>We thank Jon Chase, John Drake, and the Ecology Letters editorial board for providing feedback and a forum for this discussion. LD acknowledges support from NSF DEB #2340606. JEKB acknowledges support from the Stone Living Lab and NASA #80NSSC21M0358.</p>
+<h3>References</h3>
+<p>Addicott, E.T., Fenichel, E.P., Bradford, M.A., Pinsky, M.L. &amp; Wood, S.A. (2022). Toward an improved understanding of causation in the ecological sciences. Front. Ecol. Environ., 20, 474-480.</p>
+<p>Andam, K.S., Ferraro, P.J., Pfaff, A., Sanchez-Azofeifa, G.A. &amp; Robalino, J.A. (2008). Measuring the effectiveness of protected area networks in reducing deforestation. Proceedings of the National Academy of Sciences, 105, 16089-16094.</p>
+<p>Andraczek, K., Dee, L.E., Weigelt, A., Hinderling, J., Prati, D., Le Provost, G., et al. (2024). Weak reciprocal relationships between productivity and plant biodiversity in managed grasslands. Journal of Ecology, 112, 2359-2373.</p>
+<p>Anscombe, F.J. (1973). Graphs in Statistical Analysis. Am. Stat.</p>
+<p>Arif, S. (2025). Estimating causal effects with machine learning: A guide for ecologists. Methods Ecol. Evol., 16, 2771-2783.</p>
+<p>Arif, S. &amp; MacNeil, M.A. (2022). Utilizing causal diagrams across quasi-experimental approaches. Ecosphere, 13.</p>
+<p>Arif, S. &amp; MacNeil, M.A. (2023). Applying the structural causal model framework for observational causal inference in ecology. Ecol. Monogr., 93.</p>
+<p>Arif, S. &amp; Massey, M.D.B. (2023). Reducing bias in experimental ecology through directed acyclic graphs. Ecol. Evol., 13.</p>
+<p>Athey, S. &amp; Imbens, G. (2016). Recursive partitioning for heterogeneous causal effects. Proc. Natl. Acad. Sci. U. S. A., 113, 7353-7360.</p>
+<p>Athey, S. &amp; Wager, S. (2019). Estimating treatment effects with causal forests: An application. Obs. Stud., 5, 37-51.</p>
+<p>Bareinboim, E. &amp; Pearl, J. (2016). Causal inference and the data-fusion problem. Proceedings of the National Academy of Sciences, 113, 7345-7352.</p>
+<p>Bollen, K. &amp; Pearl, J. (2012). Eight Myths About Causality and Structural Models. In: Handbook of Causal Analysis for Social Research (ed. S.L. Morgan). Springer, pp. 301-328.</p>
+<p>Bollen, K.A. &amp; Pearl, J. (2013). Handbook of Causal Analysis for Social Research. Handbook of Causal Analysis for Social Research, Handbooks of Sociology and Social Research. Springer Netherlands, Dordrecht.</p>
+<p>Borer, E.T., Harpole, W.S., Adler, P.B., Lind, E.M., Orrock, J.L., Seabloom, E.W., et al. (2014). Finding generality in ecology: A model for globally distributed experiments. Methods Ecol. Evol., 5, 65-73.</p>
+<p>Borer, E.T., MacDougall, A.S., Stevens, C.J., Sullivan, L.L., Wilfahrt, P.A. &amp; Seabloom, E.W. (2023). Writing a massively multi-authored paper: Overcoming barriers to meaningful authorship for all. Methods Ecol. Evol., 14, 1432-1442.</p>
+<p>Borger, M.J. &amp; Ramesh, A. (2025). Let&#x27;s DAG in: how directed acyclic graphs can help behavioural ecology be more transparent. Proceedings of the Royal Society B: Biological Sciences, 292.</p>
+<p>Boyd, R., Cooke, R., Powney, G. &amp; Pescott, O. (2026). Why your causal diagram should probably include sampling and measurement processes.</p>
+<p>Brumberg, H.D., Dee, L.E., Murayama, H., Alvarado Barrientos, J.J., Bessesen, B., Bouffard, M.G., et al. (2026). Riparian vegetation reduces coastal turbidity. Communications Sustainability, 1, 29.</p>
+<p>Butsic, V., Lewis, D.J., Radeloff, V.C., Baumann, M. &amp; Kuemmerle, T. (2017a). Quasi- experimental methods enable stronger inferences from observational data in ecology. Basic Appl. Ecol., 19, 1-10.</p>
+<p>Butsic, V., Lewis, D.J., Radeloff, V.C., Baumann, M. &amp; Kuemmerle, T. (2017b). Quasi- experimental methods enable stronger inferences from observational data in ecology. Basic Appl. Ecol., 19, 1-10.</p>
+<p>Byrnes, J.E.K. &amp; Dee, L.E. (2025). Causal Inference With Observational Data and Unobserved Confounding Variables. Ecol. Lett., 28.</p>
+<p>Chen, S., Wu, H. &amp; Zhao, H. (2025). A comparison of causal inference methods for evaluating multiple treatment groups. J. Nonparametr. Stat., 37, 1317-1340.</p>
+<p>Cinelli, C. &amp; Hazlett, C. (2020). Making Sense of Sensitivity: Extending Omitted Variable Bias. J. R. Stat. Soc. Series B Stat. Methodol., 82, 39-67.</p>
+<p>Cinquini, M., Makhlouf, K., Zhioua, S., Palamidessi, C. &amp; Guidotti, R. (2025). A Bias Injection Technique to Assess the Resilience of Causal Discovery Methods. IEEE Access, 13, 97376-97391.</p>
+<p>Correia, H.E., Dee, L.E., Byrnes, J.E.K., Fieberg, J.R., Fortin, M.-J., Glymour, C., et al. (2026). Best practices for moving from correlation to causation in ecological research. Nat. Commun., 17, 1981.</p>
+<p>Correia, H.E., Dee, L.E. &amp; Ferraro, P.J. (2025). Designing causal mediation analyses to quantify intermediary processes in ecology. Biological Reviews, 100, 1512-1533.</p>
+<p>Craver, C.F.. &amp; Darden, Lindley. (2013). In search of mechanisms : discoveries across the life sciences. The University of Chicago Press.</p>
+<p>Cunningham, Scott. (2021). Causal inference : the mixtape. Yale University Press.</p>
+<p>D&#x27;Agostino McGowan, L., Gerke, T. &amp; Barrett, M. (2024). Causal Inference Is Not Just a Statistics Problem. Journal of Statistics and Data Science Education, 32, 150-155.</p>
+<p>Dee, L., Kimmel, K., Hayden, M., Kelleher, S., Ohlert, T., Merchant, T., et al. (2026). From open science to credible science: practical guidance for more transparent and robust causal claims in ecology and conservation. https://doi.org/10.32942/X2SD5S</p>
+<p>Dee, L.E., Ferraro, P.J., Severen, C.N., Kimmel, K.A., Borer, E.T., Byrnes, J.E.K., et al. (2023). Clarifying the effect of biodiversity on productivity in natural ecosystems with longitudinal data and methods for causal inference. Nat. Commun., 14.</p>
+<p>Van Deynze, B., Swinton, S.M., Hennessy, D.A., Haddad, N.M. &amp; Ries, L. (2024). Insecticides, more than herbicides, land use, and climate, are associated with declines in butterfly species richness and abundance in the American Midwest. PLoS One, 19, e0304319.</p>
+<p>Dudney, J., Dee, L.E., Heilmayr, R., Byrnes, J. &amp; Siegel, K. (2025). A Causal Inference Framework for Climate Change Attribution in Ecology. Ecol. Lett., 28.</p>
+<p>Dudney, J., Willing, C.E., Das, A.J., Latimer, A.M., Nesmith, J.C.B. &amp; Battles, J.J. (2021). Nonlinear shifts in infectious rust disease due to climate change. Nat. Commun., 12.</p>
+<p>Elwert, F. &amp; Winship, C. (2014). Endogenous Selection Bias: The Problem of Conditioning on a Collider Variable. Annu. Rev. Sociol., 40, 31-53.</p>
+<p>Fairchild, A.J. &amp; MacKinnon, D.P. (2009). A General Model for Testing Mediation and Moderation Effects. Prevention Science, 10, 87-99.</p>
+<p>Ferguson, K.D., McCann, M., Katikireddi, S.V., Thomson, H., Green, M.J., Smith, D.J., et al. (2020). Evidence synthesis for constructing directed acyclic graphs (ESC-DAGs): A novel and systematic method for building directed acyclic graphs. Int. J. Epidemiol., 49, 322-329.</p>
+<p>Ferraro, P.J. &amp; Hanauer, M.M. (2014). Advances in Measuring the Environmental and Social Impacts of Environmental Programs. Annu. Rev. Environ. Resour., 39, 495-517.</p>
+<p>Fick, S.E., Nauman, T.W., Brungard, C.C. &amp; Duniway, M.C. (2021). Evaluating natural experiments in ecology: using synthetic controls in assessments of remotely sensed land treatments. Ecological Applications, 31.</p>
+<p>Franks, D.W., Ruxton, G.D. &amp; Sherratt, T. (2025). Ecology needs a causal overhaul. Biological Reviews, 100, 1950-1969.</p>
+<p>Gazing Wolf, J., Ignace, D.D., David-Chavez, D.M., Jennings, L.L., Smiles, D., Blanchard, P., et al. (2024). Centering Indigenous Knowledges in ecology and beyond. Front. Ecol. Environ., 22. Gerber, A.S.. &amp; Green, D.P.. (2012). Field experiments : design, analysis, and interpretation. W.W. Norton.</p>
+<p>Glymour, C., Zhang, K. &amp; Spirtes, P. (2019). Review of causal discovery methods based on graphical models. Front. Genet., 10.</p>
+<p>Grace, J. (2026). Call for a paradigm shift from statistical causal inference to multi-evidence causal investigation.</p>
+<p>Grace, J.B. (2024). An integrative paradigm for building causal knowledge. Ecol. Monogr., 94.</p>
+<p>Grace, J.B., Anderson, T.M., Olff, H. &amp; Scheiner, S.M. (2010). On the specification of structural equation models for ecological systems. Ecol. Monogr., 80, 67-87.</p>
+<p>Grace, J.B., Huntington-Klein, N., Schweiger, E.W., Martinez, M., Osland, M.J., Feher, L.C., et al. (2025). Causal Effects Versus Causal Mechanisms: Two Traditions With Different Requirements and Contributions Towards Causal Understanding. Ecol. Lett., 28.</p>
+<p>Grace, J.B. &amp; Irvine, K.M. (2020). Scientist&#x27;s guide to developing explanatory statistical models using causal analysis principles. Ecology, 101, 1-14.</p>
+<p>Grace, J.B., Schoolmaster, D.R., Guntenspergen, G.R., Little, A.M., Mitchell, B.R., Miller, K.M., et al. (2012). Guidelines for a graph-theoretic implementation of structural equation modeling. Ecosphere, 3, 1-44.</p>
+<p>Guizar-Coutiño, A., Nicholson, G., Coomes, D., Ferraro, P.J., Swinfield, T. &amp; Jones, J.P.G. (2026). Unobserved confounders cannot explain over-crediting in avoided deforestation carbon projects. Nat. Ecol. Evol.</p>
+<p>Gutierrez, S., Glymour, M.M. &amp; Smith, G.D. (2025). Evidence triangulation in health research. Eur. J. Epidemiol., 40, 743-757.</p>
+<p>Hernán, M.A. &amp; Robins, J.M. (2016). Using Big Data to Emulate a Target Trial When a Randomized Trial Is Not Available. Am. J. Epidemiol., 183, 758-764.</p>
+<p>Hernan, M.A.. &amp; Robins, J.M. (2024). Causal inference : what if. Taylor and Francis.</p>
+<p>Imai, K., Keele, L. &amp; Tingley, D. (2010). A General Approach to Causal Mediation Analysis. Psychol. Methods, 15, 309-334.</p>
+<p>Imai, K., Tingley, D. &amp; Yamamoto, T. (2012). Experimental designs for identifying causal mechanisms. J. R. Statist. Soc. A.</p>
+<p>Imai, K. &amp; Yamamoto, T. (2013). Identification and sensitivity analysis for multiple causal mechanisms: Revisiting evidence from framing experiments. Political Analysis, 21, 141- 171.</p>
+<p>Imbens, G.W. &amp; Lemieux, T. (2008). Regression discontinuity designs: A guide to practice. J. Econom., 142, 615-635.</p>
+<p>Jawadekar, N., Kezios, K., Odden, M.C., Stingone, J.A., Calonico, S., Rudolph, K., et al. (2023). Practical Guide to Honest Causal Forests for Identifying Heterogeneous Treatment Effects. Am. J. Epidemiol., kwad043.</p>
+<p>Joppa, L.N. &amp; Pfaff, A. (2009). High and far: Biases in the location of protected areas. PLoS One, 4, 1-6.</p>
+<p>Kaiser, A., Resasco, J. &amp; Dee, L. (2025). Synthetic control methods enable stronger causal inference using participatory science data in cities.</p>
+<p>Kazemi, A.A. &amp; Olsen, I.C. (2024). Instrumental variable analysis with categorical treatment. Stat. Methods Med. Res., 33, 2043-2061.</p>
+<p>Kimmel, K., Dee, L.E., Avolio, M.L. &amp; Ferraro, P.J. (2021a). Causal assumptions and causal inference in ecological experiments. Trends Ecol. Evol., 36, 1141-1152.</p>
+<p>Kimmel, K., Dee, L.E., Avolio, M.L. &amp; Ferraro, P.J. (2021b). Causal assumptions and causal inference in ecological experiments. Trends Ecol. Evol., 36, 1141-1152.</p>
+<p>Kline, B. &amp; Tamer, E. (2023). Recent Developments in Partial Identification. Annu. Rev. Econom., 15, 125-150.</p>
+<p>Kreyling, J., Arfin Khan, M.A.S., Sultana, F., Babel, W., Beierkuhnlein, C., Foken, T., et al. (2017). Drought Effects in Climate Change Manipulation Experiments: Quantifying the Influence of Ambient Weather Conditions and Rain-out Shelter Artifacts. Ecosystems, 20, 301-315.</p>
+<p>Larsen, A.E., Meng, K. &amp; Kendall, B.E. (2019). Causal analysis in control-impact ecological studies with observational data. Methods Ecol. Evol., 0.</p>
+<p>Laubach, Z.M., Murray, E.J., Hoke, K.L., Safran, R.J. &amp; Perng, W. (2021). A biologist&#x27;s guide to model selection and causal inference. Proceedings of the Royal Society B: Biological Sciences, 288, 20202815.</p>
+<p>Lawlor, D.A., Tilling, K. &amp; Smith, G.D. (2016). Triangulation in aetiological epidemiology. Int. J. Epidemiol., 45, 1866-1886.</p>
+<p>Lee, S., Ma, Y. &amp; de Luna, X. (2025). Covariate balancing for causal inference on categorical and continuous treatments. Econom. Stat., 33, 304-329.</p>
+<p>Lefcheck, J.S. &amp; Duffy, J.E. (2015). Multitrophic functional diversity predicts ecosystem functioning in experimental assemblages of estuarine consumers. Ecology, 96, 2973-2983.</p>
+<p>Littell, J.S., Peterson, D.L., Riley, K.L., Liu, Y. &amp; Luce, C.H. (2016). A review of the relationships between drought and forest fire in the United States. Glob. Chang. Biol., 22, 2353-2369.</p>
+<p>MacDonald, A.J., Larsen, A.E. &amp; Plantinga, A.J. (2019). Missing the people for the trees: Identifying coupled natural-human system feedbacks driving the ecology of Lyme disease. Journal of Applied Ecology, 56, 354-364.</p>
+<p>Manski, C.F. (1989). Anatomy of the Selection Problem. Source: The Journal of Human Resources.</p>
+<p>Manski, C.F. (2020). The lure of incredible certitude. Econ. Philos., 36, 216-245.</p>
+<p>Marziali, M.E., Inglis, K., Frank, P., Campbell, W., Lambert, S., Magagula, P., et al. (2026). Who is the expert? A process guide to incorporate lived/living experience into directed acyclic graphs: an applied example from HIV research. J. Epidemiol. Community Health (1978)., jech-2025-224787.</p>
+<p>Mascaro, S., Wu, Y., Woodberry, O., Nyberg, E.P., Pearson, R., Ramsay, J.A., et al. (2023). Modeling COVID-19 disease processes by remote elicitation of causal Bayesian networks from medical experts. BMC Med. Res. Methodol., 23.</p>
+<p>Matejka, J. &amp; Fitzmaurice, G. (2017). Same stats, different graphs: Generating datasets with varied appearance and identical statistics through simulated annealing. In: Conference on Human Factors in Computing Systems -Proceedings. Association for Computing Machinery, pp. 1290-1294.</p>
+<p>Matthay, E.C., Hagan, E., Gottlieb, L.M., Tan, M.L., Vlahov, D., Adler, N.E., et al. (2020). Alternative causal inference methods in population health research: Evaluating tradeoffs and triangulating evidence. SSM Popul. Health, 10.</p>
+<p>McConnachie, M.M., van Wilgen, B.W., Richardson, D.M., Ferraro, P.J. &amp; Forsyth, A.T. (2015). Estimating the effect of plantations on pine invasions in protected areas: a case study from South Africa. Journal of Applied Ecology, 52, 110-118.</p>
+<p>Morgan, S.L. &amp; Winship, C. (2015). Counterfactuals and causal inference. Cambridge University Press.</p>
+<p>Naidoo, R., Gulati, S., Vercammen, J. &amp; Burton, C. (2025). Estimating Causal Impacts of Human Recreation on Wildlife in the Absence of Experimental Controls. Conserv. Lett., 18.</p>
+<p>Nakagawa, S., Yang, Y., Macartney, E.L., Spake, R. &amp; Lagisz, M. (2023). Quantitative evidence synthesis: a practical guide on meta-analysis, meta-regression, and publication bias tests for environmental sciences. Environ. Evid., 12, 8. National Academies of Sciences, E. and M. (2022). Advancing the Framework for Assessing Causality of Health and Welfare Effects to Inform National Ambient Air Quality Standard Reviews. National Academies Press, Washington, D.C.</p>
+<p>O&#x27;Dea, R.E., Lagisz, M., Jennions, M.D., Koricheva, J., Noble, D.W.A., Parker, T.H., et al. (2021). Preferred reporting items for systematic reviews and meta-analyses in ecology and evolutionary biology: a &lt;scp&gt;PRISMA&lt;/scp&gt; extension. Biological Reviews, 96, 1695- 1722.</p>
+<p>Oster, E. (2017). Unobservable Selection and Coefficient Stability: Theory and Evidence. Journal of Business and Economic Statistics, 0, 1-18.</p>
+<p>Pearl, J. (2009). Causal inference in statistics: An overview. Stat. Surv., 3, 96-146.</p>
+<p>Pearl, J. (2010). An Introduction to Causal Inference. Int. J. Biostat., 6.</p>
+<p>Pearl, J. (2011). Causality: Models, reasoning, and inference, second edition. Causality: Models, Reasoning, and Inference, Second Edition.</p>
+<p>Pearl, J. (2014). The Causal Foundations of Structural Equation Modeling. Handbook of Structural Equation Modeling.</p>
+<p>Pfaff, A. &amp; Robalino, J. (2012). Protecting forests, biodiversity, and the climate: Predicting policy impact to improve policy choice. Oxf. Rev. Econ. Policy, 28, 164-179.</p>
+<p>Proctor, J., Carleton, T. &amp; Sum, S. (2023). Parameter Recovery Using Remotely Sensed Variables. Cambridge, MA.</p>
+<p>Richardson, T. &amp; Spirtes, P. (2002). Ancestral graph Markov models. The Annals of Statistics, 30, 962-1030.</p>
+<p>Richiardi, L., Bellocco, R. &amp; Zugna, D. (2013). Mediation analysis in epidemiology: Methods, interpretation and bias. Int. J. Epidemiol., 42, 1511-1519.</p>
+<p>Robins, J.M. &amp; Greenland, S. (1992). Identifiability and Exchangeability for Direct and Indirect Effects. Epidemiology, 3.</p>
+<p>Rosenbaum, P.R. (2012). Interference Between Units in Randomized Experiments. J. Am. Stat. Assoc., 102, 191-200.</p>
+<p>Rubin, D.B. (1974). Estimating causal effects of treatments in randomized and nonrandomized studies. J. Educ. Psychol., 66, 688-701.</p>
+<p>Rubin, D.B. (2005). Causal inference using potential outcomes: Design, Modeling, Decisions. J. Am. Stat. Assoc., 100, 322-331.</p>
+<p>Runge, J., Bathiany, S., Bollt, E., Camps-Valls, G., Coumou, D., Deyle, E., et al. (2019). Inferring causation from time series in Earth system sciences. Nat. Commun., 10.</p>
+<p>Schiecke, K., Pester, B., Feucht, M., Leistritz, L. &amp; Witte, H. (2015). Convergent Cross Mapping: Basic concept, influence of estimation parameters and practical application. In: 2015 37th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC). IEEE, pp. 7418-7421.</p>
+<p>Schrodt, F., Beck, M., Estopinan, J., Bowler, D.E., Fontaine, C., Gaüzère, P., et al. (2025). Advancing causal inference in ecology: Pathways for biodiversity change detection and attribution. Methods Ecol. Evol., 16, 2276-2304.</p>
+<p>Shipley, B. (2004). Cause and Correlation in Biology A User &#x27; s Guide to Path Analysis , Structural Equations and Causal Inference. Cambridge University Press.</p>
+<p>Shipley, B. (2009). Confirmatory path analysis in a generalized multilevel context. Ecology, 90, 363-368.</p>
+<p>Shpitser, I. (2013). Counterfactual graphical models for longitudinal mediation analysis with unobserved confounding. Cogn. Sci., 37, 1011-1035.</p>
+<p>Siegel, K. &amp; Dee, L.E. (2025). Foundations and Future Directions for Causal Inference in Ecological Research. Ecol. Lett., 28.</p>
+<p>Siegel, K.J., Macaulay, L., Shapero, M., Becchetti, T., Larson, S., Mashiri, F.E., et al. (2022). Impacts of livestock grazing on the probability of burning in wildfires vary by region and vegetation type in California. J. Environ. Manage., 322, 116092.</p>
+<p>Simler-Williamson, A.B. &amp; Germino, M.J. (2022). Statistical considerations of nonrandom treatment applications reveal region-wide benefits of widespread post-fire restoration action. Nat. Commun., 13, 3472.</p>
+<p>Spake, R., Jackson, E.E., Bullock, J.M., Gardner, E., Tipton, E., Grainger, M.J., et al. (2025). Precision ecology for targeted conservation action. Nat. Ecol. Evol., 9, 1102-1111.</p>
+<p>Spirtes, P., Glymour, C. &amp; Scheines, R. (1993). Causation, Prediction, and Search. Springer New York, New York, NY.</p>
+<p>Spirtes, P., Glymour, C. &amp; Scheines, R. (2001). Causation, Prediction, and Search. The MIT Press.</p>
+<p>Stevens-Rumann, C.S., Kemp, K.B., Higuera, P.E., Harvey, B.J., Rother, M.T., Donato, D.C., et al. (2018). Evidence for declining forest resilience to wildfires under climate change. Ecol. Lett., 21, 243-252.</p>
+<p>Stuart, E.A. (2010). Matching Methods for Causal Inference: A Review and a Look Forward. Statistical Science, 25.</p>
+<p>Sugihara, G., May, R., Ye, H., Hsieh, C., Deyle, E., Fogarty, M., et al. (2012). Detecting Causality in Complex Ecosystems. Science (1979)., 338, 496-500.</p>
+<p>Suskiewicz, T.S., Byrnes, J.E.K., Steneck, R.S., Russell, R., Wilson, C.J. &amp; Rasher, D.B. (2024). Ocean warming undermines the recovery resilience of &lt;scp&gt;N&lt;/scp&gt; ew &lt;scp&gt;E&lt;/scp&gt; ngland kelp forests following a fishery-induced trophic cascade. Ecology, 105. Tabell, O., Moser, N., Ovaskainen, O. &amp; Karvanen, J. (2026). Transporting Causal Effects in Ecology: Concepts, Models and Software.</p>
+<p>Tilman, D. (1987). The Importance of the Mechanisms of Interspecific Competition. Am. Nat., 129, 769-774.</p>
+<p>Tsonis, A.A., Deyle, E.R., Ye, H. &amp; Sugihara, G. (2018). Convergent Cross Mapping: Theory and an Example. In: Advances in Nonlinear Geosciences. Springer International Publishing, Cham, pp. 587-600.</p>
+<p>Underwood, A.J. (1986). The analysis of competition by field experiments. In: Community Ecology: Patterns and Process. ISBN: 9780867932720 (eds. Kikkawa, J. &amp; D.J. Anderson, D.J.). Blackwell Scientific, London, pp. 240-269.</p>
+<p>Underwood, A.J. (1996). Experiments in Ecology. Cambridge University Press.</p>
+<p>VanderWeele, T. (2015). Explanation in Causal Inference. 1st edn. Oxford University Press, New York, NY.</p>
+<p>VanderWeele, T.J. (2010). Bias formulas for sensitivity analysis for direct and indirect effects. Epidemiology, 21, 540.</p>
+<p>Wauchope, H.S., Amano, T., Geldmann, J., Johnston, A., Simmons, B.I., Sutherland, W.J., et al. (2021). Evaluating Impact Using Time-Series Data. Trends Ecol. Evol.</p>
+<p>Wiens, J.A., Stenseth, N.Chr., Horne, B. Van &amp; Ims, R.A. (1993). Ecological Mechanisms and Landscape Ecology. Oikos, 66, 369.</p>
+<p>Wolkovich, E.M., Davies, T.J., Pearse, W.D. &amp; Betancourt, M. (2026). A four-step simulation- based workflow for ecological analysis and science. Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences, 384.</p>
+<p>Common Myths and Clarifications about Causal Inference ApproachesMyth 1. The causal inference literature is solely about a limited set of statistical methods.</p>
+<p>(D&#x27;Agostino McGowan et al. 2024; Gutierrez et al. 2025; Pearl 2009 Pearl , 2011)). Researchers have developed causal diagrams that integrate mechanistic knowledge from various sources, including scientific literature(Ferguson et al. 2020), expert elicitation(Mascaro et al. 2023), and community voices(Marziali et al. 2026). Once generated, these diagrams help researchers assess whether causal assumptions can be plausibly satisfied and guide the development of causal analyses, for example by quantifying causal effects from observational data (for biological applications, seeArif &amp; MacNeil 2023 and Laubach et al. 2021).Mechanistic knowledge shapes not only how researchers construct causal diagrams, but also how they select and apply causal methods more broadly. Whether or not causal diagrams are used to codify prior knowledge, quasi-experimental designs make explicit use of existing mechanistic knowledge (reviewed inButsic et al. 2017b; Byrnes &amp; Dee 2025;Larsen et al. 2019; Siegel &amp; Dee 2025). For example, consider a study seeking to quantify the effect of bark beetle outbreaks on forest structure. Methods based on propensity scores leverage mechanistic knowledge about the determinants of bark beetle occurrence to develop a model of the treatment assignment process, which allows the researcher to control for confounding variables that affect both bark beetle occurrence and forest structure. In contrast, methods based on regression discontinuity designs leverage knowledge that bark beetle occurrence changes abruptly at a specific threshold value of another variable (e.g., at administrative boundaries where different management practices create sharp differences in beetle densities on either side), and whether other ecological factors also change at that same threshold in ways that could independently influence forest structure(Imbens &amp; Lemieux 2008). The mechanistic knowledge that underlies these studies is not part of the statistical methods themselves but are an important part of satisfying the method&#x27;s causal assumptions (see Clarification #1).Proposed alternative paradigms using mechanistic knowledge to impart causal interpretation to statistical relationships inGrace (2024) andGrace et al. (2025) are not actually different from this integration of prior mechanistic knowledge into the assumptions and design of causal analyses. In fact, the mechanistic-investigation example inGrace et al. (2025) and (2026) of mangrove-freeze responses (based on Martinez et al. 2023) actually applies a quasiexperimental, difference-in-differences design without referring to it that. Thus, the recent, false dichotomy between &quot;causal statistics&quot; and &quot;causal mechanistic investigation&quot; coined by Grace et al. creates an unnecessary division that can lead to more confusion than clarity. We elaborate on why we view this distinction as a false dichotomy in Supporting Information 1: Mechanistic investigations as causal inference exercises.When prior knowledge is more limited, causal discovery methods can be applied to generate plausible causal graphs from data (Figure1; Figure2;Correia et al. 2026). Causal discovery methods use patterns of statistical independence and dependence among variables to identify potential causal relationships from data(Glymour et al. 2019; Spirtes et al. 2001),</p>
+<p>As D&#x27;Agostino McGowan et al. (2024) put it, causal research techniques have always depended on pre-existing mechanistic knowledge and are &quot;not just a statistics problem.&quot; Thus, causal inference should not be misrepresented or reduced to &quot;causal statistics.&quot; Instead, researchers should continue to transparently leverage pre-existing mechanistic knowledge, pairing it with varied causal inference approaches and datasets (Figure 2), to strengthen our causal understanding of the natural world.4. CLARIFICATION 4: Causal inference approaches can generate new mechanistic knowledge A related concern is that approaches from causal inference can only estimate the size of an effect and cannot generate new knowledge about the mechanisms that produce it. This undersells what these approaches can do. In a recent paper, Grace et al. (2025) introduce the term &quot;causal statistics&quot; for the existing causal inference literature and contrast it with what they call &quot;causal mechanistic investigations,&quot; presenting the two as &quot;Traditions With Different Requirements and Contributions Towards Causal Understanding&quot; in their title. They emphasize that &quot;statistical and mechanistic approaches do not necessarily yield similar kinds of information&quot; (page 4), advocate</p>
+<p>( 2024) andGrace et al. (2025) draw their mechanistic example(Martinez et al. 2023) itself pairs that mechanistic analysis with a quasi-experimental analysis quantifying the causal effect of the freeze event on mangrove cover (an analysis Grace presents as an instance of &quot;causal statistics&quot; rather than recognizing it as evidence that the two traditions are complementary), illustrating precisely the false dichotomy we argue against here (see Supporting Information SI1).</p>
+<p>Causal inference methods are being applied to diverse questions and applications, yet some ecologists claim that causal inference approaches are &#x27;too restrictive&#x27; for characterizing ecological relationships, arguing that studying continuous treatments or pooling data across sites places ecological research &quot;outside the conditions required for strict counterfactual comparisons&quot;(Grace et al. 2025, page 10). These concerns are unfounded.(Grace et al. 2025) The suite of causal inference approaches can collectively, and flexibility, meet the diverse needs of many ecological analyses. Already, these approaches are being used to address a wide variety of questions across many different systems, scales, data structures, and aims, including attribution of biodiversity loss(Van Deynze et al. 2024; Schrodt et al. 2025), climate change(Dudney et al. 2021 (Dudney et al. , 2025;; Suskiewicz et al. 2024), restoration and conservation(Andam et al. 2008; Fick et al. 2021; Joppa &amp; Pfaff 2009; Pfaff &amp; Robalino 2012; Simler- Williamson &amp; Germino 2022); disease dynamics (e.g. Macdonald &amp; Mordecai 2020), animal behavior(Borger &amp; Ramesh 2025; Laubach et al. 2021), fire ecology(Siegel et al. 2022), and biodiversity-ecosystem functioning(Andraczek et al. 2024; Dee et al. 2023). Exciting applications to new questions and data structures are emerging each month (e.g.,Boyd et al. 2026; Kaiser et al. 2025; Tabell et al. 2026).</p>
+<p>( Grace et al 2025, page 10) is equally unfounded. Indeed, a large body of literature specifically addresses the use of such methods with continuous and categorical treatments (e.g.Chen et al. 2025; Kazemi &amp; Olsen 2024; Lee et al. 2025). Figure1illustrates the range of questions these tools can address, using forest recovery following fires of different severities as a motivating topic. Causal inference tools can be used to study the effects of binary (fire or not), continuous (fire severity), or multi-valued (low, medium or high severity) treatments. Depending on the question, estimation can focus on far more than a single average treatment effect. Ecologists can study heterogeneity using conditional average treatment effects (e.g., allowing effects of fire on recovery to depend on pre-fire drought) or quantile treatment effects (e.g., what is the effect of fire on the 10th percentile of biomass in forests?). Other non-linearities can also be accommodated, increasingly flexibly(Arif 2025; Athey &amp; Imbens 2016). As discussed in Clarification #4, effects can also be decomposed to unpack the effects of mechanisms using mediation analyses.</p>
+<p>FIGURE 1. The causal inference literature offers multiple pathways for empirical causal</p>
+<p>Figure 2. The causal research literature offers more than methods -it offers a workflow for</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
