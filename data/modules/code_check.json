@@ -4,6 +4,7 @@
  "looked_at": [
   "15075_v1",
   "15448_v1",
+  "15450_v1",
   "15895_v1",
   "15907_v1",
   "15913_v1",
@@ -1083,6 +1084,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 247 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  80 code files (__init__.py, __init__.py, image_indexing.ipynb, __init__.py, planner.py, index_performance.ipynb, mimicry.ipynb, model_performance.ipynb, ingestion_state.py, country_diversity.py, specimen_data.py, agent_search.py, geography.py, taxonomy.py, text_summarization.py, ttl_cache.py, migrate_lance.py, test_agent_cache.py, test_agent_search_router.py, test_clip_features.py, test_common_names.py, test_geography_router.py, test_institution_service.py, test_llm_client.py, test_provenance_service.py, test_taxonomy_router.py, config.py, names.py, outputs.py, __init__.py, sources.py, __init__.py, summary.py, conftest.py, test_benchmark_scaling.py, test_cli.py, test_config.py, test_index.py, test_models.py, test_pipeline.py, test_rank_fallbacks.py, test_sources.py, test_summary.py, geography.py, __init__.py, sources.py, test_config.py, test_coordinates.py, test_geography.py, test_models.py, test_sources.py, errors.py, identifiers.py, models.py, outputs.py, progress.py, reports.py, sources.py, conftest.py, test_identifiers.py, test_progress.py, test_sources.py, cli.py, gbif.py, overrides.py, __init__.py, conftest.py, test_resolver.py, pipeline.py, tables.py, reports.py, __init__.py, scoring.py, spec.py, conftest.py, test_cases.py, test_cli.py, test_runner.py, cli.py, outputs.py) had no comments.\n-  Libraries/imports were loaded in multiple places in image_indexing.ipynb, publication.py, data_summary.ipynb, harmonization.ipynb, index_performance.ipynb, mimicry.ipynb, model_performance.ipynb, morphospace.ipynb, occurrence_export.ipynb, screenshot_bento.ipynb, search_performance.ipynb, test_indexing_panel.py, db_search.py, export_planner_spec.py, conftest.py, test_agent_search_router.py, test_agent_service.py, test_col_service.py, test_config.py, test_coordinate_search.py, test_data_stats_router.py, test_genetics.py, test_higher_taxa.py, test_image_persist.py, test_image_retrieval_router.py, test_lance_migration.py, test_literature.py, test_precomputed_similarity.py, test_provenance_service.py, test_search_indexes.py, test_species_data_router.py, test_taxonomy_update.py, cli.py, config.py, outputs.py, config.py, outputs.py, runs.py, test_config.py, test_coordinates.py, sources.py, resolver.py, outputs.py, pipeline.py, cli.py.\n-  A list of Python packages was found (pyproject.toml, uv.lock, pyproject.toml, pyproject.toml, pyproject.toml, pyproject.toml, pyproject.toml, pyproject.toml, pyproject.toml, pyproject.toml, pyproject.toml, uv.lock).",
+   "findings": []
+  },
+  {
+   "id": "15450_v1",
+   "title": "Energy landscapes, stopover networks and reproductive constraints: a mathematical framework in the Arctic bird migration under Climate Change",
+   "url": "https://ecoevorxiv.org/repository/view/15450/",
+   "published": "2026-11-06T07:41:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 2 R, 4 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  1 code file (sim.py) had no comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   }
  ]

@@ -4,6 +4,7 @@
  "looked_at": [
   "15075_v1",
   "15448_v1",
+  "15450_v1",
   "15895_v1",
   "15907_v1",
   "15913_v1",
@@ -963,6 +964,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We parsed 23 variable definitions from codebook/README files.\n-  0 of 319 data columns (0%) are documented in a codebook; 319 are not.\n-  A codebook was found and parsed (23 variable definitions), but its variable names do not match the data columns, so the documentation could not be linked automatically (only 0% of columns matched). For example, the codebook documents ``pair_id``, ``ring``, ``model_species`, `mimic_species`` while the data has `index`, `model`, `vector_column`. This often means the data holds computed scores or subscales while the codebook lists the underlying items. To make the codebook usable automatically, document variables under the exact names used in the data file (one row per data column), with a label and, for rating items, the response scale.",
+   "findings": []
+  },
+  {
+   "id": "15450_v1",
+   "title": "Energy landscapes, stopover networks and reproductive constraints: a mathematical framework in the Arctic bird migration under Climate Change",
+   "url": "https://ecoevorxiv.org/repository/view/15450/",
+   "published": "2026-11-06T07:41:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 52 extracted data columns.",
    "findings": []
   }
  ]
