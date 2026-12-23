@@ -16,6 +16,7 @@
   "15959_v1",
   "15962_v2",
   "15963_v1",
+  "15964_v2",
   "15968_v1",
   "15969_v1",
   "15981_v1",
@@ -35562,6 +35563,1001 @@
      "column": null,
      "label": "Table_legend",
      "detail": "9 columns are empty or have a blank header."
+    }
+   ]
+  },
+  {
+   "id": "15964_v2",
+   "title": "BioCosmos: computer vision and large language models for large-scale image-based biodiversity data and trait exploration",
+   "url": "https://ecoevorxiv.org/repository/view/15964/",
+   "published": "2026-11-06T07:51:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We classified 570 files: 49 data, 472 code, 34 documentation, 8 materials, 7 unknown.\n-  We found 38 tabular data files and extracted 319 columns from 33 of them.\n-  We grouped the files into 2 study groups (ex1, ex2), plus 13 collection-level files (README/ro-crate metadata).\n-  1 tabular data file could not be read because it was not downloaded. This can happen for private repositories or failed downloads; you can also pass `local_path` to point at a local copy.\n-  4 files read as a table but are not a usable rectangular dataset (analyses/data/mimicry_pairs.csv: 71% of columns are free text, not variables; image_occurrences_columns.csv: 100% of columns are free text, not variables; supplementary.zip/image_occurrences_columns.csv: 100% of columns are free text, not variables; supplementary.zip/mimicry_pairs.csv: 71% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: analyses/data/mimicry_pairs.csv, image_occurrences_columns.csv, supplementary.zip/image_occurrences_columns.csv, supplementary.zip/mimicry_pairs.csv. We ran automated data-quality checks on 319 columns; 107 columns have at least one potential issue (103 columns whose name contains file-illegal characters or is excessively long; 57 columns with no observed values (entirely empty); 4 columns that look like geographic coordinates). We detected demographic column for Gender.",
+   "findings": [
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:ID",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:parentID",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:status",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:scientificName",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:authorship",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:rank",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:genericName",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:specificEpithet",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:infraspecificEpithet",
+     "label": "Empty column",
+     "detail": "Column is empty: all 20 values are missing."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:infraspecificEpithet",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:kingdom",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:phylum",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:subphylum",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:class",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:subclass",
+     "label": "Empty column",
+     "detail": "Column is empty: all 20 values are missing."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:subclass",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:order",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:suborder",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:superfamily",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:family",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:subfamily",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:tribe",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:subtribe",
+     "label": "Empty column",
+     "detail": "Column is empty: all 20 values are missing."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:subtribe",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:genus",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:subgenus",
+     "label": "Empty column",
+     "detail": "Column is empty: all 20 values are missing."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:subgenus",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:extinct",
+     "label": "Empty column",
+     "detail": "Column is empty: all 20 values are missing."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:extinct",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:environment",
+     "label": "Empty column",
+     "detail": "Column is empty: all 20 values are missing."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:environment",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:link",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:basionymID",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:nameReferenceID",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:namePublishedInPage",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "NameUsage.tsv",
+     "column": "col:nameStatus",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:ID",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:alternativeID",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:alternativeID",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:sourceID",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:sourceID",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:citation",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:type",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:type",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:author",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:authorID",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:authorID",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:editor",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:editor",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:editorID",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:editorID",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:title",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:titleShort",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:titleShort",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:containerAuthor",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:containerAuthor",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:containerAuthorID",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:containerAuthorID",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:containerTitle",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:containerTitleShort",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:containerTitleShort",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:issued",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:accessed",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:accessed",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:collectionTitle",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:collectionTitle",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:collectionEditor",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:collectionEditor",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:collectionEditorID",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:collectionEditorID",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:volume",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:volume",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:issue",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:issue",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:edition",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:edition",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:page",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:page",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:publisher",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:publisher",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:publisherPlace",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:publisherPlace",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:version",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:version",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:isbn",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:isbn",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:issn",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:issn",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:doi",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:link",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:link",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:remarks",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:remarks",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:modified",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:modified",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:modifiedBy",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "col:modifiedBy",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "clb:merged",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "Reference.tsv",
+     "column": "clb:merged",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:ID",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:nameID",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:sourceID",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:sourceID",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:citation",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:status",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:referenceID",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:page",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:country",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:locality",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:latitude",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:longitude",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:altitude",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:altitude",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:sex",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:host",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:host",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:associatedSequences",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:associatedSequences",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:date",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:date",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:collector",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:collector",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:institutionCode",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:catalogNumber",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:link",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:link",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:remarks",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:remarks",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:modified",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:modified",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:modifiedBy",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "col:modifiedBy",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "clb:merged",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "TypeMaterial.tsv",
+     "column": "clb:merged",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "VernacularName.tsv",
+     "column": "col:taxonID",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "VernacularName.tsv",
+     "column": "col:sourceID",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "VernacularName.tsv",
+     "column": "col:sourceID",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "VernacularName.tsv",
+     "column": "col:name",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "VernacularName.tsv",
+     "column": "col:transliteration",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "VernacularName.tsv",
+     "column": "col:transliteration",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "VernacularName.tsv",
+     "column": "col:language",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "VernacularName.tsv",
+     "column": "col:preferred",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "VernacularName.tsv",
+     "column": "col:country",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "VernacularName.tsv",
+     "column": "col:country",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "VernacularName.tsv",
+     "column": "col:area",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "VernacularName.tsv",
+     "column": "col:area",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "VernacularName.tsv",
+     "column": "col:sex",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "VernacularName.tsv",
+     "column": "col:sex",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "VernacularName.tsv",
+     "column": "col:referenceID",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "VernacularName.tsv",
+     "column": "col:referenceID",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "VernacularName.tsv",
+     "column": "col:remarks",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "VernacularName.tsv",
+     "column": "col:remarks",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "VernacularName.tsv",
+     "column": "col:modified",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "VernacularName.tsv",
+     "column": "col:modified",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "VernacularName.tsv",
+     "column": "col:modifiedBy",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "VernacularName.tsv",
+     "column": "col:modifiedBy",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "VernacularName.tsv",
+     "column": "clb:merged",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "VernacularName.tsv",
+     "column": "clb:merged",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "country_locations.csv",
+     "column": "longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "country_locations.csv",
+     "column": "latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "dataset_overview_morphospace_scope.csv",
+     "column": "parent_family",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "dataset_overview_morphospace_scope.csv",
+     "column": "dv_mantel_p",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
     }
    ]
   }

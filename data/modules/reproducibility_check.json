@@ -16,6 +16,7 @@
   "15959_v1",
   "15962_v2",
   "15963_v1",
+  "15964_v2",
   "15968_v1",
   "15969_v1",
   "15981_v1",
@@ -6396,6 +6397,86 @@
     }
    ],
    "scripts": 4
+  },
+  {
+   "id": "15964_v2",
+   "title": "BioCosmos: computer vision and large language models for large-scale image-based biodiversity data and trait exploration",
+   "url": "https://ecoevorxiv.org/repository/view/15964/",
+   "published": "2026-11-06T07:51:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "image_indexing.ipynb",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "ValueError: Set LANCE_DIR in backend/.env or the kernel environment",
+     "missing_files": null
+    },
+    {
+     "file": "data_summary.ipynb",
+     "outcome": "errored",
+     "reason": "how_to_run",
+     "message": "ImportError: attempted relative import with no known parent package",
+     "missing_files": null
+    },
+    {
+     "file": "harmonization.ipynb",
+     "outcome": "errored",
+     "reason": "how_to_run",
+     "message": "ImportError: attempted relative import with no known parent package",
+     "missing_files": null
+    },
+    {
+     "file": "index_performance.ipynb",
+     "outcome": "errored",
+     "reason": "how_to_run",
+     "message": "ImportError: attempted relative import with no known parent package",
+     "missing_files": null
+    },
+    {
+     "file": "mimicry.ipynb",
+     "outcome": "errored",
+     "reason": "how_to_run",
+     "message": "ImportError: attempted relative import with no known parent package",
+     "missing_files": null
+    },
+    {
+     "file": "model_performance.ipynb",
+     "outcome": "errored",
+     "reason": "how_to_run",
+     "message": "ImportError: attempted relative import with no known parent package",
+     "missing_files": null
+    },
+    {
+     "file": "morphospace.ipynb",
+     "outcome": "errored",
+     "reason": "how_to_run",
+     "message": "ImportError: attempted relative import with no known parent package",
+     "missing_files": null
+    },
+    {
+     "file": "occurrence_export.ipynb",
+     "outcome": "errored",
+     "reason": "how_to_run",
+     "message": "ImportError: attempted relative import with no known parent package",
+     "missing_files": null
+    },
+    {
+     "file": "screenshot_bento.ipynb",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/analyses/data/screenshots/Screenshot from 2026-09-27 22-35-56.png'",
+     "missing_files": null
+    },
+    {
+     "file": "search_performance.ipynb",
+     "outcome": "errored",
+     "reason": "how_to_run",
+     "message": "ImportError: attempted relative import with no known parent package",
+     "missing_files": null
+    }
+   ],
+   "scripts": 246
   }
  ]
 }

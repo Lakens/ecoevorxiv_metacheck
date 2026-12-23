@@ -16,6 +16,7 @@
   "15959_v1",
   "15962_v2",
   "15963_v1",
+  "15964_v2",
   "15968_v1",
   "15969_v1",
   "15981_v1",
@@ -912,6 +913,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 3957 files in 1 repository.\n-  The paper links to or names a repository registered at re3data.org (Global Biodiversity Information Facility), which we list but cannot read.\n-  We did not check 1 linked deposit that is not this paper's own: https://dx.doi.org/10.5061/dryad.d9j09bm (others' data).\n-  We found 1 README file and 0 repositories without READMEs.\n-  We could not classify 102 files.\n-  We found 4053 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "15964_v2",
+   "title": "BioCosmos: computer vision and large language models for large-scale image-based biodiversity data and trait exploration",
+   "url": "https://ecoevorxiv.org/repository/view/15964/",
+   "published": "2026-11-06T07:51:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 570 files in 2 repositories.\n-  The paper links to or names a repository registered at re3data.org (Global Biodiversity Information Facility), which we list but cannot read.\n-  We did not check 2 linked deposits that are not this paper's own: https://github.com/fastapi/fastapi (others' code); https://github.com/astral-sh/uv (others' code).\n-  We found 13 README files and 1 repository without READMEs.\n-  We found 1 file with a naming suggestion.\n-  We left out 1 file of editor settings (1). Keep it only if you mean to share it.\n-  We left out 1 symbolic link: a link is stored as a small text file holding the path of the file it points to, so the checks would read that path as the file's content.",
    "findings": []
   }
  ]
