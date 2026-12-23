@@ -7,6 +7,7 @@
   "15895_v1",
   "15942_v1",
   "15951_v1",
+  "15953_v1",
   "15955_v2",
   "15959_v1",
   "15962_v2",
@@ -1057,6 +1058,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 3 R, 74 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://doi.org/10.5281/zenodo.20301932 (could not be listed: unfound).\n-  11 code files (ecospace_eval_3c_QU39_seasonal_check.py, ecospace_evaluation_master_pipeline.py, audit2.py, c09_vs_satellite.py, deseason.py, eupadult.py, fair_controls_check.py, sampling_summary_table.py, station_effects.py, towlevel.py, check_light_plot.py) had no comments.\n-  Libraries/imports were loaded in multiple places in ecosim_eval_2_seasonal_phyto.py, ecospace_eval_2a_mcewan_phyto_seas.py, ecospace_eval_2b_nemcek_phyto_match.py, ecospace_eval_2c_nemcek_vs_ecospace.py, ecospace_eval_3_QU39_match.py, ecospace_eval_3b_QU39_vs_ecospace.py, ecospace_eval_4a_bloomt_CSoG.py, ecospace_eval_4d_bloom_snapshot_maps.py, ecospace_eval_5_zoop_eval.py, ecospace_eval_5d_zoop_sampling_diagnostics.py, ecospace_eval_6b_nutrients.py, helpers_cartopy.py, explore_zoop.py, 1b_NEMO_dailyNEMO_to3dayASC_vPC.py.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "15953_v1",
+   "title": "The Geography of Speciation Across Andean-Centred Clades",
+   "url": "https://ecoevorxiv.org/repository/view/15953/",
+   "published": "2026-11-06T10:39:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 4 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  setwd() calls were found.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   }
  ]

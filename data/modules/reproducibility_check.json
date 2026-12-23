@@ -7,6 +7,7 @@
   "15895_v1",
   "15942_v1",
   "15951_v1",
+  "15953_v1",
   "15955_v2",
   "15959_v1",
   "15962_v2",
@@ -6360,6 +6361,37 @@
     }
    ],
    "scripts": 77
+  },
+  {
+   "id": "15953_v1",
+   "title": "The Geography of Speciation Across Andean-Centred Clades",
+   "url": "https://ecoevorxiv.org/repository/view/15953/",
+   "published": "2026-11-06T10:39:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "01_candidate_genera_data_downloading_and_cleansing.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(ellipsenm) : there is no package called ‘ellipsenm’",
+     "missing_files": "rawspecieslist.csv"
+    },
+    {
+     "file": "02_M_construction.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(rgeos) : there is no package called ‘rgeos’",
+     "missing_files": null
+    },
+    {
+     "file": "03_potential_distribution_models.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(kuenm) : there is no package called ‘kuenm’",
+     "missing_files": "maxentresults.csv"
+    }
+   ],
+   "scripts": 4
   }
  ]
 }
