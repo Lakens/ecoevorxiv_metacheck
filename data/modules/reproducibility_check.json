@@ -9,6 +9,7 @@
   "15895_v1",
   "15907_v1",
   "15913_v1",
+  "15920_v1",
   "15934_v1",
   "15936_v1",
   "15937_v1",
@@ -6593,6 +6594,72 @@
     }
    ],
    "scripts": 7
+  },
+  {
+   "id": "15920_v1",
+   "title": "Cave spider trophic dynamics, network structure and competition: cave zone, taxonomy and bat presence drive hypogean interactions",
+   "url": "https://ecoevorxiv.org/repository/view/15920/",
+   "published": "2026-11-03T08:27:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "Network analysis.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "7_DADA2_track_reads.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(seqinr) : there is no package called ‘seqinr’",
+     "missing_files": null
+    },
+    {
+     "file": "9_BLAST_processing_stricterthresholds.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "plate1_asv_blastout.txt"
+    },
+    {
+     "file": "5_DADA2_filter_trim.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(seqinr) : there is no package called ‘seqinr’",
+     "missing_files": null
+    },
+    {
+     "file": "8_BLAST_assign_tax.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(seqinr) : there is no package called ‘seqinr’",
+     "missing_files": null
+    },
+    {
+     "file": "6_DADA2_data_quality2.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(seqinr) : there is no package called ‘seqinr’",
+     "missing_files": null
+    },
+    {
+     "file": "4_DADA2_visualise_F+Rreads.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(seqinr) : there is no package called ‘seqinr’",
+     "missing_files": null
+    },
+    {
+     "file": "9_Plate_processing_and_merging.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": "plate2_dada2_output_stricterthresholds.rds, plate3_dada2_output_stricterthresholds.rds"
+    }
+   ],
+   "scripts": 8
   }
  ]
 }

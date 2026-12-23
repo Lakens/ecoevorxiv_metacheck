@@ -9,6 +9,7 @@
   "15895_v1",
   "15907_v1",
   "15913_v1",
+  "15920_v1",
   "15934_v1",
   "15936_v1",
   "15937_v1",
@@ -36634,6 +36635,23 @@
      "column": "wcvp_name",
      "label": "Mixed encoding",
      "detail": "8 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    }
+   ]
+  },
+  {
+   "id": "15920_v1",
+   "title": "Cave spider trophic dynamics, network structure and competition: cave zone, taxonomy and bat presence drive hypogean interactions",
+   "url": "https://ecoevorxiv.org/repository/view/15920/",
+   "published": "2026-11-03T08:27:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 29 files: 19 data, 10 code.\n-  We found 11 tabular data files and extracted 223 columns from 8 of them.\n-  We grouped the files into 1 study group (ex1).\n-  3 files read as a table but are not a usable rectangular dataset (2_Pattern.txt: 100% of columns are free text, not variables; 1_Pattern.txt: 100% of columns are free text, not variables; 3_Pattern.txt: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: 2_Pattern.txt, 1_Pattern.txt, 3_Pattern.txt. We ran automated data-quality checks on 223 columns; 1 column has at least one potential issue (1 column with inconsistent category casing).",
+   "findings": [
+    {
+     "file": "All_plates_sampletypes.csv",
+     "column": "Sample",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Blank/BLANK; Blank_rep1/BLANK_rep1; BLANK_rep4/Blank_rep4; BLANK_rep5/Blank_rep5"
     }
    ]
   }

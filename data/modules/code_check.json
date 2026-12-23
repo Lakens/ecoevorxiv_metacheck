@@ -9,6 +9,7 @@
   "15895_v1",
   "15907_v1",
   "15913_v1",
+  "15920_v1",
   "15934_v1",
   "15936_v1",
   "15937_v1",
@@ -1118,6 +1119,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 7 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  1 code file (build_figures.py) had no comments.\n-  Libraries/imports were loaded in multiple places in verify_manuscript.py.\n-  A list of Python packages was found (requirements.txt, requirements.txt).",
+   "findings": []
+  },
+  {
+   "id": "15920_v1",
+   "title": "Cave spider trophic dynamics, network structure and competition: cave zone, taxonomy and bat presence drive hypogean interactions",
+   "url": "https://ecoevorxiv.org/repository/view/15920/",
+   "published": "2026-11-03T08:27:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 8 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  setwd() calls were found.\n-  Libraries/imports were loaded in multiple places in Network analysis.R.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   }
  ]
