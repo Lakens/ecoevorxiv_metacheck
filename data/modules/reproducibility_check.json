@@ -8,6 +8,7 @@
   "15554_v2",
   "15678_v1",
   "15855_v2",
+  "15869_v1",
   "15871_v1",
   "15883_v1",
   "15892_v1",
@@ -6823,6 +6824,121 @@
     }
    ],
    "scripts": 24
+  },
+  {
+   "id": "15869_v1",
+   "title": "Pedigree metrics: What are they good for?",
+   "url": "https://ecoevorxiv.org/repository/view/15869/",
+   "published": "2026-10-30T18:00:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "02_pedigree_stats.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_64a660fdf9ac'",
+     "missing_files": null
+    },
+    {
+     "file": "03_phenotyped.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_64a660fdf9ac'",
+     "missing_files": null
+    },
+    {
+     "file": "04_grms.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_64a660fdf9ac'",
+     "missing_files": null
+    },
+    {
+     "file": "Figure_MDE.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_64a660fdf9ac'",
+     "missing_files": null
+    },
+    {
+     "file": "Figure_bias.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_64a660fdf9ac'",
+     "missing_files": null
+    },
+    {
+     "file": "Figure_correlations.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_64a660fdf9ac'",
+     "missing_files": null
+    },
+    {
+     "file": "Figure_grms.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_64a660fdf9ac'",
+     "missing_files": null
+    },
+    {
+     "file": "Figure_h2se.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_64a660fdf9ac'",
+     "missing_files": null
+    },
+    {
+     "file": "Figure_metrics.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_64a660fdf9ac'",
+     "missing_files": null
+    },
+    {
+     "file": "Figure_missing.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_64a660fdf9ac'",
+     "missing_files": null
+    },
+    {
+     "file": "Figure_precision.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_64a660fdf9ac'",
+     "missing_files": null
+    },
+    {
+     "file": "SM_VG.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_64a660fdf9ac'",
+     "missing_files": null
+    },
+    {
+     "file": "SM_grms.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_64a660fdf9ac'",
+     "missing_files": null
+    },
+    {
+     "file": "SM_h2.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_64a660fdf9ac'",
+     "missing_files": null
+    },
+    {
+     "file": "SM_taxa.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_64a660fdf9ac'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 17
   }
  ]
 }

@@ -8,6 +8,7 @@
   "15554_v2",
   "15678_v1",
   "15855_v2",
+  "15869_v1",
   "15871_v1",
   "15883_v1",
   "15892_v1",
@@ -36771,6 +36772,203 @@
      "column": "Sample",
      "label": "Case issues",
      "detail": "Categories differing only by case: Blank/BLANK; Blank_rep1/BLANK_rep1; BLANK_rep4/Blank_rep4; BLANK_rep5/Blank_rep5"
+    }
+   ]
+  },
+  {
+   "id": "15869_v1",
+   "title": "Pedigree metrics: What are they good for?",
+   "url": "https://ecoevorxiv.org/repository/view/15869/",
+   "published": "2026-10-30T18:00:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 120 files: 82 data, 17 code, 21 documentation.\n-  We found 82 tabular data files and extracted 2493 columns from 53 of them.\n-  12 data files were not read. They belong to a group of many data files of the same kind and similar size in one folder; we read 3 of each group, and as these had the same columns, we took the others to have the same.\n-  We grouped the files into 2 study groups (ex1, ex2), plus 4 collection-level files (README/ro-crate metadata).\n-  7 R workspace files (`.RData`/`.rda`/`.rds`) contain no reusable tabular data — only fitted models or saved session objects. Such files need R (and the exact packages used) to open and are not machine-readable. Share the underlying data as CSV (or a documented `.sav`/`.dta`) with a codebook so it can be reused without R: grm_dragon_dat.Rdata, grm_koala_dat.Rdata, grm_roe_dat.Rdata, grm_soays_dat.Rdata, grm_stickleback_dat.Rdata, grm_td_dat.Rdata, ped_h2_se_simple.Rdata.\n-  10 files read as a table but are not a usable rectangular dataset (dragon_GRM_2020.txt: 100% of columns are free text, not variables; koala_GRM_2021.txt: 100% of columns are free text, not variables; 11.csv: 67% of columns are free text and 67% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset; 132.txt: 100% of columns are free text, not variables; 136.txt: 100% of columns are free text, not variables; 35.txt: 100% of columns are free text, not variables; 66a.txt: 100% of columns are free text, not variables; 66b.txt: 100% of columns are free text, not variables; D07.txt: 67% of columns are free text and 67% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset; D20.csv: 67% of columns are free text and 67% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: dragon_GRM_2020.txt, koala_GRM_2021.txt, 11.csv, 132.txt, 136.txt, 35.txt, 66a.txt, 66b.txt, D07.txt, D20.csv. We ran automated data-quality checks on 2493 columns; 22 columns have at least one potential issue (8 columns whose name contains file-illegal characters or is excessively long; 5 columns with inconsistent category casing; 5 columns with leading/trailing whitespace; 4 columns with numeric values stored as text; 1 column of free text that may contain personal detail). We detected demographic columns for Age, Gender. 8 R files hold an R object, not a table, so metacheck read a table it found inside them; share the data as CSV: grm_dat_compare.Rdata, ped_h2_se.Rdata, ped_mbias.Rdata, ped_mde.Rdata, ped_missing.Rdata, ped_sims.Rdata, ped_sims_high.Rdata, ped_sims_low.Rdata.",
+   "findings": [
+    {
+     "file": "D12.txt",
+     "column": "id",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"99Z3589\""
+    },
+    {
+     "file": "D12.txt",
+     "column": "sire",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"99Z3589\""
+    },
+    {
+     "file": "D39.csv",
+     "column": "id",
+     "label": "Numeric as text",
+     "detail": "Column is 84% numeric but 427 values cannot be parsed: \"f0011\", \"f0014\", \"f0015\", \"f0017\", \"f0023\", \"f0024\", \"f0025\", \"f0026\", \"f0027\", \"f0028\""
+    },
+    {
+     "file": "D39.csv",
+     "column": "dam",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 60 values cannot be parsed: \"f958\", \"f9562\", \"f9571\", \"f9568\", \"f9580\", \"f9574\", \"f9581\", \"f9564\", \"f952\", \"f9663\""
+    },
+    {
+     "file": "studies_results.csv",
+     "column": "Metrics reported?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "studies_results.csv",
+     "column": "Is pedigree error mentioned?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "studies_results.csv",
+     "column": "Is pruning mentioned?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "studies_results.csv",
+     "column": "Are pre-analysis simulations mentioned?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "studies_results.csv",
+     "column": "Pedigree provided?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "studies_results.csv",
+     "column": "A or invA matrix provided?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "studies_results.csv",
+     "column": "Link to A/invA",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "studies_results.csv",
+     "column": "Notes",
+     "label": "Whitespace",
+     "detail": "4 values with leading/trailing whitespace: \"They mention \"\"Power to detect biases was slightly higher for the VE population, likely reflecting the better pedigree (more relatedness links) compared to the HV pedigree\"\". But I did not find the actual numbers. There is a power analysis but a posterior…"
+    },
+    {
+     "file": "studies_results.csv",
+     "column": "Notes",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 111 characters, 96% distinct, 29% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "to_extract.csv",
+     "column": "reference",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"de la Hera, I. et al. (2013) ‘Feather mass and winter moult extent are heritable but not associated with fitness-related traits in a long-distance migratory bird’, Evolutionary \""
+    },
+    {
+     "file": "to_extract.csv",
+     "column": "taxonomic.class",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"bird \""
+    },
+    {
+     "file": "to_extract.csv",
+     "column": "population",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Lake Kvismaren \""
+    },
+    {
+     "file": "young_postma_2023_data.csv",
+     "column": "reference",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"de la Hera, I. et al. (2013) ‘Feather mass and winter moult extent are heritable but not associated with fitness-related traits in a long-distance migratory bird’, Evolutionary \""
+    },
+    {
+     "file": "young_postma_2023_data.csv",
+     "column": "method",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: parent-offspring regression/Parent-offspring regression; mother-offspring regression/Mother-offspring regression"
+    },
+    {
+     "file": "young_postma_2023_data.csv",
+     "column": "life.stage",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: adults/Adults; all/All; nestlings/Nestlings; juvenile/Juvenile"
+    },
+    {
+     "file": "young_postma_2023_data.csv",
+     "column": "trait",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: lifetime reproductive success/Lifetime reproductive success; Body Mass/body mass/Body mass; annual reproductive success/Annual Reproductive success; clutch size/Clutch size; weight/Weight; bill length/Bill length/Bill Length; wing length/Wing length; bill width/Bi…"
+    },
+    {
+     "file": "young_postma_2023_data.csv",
+     "column": "trait.2",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: head length/Head length"
+    },
+    {
+     "file": "young_postma_2023_data.csv",
+     "column": "SE.calculated",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: provided/Provided; 95% Credible intervals/95% credible intervals"
+    },
+    {
+     "file": "young_postma_2023_data.csv",
+     "column": "significant.p<=0.05",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"<\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "grm_dat_compare.Rdata",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R workspace. metacheck read the table at `se_h2_comp`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "ped_h2_se.Rdata",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R workspace. metacheck read the table at `all_sv`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "ped_mbias.Rdata",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R workspace. metacheck read the table at `all_mbias_sims`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "ped_mde.Rdata",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R workspace. metacheck read the table at `all_mde`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "ped_missing.Rdata",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R workspace. metacheck read the table at `peds$74.csv` (one of 55 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "ped_sims.Rdata",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R workspace. metacheck read the table at `all_sim`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "ped_sims_high.Rdata",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R workspace. metacheck read the table at `all_sim_high`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "ped_sims_low.Rdata",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R workspace. metacheck read the table at `all_sim_low`; nothing else in the file was checked. Share the data in an open format such as CSV."
     }
    ]
   }

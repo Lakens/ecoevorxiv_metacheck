@@ -8,6 +8,7 @@
   "15554_v2",
   "15678_v1",
   "15855_v2",
+  "15869_v1",
   "15871_v1",
   "15883_v1",
   "15892_v1",
@@ -1173,6 +1174,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 24 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in parse_pdf.py, generate_harbor_tasks.py.\n-  A list of Python packages was found (pyproject.toml, uv.lock).",
+   "findings": []
+  },
+  {
+   "id": "15869_v1",
+   "title": "Pedigree metrics: What are they good for?",
+   "url": "https://ecoevorxiv.org/repository/view/15869/",
+   "published": "2026-10-30T18:00:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 17 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  2 code files (01_young_postma.R, Figure_h2se.R) had no comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   }
  ]
