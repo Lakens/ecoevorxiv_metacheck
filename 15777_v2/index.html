@@ -1,0 +1,1921 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Not All Shrubs are Equal: The Outsized
+Ecological Consequences of Ericaceous Shrub Encroachment on Communities
+and Ecosystem Processes</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: Not All Shrubs are Equal: The Outsized Ecological Consequences of Ericaceous Shrub Encroachment on Communities and Ecosystem Processes">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/psyarxiv_metacheck/15777_v2/">
+<meta property="og:image" content="https://lakens.github.io/psyarxiv_metacheck/15777_v2/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: Not All Shrubs are Equal: The Outsized Ecological Consequences of Ericaceous Shrub Encroachment on Communities and Ecosystem Processes">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Not All Shrubs are Equal: The Outsized Ecological Consequences of
+Ericaceous Shrub Encroachment on Communities and Ecosystem Processes
+</p>
+<p class="meta">
+2026-12-25 · Metacheck 0.6.1.32
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to fix</span></span><span class="count improve zero"><b>0</b><span>to check</span></span><span class="count decide zero"><b>0</b><span>to decide by
+hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>17</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="na">Not applicable <span class="n">(17)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Scale Check</p>
+</div>
+<div class="d">
+<p>We found no columns in the shared data that could be the items of a
+scale.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-17">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found no method part, no sample description and no
+statistical results, and at most one sign that the authors collected
+data), so we do not expect an ethics statement.</p>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 64 of 69 references; 5 had no DOI. No references with
+comments in PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 64 of 69 references; 5 had no DOI. No citations to
+articles in the RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-17">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 64 of 69 references; 5 had no DOI. No citations to
+articles in the FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The module also finds the registration numbers of other study
+registries in the text and links of the article
+(<code>registration_ids()</code>): ClinicalTrials.gov, ISRCTN, the EU
+registers (EudraCT, CTIS), the WHO’s primary clinical trial registries
+(ANZCTR, ChiCTR, DRKS, CTRI, jRCT and UMIN, PACTR, IRCT, the Netherlands
+Trial Register, ReBEC, CRiS, TCTR and others), PROSPERO and INPLASY, the
+AEA RCT Registry, EGAP, RIDIE, PreclinicalTrials.eu and the Animal Study
+Registry. These are named in the report with a link to the record where
+one can be made, and returned as <code>registrations</code>; they are
+not counted in <code>preregistration</code>. The summary table gives
+their number (<code>registrations_other</code>) and the numbers
+themselves (<code>registration_ids</code>). The study’s own
+registrations on ClinicalTrials.gov (<code>ctgov_info()</code>, up to
+100 in one request), ISRCTN (<code>isrctn_info()</code>, up to 40 in one
+request), DRKS (<code>drks_info()</code>, one request every 10 seconds),
+the EU Clinical Trials Register (<code>euctr_info()</code>, up to 5 in
+one request), CTIS (<code>ctis_info()</code>, one request each), the AEA
+RCT Registry (<code>aea_info()</code>, one request each),
+PreclinicalTrials.eu (<code>pcte_info()</code>, all in one request), the
+Animal Study Registry (<code>asr_info()</code>, its DataCite metadata),
+INPLASY (<code>inplasy_info()</code>, the protocol’s PDF) , PROSPERO
+(<code>prospero_info()</code>, one request each) and, from a snapshot of
+the WHO ICTRP when there is one (<code>ictrp_info()</code>, no
+requests), the other registries of the WHO network (ANZCTR, ChiCTR,
+CRiS, CTRI, jRCT and UMIN, IRCT, PACTR, the Dutch register and others)
+are read. For ClinicalTrials.gov the report gives when each was
+registered and the study started, the sample size and the primary
+outcomes; ClinicalTrials.gov gives the current version of a
+registration, which may have been changed since the study started. For
+ISRCTN, which keeps the earlier text of a changed item, it gives when
+the trial was registered and recruitment started, which items have
+changed, and the primary outcomes as registered. For PROSPERO, which
+keeps every version, it gives when the review was registered and
+started, how far the review was when it was registered, which items have
+changed since, and the main outcomes as registered. They are returned as
+<code>registration_info</code>, and <code>registered_after_start</code>
+in the summary table counts those registered after the study started
+(for a review on PROSPERO: after data extraction had started), which
+makes the check yellow. The content of the other registries is not read
+yet.</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>In the table, <code>sample_size_text</code> is the answer about the
+sample size as it was written, and <code>sample_size</code> the sample
+size as a whole number only when the whole answer is one (“120”,
+“1,200”; not “14 people”), as the other registries give it.</p>
+<p>If you want to extend the package to be able to download information
+from other registries, reach out to the Metacheck development team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module checks the p-values in the running text of the manuscript
+and in the cells of its tables: a p-value written out in a cell, and the
+values in a column whose heading names a p-value. Tables for which no
+caption was found are skipped. The notes below a table are read as well;
+the module tries to leave them out (see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module checks the p-values in the running text of the manuscript
+and in the cells of its tables: a p-value written out in a cell, and the
+values in a column whose heading names a p-value. Tables for which no
+caption was found are skipped.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module’s language model steps (file types, column concepts and
+measurement levels, study groups) are blocked for now, whatever
+<code>llm_use()</code> or the <code>llm</code> argument says: they do
+not add enough to run them currently (#893), so everything described
+below as done with <code>llm_use(TRUE)</code> is done by the rules
+alone.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>The language model steps that FIND scales (the instruments the paper
+names, matching groups of columns to them, and scales the model makes up
+from the columns) are blocked for now, whatever <code>llm_use()</code>
+or the <code>llm</code> argument says: measured on 2026-12-13, the model
+found scales no better than the rules. Naming the scales the rules found
+still uses the model, with <code>llm_use(TRUE)</code>,
+<code>llm = TRUE</code> or <code>llm_scale_names = TRUE</code>.</p>
+<p><strong>Finding and naming scales: what works.</strong> What authors
+can do so that the scales in their data are found and named
+(<code>extract_scales = TRUE</code>), with how often each worked on
+1,361 scales labelled by hand in 303 shared data files (measured
+2026-12-13 with <code>scale_method = &quot;rule&quot;</code> and no LLM; the
+selection rule’s weights were fitted on these files, so the rates are
+somewhat optimistic; scienceverse-database,
+work/scale_eval/35_best_practices.R):</p>
+<ul>
+<li>Name the item columns of a scale with one shared start and the item
+number (<code>DASS_1</code> to <code>DASS_21</code>, <code>pi1</code> to
+<code>pi7</code>). Such scales were found 84% of the time, other scales
+43%.</li>
+<li>Give the wording of each item: as variable labels in the data file
+(SPSS .sav, Stata .dta, jamovi .omv, JASP .jasp), in a codebook, or in
+the Qualtrics .qsf file. With numbered columns, 94% of the scales were
+found, against 78% without the wording.</li>
+<li>Define the instrument in the paper with its abbreviation (“the
+Depression Anxiety Stress Scales (DASS-21)”), and begin the item columns
+with that same abbreviation. Only then does metacheck name a scale
+without an LLM: 81% of such scales with numbered columns were found and
+named correctly, 25% of those without numbered columns (16 scales), and
+1% or less of the scales the paper gives no abbreviation for. With the
+item wording as well, 10 of 10 scales (in 4 data files) were found and
+named, too few to promise it.</li>
+<li>A subscale’s columns can add its name after the abbreviation
+(<code>DASS_Stress_1</code>): an English word there is added to the
+scale’s name (“Depression Anxiety Stress Scales: Stress”). Not measured
+yet.</li>
+<li>Without the paper’s abbreviation, a scale is named, with low
+confidence, by the English words its column names begin with
+(<code>National_Identification_1</code>: “National Identification”); 9%
+of all scales were found and named correctly that way.</li>
+</ul>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Scale Check works
+</summary>
+<div class="fold">
+<p>This module reports the scales in the shared data: the sets of
+columns that are the items of one questionnaire. It lists the scales it
+recognised, and the columns that could be a scale but that it could not
+recognise as one, with what the authors can do so that they are
+recognised. When the data files hold columns but no scale and no
+experimental task was found, it gives general advice on how to make
+scales and tasks findable. It says nothing when there are no data
+files.</p>
+<p>The scales are found by <code>codebook_check</code> (its
+<code>extract_scales = TRUE</code>), from the columns and files of
+<code>data_check</code>: the names of the columns, their answers, the
+labels of a codebook, the authors’ scripts and stored scores propose
+sets of columns, and a selection rule keeps the likely scales (see
+<code>codebook_check</code> for what makes a scale easy to find and
+name). When <code>codebook_check</code> ran with
+<code>extract_scales = TRUE</code> before this module in the same run
+(<code>report()</code>, <code>report_module_run()</code>), its results
+are used and nothing is read again; give it
+<code>scale_report = FALSE</code> there, so that the scales are reported
+once, by this module. Otherwise this module runs
+<code>codebook_check</code> itself, which reads the data again.</p>
+<p>The result is “na” when no set of columns could be a scale (“info”,
+with the general advice, when the data files hold columns and
+<code>codebook_check</code> also saw no file with the columns of an
+experimental task), green when every scale found was matched with high
+confidence to a named instrument and no file has rating columns left
+over, and yellow when something could be a scale but was not recognised
+as one: a set of columns without a name or with a name of medium or low
+confidence, a set named after what the paper says it measures and not
+after an instrument (scale_source “topic”), a score without its items,
+or a file with five or more rating columns that are in no scale.</p>
+<p>Returns the scales as <code>scales_osd</code> (OpenScales records,
+OSD 1.1.0), which [repo_file_metadata()] writes into the RO-Crate,
+<code>table</code> (one row per scale), <code>scale_unassigned</code>
+(per data file, the rating columns in no scale) and
+<code>scale_groups_dropped</code> (sets of columns proposed and
+rejected).</p>
+<p>Under the scales, the module reports the experimental tasks that
+<code>codebook_check</code> found in the trial-level data files (its
+<code>extract_tasks</code>): the name of each task and where it comes
+from, its files, its response-time and accuracy columns and its phases,
+and feedback on the names of the files: files that do not say which task
+they hold, files of one folder that only their names keep apart
+(possibly one task), files with the same trials as another (raw and
+processed versions), and files in which only a column tells tasks or
+experiments apart. The first two make the result yellow. No numbers of
+participants or trials are given, as a report does not download every
+file of a task. The tasks are returned as <code>tasks</code> (one row
+per task) and <code>task_feedback</code> (one row per finding).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-scale-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+scale_check module have unknown error rates. Carefully evaluate the
+output of this module.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>metacheck looks for a newer FLoRA once a day (see
+<code>FLoRA()</code>), and <code>FLoRA_update()</code> looks at once.
+For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Shrubs are functionally important and found across various ecosystems. Over the past few decades, shrubs have been expanding their ranges and encroaching within grassland, temperate, boreal, and tundra ecosystems. Because of this range expansion and their functional importance, shrubs are altering abiotic factors, biotic interactions, and ecosystem processes. However, shrubs of the Ericaceae family are functionally distinct and their traits have outsized effects on ecosystems. Over the past few decades, several reviews have detailed the expansion of shrubs and their impacts on communities and ecosystem processes, but shrub species have been pooled, which has masked the unique functionality of, specifically, ericaceous shrubs. In this review we aim to (1) synthesize the existing literature on the effects of ericaceous shrub encroachment on abiotic factors, plant and soil microbial communities, and ecosystem processes, (2) argue that the distinct traits, and thus functionality of ericaceous shrubs is stronger than what the pooled literature currently reflects, and (3) identify key literature gaps that should be addressed in future research. This review highlights that considering species identity (e.g., ericaceous or non-ericaceous) in future shrub encroachment studies and reviews is key for fully understanding the degree to which these species are affecting ecosystems.</p>
+<h3>1. Introduction</h3>
+<p>Shrubs cover approximately 12% of the global land surface and are functionally important across ecosystems (Gong et al. 2013). Over the past few decades, ecologists have been interested in how shrub distributions have changed, and several studies found increases in shrubs, especially in grassland ecosystems (D&#x27;Odorico, Okin, &amp; Bestelmeyer, 2011 , Eldridge et al. 2011). This increase in shrubs is known as encroachment and includes increases of density, cover, and biomass of shrubby plants (Van Auken, 2009). A recent synthesis (Wu et al. 2024) found that 84% of shrubland sites show evidence of encroachment via increased shrub cover, recruitment, or upslope migration. Warming temperatures, phenological shifts, and overgrazing all contribute to shrub encroachment (Naito &amp; Cairns, 2011 , Wu et al. 2024). This encroachment can impact abiotic conditions, plant community structure, and ecosystem processes. The functional impacts of shrubs on ecosystems generally depend on two factors, (1) the environment in which they occur and (2) their specific functional traits.</p>
+<p>The first factor, environment, can affect ecosystems by facilitative or competitive interactions.</p>
+<p>Under the stress-gradient hypothesis (Bertness &amp; Callaway 1994), facilitative interactions dominate under stressful abiotic conditions and allow shrubs to buffer their neighbors. However, those facilitative interactions shift to be more competitive in benign abiotic conditions (Grime 1977). For instance, in arid ecosystems, shrubs often act as &#x27;nurse plants&#x27; that facilitate the growth of neighboring species by providing shade (Wilcox et al. 2003), increasing soil moisture via rainfall interception and hydraulic redistribution (Reynolds et al. 1999 , Ryel, 2004), and creating fertile &quot;hotspots&quot; in otherwise nutrient-poor landscapes (Reynolds et al. 1999). These hotspots (&quot;resource islands&quot;) often increase microbial activity and herbaceous plant productivity (Reynolds et al. 1999). In these arid ecosystems, the facilitation is strong enough that shrub encroachment increases vascular plant diversity and soil fertility across the landscape, reversing desertification in semi-arid Mediterranean grasslands rather than driving it (Maestre et al. 2009).</p>
+<p>Given that a shrub&#x27;s net effect on its neighbor shifts with environmental stress, the ecological importance of shrubs established in arid ecosystems cannot be assumed to transfer to the cooler, wetter, or more fertile ecosystems. For example, increasing shrub abundance in the Alaskan arctic has strong seasonal effects on abiotic factors (Sturm, Racine &amp; Tape, 2001). During the summer months, energy partitioning is altered due to increases of shrub biomass (Lafleur &amp; Humphreys, 2018 , Mekonnen et al. 2021) and during the winter, snowpack distribution is impacted via the interception of snow by shrub structure (see section 3.4) (Sturm et al. 2001 , Vowles &amp; Björk, 2019).</p>
+<p>The second factor that determines the effects of shrubs on ecosystems are their functional traits.</p>
+<p>The ecosystem-level impacts of shrub encroachment can be misrepresented when we assume that shrub traits are uniform across species. While shrubs share similar growth forms, their traits vary widely (e.g., evergreen vs deciduous) from species to species, leading to variation in how plant, microbial, and ecosystem structure and function respond to their encroachment. Given that shrubs shape their environment through changes in abiotic factors and biotic interactions, the functional identity of the encroaching shrub species matters, because functional traits impact ecosystem processes (Chapin et al. 1997 , Ackerly et al. 2000). In particular, shrubs in the Ericaceae family are ecologically important but differ widely in their traits from other shrubs, so pooling them when determining the impact of shrubs on communities and ecosystems obscures their distinct effects. Ericaceous shrubs live in arctic, temperate, and boreal ecosystems and possess distinct, somewhat unusual, functional traits. Most ericaceous species are found in acidic, moisture-limited, nutrient-poor soils (Stevens et al. 2004). The facilitative-competitive gradient is based on environment, but traits can also determine where a species sits on this gradient. Rather than facilitating neighbors as arid nurse shrubs do, ericaceous shrubs modify soils in ways that suppress plants and microbes, making them a species that sits at the competitive, soil-engineering end of this gradient. Notably, species in the Ericaceae family form specialized symbiotic relationships with the ericoid mycorrhizal fungi, which aid in the uptake of organic and inorganic nutrients and are essential for survival in these low-resource environments (Stevens et al. 2004). Ericaceous shrubs also produce plant secondary metabolites and release organic acids into the soil that suppress neighboring species and create acidic soil conditions (Ward et al. 2021 , Kinnebrew et al. 2022). Critically, these traits that create acidic soil conditions do not act in isolation. Tannin-rich litter slows nitrogen cycling and shifts soils toward organic nitrogen pathways, which favors the ericoid mycorrhizal fungi that can access those complex organic pools. Subsequently, allelopathic compounds and soil acidification suppress competitors and select for microbial communities adapted to acidic, nutrient-poor conditions. The combination of these traits allows ericaceous shrubs to progressively modify soils in ways that sustain their own persistence and dominance. It is this integrated feedback, rather than any single trait, that makes ericaceous encroachment effects on plant communities, soil microbes, and ecosystem processes greater and more variable than the pooled shrub literature has reported.</p>
+<p>Despite a growing body of research focusing on shrubs and their encroachment, we lack an understanding of the unique role of ericaceous shrubs as encroachers. Even though their traits have outsized and variable effects on the environment, it can be difficult to separate how ericaceous shrubs influence overall shrub responses because existing publications do not distinguish between different encroaching species. For example, a review by Eldridge et al. (2011) reported a marginal, non-significant decline in vascular plant richness with shrub encroachment in general, while studies that focus on ericaceous shrubs find significant declines in plant diversity (Koch et al. 2015 , Kinnebrew et al. 2020) unlike the reported effect of arid shrubs on plant diversity. Additionally, Eldridge at al. (2011) reported no change in available soil nitrogen, yet studies focused on ericaceous encroachment consistently find significant impacts on nitrogen (N) availability (Osburn et al. 2018 , Laorden-Camacho et al. 2025). This variability in effects on diversity and soil N suggests that environmental characteristics and shrub identity control the magnitude, and possibly the direction, of ecosystem responses.</p>
+<p>Here, we synthesize the current literature on the effects of ericaceous shrub encroachment on abiotic factors, plant and soil microbial communities, and ecosystem processes. Further, we discuss the interactions between global change and ericaceous shrub encroachment, and suggest that research on shrub encroachment in general has underestimated the impact of ericaceous shrubs. We argue that the combination of the unique traits of ericaceous shrubs produces encroachment effects that are larger, more directional, and more self-reinforcing than described in the pooled shrub-encroachment literature, and we identify key gaps that future research should address.</p>
+<h3>2. What makes ericaceous shrubs functionally distinctive?</h3>
+<p>Ericaceous shrubs share a set of tightly linked functional traits that explain why they are so ecologically influential and why their encroachment often has large, even outsized, effects on ecosystem processes (see section 5). The Ericaceae family includes more than 4,000 species distributed across nearly every continent, but most are found in similarly acidic, infertile, and often moisture-limited soils where few other plants thrive (Stevens et al. 2004). Across alpine heathlands, boreal forest understories, peatlands, and montane shrublands, species such as Calluna vulgaris, Vaccinium myrtillus, Empetrum nigrum, and Rhododendron maximum are encroaching. While these shrubs occur in very different ecosystems, they share several core traits that, together, make their encroachment different from that of other shrubs.</p>
+<p>One important trait of ericaceous shrubs is their ability to slow decomposition and nutrient cycling by producing recalcitrant litter. Generally, ericaceous shrubs have leaves that are thick, waxy, and full of condensed tannins that make up a substantial amount of leaf dry mass (Martău et al. 2023). These tannins bind strongly to proteins and other organic compounds, immobilizing N and reducing mineralization (Kraus et al. 2003; Hättenschwiler &amp; Vitousek 2000). As tannin-rich litter accumulates, ecosystems shift from being dominated by mineral nitrogen cycling toward dissolved organic nitrogen pathways (Northup et al. 1995). At the same time, ericaceous ecosystems accumulate large pools of slowly decomposing organic matter, including melanized fungal necromass and fungal complexes that persist for long periods in the soil (Adamczyk et al. 2019 , Ward et al. 2021). Furthermore, blueberry (Vaccinium myrtillus), huckleberry (V. membranaceum), and cranberry (V. sect. Oxycoccus), all members of the Vaccinium genus, produce fruit containing a diverse suite of phenolic compounds including anthocyanins, flavonols, and phenolic acids (Martău et al. 2023). Fruitfall is a documented pathway of nutrient input in many ecosystems (Sharma &amp; Sharma, 2004), these phenolic-rich fruits may contribute to slower nutrient turnover in ericaceous soils, though to our knowledge this pathway has not been tested. Over time, these factors contribute to the development of thick organic horizons with slow nutrient turnover.</p>
+<p>Beyond their litter effects, another key trait of ericaceous shrubs is their ability to create acidic and allelopathic soil conditions. Phenolic compounds released from litter can suppress seed germination and root growth of neighboring species (Mallik, 1998 , Mallik, 2003). These effects can persist because the compounds that suppress plant growth and ecosystem processes like decomposition and N mineralization accumulate in the litter layer, which is slow to turnover. Subsequently, organic acids released from the litter decrease soil pH (Grubb et al. 1969 , Mallik 1998) and suppress mineralization (Makarov et al. 2020), thus soil microbial communities shift toward microbes adapted to acidic, nutrient-poor conditions and soil microbial biomass is decreased (Dostos et al. 2022). Together, these effects create plant-soil feedbacks in which ericaceous shrubs progressively modify the environment in ways that allow them to persist, while making it difficult for other microbes and plants to exist in these conditions.</p>
+<p>Lastly, the symbiotic relationship between ericaceous shrubs and ericoid mycorrhizal fungi (ErM) is an important trait. These fungal symbionts colonize fine roots of ericaceous shrubs and provide them with access to forms of organic N that are inaccessible to other plants (Smith and Read, 2008). Unlike other mycorrhizal fungi, ErM retains strong degrading abilities and can produce enzymes that break down proteins, lignin, cellulose, and tannin-protein complexes (Ward et al. 2022). This ability becomes particularly important in soils with litter pools dominated by ericaceous litter because most soil N is locked into complex organic compounds (Fanin et al. 2022). ErM can release tannin-resistant proteases and polyphenol oxidases that break down these complex organic compounds and allow ericaceous shrubs access to the nutrient pool that remains unavailable to neighboring plants (Bending and Read, 1996). Because of this, ericaceous plants do not simply tolerate the nutrient-poor conditions they create, but they take advantage of those conditions because of their associations with ErM.</p>
+<p>Importantly, these mechanisms reinforce each other. Tannin-rich litter slows nitrogen cycling and increases dependence on organic nitrogen pathways. Those conditions increase the competitive advantage of ericoid mycorrhizal fungi, which can access nitrogen from the complex organic compounds in litter. At the same time, allelopathy and soil acidification suppress competing plants and favor microbial communities associated with ericaceous dominance. Together, these interacting feedbacks allow ericaceous shrubs to actively change soil conditions in ways that reinforce their success over time. Understanding this integrated feedback system is essential for understanding why ericaceous shrub expansion can have such strong and long-lasting effects on plant and microbial communities, and ecosystem processes.</p>
+<h3>3. Abiotic effects of ericaceous shrub encroachment</h3>
+<p>&gt;Abiotic effects of ericaceous shrub encroachment</p>
+<h3>3.1 Soil chemistry</h3>
+<p>Ericaceous shrub encroachment alters soil chemistry in a variety of ways. Firstly, they can impact total and available nutrients in the soil. Ericaceous species produce recalcitrant chemically complex litter that decomposes slowly which immobilizes N rather than releasing it. Further, this recalcitrant litter is typically low-quality and has high carbon-to-nitrogen (C:N) ratios. A field study in the southern Appalachians found that increased Rhododendron maximum cover was positively correlated with low-quality litter and humus accumulation, and that total soil N was retained in areas with more R. maximum cover even as available N remained low (Horton et al. 2009). This retention of nitrogen in forms unavailable to most plants is consistent with the ericoid mycorrhizal nutrient economy described in section 2. Makarov et al. (2020) reported that dwarf ericaceous shrubs suppressed nitrification and N-mineralization and increased extractable organic nitrogen Secondly, ericaceous shrubs alter soil pH. Shrubs in general can either decrease or increase soil pH by water movement that redistributes minerals in the soil profile (Liu et al. 2022) or leaching of organic acid inputs from litter, respectively (Wezel et al. 2001). Ericaceous shrubs fall into the latter group and often decrease pH (Grubb et al. 1969 , Mallik, 1998), though the effect is species-specific. In tundra grass meadows of the Khibiny Mountains, soils under ericaceous dwarf shrubs were not uniformly more acidic than soils under grasses, with a significant pH decrease appearing under crowberry (Empetrum hermaphroditum), but not under other ericaceous species (Makarov et al. 2020). Ericaceous shrubs grow in low pH soils and perpetuate those acidic conditions through the release of organic acids (Ward et al. 2021 , Mallik et al. 1998 , Mallik, 2003). The release of organic acids also has an allelopathic, or negative effect through the release of organic compounds, on seed germination. Malik et al. (1998) explored the effects of V. myrtillus and E. nigrum on seedling establishment of coniferous species like Norway spruce (Picea abies), black spruce (Picea mariana), and red pine (Pinus resinosa). They reported decreases in seedling germination and root growth in the presence of the ericaceous shrubs and attributed the inhibitory effects to phenolic compounds in fresh leaves and litter. Allelochemical compounds abundant in ericaceous shrubs can also suppress soil microbial biomass directly, as shown for ericaceous shrubs in Mediterranean ecosystems (Dostos et al. 2022). Additionally, they indirectly inhibit neighboring plant species through their ability to decrease microclimatic factors like soil moisture and light availability.</p>
+<h3>3.2 Light availability</h3>
+<p>Shrub encroachment generally reduces light availability at the ground surface, as dense shrub canopies form thickets that intercept incoming radiation before it reaches shorter plants. Thickets of Sorbaria sorbifolia intercept 93% of incoming light, compared to the 83% of light intercepted by overstory trees (Veselkin et al. 2022). Similarly, a study on the effects of fertilizer on ericaceous shrub cover and the subsequent changes in microclimate found that shrubs in fertilized areas reduced ground-level light by up to 77% compared to shrubs in unfertilized areas (Chong et al. 2012). Shrubs in fertilized areas had denser canopies, thus their effects of light availability were stronger than those in unfertilized areas. These reductions in light often suppress the growth of species growing beneath the shrub canopy, though the effects depend largely on ecosystem type and species identity. For instance, shrubs may cause declines in species adapted to high light environments (Forseth et al. 2001), while promoting the growth of shade-tolerant species (Van Auken &amp; Bush, 1991). In ecosystems with high solar radiation, however, shrubs can moderate solar radiation and act as a nurse plant (Mashizi &amp; Sharafatmandrad, 2019 , van Zonneveld et al. 2012). The degree of light interception depends on shrub stature and canopy density, so effects are likely stronger where taller, denser ericaceous shrubs encroach than where shorter species do.</p>
+<p>In the arctic, the distinction between taller and shorter shrubs is particularly important, as their effect on microclimate scales with their size. Most shorter shrubs in these arctic ecosystems are dwarf ericaceous shrubs that often co-occur with taller, deciduous non-ericaceous shrubs (Kemppinen et al. 2021). Dwarf shrubs are typically evergreen, so they retain their leaves year-round, unlike their deciduous counterparts. This means they may affect microclimate for longer periods until they are covered by snowpack in winter. Shrub functional type (e.g., deciduous or evergreen) affects microclimate. Evergreen dwarf shrubs form dense mats that shade soils and reduce evaporation, creating cooler microhabitats (Kemppinen et al. 2021).</p>
+<h3>3.3 Water availability</h3>
+<p>Ericaceous shrub encroachment can affect soil moisture in various ways across ecosystems. In arid ecosystems, shrub canopies intercept precipitation and promote stemflow, channeling water into the soil directly at the base of the plant (Mashizi &amp; Sharafatmandrad, 2019). Shrub shading effects also buffer soils from direct solar radiation, reducing evaporation and retaining moisture in the upper soil profile. Accumulated shrub litter further increases water retention (Li et al. 2016). A study by Ding et al. (2019) found that soils that were densely encroached by Vaccinium fragile, an ericaceous shrub, in subalpine grasslands of the Guizhou plateau had significantly greater water content at multiple soil depths than grassy areas or mosaic areas co-colonized by grasses and shrubs. Increased moisture retention may be particularly important in tundra ecosystems where low baseline precipitation makes any gain in water availability significant for neighboring plants. In boreal forests, by contrast, areas dominated by Vaccinium and Kalmia species show decreased soil moisture (Parker et al. 2009), underscoring that the effects of ericaceous shrubs on moisture are strongly context-dependent.</p>
+<p>A second mechanism that can produce differential soil-moisture effects is hydraulic redistribution (HR), the passive movement of water by plants from wetter to drier soil regions (Ryel, 2004). This process is well-documented in shrubs of temperate and semi-arid ecosystems (Bogie et al. 2018 , Tan et al. 2024 , Kizito et al. 2012). To our knowledge, no study has explicitly tested HR for increased soil moisture under ericaceous encroachment, although HR is well-documented within the Ericaceae (Farrick &amp; Price, 2009). It is likely that hydraulic re-distribution is an important process for ericaceous shrubs in water-limited areas such as tundra and high-elevation regions, though ericaceous shrubs vary in specific hydraulic conductivity (Musso et al. 2025), which would produce differential effects on soil moisture.</p>
+<p>The same context-dependence seen between ecosystems also appears within them. Ericaceous shrubs can have divergent effects on soil moisture across elevational gradients, further highlighting the role of context (Coates, 1987). At low elevation forests in the Pacific Northwest, understory communities are often dominated by ericaceous shrubs that impose moisture stress on surrounding species by reducing water availability (Coates, 1987). At high elevations, however, soil moisture is higher under shrub cover than in areas colonized by grass (Coates, 1987). These findings are consistent with the stress-gradient hypothesis (Bertness &amp; Callaway 1994). Shrub encroachment produces competitive interactions in low-stress environments but facilitative ones in stressful, water-limited ecosystems (Grime, 1977).</p>
+<h3>3.4 Microclimate</h3>
+<p>The effects of shrub encroachment on temperature are most pronounced in arid and arctic ecosystems, where mature shrubs are the dominant functional type and meaningfully affect microclimate. In the Chihuahuan desert, increased shrub cover buffered nocturnal air temperatures, which were about 2°C higher in shrublands than in adjacent grasslands (He et al. 2010). In the tundra, deciduous shrubs affect microclimate through their effects on albedo. By decreasing surface albedo, they cause more solar radiation to be absorbed, increasing temperatures. Marsh et al. (2010) studied the effects of shrub cover at a shrub-tundra transition zone in Northwestern Canada and found that snow accumulation and energy fluxes during snowmelt differed in shrub-dominated areas compared to adjacent herbaceous tundra, with shrub dominated areas melting faster. One proposed mechanism for faster snowmelt is that shrub branches protruding above the snowpack decrease outgoing shortwave radiation and increase longwave radiation, promoting warming.</p>
+<p>Warming can occur directly or indirectly, depending on whether a shrub is deciduous or evergreen. Evergreens are typically dwarf ericaceous shrubs, which have a comparatively weak influence on snow cover and albedo due to their small stature relative to larger deciduous shrubs (Vowles &amp; Björk, 2019). Thus, dwarf shrubs have limited direct effects on soil and air temperatures in arctic ecosystems. At broader scales, however, evergreen shrubs can affect temperature indirectly. They decrease albedo and thus accelerate soil warming and permafrost thaw, increasing carbon flux to the atmosphere (Chapin et al. 2005). Several studies identify shrub height as a key determinant of the magnitude of climate warming (Bonfils et al. 2012 , Pomeroy et al. 2006). Bonfils et al. (2012) reported that increased cover of shorter shrubs could raise annual temperatures by 0.66°C, while larger shrubs could raise them by 1.84°C. These differences are attributed to time shrubs spend above the snowpack. Taller shrubs remain above snow year-round and so affect albedo continuously, whereas shorter dwarf shrubs are periodically buried.</p>
+<h3>4. Community responses to ericaceous shrub encroachment</h3>
+<p>&gt;Community responses to ericaceous shrub encroachment</p>
+<h3>4.1 Plant Communities</h3>
+<p>Independent of whether shrubs are ericaceous, encroachment generally reduces herbaceous plant cover and alters community composition (Wieczorkowski &amp; Lehmann, 2022). For example, a field study in Northern China found that the importance values of perennial forbs and subshrubs declined significantly in shrub patches relative to grassy areas. Further, perennial rhizome grasses increased, indicating that plant functional groups respond differently to encroachment. Ericaceous shrubs in particular can suppress herbaceous plant diversity and inhibit seedling recruitment and growth through a combination of competitive and allelopathic mechanisms (Hébert et al. 2010 , Kang et al. 2025 , Lafron et al. 2022 , Mallik, 2001). Calluna vulgaris, one of the most well-studied ericaceous shrubs, has been encroaching on the tussock grasslands of Tongariro National Park since 1912. It has spread through these grasslands and competitively displaced native tussock and inter-tussock species (Chapman &amp; Bannister, 1990) and is expected to reduce native plant flowering and increase evenness as the climate warms (Leon-Garcia et al. 2025; Giejsztowt et al. 2020). Similarly, communities dominated by dwarf ericaceous shrubs in subalpine pastures of Switzerland supported fewer species than adjacent open grasslands (Koch et al. 2015). These decreases in herbaceous plant diversity and abundance are consistent with that of the encroachment of non-ericaceous shrubs, which can cause reductions in grasses, leguminous plants, and subshrub species (Gómez-García et al. 2023). These alterations to surrounding plant communities can be the result of multiple factors.</p>
+<p>Several studies investigating the impacts of ericaceous shrubs like Empetrum spp., Vaccinium spp., and Rhododendron spp. on growth and survival of spruce and pine found that seedlings performed worse under ericaceous shrubs (Coates, 1987; Zackrisson et al. 1997). This decline was attributed to possible resource limitation (e.g., light, soil moisture, and nutrient availability) due to competition. Furthermore, another study found that the presence of ericaceous shrubs in boreal forests causes a decline in lichen biomass via light suppression due to thick litter layers produced by shrubs (Fanin et al. 2025).</p>
+<p>Beyond species composition, ericaceous shrub encroachment can reshape the functional trait composition. Grasslands colonized by Rhododendron ferrugineum, Vaccinium myrtillus, Vaccinium uliginosum, and C. vulgaris shifted plant communities toward more conservative trait strategies (Laorden-Camacho et al. 2025). The average functional trait value, known as the community weighted mean (CWM), of leaf dry matter content increases and CWM of tissue phosphorus and nitrogen declines with shrub biomass (Laorden-Camacho et al. 2025). These shifts affect litter quality and decomposability, which can have ecosystem-level impacts. A related study found that ericaceous shrub encroachment shifted herbaceous communities toward more conservative root traits, with declines in specific root length and root tissue density CWMs (Tello-García et al. 2026). This study also documented a decrease in arbuscular mycorrhizal fungi (AMF) and a compensatory increase in ericoid mycorrhiza with shrub cover. Conversely, another study found that the deciduous and ericaceous shrub cover has variable effects on CWMs of grassland communities and those effects are dependent on shrub morphology and herb functional traits (Kang et al. 2025) indicating that trait responses to encroachment are contingent on shrub morphology and the herb traits considered, rather than uniform across systems. CWMs of vegetative traits like adult height, leaf size, and specific leaf area were greater underneath ericaceous shrub cover. However, CWMs of reproductive traits such as seed mass and seed dormancy level are decreased underneath ericaceous shrub cover. Together, these shifts in aboveand belowground traits have implications for litter quality and decomposition, linking community-level changes to broader ecosystem processes.</p>
+<h3>4.2 Soil Fungal Communities</h3>
+<p>The effects of ericoid mycorrhizal shrub encroachment on soil fungal communities are among the most consistently documented in the literature (Marchal et al. 2015 , Grau et al. 2019). Across studies and ecosystem types, ericoid mycorrhizal shrub encroachment shifts fungal communities toward ericoid mycorrhizal dominance and away from ectomycorrhizal fungi. One study examined fungal community responses across two sites with contrasting shrub gradients (Marchal et al. 2015), one discontinuous (4%, 32%, 63%, 90%) and one continuous (23%, 50%, 68%, 74%, 76%). Soil fungal communities of low and high shrub cover were distinct at each site.</p>
+<p>The continuous-gradient site supported greater fungal operational taxonomic unit (OTU) richness and higher relative abundances of endophytic, ericoid mycorrhizal, saprotrophic, and wood saprotrophic fungi. The discontinuous-gradient site supported higher abundance of AM fungi (AMF) and ectomycorrhizal fungi. These differences can reflect variation in shrub cover and functional traits, which can shape soil microbial communities through changes in the quality and quantity of organic inputs (Bonilla et al. 2026). These patterns are broadly consistent with studies of both ericaceous (Grau et al. 2019) and non-ericaceous (Li et al. 2024 , Droma et al. 2023) shrub encroachment. Complementary evidence comes from a post-fire island chronosequence in Northern Sweden, where natural variation in shrub cover across islands serves as a proxy for shrub encroachment over time. Removal of ericoid shrubs was associated with declines in ericoid mycorrhizal fungi and increases in ectomycorrhizal fungi, reinforcing the role of ericaceous shrubs as filters for fungal community composition (Fanin et al. 2022).</p>
+<p>Interactions between ericoid mycorrhizal and ectomycorrhizal fungi also matter for other fungal guilds. In a boreal Scots pine forest, the exclusion of ectomycorrhizal fungi increased saprotrophic decomposition, otherwise known as the &quot;Gadgil effect&quot;, of pine needle litter modestly by about 23%. This effect only appeared after a summer drought, and was independent of ericoid shrub presence (Mielke et al. 2025). In the more decomposed humus layer the pattern differed. Ectomycorrhizal fungi stimulated humus mass loss, while ericoid mycorrhizal shrubs counteracted that effect, likely through a combination of recalcitrant organic-matter inputs and inhibition of the ectomycorrhizal decomposers (Mielke et al. 2025). This ericoid suppression of ectomycorrhizal humus decomposition parallels the ericoid-driven decomposition slowdown documented in a shrub-removal experiment in Sweden (Fanin et al. 2022). Another study reported that the presence of the ericoid mycorrhizal shrub Kalmia latifolia causes a significant decline in saprotrophic richness (Polussa et al. 2026). This suppression, in both abundance and diversity, can be explained by ericoid mycorrhizal shrub litter, which contains high concentrations of condensed tannins that can be antimicrobial (Schweitzer et al. 2006), and can specifically suppress saprotrophic enzymes (Joanisse et al. 2007). That same study (Polussa et al. 2026) also found a slight decrease in saprotrophic relative abundance in the presence of K. latifolia under AM trees compared to ectomycorrhizal trees, consistent with Fanin et al. (2022), which also reported decreases in saprotrophs. When shrubs are removed, a source of litter is also removed, potentially leading to a less diverse pool of substrates and a decline in saprotrophic biomass (Polussa et al. 2026).</p>
+<p>Gradient structure, not just the extent of encroachment, is associated with fungal community turnover. The two sites of Marchal et al. (2015) reached comparable maximum shrub cover (90% and 76%) yet differed in gradient continuity, and the continuous gradient supported both higher OTU richness and greater turnover in guild composition. This is an association rather than a clean causal link as the two sites also differ in location, soil, and history. Thus, gradient structure cannot be separated from site identity. A plausible explanation is substrate turnover. Gradual shifts in litter quality and quantity along a continuous gradient can allow fungal guilds to track changing inputs, whereas abrupt transitions lead to sharper community boundaries (Bonilla et al. 2026), an effect reinforced where ericoid mycorrhizal litter suppresses saprotrophic activity via condensed tannins (Schweitzer et al. 2006 , Joanisse et al. 2007). Independent support for a temporal axis comes from the post-fire island chronosequence in Sweden (Fanin et al. 2022), which was a time-explicit design where fungal community change tracks stand age. These patterns reflect turnover as much as richness. The continuous gradient supported higher OTU richness, but the gradient-structure signal is one of compositional turnover (beta diversity, the change in community composition from one point along the gradient to the next). Taken together, how encroachment appears to unfold across space is associated with the structure of the fungal community, with consequences for the carbon and nutrient cycling processes considered later (sections 4, 5).</p>
+<h3>4.3 Soil Bacterial Communities</h3>
+<p>The effects of ericaceous shrub encroachment on soil bacterial communities are less well studied. Broadbent et al. (2022) found that shrub expansion in alpine grasslands increased the abundance of ericoid mycorrhizal fungi as well as oligotrophic bacteria, which are adapted to low-nutrient environments. This contrasts with patterns observed under non-ericaceous shrub encroachment where the encroachment of the non-ericoid mycorrhizal shrub Caragana microphylla in temperate grasslands was associated with declines in oligotrophs and increases in copiotrophs, which prefer nutrient-rich conditions (Li et al. 2017). The divergence between these two studies supports the idea that ericaceous shrubs cultivate low-nutrient soil environments that select for slow-growing bacterial communities, an effect that non-ericaceous shrubs may not produce to the same degree. More broadly, non-ericaceous woody encroachment can relieve rather than intensify microbial nutrient limitation. For example, on the Qinghai-Tibetan Plateau, encroachment by three non-ericaceous shrubs mitigated microbial carbon and nitrogen limitation and raised soil pH and organic carbon (Zhang et al. 2023), the opposite of the nutrient-depleting, acidifying effect found with ericaceous shrub encroachment.</p>
+<p>Ericaceous shrubs may also shape bacterial communities through soil acidification, but the evidence that they do in any consistent way is weak. Across alpine heath and mountain tundra soils supporting the same Vaccinium and Empetrum species in two climatically contrasting regions, Yakushev et al. (2025) found that vegetation type (shrub vs. grasses) had no significant effect on the taxonomic composition of the prokaryotic community or on soil chemistry. Rather, differences were governed by sampling location and regional climate, and their hypothesis of a shrub-specific prokaryotic signal was not supported. Soil pH within their dataset was negatively correlated with the relative abundance of acidophilic taxa, consistent with the expectation that lower pH favors acidophiles, but this correlation held across the mountain soils as a whole and was not attributable to the shrubs themselves. Broadly, bacterial responses to ericaceous encroachment appear far more contingent on site and climate than fungal responses. Direct evidence for how ericaceous encroachment reshapes nitrifying and denitrifying bacterial communities is scarce (Double check this!!, my paper search may not have been exhaustive enough?), but process-rate results point toward a suppression of inorganic-nitrogen cycling with encroachment. Yakushev et al. (2025) measured nitrification and ammonification rates directly and found no significant shrub-specific effect, with soil nitrogen status explained by site and climate. Yet, the functional signature of ericaceous encroachment is a shift away from mineral-nitrogen cycling. In peatlands, ericoid shrub encroachment is associated with a shift from mineral-nitrogen driven to a fungal-mediated, organic-nitrogen-driven nutrient economy.</p>
+<p>This leads to increasing dependence on ericoid mycorrhizal acquisition of organic nitrogen rather than on bacterial nitrification of an inorganic pool (Buttler et al. 2023). While the nitrifier/denitrifier community data are thin (again double check me!), the available process-level evidence suggests ericaceous shrubs suppress the inorganic-nitrogen cycling on which nitrifiers and denitrifiers depend. This is consistent with the nitrogen-immobilization patterns discussed below.</p>
+<h3>4.4 Plant-soil feedbacks</h3>
+<p>Ericaceous shrubs do not simply tolerate low-nutrient, acidic, ericoid-dominated soils; they create and maintain them, and those conditions in turn favor the shrubs over faster-cycling competitors. The mechanism likely operates via the fungal and biogeochemical changes described above. Ericoid shrub litter and mycorrhizal necromass are recalcitrant and tannin-rich, which can suppress saprotrophic decomposition, promote nitrogen immobilization in organic forms that are accessible to ericoid fungi and less available to plants relying on inorganic nitrogen. This ultimately leads to the accumulation of poorly decomposed organic matter (Fanin et al. 2022). Field stoichiometry along encroachment gradients supports this pattern. In Pyrenean subalpine grasslands, advancing shrub encroachment raised soil and plant C:N ratios and lowered soil nitrogen, phosphorus, and potassium, with nutrients increasingly sequestered in long-lived woody biomass. The authors interpret this phenomenon as shrubs drawing down ecosystem nutrients to reinforce their own dominance and slow biogeochemical cycling (Urbina et al. 2020 , Grau et al. 2019). Consistent with a shift toward mycorrhizally mediated nutrient capture, foliar δ15N declined with encroachment, indicating greater nitrogen uptake through ericoid and ectomycorrhizal fungi as inorganic soil nitrogen became limiting (Urbina et al. 2020). Over time, this creates a soil environment increasingly limited in the inorganic nitrogen forms most plants depend on, favoring ericoid mycorrhizal species that can access organic nitrogen while disadvantageing the herbaceous and non-ericaceous species they then replace.</p>
+<p>The strongest evidence that this relationship is shrub-driven rather than simply a consequence of nutrient-poor soils comes from long-term removal experiments. In a 19-year plant-functional-group removal experiment across a post-fire boreal forest island chronosequence, removing ericaceous shrubs and their ericoid fungi increased mineral nitrogen availability, accelerated litter decomposition, and shifted soil organic matter toward more processed compounds (Fanin et al. 2022). These results suggest that the shrubs actively suppress decomposition and promote nitrogen immobilization, rather than just occupying soils that were already nutrient poor. This suggests that the shrub-soil relationship is a bidirectional positive feedback loop. Shrubs alter soil processes, and those altered soil conditions in turn favor the persistence of shrubs. This feedback is self-reinforcing, thus reversing ericaceous encroachment is not a matter of removing the shrubs and waiting. Fanin et al. (2022) found that the organic-matter-accumulation pathway their shrubs drove could only be reset by major disturbances, such as fire or the loss of ericaceous shrubs in the ecosystem. Their removal experiment demonstrated that even after 19 years of shrub removal, the vacated fungal niche was not recolonized. Thus, the soil legacy appears to persist well beyond the plant presence. Encroachment, therefore, can be durable and the window to reverse these changes closes as the self-reinforcing soil conditions establish.</p>
+<p>Fire, given its often catastrophic impact, can reset the ecosystem completely by consuming accumulated organic matter as well as the shrubs (Fanin et al. 2022). Warming and permafrost thaw act in the opposite direction in the Arctic, tending to promote rather than reverse ericaceous and other shrub expansion. Warming favors ectomycorrhizal and ericoid-forming shrubs, and permafrost thaw can lead to deeper rooted ericoid shrubs, opening new sources of organic material at the thaw front, reinforcing their advantage (Newsham and Convey 2025). Nutrient addition can also reduce the feedback because the shrubs&#x27; advantage is reduced when inorganic-nitrogen limitation is lessened or removed (Newsham and Convey 2025). Management of ericoid shrubs is likely dependent on how far/long the soil legacy has developed. Thus, predicting which shrub species will expand or contract under climate change is difficult given the winners and losers often overlap in trait space (García Criado et al. 2023). Encroachment is therefore most reversible in the early stages before the self-reinforcing soil conditions and organic-matter legacy are fully established.</p>
+<h3>5. Ecosystem processes</h3>
+<p>&gt;Ecosystem processes</p>
+<h3>5.1 Productivity</h3>
+<p>The presence of shrubs, regardless of whether they are ericaceous, generally increases aboveground biomass in a community (Lett et al. 2004 , Vought et al. 2026). Shrubs are typically larger than herbaceous species and contain woody material, so they make up a large proportion of biomass. This increase in biomass does not necessarily equate to an increase in productivity.</p>
+<p>Biomass is a stock, the standing quantity of material at a point in time, whereas productivity is a rate, the production of new biomass per unit time. Thus a community can have more biomass while fixing carbon more slowly. As shrubs encroach, they can outcompete smaller herbaceous species and replace them, which can reduce overall community productivity even as standing biomass rises. Buttler et al. (2023) investigated the effects of ericaceous shrub encroachment on aboveground-belowground interaction in peatland ecosystems across Europe and Siberia. They found variable responses of soil-biogeochemical properties and vascular plant biomass. At the sites in France and Siberia, total vascular plant biomass was significantly lower at sites with high ericaceous shrub cover than sites with lower cover. At the site in Poland, there was no significant difference in total vascular biomass between high-and low-cover plots.</p>
+<p>Belowground productivity responses to encroachment are far less resolved than aboveground ones, but the root systems that ericaceous and other woody shrubs introduce can differ from those they replace in ways that can shift function. Where shrubs encroach into grasslands or steppe, they replace the fine, fast-cycling roots of herbaceous species with slower-turnover, longer-lived roots. In a steppe-to-shrubland conversion, fine roots of the encroaching shrub turned over more slowly (1.08 per year) than the herbaceous plants they displaced (up to 2.70 per year), lived longer, and decomposed more slowly. Fine root biomass and production in the shrubland were also lower than the grassland by 66 and 44 percent (Lai et al. 2017). For ericaceous shrubs specifically, the roots involved are fine hair roots, often with diameters under 50 micrometers, narrow enough to lack root hairs and be colonized by intracellular fungal coils whose lifespan is only about five to six weeks (Smith &amp; Read, 2008). Whether this rapid cellular-scale turnover scales up to affect ecosystem-level carbon or nutrient fluxes is not established. Further, higher productivity does not translate into proportionally more belowground carbon.</p>
+<p>Across Arctic plant communities, fine root carbon stock increases with leaf area index only up to about 1 square meter per square meter, then it plateaus. Fine root turnover, on the other hand, accelerates with leaf area index, so more productive, higher-leaf-area shrub communities cycle their root carbon faster rather than storing proportionally more of it (Sloan et al. 2013). How productivity affects soil carbon is thus not straightforward. Lower fine root production and slower decomposition under woody encroachment may reduce inputs of root-derived organic matter, with one steppe study linking this shift to lower soil organic carbon in shrublands (Lai et al. 2017). In contrast, at the subarctic treeline, the shift from ericaceous heath to deciduous shrub and forest can increase soil carbon turnover and reduce soil carbon stocks despite higher aboveground productivity, a pattern attributed to mycorrhizal scavenging of organically bound nutrients that exposes previously protected carbon to decomposition (Parker et al. 2015). These studies point to two contrasting pathways by which woody encroachment can alter soil carbon, reduced inputs through lower belowground production and accelerated losses through increased decomposition. Which pathway dominates likely depends on the mycorrhizal associations and litter traits of the encroaching shrub. Because belowground production can represent a substantial fraction of net primary production in these systems, this balance is an important link between the productivity changes described above and the carbon cycling consequences considered next.</p>
+<h3>5.2 Carbon cycling</h3>
+<p>Communities dominated by ericoid shrubs have increased carbon storage due to the low turnover in ericoid fungi necromass due to its recalcitrant nature (Urbina et al. 2020). In Jinchuan Peatlands of Northeastern China, expansion of Ledum palustre, an ericaceous shrub, significantly increased soil organic carbon (SOC) of topsoil (Min et al. 2026). The accumulation of SOC may be attributed to increases in aliphatic carbon inputs or reduced decomposition of the aliphatic carbon. Furthermore, ericoid shrub expansion caused a shift in microbial communities. Areas encroached by ericoid shrubs had topsoils containing bacteria with slow-growing strategies. A study exploring shifts in SOC from tundra heaths to tundra deciduous shrubs reported that heath plots, which contain the ericaceous heath E. nigrum, had the greatest SOC compared to their deciduous shrub (Betula nana) and forest counterparts (Parker, Subke, &amp; Wookey 2015). One reason the heath plots had slower turnover of C compared to shrub and forest plots is because of recalcitrant litter that is known to decompose slowly and contribute to SOC accumulation (Tybrik et al. 2000), a finding contingent with that of other studies. These studies all suggest that accumulation of SOC pools are a result of depressed decomposition because ericoid shrub litter contains thick and waxy leaves that are chemically complex (Steven et al. 2004 , Min et al. 2026).</p>
+<p>Ericaceous shrubs can also indirectly impact carbon cycling. For instance, in the tundra, increases in taller, deciduous shrub cover can increase absorption of heat in the soil, accelerating permafrost thaw and increasing the flux of carbon into the atmosphere (Chapin et al. 2005). Conversely, Blok et al. (2010) reported that the presence of B. nana, a deciduous shrub, resulted in a about 9 percent shallower active soil layer during the summer, suggesting that permafrost thaw was reduced. When it comes to ericaceous shrubs, it has been reported that smaller, ericaceous shrubs can have some effect on permafrost thaw (Vowles &amp; Björk, 2019), though that effect will likely be weaker because shrub height is known to increase the magnitude of warming (Pomeroy et al. 2016). This suggests that ericaceous shrubs have a small effect on seasonal C flux into the atmosphere through their effect on permafrost thaw. Regardless of whether a shrub is ericaceous, there seems to be mixed evidence on the directionality of their effects on warming.</p>
+<p>These mixed results suggest that shrub-soil-atmosphere interactions are much more complicated than any one paper can articulate. The research on shrub and encroachment and the carbon balance raises the question of how these mechanisms interact and if shrub encroachment is a net carbon source or sink? Under the right circumstances, shrublands act as carbon sinks and they play an important role in reducing atmospheric CO 2 (Steffen et al. 2002). In shrublands of the mediterranean, Cistus ladanifer and Erica arborea, an ericaceous shrub, were found to have stronger carbon stock values compared to less dominant shrub species, with carbon stock values that were 12.27 and 19.68 t C•ha -1 , respectively (Carrión-Prieto et al. 2017). This finding suggests that ericaceous shrubs, specifically, can serve as strong carbon sinks. However, in the arctic the literature is mixed. Several studies have explored the role of increasing shrub cover in C cycling (Gagon, Domine, &amp; Boudreau 2019 , Mekonnen et al, 2021). Shrub encroachment can enhance carbon uptake (Gangon, Domine, &amp; Boudreau 209, Walker et al. 2006), but it can also impact ecosystem respiration through its effect on permafrost and soil microbial communities which can enhance carbon release (Parker, Subke, &amp; Wookey 2015 , Lawrence &amp; Swenson, 2011). One study reported that the removal of B. nana resulted in a shift from permafrosts being a carbon sink to a source because of increased permafrost thaw (Nauta et al. 2015). In the context of ericaceous shrub encroachment the mechanisms associated with carbon uptake and release become complicated by these complex plant-soil-climate feedbacks. These feedbacks will become enhanced as warming continues, and can lead to increase in atmospheric CO2, which would constitute shrubs as a carbon source. Although ericaceous shrubs are ecologically important in arctic systems, almost no studies focus on them when exploring the role of shrubs as carbon sinks or sources.</p>
+<h3>5.3 Nitrogen and Phosphorus Cycling</h3>
+<p>Similar to carbon cycling, ericaceous shrubs often slow down nutrient cycling, particularly of nitrogen and phosphorus, because of their recalcitrant leaf litter (Ward et al. 2021). This slowing down of processes can cause accumulation of nutrients within pools, though not always readily available for plants. One study by Bloom &amp; Mallik (2006) found that increases of the ericaceous shrub Kalmia angustifolium caused a decline in net ammonification rates suggesting that encroachment slows down nitrification. Ericoid shrub litter has the ability to leach tannins into the soil that bind to organic nitrogen (N) to form recalcitrant chemical complexes. These chemical complexes increase N retention, which can increase total N pools, but decreases plant available N (Osburn et al. 2018; Laorden-Camacho et al. 2025). Typically, ericaceous shrubs are the only ones that can access the nitrogen in these chemical complexes. Alternatively, other studies found that ericaceous shrub encroachment increased available and total pools of N (Ding et al. 2026 , Wallstedt et al. 2002). Despite the magnitude and direction of these alterations to soil nutrient pools, these changes can potentially affect growth and population dynamics of neighboring species, impacting plant community assemblage overall.</p>
+<p>The accumulation of soil organic carbon is typically a result we see across ecosystems that have been invaded by shrubs generally (Zhang et al. 2025), as dense shrub thickets lead to increased litterfall and decreases in decomposition. For instance, the expansion of Morella cerifera onto coastal barrier islands increases SOC and total soil N compared to adjacent grasslands (Brantley &amp; Young, 2010). However, declines in plant available N are characteristic to ecosystems colonized by ericaceous shrubs because they not only increase litterfall, but their litter is typically more recalcitrant compared to non-cercicaceous shrubs, thus they are not contributing to the re-mobilization of N.</p>
+<p>In contrast to N mobilization, phosphorus (P) mobilization tends to increase with ericaceous shrub presence (Markov et al. 2020 , Ding et al. 2026). Ericoid mycorrhizal (ERM) fungi produces extracellular enzymes that increase P mineralization, and mobilization under acidic conditions is also increased by ERM (Markov et al. 2020). As we know, ericoid shrubs create acidic soils due to their litter which is full of organic acids (Mallik et al. 1998 , Mallik et al. 2003), and these environments can perpetuate the mobilization P. With increased shrub cover, ERM abundance increases, and that increase likely leads to more P mineralization under ericaceous shrub encroachment. Lifanova et al. (2026) investigated the effects of dwarf ericaceous shrubs on the transformation of C, N, and P, and reported a significant increase in phosphate.</p>
+<p>While the effects of shrub encroachment on N and P are pretty consistent across studies, showing that N mineralization and mobilization often decreases, while P mineralization and mobilization increases. However, some studies have revealed that ericaceous shrubs can have the opposite effect on N and P transformations (Ding et al. 2026 , Wallstedt et al. 2002). This difference is likely the result of differences in factors such as soil fertility, shrub cover, and time since encroachment. Ecosystems are characterized by things such as their climatic regimes and flora and fauna, all of which drive various ecosystem processes, but namely N and P cycling. For example, studies in mountainous regions have reported climate to be one of the largest drivers of nutrient differences across a given mountain (Lifanova et al. 2026 , Sundqvist et al. 2011). Higher elevations are often cooler, thus the turnover of nutrients is slower compared to warmer, low elevations. Additionally, at sites with inherently low fertility, we may see inverse patterns due to increased competition for limited nutrient resources.</p>
+<p>The availability of nutrients such as N and P influences plant community composition and structure. Alterations to N and P concentrations under ericaceous shrub encroachment becomes even more important when considering how the shrubs create self-sustaining feedback loops that offer ericaceous shrubs competitive advantage over other shrubs and herbaceous plants. In section 4.1 we describe the effects of ericaceous shrub encroachment on plant communities, and describe that literature has reported consistent declines in species richness and abundance in areas where shrubs have encroached. These declines have been linked to the inhibition of species due to poor growing conditions due to acidic inputs from ericaceous shrubs (see section 3.1) and resource limitation (see section 4.1). Alterations to abiotic factors cause abundance decreases in other species, while perpetuating the growth of ericaceous species. Their traits allow them to benefit on the poorly cultivated soils which they grow well in. Furthermore, ERM allows ericoid shrubs to access immobilized N and. Taken together, all of these factors sustain the positive feedback loop that sustains ericaceous shrub abundance.</p>
+<h3>6. Ericaceous shrub encroachment under environmental change</h3>
+<p>In general, shrubs are predicted to expand their ranges under global change (Wu et al. 2024).</p>
+<p>Shrub encroachment is facilitated through factors from two groups: exogenic and endogenic (D&#x27;Odorico, Okin, &amp; Bestelmeyer, 2011). Exogenic drivers include large-scale alterations to the environment like increased atmospheric CO 2 (Polley et al. 1994), changes in land use (Van Auken, 2009), warming temperatures (Brown et al. 1997) and changing precipitation regimes (García Criado at el. 2020). For instance, warming temperatures lead to shifts in phenology and lengthened growing seasons that promotes the prolonged growth and establishment of shrubs (Wu et al. 2024). Further, overgrazing due to land use change depletes herbaceous cover (e.g. grasses) and leaves shrubs to expand and overtake the area (Wu et al. 2024 , D&#x27;Odorico, Okin, &amp; Bestelmeyer, 2011). Endogenic factors are ecosystem-level feedbacks that are reinforced by exogenic factors, creating bistable environments with two distinct states (i.e., grassland or shrubland). For example, if plant communities experience an increase in shrub cover due to external changes, that increase may be sustained by a positive feedback loop that continues to increase shrub cover until the ecosystem reaches a stable state (i.e., shrubland) (D&#x27;Odorico, Okin, &amp; Bestelmeyer, 2011). Shrub expansion has been explored in the context of various ecosystems, and many of those studies have explicitly named ericaceous shrubs as the encroaching species. For instance, several studies have shown that ericaceous shrub biomass and cover increases in response to warming (Buizer et al. 2012 , Fraser et al. 2014 , Olsrud et al. 2010 , Kidane et al. 2022 , Zamin et al. 2014).</p>
+<p>These increases alter overall abiotic and biotic factors which have downstream consequences for ecosystem processes. One study found that extensive ericaceous shrub encroachment leads to more efficient evapotranspiration, increasing water vapor in the atmosphere (Swann et al. 2010).</p>
+<p>This increase in water vapor can subsequently amplify the greenhouse effect and lead to warming temperatures. Encroachment under altered temperature regimes not only leads to increases in shrub biomass and cover, but can also affect plant chemistry and change the quality of shrub litter and overall nutrient concentrations. One study found that experimental warming had minor effects on species-specific plant chemistry, but significant increases in ericaceous shrub biomass and cover (Kaarlejärvi et al., 2012). Overall, these increases in species abundance led to shifts in plant community composition that decreased soil nutrient concentrations as a result of increased inputs of condensed tannins from recalcitrant shrub litter (Horton et al. 2009). These shifts in plant communities have implications for biodiversity, as many studies exploring the effects of warming in arctic ecosystems have reported increases of ericaceous shrubs, with simultaneous decreases of mosses and lichens (Lang et al. 2012 , Fraser et al. 2014). Furthermore, a metaanalysis from Walker et al. (2006) reported that warming across 11 sites in the tundra decreased species diversity and evenness.</p>
+<p>Another interesting thing to consider are the interactive effects of disturbance and climate to determine ericaceous shrub encroachment and the reversibility of that encroachment. In general, the interaction between high grazing pressure and decreased fire frequency leads to increased encroachment of ericaceous and non-ericaceous shrubs alike and once that encroachment occurs, it can only be reversed under certain environmental conditions (D&#x27;Odorico, Okin, &amp; Betlemeyer, 2011 ). D&#x27;Odorico et al. (2011) provides an insightful overview of the stages of shrub encroachment in semi-arid ecosystems, and the reversibility of encroachment given the stage encroachment. They propose four stages of encroachment: (1) grasslands, (2) grasslands with some shrubs, (3) shrublands, and shrub dunelands. The reversibility from stages 1 to 2 and 2 to 3 are likely if the environmental factors driving encroachment halt and disturbances that slow encroachment persist. However, reversing from 3 to 4 is not possible. Though research on the reversibility of ericaceous encroachment is lacking, these same ideas may be applicable to these suburbs and the ecosystems they occupy. A study investigating the effects of fire history on K. latifolia cover in the Appalachian mountains, reported that sites with increased fire frequency decrease K. latifolia cover compared to sites that rarely experience fires, showcasing that fire frequency is a key factor for preventing ericaceous shrub populations from growing unchecked (Pipkin, 2011).</p>
+<h3>7. Conclusions</h3>
+<p>This review highlights the distinct functionality of ericaceous shrubs and the various impacts of their encroachment on plant and soil microbial communities, and ecosystem processes.</p>
+<p>Ericaceous shrub encroachment has been explored in many contexts, however, their effects are understated because previous reviews pool the effects of ericaceous and non-ericaceous shrubs together.</p>
+<p>Much like other shrubs, ericaceous shrubs affect abiotic factors like soil moisture and light availability, and even indirectly affect air temperature in some ecosystems. However, their distinct functionality is present in their effects on ecosystems processes, they can slow down ecosystem processes via a suite of mechanisms. Ericoid shrubs immobilize N via tannin complexation, restructure soil fungal and bacterial communities through soil acidification and nutrient depletion, and cultivate positive feedback loops that sustain their dominance in ecosystems, all of which make them functionally distinct in comparison to other shrubs. Further, their mycorrhizal symbionts allow them to access nutrients that would otherwise be unavailable, which not only sustains the positive feedback loop, but also gives them a competitive advantage that causes a consistent decline in neighboring plant abundance and diversity.</p>
+<p>Currently, the literature on ericaceous shrub encroachment largely focuses on the impacts on soil fungal communities and ecosystem processes related to carbon pools and nutrient cycling. Future studies should further explore the following: (1) The effects of ericaceous shrub encroachment in temperate and boreal regions.</p>
+<p>Here, we compiled studies conducted across peatlands, subalpine and semi-arid grasslands, and arctic tundra. However, the literature has failed, both observationally or experimentally, to examine the role of ericaceous shrub encroachment in temperate and boreal ecosystems. We must investigate the effects of ericaceous shrub encroachment in all ecological contexts to develop a well-rounded understanding of the ecosystem-level effects.</p>
+<p>(2) How ericaceous shrub encroachment impacts soil bacterial communities. There is no shortage of studies exploring how ericaceous shrubs impact soil bacterial communities, however, few studies focus on these changes in the context of encroachment. Pursuing these gaps in the literature will provide further insight on the unparalleled ecological role of ericoid shrubs across a variety of ecosystems.</p>
+<p>(3) The effects of global change on ericaceous shrub encroachment, and in turn, the impact on ecosystem processes. Many studies have explored how global change (e.g., changing climatic regimes, increased CO 2 concentrations, and land usage change) is consistently altering shrub cover globally, but very few studies have explicitly explored how ericaceous shrubs are responding to these changes and the interaction between altered shrub responses and their effects on ecosystems.</p>
+<p>(4) Further, whether ericaceous shrub encroachment functions as a carbon source or sink. The literature lacks an understanding of how these effects will change under warming and what those changes mean for big picture ecological processes, especially carbon cycling. Given that shrubs can have effects on abiotic and biotic factors that can either lead to increased carbon uptake or increased soil and plant respiration, it is difficult to say whether ericoid shrub encroachment will act as a carbon source or a carbon sink. 34</p>
+<h3>Chemical Properties of Soils of the Alpine Heath of the Caucasus and Mountain Tundra</h3>
+<p>Grassland of the Khibiny Mountains. Contemporary Problems of Ecology, 18(2), 215-235.</p>
+<p>Xiang, X., Gibbons, S. M., Li, H., Shen, H., Fang, J., &amp; Chu, H. (2018). Shrub encroachment is associated with changes in soil bacterial community composition in a temperate grassland ecosystem. Plant and Soil, 425(1), 539-551.</p>
+<p>Zhang, X., Yang, H., Li, Q., Bai, M., Song, J., Xu, C., &amp; Yu, X. (2025).</p>
+<p>The Soil Organic Carbon and its Labile Fractions are Highest During the Moderate Shrub Expansion Stage in the Alpine Meadow Shrub Expansion Process. Global Ecology and Conservation, e03876.</p>
+<p>Grau, O., Saravesi, K., Ninot, J. M., Geml, J., Markkola, A., Ahonen, S. H., &amp; Penuelas, J.</p>
+<p>(2019). Encroachment of shrubs into subalpine grasslands in the Pyrenees modifies the structure of soil fungal communities and soil properties. FEMS Microbiology Ecology, 95(4), fiz028.</p>
+<h3>References</h3>
+<p>Adamczyk, B., Sietiö, O. M., Biasi, C., &amp; Heinonsalo, J. (2019). Interaction between tannins and fungal necromass stabilizes fungal residues in boreal forest soils. New Phytologist, 223(4), 1675-1684</p>
+<p>Bending, G.D. and Read, D.J. (1996). Nitrogen mobilization from protein-polyphenol complex by ericoid and ectomycorrhizal fungi. Soil Biology and Biochemistry, 28(12), pp.1615-1621</p>
+<p>Bloom, R. G., &amp; Mallik, A. U. (2006). Relationships between ericaceous vegetation and soil nutrient status in a post-fire Kalmia angustifolia-black spruce chronosequence. Plant and soil, 289(1), 211-226.</p>
+<p>Bogie, N. A., Bayala, R., Diedhiou, I., Conklin, M. H., Fogel, M. L., Dick, R. P., &amp; Ghezzehei, T. A. (2018). Hydraulic redistribution by native sahelian shrubs: bioirrigation to resist in-season drought. Frontiers in Environmental Science, 6, 98.</p>
+<p>Bonilla, K. A., Motes, J. I., Pries, C. H., &amp; Wurzburger, N. (2026). Soil Particulate Organic Matter is Related to Ericoid Mycorrhizal Shrubs, not Ectomycorrhizal Trees, in a Temperate Forest: KA Bonilla and others. Ecosystems, 29(1), 9.</p>
+<p>Brantley, S. T., &amp; Young, D. R. (2010). Shrub expansion stimulates soil C and N storage along a coastal soil chronosequence. Global Change Biology, 16(7), 2052-2061.</p>
+<p>Broadbent, A. A., Bahn, M., Pritchard, W. J., Newbold, L. K., Goodall, T., Guinta, A., ... &amp; Bardgett, R. D. (2022). Shrub expansion modulates belowground impacts of changing snow conditions in alpine grasslands. Ecology Letters, 25(1), 52-64.</p>
+<p>Brown, J. H., Valone, T. J., &amp; Curtin, C. G. (1997). Reorganization of an arid ecosystem in response to recent climate change. Proceedings of the National Academy of Sciences, 94(18), 9729-9733.</p>
+<p>Buttler, A., Bragazza, L., Laggoun-Défarge, F., Gogo, S., Toussaint, M. L., Lamentowicz, M., ...</p>
+<p>&amp; Jassey, V. E. (2023). Ericoid shrub encroachment shifts aboveground-belowground linkages in three peatlands across Europe and Western Siberia. Global Change Biology, 29(23), 6772-6793.</p>
+<p>Chapman, H. M., &amp; Bannister, P. (1990). The spread of heather, Calluna vulgaris (L.) Hull, into indigenous plant communities of Tongariro National Park. New Zealand journal of ecology, 7-16.</p>
+<p>Ding, L., Wang, P., Zhang, W., Zhang, Y., Li, S., Wei, X., ... &amp; Yang, F. (2019). Shrub encroachment shapes soil nutrient concentration, stoichiometry and carbon storage in an abandoned subalpine grassland. Sustainability, 11(6), 1732.</p>
+<p>Dostos, T., Kapagianni, P. D., Monokrousos, N., Stamou, G. P., &amp; Papatheodorou, E. M. (2022). Spatial heterogeneity of Cladonia rangiformis and Erica spp. induces variable effects on soil microbial communities which are most robust in bare-soil microhabitats. Web Ecology, 22(1), 21-31.</p>
+<p>Droma, D., Ma, W., Wang, C., Zhang, T., Zhang, D., Ma, X., &amp; Mu, X. (2023). Shrub encroachment alters the soil fungal community diversity in topsoil, but not in subsoil. But Not in Subsoil.</p>
+<p>Eldridge, David J., Matthew A. Bowker, Fernando T. Maestre, Erin Roger, James F. Reynolds, and Walter G. Whitford. &quot;Impacts of shrub encroachment on ecosystem structure and functioning: towards a global synthesis.&quot; Ecology letters 14, no. 7 (2011): 709-722.</p>
+<p>Fanin, N., Clemmensen, K. E., Lindahl, B. D., Farrell, M., Nilsson, M. C., Gundale, M. J., ... &amp; Wardle, D. A. (2022). Ericoid shrubs shape fungal communities and suppress organic matter decomposition in boreal forests. New Phytologist, 236(2), 684-697.</p>
+<p>Farrick, K. K., &amp; Price, J. S. (2009). Ericaceous shrubs on abandoned block-cut peatlands: implications for soil water availability and Sphagnum restoration. Ecohydrology: Ecosystems, Land and Water Process Interactions, Ecohydrogeomorphology, 2(4), 530-540.</p>
+<p>Forseth, I. N., Wait, D. A., &amp; Casper, B. B. (2001). Shading by shrubs in a desert system reduces the physiological and demographic performance of an associated herbaceous perennial. Journal of Ecology, 670-680.</p>
+<p>García Criado, M., Myers-Smith, I. H., Bjorkman, A. D., Lehmann, C. E., &amp; Stevens, N. (2020). Woody plant encroachment intensifies under climate change across tundra and savanna biomes. Global Ecology and Biogeography, 29(5), 925-943.</p>
+<p>Giejsztowt, J., Classen, A. T., &amp; Deslippe, J. R. (2020). Climate change and invasion may synergistically affect native plant reproduction. Ecology, 101(1), e02913.</p>
+<p>Gómez-García, D., Aguirre de Juana, Á. J., Jiménez Sánchez, R., &amp; Manrique Magallón, C. (2023). Shrub encroachment in Mediterranean mountain grasslands: rate and consequences on plant diversity and forage availability. Journal of Vegetation Science, 34(1), e13174.</p>
+<p>Gong, P., Wang, J., Yu, L., Zhao, Y., Zhao, Y., Liang, L., ...</p>
+<p>&amp; Chen, J. (2013). Finer resolution observation and monitoring of global land cover: First mapping results with Landsat TM and ETM+ data. International journal of remote sensing, 34(7), 2607-2654.</p>
+<p>Hättenschwiler, S., &amp; Vitousek, P. M. (2000). The role of polyphenols in terrestrial ecosystem nutrient cycling. Trends in ecology &amp; evolution, 15(6), 238-243.</p>
+<p>He, Y., D&#x27;Odorico, P., De Wekker, S. F., Fuentes, J. D., &amp; Litvak, M. (2010). On the impact of shrub encroachment on microclimate conditions in the northern Chihuahuan desert. Journal of Geophysical Research: Atmospheres, 115(D21).</p>
+<p>Hébert, F., Thiffault, N., Ruel, J. C., &amp; Munson, A. D. (2010). Ericaceous shrubs affect black spruce physiology independently from inherent site fertility. Forest Ecology and Management, 260(2), 219-228.</p>
+<p>Iren Saure, H., Reidar Vetaas, O., Hassel, K., &amp; Vandvik, V. (2024). Restoring heathlands after afforestation on two islands in western Norway. Nordic Journal of Botany, 2024(4), e03971.</p>
+<p>Khosravi Mashizi, A., &amp; Sharafatmandrad, M. (2020). Assessing the effects of shrubs on ecosystem functions in arid sand dune ecosystems. Arid Land Research and Management, 34(2), 171-187.</p>
+<p>Kizito, F., Dragila, M. I., Senè, M., Brooks, J. R., Meinzer, F. C., Diedhiou, I., ... &amp; Cuenca, R. (2012). Hydraulic redistribution by two semi-arid shrub species: implications for Sahelian agro-ecosystems. Journal of arid environments, 83, 69-77.</p>
+<p>Knapp, A. K., Briggs, J. M., Collins, S. L., Archer, S. R., BRET-HARTE, M. S., Ewers, B. E., ...</p>
+<p>&amp; Cleary, M. B. (2008). Shrub encroachment in North American grasslands: shifts in growth form dominance rapidly alters control of ecosystem carbon inputs. Global change biology, 14(3), 615-623.</p>
+<p>Koch, B., Edwards, P. J., Blanckenhorn, W. U., Walter, T., &amp; Hofer, G. (2015). Shrub encroachment affects the diversity of plants, butterflies, and grasshoppers on two Swiss subalpine pastures. Arctic, Antarctic, and Alpine Research, 47(2), 345-357.</p>
+<p>Kraus, T. E., Dahlgren, R. A., &amp; Zasoski, R. J. (2003). Tannins in nutrient dynamics of forest ecosystems-a review. Plant and Soil, 256, 41-66</p>
+<p>Lafon, C. W., DeWeese, G. G., &amp; Aldrich, S. R. (2022). Ericaceous shrub expansion and its relation to fire history in temperate pine-oak (Pinus-Quercus) forests of the eastern USA. Plant Ecology, 223(5), 569-575.</p>
+<p>Laorden-Camacho, L., Grigulis, K., Tello-García, E., Lyonnard, B., Colace, M. P., Gallet, C., ...</p>
+<p>&amp; Lavorel, S. (2025). Shrub encroachment modifies soil properties through plant resource economics traits. Plant and Soil, 514(2), 2083-2104.</p>
+<p>Leake, J. R., Shaw, C., &amp; Read, D. J. (1990). The role of ericoid mycorrhizas in the ecology of ericaceous plants. Agriculture, Ecosystems &amp; Environment, 29(1-4), 237-250.</p>
+<p>Leon-Garcia, I. V., Classen, A. T., Giejsztowt, J., &amp; Deslippe, J. R. (2025). Long-Term Warming and Dominant Species Removal Alter Plant Community Composition in Invaded Alpine Tussock Grasslands in New Zealand. Journal of Vegetation Science, 36(6), e70090.</p>
+<p>Lett, M. S., Knapp, A. K., Briggs, J. M., &amp; Blair, J. M. (2004). Influence of shrub encroachment on aboveground net primary productivity and carbon and nitrogen pools in a mesic grassland. Canadian Journal of Botany, 82(9), 1363-1370.</p>
+<p>Li, H., Shen, H., Chen, L., Liu, T., Hu, H., Zhao, X., ... &amp; Fang, J. (2016). Effects of shrub encroachment on soil organic carbon in global grasslands. Scientific Reports, 6(1), 28974.</p>
+<p>Li, H., Shen, H., Zhu, Y., &amp; Xiang, X. (2024). Fungal communities and soil nutrients altered by shrub encroachment into grasslands, Inner Mongolia, China. Regional Environmental Change, 24(3), 129.</p>
+<p>Littlewood, N. A., Pakeman, R. J., &amp; Woodin, S. J. (2006). The response of plant and insect assemblages to the loss of Calluna vulgaris from upland vegetation. Biological Conservation, 128(3), 335-345.</p>
+<p>Liu, Y. F., Cui, Z., Huang, Z., López-Vicente, M., Zhao, J., Ding, L., &amp; Wu, G. L. (2022). Shrub encroachment in alpine meadows increases the potential risk of surface soil salinization by redistributing soil water. Catena, 219, 106593.</p>
+<p>Loranty, M. M., &amp; Goetz, S. J. (2012). Shrub expansion and climate feedbacks in Arctic tundra. Environmental Research Letters, 7(1), 011005.</p>
+<p>Mallik, A. U. (2001). Black spruce growth and understory species diversity with and without sheep laurel. Agronomy journal, 93(1), 92-98.</p>
+<p>Mallik, A. U. (1998). Allelopathy and competition in coniferous forests. In Environmental Forest Science: Proceedings of the IUFRO Division 8 Conference Environmental Forest Science, held 19-23 October 1998, Kyoto University, Japan (pp. 309-315). Dordrecht: Springer Netherlands.</p>
+<p>Martău, G. A., Bernadette-Emőke, T., Odocheanu, R., Soporan, D. A., Bochiș, M., Simon, E., &amp; Vodnar, D. C. (2023). Vaccinium species (Ericaceae): Phytochemistry and biological properties of medicinal plants. Molecules, 28(4), 1533.</p>
+<p>Min, Y., Yu, X., Cai, Y., Shen, H., &amp; Ding, S. (2026). Ericoid shrub underground alliance: fungi and slow-growing Bacteria forge a &quot;carbon lock&quot; in peatlands. CATENA, 269, 110084.</p>
+<p>Musso, C., Ganthaler, A., &amp; Mayr, S. (2025). Global variability in hydraulic traits and water use strategies of mountain shrubs and dwarf shrubs. Plant Biology, 27(7), 1253-1270.</p>
+<p>Northup, R. R., R. A. Dahlgren, and P. J. Vogt. 1995. &quot;Conifer-oak nitrogen cycling: Polyphenolics and nitrogen mobilization.&quot; Plant and Soil, 176, 267-281.</p>
+<p>Osburn, E. D., Elliottt, K. J., Knoepp, J. D., Miniat, C. F., &amp; Barrett, J. E. (2018). Soil microbial response to Rhododendron understory removal in southern Appalachian forests: Effects on extracellular enzymes. Soil Biology and Biochemistry, 127, 50-59.</p>
+<p>Polley, H. W., Johnson, H. B., &amp; Mayeux, H. S. (1994). Increasing CO2: comparative responses of the C4 grass Schizachyrium and grassland invader Prosopis. Ecology, 75(4), 976-988.</p>
+<p>Reynolds, J. F., Virginia, R. A., Kemp, P. R., De Soyza, A. G., &amp; Tremmel, D. C. (1999). Impact of drought on desert shrubs: effects of seasonality and degree of resource island development. Ecological Monographs, 69(1), 69-106.</p>
+<p>Ryel, R. J. (2004). Hydraulic redistribution. Progress in botany: genetics physiology systematics ecology, 413-435.</p>
+<p>Tan, F., Li, X., Cao, W., Zhu, S., Duan, N., &amp; Li, Q. (2024). A whole-plant perspective of hydraulic strategy in temperate desert shrub species. Tree Physiology, 44(11), tpae130.</p>
+<p>Tello-García, E., Laorden-Camacho, L., Binet, M.-N., Marchal, C., Lavorel, S., Grigulis, K., Mouhamadou, B., Neunteufel, A.-L., Tasser, E., Tappeiner, U., Peintner, U., &amp; Leitinger, G. (2026). Shrub encroachment influences root traits and mycorrhization in subalpine grasslands. Functional Ecology, 00, 1-13.</p>
+<p>Urbina, I., Grau, O., Sardans, J., Ninot, J. M., &amp; Peñuelas, J. (2020). Encroachment of shrubs into subalpine grasslands in the Pyrenees changes the plant-soil stoichiometry spectrum. Plant and Soil, 448(1), 37-53.</p>
+<p>Van Auken, O. W., &amp; Bush, J. K. (1991). Influence of shade and herbaceous competition on the seedling growth of two woody species. Madrono, 149-157.</p>
+<p>Van Auken, O. W. (2009). Causes and consequences of woody plant encroachment into western North American grasslands. Journal of environmental management, 90(10), 2931-2942.</p>
+<p>van Zonneveld, M. J., Gutiérrez, J. R., &amp; Holmgren, M. (2012). Shrub facilitation increases plant diversity along an arid scrubland-temperate rain forest boundary in South America. Journal of Vegetation Science, 23(3), 541-551.</p>
+<p>Veselkin, D. V., Dubrovin, D. I., Rafikova, O. S., Lipikhina, Y. A., Zolotareva, N. V., Podgaevskaya, E. N., ... &amp; Yakovleva, A. V. (2022). Shading and light interception in thickets of invasive Acer negundo and Sorbaria sorbifolia. Russian Journal of Biological Invasions, 13(1), 22-31.</p>
+<p>Vought, O. K., Deslippe, J. R., Leon-Garcia, I. V., Veenendaal, J. A., &amp; Classen, A. T. (2026). An invasive shrub drives carbon uptake in New Zealand montane tussock grasslands, with strongest effects early in the growing season. Functional Ecology, 40(4), 1021-1032.</p>
+<p>Vowles, T., &amp; Björk, R. G. (2019). Implications of evergreen shrub expansion in the Arctic. Journal of ecology, 107(2), 650-655.</p>
+<p>Wallstedt, A., Coughlan, A., Munson, A. D., Nilsson, M. C., &amp; Margolis, H. A. (2002). Mechanisms of interaction between Kalmia angustifolia cover and Picea mariana seedlings. Canadian Journal of Forest Research, 32(11), 2022-2031.</p>
+<p>Ward, E. B., Duguid, M. C., Kuebbing, S. E., Lendemer, J. C., Warren, R. J., &amp; Bradford, M. A. (2021). Ericoid mycorrhizal shrubs alter the relationship between tree mycorrhizal dominance and soil carbon and nitrogen. Journal of Ecology, 109(10), 3524-3540.</p>
+<p>Wezel, A., Rajot, J. L., &amp; Herbrig, C. (2000). Influence of shrubs on soil characteristics and their function in Sahelian agro-ecosystems in semi-arid Niger. Journal of arid environments, 44(4), 383-398.</p>
+<p>Wilcox, B. P., Breshears, D. D., &amp; Allen, C. D. (2003). Ecohydrology of a resource-conserving semiarid woodland: Effects of scale and disturbance. Ecological monographs, 73(2), 223-239.</p>
+<p>Wu, Z., Wang, W., Zhu, W., Zhang, P., Chang, R., &amp; Wang, G. (2024). Shrub ecosystem structure in response to anthropogenic climate change: A global synthesis. Science of the Total Environment, 953, 176202.</p>
+<p>Yakushev, A. V., Lifanova, V. O., Kadulin, M. S., Makarov, M. I., Malysheva, T. I., &amp; Onipchenko, V. G. (2025). Influence of Ericaceae Shrubs on the Microbiological and</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
