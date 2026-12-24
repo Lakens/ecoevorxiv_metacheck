@@ -24,6 +24,7 @@
   "15807_v1",
   "15808_v1",
   "15813_v1",
+  "15814_v1",
   "15818_v1",
   "15819_v2",
   "15820_v1",
@@ -43234,6 +43235,1049 @@
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://doi.org/10.7939/83257 (could not be listed: unfound).",
    "findings": []
+  },
+  {
+   "id": "15814_v1",
+   "title": "Phylogenetic, allometric, and functional group structure in chemical sensitivity across aquatic taxa",
+   "url": "https://ecoevorxiv.org/repository/view/15814/",
+   "published": "2026-10-28T15:39:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 326 files: 275 data, 15 code, 14 documentation, 22 materials.\n-  We found 274 tabular data files and extracted 7067 columns from 103 of them.\n-  96 data files were not read. They belong to 6 groups of many data files of the same kind and similar size in one folder; we read 3 of each group, and as these had the same columns, we took the others to have the same.\n-  We grouped the files into 2 study groups (ex1, ex2), plus 2 collection-level files (README/ro-crate metadata).\n-  64 tabular data files could not be read because they were not downloaded. This can happen for private repositories or failed downloads; you can also pass `local_path` to point at a local copy.\n-  Repository https://doi.org/10.5281/zenodo.23559789 exceeds the 500 MB per-repository budget: fetched the smallest archive members up to the cap, 63 members omitted. Raise `max_download_size` to include more.\n-  11 R workspace files (`.RData`/`.rda`/`.rds`) contain no reusable tabular data — only fitted models or saved session objects. Such files need R (and the exact packages used) to open and are not machine-readable. Share the underlying data as CSV (or a documented `.sav`/`.dta`) with a codebook so it can be reused without R: H1_algae_Pharmaceutical.rds, H0_algae_P_Microbial_control.rds, H2_algae_P_Mixed_target.rds, H3_algae_P_Mixed_target.rds, H0_algae_Pharmaceutical.rds, H1_algae_P_Microbial_control.rds, H1_algae_P_Mixed_target.rds, H2_algae_P_Microbial_control.rds, H2_algae_Pharmaceutical.rds, H3_algae_Pharmaceutical.rds, H0_algae_P_Mixed_target.rds. We ran automated data-quality checks on 7067 columns; 105 columns have at least one potential issue (51 columns with no observed values (entirely empty); 43 columns with numeric values stored as text; 9 columns with inconsistent category casing; 2 columns with leading/trailing whitespace; 1 column whose name suggests personal information; 1 column whose name contains file-illegal characters or is excessively long). We detected demographic column for Age. 25 of 29 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header). 37 R files hold an R object, not a table, so metacheck read a table it found inside them; share the data as CSV: phylopars_fit_Pharmaceutical_mask30.rds, phylopars_fit_Industrial_Chemical_mask50.rds, phylopars_fit_Pharmaceutical_mask50.rds, phylopars_fit_Industrial_Chemical_mask30.rds, phylopars_fit_P_Mixed_target_mask50.rds, phylopars_fit_P_Plant_control_mask30.rds, phylopars_fits_all_mask50.rds, phylopars_fit_P_Microbial_control_mask30.rds, phylopars_fit_P_Arthropod_control_mask50.rds, phylopars_fit_P_Mixed_target_mask30.rds, phylopars_fits_all_mask30.rds, phylopars_fit_P_Microbial_control_mask50.rds, phylopars_fit_P_Arthropod_control_mask30.rds, phylopars_fit_P_Plant_control_mask50.rds, algae_genus_tree.rds, fish_genus_tree.rds, full_genus_tree.rds, invertebrate_genus_tree.rds, fish_genus_tree_raw.rds, invertebrate_genus_tree_raw.rds, full_genus_tree_raw.rds, algae_genus_tree_raw.rds, lumbda_random_exclusion_test_Pharmaceutical_invertebrate.rds, lumbda_random_exclusion_test_Industrial_Chemical_algae.rds, lumbda_random_exclusion_test_P_Microbial_control_invertebrate.rds, lumbda_random_exclusion_test_P_Plant_control_invertebrate.rds, H3_algae_P_Mixed_target_loo_2000.rds, H0_invertebrate_P_Plant_control_loo_2000.rds, H1_algae_P_Mixed_target_loo_2000.rds, H1_invertebrate_P_Plant_control_loo_2000.rds, H2_algae_P_Mixed_target_loo_2000.rds, H0_algae_P_Mixed_target_loo_2000.rds, H0_algae_Industrial_Chemical_loo_2000.rds, H2_invertebrate_P_Plant_control_loo_2000.rds, H3_invertebrate_Pharmaceutical_loo_2000.rds, H3_invertebrate_P_Plant_control_loo_2000.rds, H1_invertebrate_P_Microbial_control_loo_2000.rds.",
+   "findings": [
+    {
+     "file": "ecotox_species.csv",
+     "column": "tax_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Blue-Green Algae/Blue-green Algae; Green Algae/Green algae"
+    },
+    {
+     "file": "ecotox_species.csv",
+     "column": "ncbi_taxid",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: taxid). Review before sharing."
+    },
+    {
+     "file": "ecotox_species.csv",
+     "column": "tax_lh_ri#/d",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "taxonomy_adore.csv",
+     "column": "species",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Oreochromis mossambicus/oreochromis mossambicus"
+    },
+    {
+     "file": "FLN.xlsx [FLN]",
+     "column": "Conc.1.Mean.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 31 values are missing."
+    },
+    {
+     "file": "CPS.xlsx [CPS]",
+     "column": "Number.of.Doses",
+     "label": "Numeric as text",
+     "detail": "Column is 81% numeric but 3 values cannot be parsed: \">=7\", \">=6\", \"<=6\""
+    },
+    {
+     "file": "CPS.xlsx [CPS]",
+     "column": "Conc.1.Mean.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 231 values are missing."
+    },
+    {
+     "file": "CPS.xlsx [CPS]",
+     "column": "Conc.1.Min.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 231 values are missing."
+    },
+    {
+     "file": "CPS.xlsx [CPS]",
+     "column": "Conc.1.Max.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 231 values are missing."
+    },
+    {
+     "file": "PHN.xlsx [PHN]",
+     "column": "Conc.1.Mean.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 30 values are missing."
+    },
+    {
+     "file": "PHN.xlsx [PHN]",
+     "column": "Conc.1.Mean..Standardized.",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "PHN.xlsx [selected_columns]",
+     "column": "Conc.1.Mean..Standardized.",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "DDT.xlsx [DDT]",
+     "column": "Number.of.Doses",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \">=6\""
+    },
+    {
+     "file": "DDT.xlsx [DDT]",
+     "column": "Conc.1.Mean.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 105 values are missing."
+    },
+    {
+     "file": "DDT.xlsx [DDT]",
+     "column": "Conc.1.Mean..Standardized.",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "DDT.xlsx [selected_columns]",
+     "column": "Conc.1.Mean..Standardized.",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "MLT.xlsx [MLT]",
+     "column": "Conc.1.Mean.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 159 values are missing."
+    },
+    {
+     "file": "MLT.xlsx [MLT]",
+     "column": "Conc.1.Mean..Standardized.",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "MLT.xlsx [selected_columns]",
+     "column": "Conc.1.Mean..Standardized.",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "MLT.xlsx [non_crus]",
+     "column": "Conc.1.Mean..Standardized.",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "LIN.xlsx [LIN]",
+     "column": "Chemical.Purity.Mean.Op",
+     "label": "Empty column",
+     "detail": "Column is empty: all 52 values are missing."
+    },
+    {
+     "file": "LIN.xlsx [LIN]",
+     "column": "Conc.1.Mean.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 52 values are missing."
+    },
+    {
+     "file": "BNZ.xlsx [BNZ]",
+     "column": "Conc.1.Mean.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 22 values are missing."
+    },
+    {
+     "file": "NPH.xlsx [NPH]",
+     "column": "Chemical.Purity.Mean...",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "NPH.xlsx [NPH]",
+     "column": "Conc.1.Mean.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 20 values are missing."
+    },
+    {
+     "file": "GLY.xlsx [GLY]",
+     "column": "Number.of.Doses",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \">=6\""
+    },
+    {
+     "file": "GLY.xlsx [GLY]",
+     "column": "Conc.1.Mean.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 28 values are missing."
+    },
+    {
+     "file": "GLY.xlsx [non_crus]",
+     "column": "Chemical.Grade",
+     "label": "Empty column",
+     "detail": "Column is empty: all 9 values are missing."
+    },
+    {
+     "file": "invert_extra_taxonomy.csv",
+     "column": "genus",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Acroneuria/acroneuria; amnicola/Amnicola; Atalophlebia/atalophlebia; Baetis/baetis; Chaoborus/chaoborus; Cheumatopsyche/cheumatopsyche; Chironomus/chironomus; Cloeon/cloeon; Ephemerella/ephemerella; Hexagenia/hexagenia; Hydropsyche/hydropsyche; Isonychia/isonychia…"
+    },
+    {
+     "file": "MXC.xlsx [MXC]",
+     "column": "Conc.1.Mean.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 26 values are missing."
+    },
+    {
+     "file": "MXC.xlsx [MXC]",
+     "column": "Conc.Min.1..Standardized.",
+     "label": "Numeric as text",
+     "detail": "Column is 81% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "MXC.xlsx [MXC]",
+     "column": "Conc.1.Max..Standardized.",
+     "label": "Numeric as text",
+     "detail": "Column is 81% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "MXC.xlsx [non_crus]",
+     "column": "Chemical.Grade",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "PAM.xlsx [PAM]",
+     "column": "Chemical.Purity.Mean...",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "PAM.xlsx [PAM]",
+     "column": "Conc.1.Mean.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 58 values are missing."
+    },
+    {
+     "file": "PAM.xlsx [PAM]",
+     "column": "Conc.1.Mean..Standardized.",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "PAM.xlsx [selected_columns]",
+     "column": "Conc.1.Mean..Standardized.",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Cu.xlsx [Cu]",
+     "column": "note",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Different exposure durations/different exposure durations"
+    },
+    {
+     "file": "Cu.xlsx [Cu]",
+     "column": "check_21th.July",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: hard/Hard"
+    },
+    {
+     "file": "Cu.xlsx [Cu]",
+     "column": "Note_Unit_Source",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: table 3/Table 3"
+    },
+    {
+     "file": "Cu.xlsx [Cu]",
+     "column": "Note_Unit_Source",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \"54 to 72 mg/L as CaCO3 toxicity tests with Ceriodaphnia dubia Moderately hard reconstituted water served as the control solution and dilution water for these tests?67.1 (58?2) daphnid reproduction study;For the duration of this study, ranges in water qual…"
+    },
+    {
+     "file": "Cu.xlsx [Cu]",
+     "column": "Organism.Age.Mean",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"4TH\""
+    },
+    {
+     "file": "Cu.xlsx [Cu]",
+     "column": "Number.of.Doses",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \">=6\""
+    },
+    {
+     "file": "Cu.xlsx [Cu]",
+     "column": "Conc.1.Min.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 426 values are missing."
+    },
+    {
+     "file": "Cu.xlsx [Cu]",
+     "column": "Conc.1.Max.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 426 values are missing."
+    },
+    {
+     "file": "Cu.xlsx [Cu]",
+     "column": "Conc.3.Type..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 426 values are missing."
+    },
+    {
+     "file": "Cu.xlsx [Cu]",
+     "column": "Conc.3.Units..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 426 values are missing."
+    },
+    {
+     "file": "Cu.xlsx [Cu]",
+     "column": "BCF.3.Unit",
+     "label": "Empty column",
+     "detail": "Column is empty: all 426 values are missing."
+    },
+    {
+     "file": "Pb.xlsx [Pb]",
+     "column": "Chemical.Purity.Mean.Op",
+     "label": "Empty column",
+     "detail": "Column is empty: all 102 values are missing."
+    },
+    {
+     "file": "Pb.xlsx [Pb]",
+     "column": "Conc.2.Type..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 102 values are missing."
+    },
+    {
+     "file": "Pb.xlsx [Pb]",
+     "column": "Conc.2.Units..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 102 values are missing."
+    },
+    {
+     "file": "Pb.xlsx [Pb]",
+     "column": "BCF.2.Unit",
+     "label": "Empty column",
+     "detail": "Column is empty: all 102 values are missing."
+    },
+    {
+     "file": "CPM.xlsx [CPM]",
+     "column": "Number.of.Doses",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \">=6\""
+    },
+    {
+     "file": "CPM.xlsx [CPM]",
+     "column": "Conc.1.Mean..Standardized.",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "CPM.xlsx [selected_columns]",
+     "column": "Conc.1.Mean..Standardized.",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Ni.xlsx [Ni]",
+     "column": "Conc.2.Type..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 137 values are missing."
+    },
+    {
+     "file": "Ni.xlsx [Ni]",
+     "column": "Conc.2.Units..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 137 values are missing."
+    },
+    {
+     "file": "Ni.xlsx [Ni]",
+     "column": "BCF.2.Unit",
+     "label": "Empty column",
+     "detail": "Column is empty: all 137 values are missing."
+    },
+    {
+     "file": "DTM.xlsx [DTM]",
+     "column": "Chemical.Purity.Mean...",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "DTM.xlsx [DTM]",
+     "column": "Number.of.Doses",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \">=6\""
+    },
+    {
+     "file": "DTM.xlsx [DTM]",
+     "column": "Conc.1.Min.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 138 values are missing."
+    },
+    {
+     "file": "DTM.xlsx [DTM]",
+     "column": "Conc.1.Max.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 138 values are missing."
+    },
+    {
+     "file": "AZM.xlsx [AZM]",
+     "column": "Conc.1.Mean.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 47 values are missing."
+    },
+    {
+     "file": "DZN.xlsx [DZN]",
+     "column": "Number.of.Doses",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"<=6\""
+    },
+    {
+     "file": "DZN.xlsx [DZN]",
+     "column": "Conc.1.Mean..Standardized.",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "DZN.xlsx [selected_columns]",
+     "column": "Conc.1.Mean..Standardized.",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "PRM.xlsx [PRM]",
+     "column": "Chemical.Purity.Mean...",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "PRM.xlsx [PRM]",
+     "column": "Number.of.Doses",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \">=6\""
+    },
+    {
+     "file": "PRM.xlsx [PRM]",
+     "column": "Conc.1.Mean.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "Zn.xlsx [Zn]",
+     "column": "check_20th.July",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hard/hard"
+    },
+    {
+     "file": "Zn.xlsx [Zn]",
+     "column": "Organism.Age.Mean",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"C1-C3\""
+    },
+    {
+     "file": "Zn.xlsx [Zn]",
+     "column": "Conc.1.Min.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 268 values are missing."
+    },
+    {
+     "file": "Zn.xlsx [Zn]",
+     "column": "Conc.1.Max.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 268 values are missing."
+    },
+    {
+     "file": "Zn.xlsx [Zn]",
+     "column": "Response.Site",
+     "label": "Empty column",
+     "detail": "Column is empty: all 268 values are missing."
+    },
+    {
+     "file": "EDR.xlsx [EDR]",
+     "column": "Conc.1.Mean.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "CBL.xlsx [CBL]",
+     "column": "Number.of.Doses",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \">=6\""
+    },
+    {
+     "file": "CBL.xlsx [CBL]",
+     "column": "Conc.1.Mean.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 108 values are missing."
+    },
+    {
+     "file": "CBL.xlsx [CBL]",
+     "column": "Conc.1.Mean..Standardized.",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "CBL.xlsx [selected_columns]",
+     "column": "Conc.1.Mean..Standardized.",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "PAE.xlsx [PAE]",
+     "column": "Conc.1.Mean.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 62 values are missing."
+    },
+    {
+     "file": "EDS.xlsx [EDS]",
+     "column": "Number.of.Doses",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"<=6\""
+    },
+    {
+     "file": "EDS.xlsx [EDS]",
+     "column": "Conc.1.Mean.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 61 values are missing."
+    },
+    {
+     "file": "EDS.xlsx [EDS]",
+     "column": "Conc.1.Mean..Standardized.",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "EDS.xlsx [selected_columns]",
+     "column": "Conc.1.Mean..Standardized.",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "FNT.xlsx [FNT]",
+     "column": "Chemical.Purity.Mean...",
+     "label": "Numeric as text",
+     "detail": "Column is 80% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "FNT.xlsx [FNT]",
+     "column": "Organism.Age.Mean",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"C4\""
+    },
+    {
+     "file": "FNT.xlsx [FNT]",
+     "column": "Conc.1.Mean..Standardized.",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "FNT.xlsx [selected_columns]",
+     "column": "Conc.1.Mean..Standardized.",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Cd.xlsx [Cd]",
+     "column": "Note",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: different exposure durations/Different exposure durations"
+    },
+    {
+     "file": "Cd.xlsx [Cd]",
+     "column": "Note_Unit_Source",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: table 3/Table 3"
+    },
+    {
+     "file": "Cd.xlsx [Cd]",
+     "column": "Note_Unit_Source",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"For all microinvertebrates, serial dilutions were made using spring water (total hardness about 20 mg/liter as CaCO,) \", \"85.4 + 6.1 mg CaCO3/1; Individual animals were placed in beakers modified as described above and suspended in 3 1 of dechlorinated wa…"
+    },
+    {
+     "file": "Cd.xlsx [Cd]",
+     "column": "Conc.1.Min.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 270 values are missing."
+    },
+    {
+     "file": "Cd.xlsx [Cd]",
+     "column": "Conc.1.Max.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 270 values are missing."
+    },
+    {
+     "file": "Cd.xlsx [Cd]",
+     "column": "Response.Site",
+     "label": "Empty column",
+     "detail": "Column is empty: all 270 values are missing."
+    },
+    {
+     "file": "Cd.xlsx [Cd]",
+     "column": "Observed.Duration.Mean.Op..Days.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 270 values are missing."
+    },
+    {
+     "file": "PCP.xlsx [PCP]",
+     "column": "Number.of.Doses",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"<=6\""
+    },
+    {
+     "file": "PCP.xlsx [PCP]",
+     "column": "Conc.1.Mean.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 99 values are missing."
+    },
+    {
+     "file": "PCP.xlsx [PCP]",
+     "column": "Conc.1.Mean..Standardized.",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "PCP.xlsx [selected_columns]",
+     "column": "Conc.1.Mean..Standardized.",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "DFB.xlsx [DFB]",
+     "column": "Organism.Age.Mean",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \"D1-D2\""
+    },
+    {
+     "file": "DFB.xlsx [DFB]",
+     "column": "Conc.1.Mean.Op..Standardized.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 19 values are missing."
+    },
+    {
+     "file": "DFB.xlsx [non_crus]",
+     "column": "Chemical.Grade",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "model_priors_summary.csv",
+     "column": "resp",
+     "label": "Empty column",
+     "detail": "Column is empty: all 828 values are missing."
+    },
+    {
+     "file": "model_priors_summary.csv",
+     "column": "dpar",
+     "label": "Empty column",
+     "detail": "Column is empty: all 828 values are missing."
+    },
+    {
+     "file": "model_priors_summary.csv",
+     "column": "nlpar",
+     "label": "Empty column",
+     "detail": "Column is empty: all 828 values are missing."
+    },
+    {
+     "file": "model_priors_summary.csv",
+     "column": "ub",
+     "label": "Empty column",
+     "detail": "Column is empty: all 828 values are missing."
+    },
+    {
+     "file": "model_priors_summary.csv",
+     "column": "tag",
+     "label": "Empty column",
+     "detail": "Column is empty: all 828 values are missing."
+    },
+    {
+     "file": "FLN.xlsx",
+     "column": null,
+     "label": "FLN",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "CPS.xlsx",
+     "column": null,
+     "label": "CPS",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "PHN.xlsx",
+     "column": null,
+     "label": "PHN",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "DDT.xlsx",
+     "column": null,
+     "label": "DDT",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "MLT.xlsx",
+     "column": null,
+     "label": "MLT",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "LIN.xlsx",
+     "column": null,
+     "label": "LIN",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "BNZ.xlsx",
+     "column": null,
+     "label": "BNZ",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "NPH.xlsx",
+     "column": null,
+     "label": "NPH",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "GLY.xlsx",
+     "column": null,
+     "label": "GLY",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "GLY.xlsx",
+     "column": null,
+     "label": "non_crus",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "MXC.xlsx",
+     "column": null,
+     "label": "MXC",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "MXC.xlsx",
+     "column": null,
+     "label": "non_crus",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "PAM.xlsx",
+     "column": null,
+     "label": "PAM",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Cu.xlsx",
+     "column": null,
+     "label": "Cu",
+     "detail": "5 columns are empty or have a blank header."
+    },
+    {
+     "file": "Pb.xlsx",
+     "column": null,
+     "label": "Pb",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "Ni.xlsx",
+     "column": null,
+     "label": "Ni",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "DTM.xlsx",
+     "column": null,
+     "label": "DTM",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "AZM.xlsx",
+     "column": null,
+     "label": "AZM",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "PRM.xlsx",
+     "column": null,
+     "label": "PRM",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Zn.xlsx",
+     "column": null,
+     "label": "Zn",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "EDR.xlsx",
+     "column": null,
+     "label": "EDR",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "CBL.xlsx",
+     "column": null,
+     "label": "CBL",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "PAE.xlsx",
+     "column": null,
+     "label": "PAE",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "EDS.xlsx",
+     "column": null,
+     "label": "EDS",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Cd.xlsx",
+     "column": null,
+     "label": "Cd",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "PCP.xlsx",
+     "column": null,
+     "label": "PCP",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "DFB.xlsx",
+     "column": null,
+     "label": "DFB",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "DFB.xlsx",
+     "column": null,
+     "label": "non_crus",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "phylopars_fit_Pharmaceutical_mask30.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `fit$trait_data` (one of 329 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "phylopars_fit_Industrial_Chemical_mask50.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `fit$trait_data` (one of 329 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "phylopars_fit_Pharmaceutical_mask50.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `fit$trait_data` (one of 329 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "phylopars_fit_Industrial_Chemical_mask30.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `fit$trait_data` (one of 329 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "phylopars_fit_P_Mixed_target_mask50.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `fit$trait_data` (one of 329 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "phylopars_fit_P_Plant_control_mask30.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `fit$trait_data` (one of 329 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "phylopars_fits_all_mask50.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `P_Plant_control$fit$trait_data` (one of 1974 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "phylopars_fit_P_Microbial_control_mask30.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `fit$trait_data` (one of 329 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "phylopars_fit_P_Arthropod_control_mask50.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `fit$trait_data` (one of 329 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "phylopars_fit_P_Mixed_target_mask30.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `fit$trait_data` (one of 329 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "phylopars_fits_all_mask30.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `P_Plant_control$fit$trait_data` (one of 1974 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "phylopars_fit_P_Microbial_control_mask50.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `fit$trait_data` (one of 329 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "phylopars_fit_P_Arthropod_control_mask30.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `fit$trait_data` (one of 329 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "phylopars_fit_P_Plant_control_mask50.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `fit$trait_data` (one of 329 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "algae_genus_tree.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an object of class phylo. metacheck read the table at `edge`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "fish_genus_tree.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an object of class phylo. metacheck read the table at `edge`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "full_genus_tree.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an object of class phylo. metacheck read the table at `edge`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "invertebrate_genus_tree.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an object of class phylo. metacheck read the table at `edge`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "fish_genus_tree_raw.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an object of class phylo. metacheck read the table at `edge`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "invertebrate_genus_tree_raw.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an object of class phylo. metacheck read the table at `edge`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "full_genus_tree_raw.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an object of class phylo. metacheck read the table at `edge`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "algae_genus_tree_raw.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an object of class phylo. metacheck read the table at `edge`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "lumbda_random_exclusion_test_Pharmaceutical_invertebrate.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `results` (one of 2 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "lumbda_random_exclusion_test_Industrial_Chemical_algae.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `results` (one of 2 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "lumbda_random_exclusion_test_P_Microbial_control_invertebrate.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `results` (one of 2 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "lumbda_random_exclusion_test_P_Plant_control_invertebrate.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `results` (one of 2 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "H3_algae_P_Mixed_target_loo_2000.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an object of class psis_loo. metacheck read the table at `pointwise` (one of 2 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "H0_invertebrate_P_Plant_control_loo_2000.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an object of class psis_loo. metacheck read the table at `pointwise` (one of 2 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "H1_algae_P_Mixed_target_loo_2000.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an object of class psis_loo. metacheck read the table at `pointwise` (one of 2 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "H1_invertebrate_P_Plant_control_loo_2000.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an object of class psis_loo. metacheck read the table at `pointwise` (one of 2 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "H2_algae_P_Mixed_target_loo_2000.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an object of class psis_loo. metacheck read the table at `pointwise` (one of 2 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "H0_algae_P_Mixed_target_loo_2000.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an object of class psis_loo. metacheck read the table at `pointwise` (one of 2 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "H0_algae_Industrial_Chemical_loo_2000.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an object of class psis_loo. metacheck read the table at `pointwise` (one of 2 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "H2_invertebrate_P_Plant_control_loo_2000.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an object of class psis_loo. metacheck read the table at `pointwise` (one of 2 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "H3_invertebrate_Pharmaceutical_loo_2000.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an object of class psis_loo. metacheck read the table at `pointwise` (one of 2 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "H3_invertebrate_P_Plant_control_loo_2000.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an object of class psis_loo. metacheck read the table at `pointwise` (one of 2 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "H1_invertebrate_P_Microbial_control_loo_2000.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an object of class psis_loo. metacheck read the table at `pointwise` (one of 2 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    }
+   ]
   },
   {
    "id": "15808_v1",

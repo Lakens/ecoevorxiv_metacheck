@@ -24,6 +24,7 @@
   "15807_v1",
   "15808_v1",
   "15813_v1",
+  "15814_v1",
   "15818_v1",
   "15819_v2",
   "15820_v1",
@@ -7626,6 +7627,100 @@
     }
    ],
    "scripts": 3
+  },
+  {
+   "id": "15814_v1",
+   "title": "Phylogenetic, allometric, and functional group structure in chemical sensitivity across aquatic taxa",
+   "url": "https://ecoevorxiv.org/repository/view/15814/",
+   "published": "2026-10-28T15:39:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "6_bayesian_model_inference.r",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "6_analyse_H0_H3_fits.r",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `mutate()`: ℹ In argument: `settings = map(file, ~read_and_apply(.x, extract_model_settings))`. Caused by error in `map()`: ℹ In index: 1. Caused by error in `gzfile()`: ! cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "9_appendix_plot.r",
+     "outcome": "not_downloaded",
+     "reason": "download",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "7_plot.r",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(ggtree) : there is no package called ‘ggtree’",
+     "missing_files": null
+    },
+    {
+     "file": "1_compile_observed_toxicity.r",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! '/sandbox/data/1_observed_sensitivity/ADORE/ecotox_mortality_processed.csv' does not exist.",
+     "missing_files": null
+    },
+    {
+     "file": "5_H0_H3_all_HPC.r",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "3_combine_data.r",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! '/sandbox/data/2_predicted_sensitivity/predictions.csv' does not exist.",
+     "missing_files": null
+    },
+    {
+     "file": "8_appendix_phylopars_prediction.r",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "8_appendix_H3_random_exclusion_HPC.r",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "2_phylogeny_mass_FG.r",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "No internet connection or the Open Tree of Life's API is down. (http://conflicted.r-lib.org/)",
+     "missing_files": "bm_species_summary.rds"
+    },
+    {
+     "file": "8_appendix_phylogenetic_signal_random_exclusion_test_HPC.r",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "experiments.ipynb",
+     "outcome": "not_downloaded",
+     "reason": "download",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'data/1_observed_sensitivity/ADORE/ecotox_mortality_processed.csv'",
+     "missing_files": "ecotox_properties.csv"
+    }
+   ],
+   "scripts": 15
   }
  ]
 }

@@ -24,6 +24,7 @@
   "15807_v1",
   "15808_v1",
   "15813_v1",
+  "15814_v1",
   "15818_v1",
   "15819_v2",
   "15820_v1",
@@ -1296,6 +1297,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 2 R, 1 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in Objective_1.Rmd, Objective_2.ipynb, Objective_3.Rmd.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "15814_v1",
+   "title": "Phylogenetic, allometric, and functional group structure in chemical sensitivity across aquatic taxa",
+   "url": "https://ecoevorxiv.org/repository/view/15814/",
+   "published": "2026-10-28T15:39:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 14 R, 1 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files. Repository https://doi.org/10.5281/zenodo.23559789 exceeds the 500 MB per-repository budget: fetched the smallest archive members up to the cap, 63 members omitted. Raise `max_download_size` to include more.\n-  1 code file was not checked; the report names it and says why.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   },
   {

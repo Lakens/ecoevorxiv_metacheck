@@ -24,6 +24,7 @@
   "15807_v1",
   "15808_v1",
   "15813_v1",
+  "15814_v1",
   "15818_v1",
   "15819_v2",
   "15820_v1",
@@ -1166,6 +1167,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We parsed 21 variable definitions from codebook/README files.\n-  44 of 336 data columns (13%) are documented in a codebook; 292 are not.\n-  18 matched columns have a conflicting or ambiguous label that needs resolution.",
+   "findings": []
+  },
+  {
+   "id": "15814_v1",
+   "title": "Phylogenetic, allometric, and functional group structure in chemical sensitivity across aquatic taxa",
+   "url": "https://ecoevorxiv.org/repository/view/15814/",
+   "published": "2026-10-28T15:39:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 7067 extracted data columns.",
    "findings": []
   }
  ]
