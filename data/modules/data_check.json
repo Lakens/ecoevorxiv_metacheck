@@ -8,6 +8,7 @@
   "15554_v2",
   "15678_v1",
   "15855_v2",
+  "15865_v1",
   "15869_v1",
   "15871_v1",
   "15883_v1",
@@ -36969,6 +36970,41 @@
      "column": null,
      "label": "Table inside an R object",
      "detail": "This file holds an R object, not a table that can be read without R. It is an R workspace. metacheck read the table at `all_sim_low`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    }
+   ]
+  },
+  {
+   "id": "15865_v1",
+   "title": "Ancient human occupation alters modern forest traits, structure and biomass in neotropical forests.",
+   "url": "https://ecoevorxiv.org/repository/view/15865/",
+   "published": "2026-10-30T16:27:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 14 files: 10 data, 4 code.\n-  We found 2 tabular data files and extracted 30 columns from 2 of them.\n-  We grouped the files into 1 study group (ex1). We ran automated data-quality checks on 30 columns; 4 columns have at least one potential issue (4 columns that look like geographic coordinates).",
+   "findings": [
+    {
+     "file": "datazcon.xlsx",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "datazcon.xlsx",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Terrapretaz.xlsx",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Terrapretaz.xlsx",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
     }
    ]
   }
