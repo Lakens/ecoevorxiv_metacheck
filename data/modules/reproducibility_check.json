@@ -8,6 +8,7 @@
   "15554_v2",
   "15678_v1",
   "15855_v2",
+  "15862_v1",
   "15864_v1",
   "15865_v1",
   "15869_v1",
@@ -6941,6 +6942,23 @@
     }
    ],
    "scripts": 17
+  },
+  {
+   "id": "15862_v1",
+   "title": "The spatial dynamics of nutrient limitation in communities of generalist predators of crop pests",
+   "url": "https://ecoevorxiv.org/repository/view/15862/",
+   "published": "2026-10-30T16:24:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "Carabid spatial nutrition data analysis.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in grid.newpage() : could not open file 'Outputs/Significant species by distance and stage.png'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 1
   }
  ]
 }

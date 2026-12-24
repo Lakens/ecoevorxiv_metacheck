@@ -8,6 +8,7 @@
   "15554_v2",
   "15678_v1",
   "15855_v2",
+  "15862_v1",
   "15864_v1",
   "15865_v1",
   "15869_v1",
@@ -37006,6 +37007,1703 @@
      "column": "lon",
      "label": "Geographic coordinates",
      "detail": "Column name suggests geographic coordinates. Review before sharing."
+    }
+   ]
+  },
+  {
+   "id": "15862_v1",
+   "title": "The spatial dynamics of nutrient limitation in communities of generalist predators of crop pests",
+   "url": "https://ecoevorxiv.org/repository/view/15862/",
+   "published": "2026-10-30T16:24:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We classified 17 files: 16 data, 1 code.\n-  We found 16 tabular data files and extracted 342 columns from 16 of them.\n-  We grouped the files into 1 study group (ex1). We ran automated data-quality checks on 342 columns; 145 columns have at least one potential issue (98 columns with numeric values stored as text; 37 columns whose name contains file-illegal characters or is excessively long; 19 columns with no observed values (entirely empty); 3 columns whose names become identical when special characters are removed). 13 of 13 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "Feeding trials.csv",
+     "column": "Body Length",
+     "label": "Empty column",
+     "detail": "Column is empty: all 79 values are missing."
+    },
+    {
+     "file": "Feeding trials.csv",
+     "column": "Beetle output mass",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 6 values cannot be parsed: \"0.08814deceased\", \"0.4635deceased\", \"0.10056deceased\", \"0.10011deceased\", \"0.16127deceased\", \"0.09214deceased\""
+    },
+    {
+     "file": "Feeding trials.csv",
+     "column": "V31",
+     "label": "Empty column",
+     "detail": "Column is empty: all 79 values are missing."
+    },
+    {
+     "file": "Feeding trials.csv",
+     "column": "V32",
+     "label": "Empty column",
+     "detail": "Column is empty: all 79 values are missing."
+    },
+    {
+     "file": "Feeding trials.csv",
+     "column": "V33",
+     "label": "Empty column",
+     "detail": "Column is empty: all 79 values are missing."
+    },
+    {
+     "file": "Feeding trials.csv",
+     "column": "V34",
+     "label": "Empty column",
+     "detail": "Column is empty: all 79 values are missing."
+    },
+    {
+     "file": "Feeding trials.csv",
+     "column": "V35",
+     "label": "Empty column",
+     "detail": "Column is empty: all 79 values are missing."
+    },
+    {
+     "file": "Feeding trials.csv",
+     "column": "V36",
+     "label": "Empty column",
+     "detail": "Column is empty: all 79 values are missing."
+    },
+    {
+     "file": "Feeding trials.csv",
+     "column": "V37",
+     "label": "Empty column",
+     "detail": "Column is empty: all 79 values are missing."
+    },
+    {
+     "file": "Feeding trials.csv",
+     "column": "V38",
+     "label": "Empty column",
+     "detail": "Column is empty: all 79 values are missing."
+    },
+    {
+     "file": "Feeding trials.csv",
+     "column": "V39",
+     "label": "Empty column",
+     "detail": "Column is empty: all 79 values are missing."
+    },
+    {
+     "file": "Feeding trials.csv",
+     "column": "V40",
+     "label": "Empty column",
+     "detail": "Column is empty: all 79 values are missing."
+    },
+    {
+     "file": "Feeding trials.csv",
+     "column": "V41",
+     "label": "Empty column",
+     "detail": "Column is empty: all 79 values are missing."
+    },
+    {
+     "file": "Feeding trials.csv",
+     "column": "V42",
+     "label": "Empty column",
+     "detail": "Column is empty: all 79 values are missing."
+    },
+    {
+     "file": "Feeding trials.csv",
+     "column": "V43",
+     "label": "Empty column",
+     "detail": "Column is empty: all 79 values are missing."
+    },
+    {
+     "file": "Feeding trials.csv",
+     "column": "V44",
+     "label": "Empty column",
+     "detail": "Column is empty: all 79 values are missing."
+    },
+    {
+     "file": "Feeding trials.csv",
+     "column": "Tower Hill",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Tower_Hill\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Feeding trials.csv",
+     "column": "0",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"0\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Feeding trials.csv",
+     "column": "A",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"A\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Feeding trials.csv",
+     "column": "7/15/2026",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Feeding trials.csv",
+     "column": "V49",
+     "label": "Empty column",
+     "detail": "Column is empty: all 79 values are missing."
+    },
+    {
+     "file": "Feeding trials.csv",
+     "column": "V51",
+     "label": "Empty column",
+     "detail": "Column is empty: all 79 values are missing."
+    },
+    {
+     "file": "Feeding trials.csv",
+     "column": "V52",
+     "label": "Empty column",
+     "detail": "Column is empty: all 79 values are missing."
+    },
+    {
+     "file": "Feeding trials.csv",
+     "column": "V53",
+     "label": "Empty column",
+     "detail": "Column is empty: all 79 values are missing."
+    },
+    {
+     "file": "Feeding trials.csv",
+     "column": "Tower Hill",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Tower_Hill\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Feeding trials.csv",
+     "column": "0",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"0\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Feeding trials.csv",
+     "column": "A",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"A\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "MEDI_Protein_plate4_(BCA)_384_20260828_131404.xlsx [Results by well]",
+     "column": "MEDI: Protein (BCA) 384",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "MEDI_Protein_plate4_(BCA)_384_20260828_131404.xlsx [Results by well]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"OD(562)\""
+    },
+    {
+     "file": "MEDI_Protein_plate4_(BCA)_384_20260828_131404.xlsx [Results by well]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Concentration (ug/ml)\""
+    },
+    {
+     "file": "MEDI_Protein_plate4_(BCA)_384_20260828_131404.xlsx [Replicate statistics]",
+     "column": "MEDI: Protein (BCA) 384",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "MEDI_Protein_plate4_(BCA)_384_20260828_131404.xlsx [Replicate statistics]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"N\""
+    },
+    {
+     "file": "MEDI_Protein_plate4_(BCA)_384_20260828_131404.xlsx [Replicate statistics]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"CV\""
+    },
+    {
+     "file": "MEDI_Protein_plate4_(BCA)_384_20260828_131404.xlsx [Replicate statistics]",
+     "column": "...5",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Mean\""
+    },
+    {
+     "file": "MEDI_Protein_plate4_(BCA)_384_20260828_131404.xlsx [Standard curve]",
+     "column": "MEDI: Protein (BCA) 384",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 9 values cannot be parsed: \"Assay was completed successfully.\", \"Standard curve\", \"Data\", \"Fit\", \"Equation\", \"A\", \"B\", \"R²\", \"Concentration (ug/ml)\""
+    },
+    {
+     "file": "MEDI_Protein_plate4_(BCA)_384_20260828_131404.xlsx [Standard curve]",
+     "column": "MEDI: Protein (BCA) 384",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "MEDI_Protein_plate4_(BCA)_384_20260828_131404.xlsx [Standard curve]",
+     "column": "...2",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 4 values cannot be parsed: \"OD(562)\", \"Linear\", \"y = Ax + B\", \"Standards\""
+    },
+    {
+     "file": "MEDI_Protein_plate4_(BCA)_384_20260828_131404.xlsx [Standard curve]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Fit: Linear\""
+    },
+    {
+     "file": "Lipids_plate2_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165254.xlsx [Results by well]",
+     "column": "MEDI: Lipids (sulfo-phospho-vanillin)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Lipids_plate2_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165254.xlsx [Results by well]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"OD(490)\""
+    },
+    {
+     "file": "Lipids_plate2_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165254.xlsx [Results by well]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Concentration (ug/ml)\""
+    },
+    {
+     "file": "Lipids_plate2_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165254.xlsx [Replicate statistics]",
+     "column": "MEDI: Lipids (sulfo-phospho-vanillin)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Lipids_plate2_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165254.xlsx [Replicate statistics]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"N\""
+    },
+    {
+     "file": "Lipids_plate2_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165254.xlsx [Replicate statistics]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"CV\""
+    },
+    {
+     "file": "Lipids_plate2_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165254.xlsx [Replicate statistics]",
+     "column": "...5",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Mean\""
+    },
+    {
+     "file": "Lipids_plate2_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165254.xlsx [Standard curve]",
+     "column": "MEDI: Lipids (sulfo-phospho-vanillin)",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 9 values cannot be parsed: \"Assay was completed successfully.\", \"Standard curve\", \"Data\", \"Fit\", \"Equation\", \"A\", \"B\", \"R²\", \"Concentration (ug/ml)\""
+    },
+    {
+     "file": "Lipids_plate2_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165254.xlsx [Standard curve]",
+     "column": "MEDI: Lipids (sulfo-phospho-vanillin)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Lipids_plate2_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165254.xlsx [Standard curve]",
+     "column": "...2",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 4 values cannot be parsed: \"OD(490)\", \"Linear\", \"y = Ax + B\", \"Standards\""
+    },
+    {
+     "file": "Lipids_plate2_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165254.xlsx [Standard curve]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Fit: Linear\""
+    },
+    {
+     "file": "MEDI_Carbs_plate4_(anthrone)_384_20260828_111607.xlsx [Results by well]",
+     "column": "MEDI: Carbs (anthrone) 384",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "MEDI_Carbs_plate4_(anthrone)_384_20260828_111607.xlsx [Results by well]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"OD(620)\""
+    },
+    {
+     "file": "MEDI_Carbs_plate4_(anthrone)_384_20260828_111607.xlsx [Results by well]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Concentration (ug/ml)\""
+    },
+    {
+     "file": "MEDI_Carbs_plate4_(anthrone)_384_20260828_111607.xlsx [Replicate statistics]",
+     "column": "MEDI: Carbs (anthrone) 384",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "MEDI_Carbs_plate4_(anthrone)_384_20260828_111607.xlsx [Replicate statistics]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"N\""
+    },
+    {
+     "file": "MEDI_Carbs_plate4_(anthrone)_384_20260828_111607.xlsx [Replicate statistics]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"CV\""
+    },
+    {
+     "file": "MEDI_Carbs_plate4_(anthrone)_384_20260828_111607.xlsx [Replicate statistics]",
+     "column": "...5",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Mean\""
+    },
+    {
+     "file": "MEDI_Carbs_plate4_(anthrone)_384_20260828_111607.xlsx [Standard curve]",
+     "column": "MEDI: Carbs (anthrone) 384",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 9 values cannot be parsed: \"Assay was completed successfully.\", \"Standard curve\", \"Data\", \"Fit\", \"Equation\", \"A\", \"B\", \"R²\", \"Concentration (ug/ml)\""
+    },
+    {
+     "file": "MEDI_Carbs_plate4_(anthrone)_384_20260828_111607.xlsx [Standard curve]",
+     "column": "MEDI: Carbs (anthrone) 384",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "MEDI_Carbs_plate4_(anthrone)_384_20260828_111607.xlsx [Standard curve]",
+     "column": "...2",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 4 values cannot be parsed: \"OD(620)\", \"Linear\", \"y = Ax + B\", \"Standards\""
+    },
+    {
+     "file": "MEDI_Carbs_plate4_(anthrone)_384_20260828_111607.xlsx [Standard curve]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Fit: Linear\""
+    },
+    {
+     "file": "MEDI_Protein_plate3_(BCA)_384_20260828_130822.xlsx [Results by well]",
+     "column": "MEDI: Protein (BCA) 384",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "MEDI_Protein_plate3_(BCA)_384_20260828_130822.xlsx [Results by well]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"OD(562)\""
+    },
+    {
+     "file": "MEDI_Protein_plate3_(BCA)_384_20260828_130822.xlsx [Results by well]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Concentration (ug/ml)\""
+    },
+    {
+     "file": "MEDI_Protein_plate3_(BCA)_384_20260828_130822.xlsx [Replicate statistics]",
+     "column": "MEDI: Protein (BCA) 384",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "MEDI_Protein_plate3_(BCA)_384_20260828_130822.xlsx [Replicate statistics]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"N\""
+    },
+    {
+     "file": "MEDI_Protein_plate3_(BCA)_384_20260828_130822.xlsx [Replicate statistics]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"CV\""
+    },
+    {
+     "file": "MEDI_Protein_plate3_(BCA)_384_20260828_130822.xlsx [Replicate statistics]",
+     "column": "...5",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Mean\""
+    },
+    {
+     "file": "MEDI_Protein_plate3_(BCA)_384_20260828_130822.xlsx [Standard curve]",
+     "column": "MEDI: Protein (BCA) 384",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 9 values cannot be parsed: \"Assay was completed successfully.\", \"Standard curve\", \"Data\", \"Fit\", \"Equation\", \"A\", \"B\", \"R²\", \"Concentration (ug/ml)\""
+    },
+    {
+     "file": "MEDI_Protein_plate3_(BCA)_384_20260828_130822.xlsx [Standard curve]",
+     "column": "MEDI: Protein (BCA) 384",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "MEDI_Protein_plate3_(BCA)_384_20260828_130822.xlsx [Standard curve]",
+     "column": "...2",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 4 values cannot be parsed: \"OD(562)\", \"Linear\", \"y = Ax + B\", \"Standards\""
+    },
+    {
+     "file": "MEDI_Protein_plate3_(BCA)_384_20260828_130822.xlsx [Standard curve]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Fit: Linear\""
+    },
+    {
+     "file": "Lipids_plate1_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_164644.xlsx [Results by well]",
+     "column": "MEDI: Lipids (sulfo-phospho-vanillin)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Lipids_plate1_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_164644.xlsx [Results by well]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"OD(490)\""
+    },
+    {
+     "file": "Lipids_plate1_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_164644.xlsx [Results by well]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Concentration (ug/ml)\""
+    },
+    {
+     "file": "Lipids_plate1_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_164644.xlsx [Replicate statistics]",
+     "column": "MEDI: Lipids (sulfo-phospho-vanillin)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Lipids_plate1_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_164644.xlsx [Replicate statistics]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"N\""
+    },
+    {
+     "file": "Lipids_plate1_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_164644.xlsx [Replicate statistics]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"CV\""
+    },
+    {
+     "file": "Lipids_plate1_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_164644.xlsx [Replicate statistics]",
+     "column": "...5",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Mean\""
+    },
+    {
+     "file": "Lipids_plate1_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_164644.xlsx [Standard curve]",
+     "column": "MEDI: Lipids (sulfo-phospho-vanillin)",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 9 values cannot be parsed: \"Assay was completed successfully.\", \"Standard curve\", \"Data\", \"Fit\", \"Equation\", \"A\", \"B\", \"R²\", \"Concentration (ug/ml)\""
+    },
+    {
+     "file": "Lipids_plate1_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_164644.xlsx [Standard curve]",
+     "column": "MEDI: Lipids (sulfo-phospho-vanillin)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Lipids_plate1_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_164644.xlsx [Standard curve]",
+     "column": "...2",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 4 values cannot be parsed: \"OD(490)\", \"Linear\", \"y = Ax + B\", \"Standards\""
+    },
+    {
+     "file": "Lipids_plate1_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_164644.xlsx [Standard curve]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Fit: Linear\""
+    },
+    {
+     "file": "Lipids_plate4_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_170235.xlsx [Results by well]",
+     "column": "MEDI: Lipids (sulfo-phospho-vanillin)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Lipids_plate4_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_170235.xlsx [Results by well]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"OD(490)\""
+    },
+    {
+     "file": "Lipids_plate4_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_170235.xlsx [Results by well]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Concentration (ug/ml)\""
+    },
+    {
+     "file": "Lipids_plate4_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_170235.xlsx [Replicate statistics]",
+     "column": "MEDI: Lipids (sulfo-phospho-vanillin)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Lipids_plate4_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_170235.xlsx [Replicate statistics]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"N\""
+    },
+    {
+     "file": "Lipids_plate4_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_170235.xlsx [Replicate statistics]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"CV\""
+    },
+    {
+     "file": "Lipids_plate4_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_170235.xlsx [Replicate statistics]",
+     "column": "...5",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Mean\""
+    },
+    {
+     "file": "Lipids_plate4_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_170235.xlsx [Standard curve]",
+     "column": "MEDI: Lipids (sulfo-phospho-vanillin)",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 9 values cannot be parsed: \"Assay was completed successfully.\", \"Standard curve\", \"Data\", \"Fit\", \"Equation\", \"A\", \"B\", \"R²\", \"Concentration (ug/ml)\""
+    },
+    {
+     "file": "Lipids_plate4_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_170235.xlsx [Standard curve]",
+     "column": "MEDI: Lipids (sulfo-phospho-vanillin)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Lipids_plate4_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_170235.xlsx [Standard curve]",
+     "column": "...2",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 4 values cannot be parsed: \"OD(490)\", \"Linear\", \"y = Ax + B\", \"Standards\""
+    },
+    {
+     "file": "Lipids_plate4_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_170235.xlsx [Standard curve]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Fit: Linear\""
+    },
+    {
+     "file": "MEDI_Protein_plate1_(BCA)_384_20260828_125707.xlsx [Results by well]",
+     "column": "MEDI: Protein (BCA) 384",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "MEDI_Protein_plate1_(BCA)_384_20260828_125707.xlsx [Results by well]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"OD(562)\""
+    },
+    {
+     "file": "MEDI_Protein_plate1_(BCA)_384_20260828_125707.xlsx [Results by well]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Concentration (ug/ml)\""
+    },
+    {
+     "file": "MEDI_Protein_plate1_(BCA)_384_20260828_125707.xlsx [Replicate statistics]",
+     "column": "MEDI: Protein (BCA) 384",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "MEDI_Protein_plate1_(BCA)_384_20260828_125707.xlsx [Replicate statistics]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"N\""
+    },
+    {
+     "file": "MEDI_Protein_plate1_(BCA)_384_20260828_125707.xlsx [Replicate statistics]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"CV\""
+    },
+    {
+     "file": "MEDI_Protein_plate1_(BCA)_384_20260828_125707.xlsx [Replicate statistics]",
+     "column": "...5",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Mean\""
+    },
+    {
+     "file": "MEDI_Protein_plate1_(BCA)_384_20260828_125707.xlsx [Standard curve]",
+     "column": "MEDI: Protein (BCA) 384",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 9 values cannot be parsed: \"Assay was completed successfully.\", \"Standard curve\", \"Data\", \"Fit\", \"Equation\", \"A\", \"B\", \"R²\", \"Concentration (ug/ml)\""
+    },
+    {
+     "file": "MEDI_Protein_plate1_(BCA)_384_20260828_125707.xlsx [Standard curve]",
+     "column": "MEDI: Protein (BCA) 384",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "MEDI_Protein_plate1_(BCA)_384_20260828_125707.xlsx [Standard curve]",
+     "column": "...2",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 4 values cannot be parsed: \"OD(562)\", \"Linear\", \"y = Ax + B\", \"Standards\""
+    },
+    {
+     "file": "MEDI_Protein_plate1_(BCA)_384_20260828_125707.xlsx [Standard curve]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Fit: Linear\""
+    },
+    {
+     "file": "Nutrient data processing.xlsx [Sample layout]",
+     "column": "Notes",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 3 values cannot be parsed: \"B\", \"Pot A\", \"Pot B\""
+    },
+    {
+     "file": "MEDI_Carbs_plate3_(anthrone)_384_20260828_111025.xlsx [Results by well]",
+     "column": "MEDI: Carbs (anthrone) 384",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "MEDI_Carbs_plate3_(anthrone)_384_20260828_111025.xlsx [Results by well]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"OD(620)\""
+    },
+    {
+     "file": "MEDI_Carbs_plate3_(anthrone)_384_20260828_111025.xlsx [Results by well]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Concentration (ug/ml)\""
+    },
+    {
+     "file": "MEDI_Carbs_plate3_(anthrone)_384_20260828_111025.xlsx [Replicate statistics]",
+     "column": "MEDI: Carbs (anthrone) 384",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "MEDI_Carbs_plate3_(anthrone)_384_20260828_111025.xlsx [Replicate statistics]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"N\""
+    },
+    {
+     "file": "MEDI_Carbs_plate3_(anthrone)_384_20260828_111025.xlsx [Replicate statistics]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"CV\""
+    },
+    {
+     "file": "MEDI_Carbs_plate3_(anthrone)_384_20260828_111025.xlsx [Replicate statistics]",
+     "column": "...5",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Mean\""
+    },
+    {
+     "file": "MEDI_Carbs_plate3_(anthrone)_384_20260828_111025.xlsx [Standard curve]",
+     "column": "MEDI: Carbs (anthrone) 384",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 9 values cannot be parsed: \"Assay was completed successfully.\", \"Standard curve\", \"Data\", \"Fit\", \"Equation\", \"A\", \"B\", \"R²\", \"Concentration (ug/ml)\""
+    },
+    {
+     "file": "MEDI_Carbs_plate3_(anthrone)_384_20260828_111025.xlsx [Standard curve]",
+     "column": "MEDI: Carbs (anthrone) 384",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "MEDI_Carbs_plate3_(anthrone)_384_20260828_111025.xlsx [Standard curve]",
+     "column": "...2",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 4 values cannot be parsed: \"OD(620)\", \"Linear\", \"y = Ax + B\", \"Standards\""
+    },
+    {
+     "file": "MEDI_Carbs_plate3_(anthrone)_384_20260828_111025.xlsx [Standard curve]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Fit: Linear\""
+    },
+    {
+     "file": "Lipids_plate3_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165751.xlsx [Results by well]",
+     "column": "MEDI: Lipids (sulfo-phospho-vanillin)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Lipids_plate3_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165751.xlsx [Results by well]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"OD(490)\""
+    },
+    {
+     "file": "Lipids_plate3_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165751.xlsx [Results by well]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Concentration (ug/ml)\""
+    },
+    {
+     "file": "Lipids_plate3_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165751.xlsx [Replicate statistics]",
+     "column": "MEDI: Lipids (sulfo-phospho-vanillin)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Lipids_plate3_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165751.xlsx [Replicate statistics]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"N\""
+    },
+    {
+     "file": "Lipids_plate3_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165751.xlsx [Replicate statistics]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"CV\""
+    },
+    {
+     "file": "Lipids_plate3_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165751.xlsx [Replicate statistics]",
+     "column": "...5",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Mean\""
+    },
+    {
+     "file": "Lipids_plate3_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165751.xlsx [Standard curve]",
+     "column": "MEDI: Lipids (sulfo-phospho-vanillin)",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 9 values cannot be parsed: \"Assay was completed successfully.\", \"Standard curve\", \"Data\", \"Fit\", \"Equation\", \"A\", \"B\", \"R²\", \"Concentration (ug/ml)\""
+    },
+    {
+     "file": "Lipids_plate3_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165751.xlsx [Standard curve]",
+     "column": "MEDI: Lipids (sulfo-phospho-vanillin)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Lipids_plate3_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165751.xlsx [Standard curve]",
+     "column": "...2",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 4 values cannot be parsed: \"OD(490)\", \"Linear\", \"y = Ax + B\", \"Standards\""
+    },
+    {
+     "file": "Lipids_plate3_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165751.xlsx [Standard curve]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Fit: Linear\""
+    },
+    {
+     "file": "MEDI_Protein_plate2_(BCA)_384_20260828_130227.xlsx [Results by well]",
+     "column": "MEDI: Protein (BCA) 384",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "MEDI_Protein_plate2_(BCA)_384_20260828_130227.xlsx [Results by well]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"OD(562)\""
+    },
+    {
+     "file": "MEDI_Protein_plate2_(BCA)_384_20260828_130227.xlsx [Results by well]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Concentration (ug/ml)\""
+    },
+    {
+     "file": "MEDI_Protein_plate2_(BCA)_384_20260828_130227.xlsx [Replicate statistics]",
+     "column": "MEDI: Protein (BCA) 384",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "MEDI_Protein_plate2_(BCA)_384_20260828_130227.xlsx [Replicate statistics]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"N\""
+    },
+    {
+     "file": "MEDI_Protein_plate2_(BCA)_384_20260828_130227.xlsx [Replicate statistics]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"CV\""
+    },
+    {
+     "file": "MEDI_Protein_plate2_(BCA)_384_20260828_130227.xlsx [Replicate statistics]",
+     "column": "...5",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Mean\""
+    },
+    {
+     "file": "MEDI_Protein_plate2_(BCA)_384_20260828_130227.xlsx [Standard curve]",
+     "column": "MEDI: Protein (BCA) 384",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 9 values cannot be parsed: \"Assay was completed successfully.\", \"Standard curve\", \"Data\", \"Fit\", \"Equation\", \"A\", \"B\", \"R²\", \"Concentration (ug/ml)\""
+    },
+    {
+     "file": "MEDI_Protein_plate2_(BCA)_384_20260828_130227.xlsx [Standard curve]",
+     "column": "MEDI: Protein (BCA) 384",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "MEDI_Protein_plate2_(BCA)_384_20260828_130227.xlsx [Standard curve]",
+     "column": "...2",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 4 values cannot be parsed: \"OD(562)\", \"Linear\", \"y = Ax + B\", \"Standards\""
+    },
+    {
+     "file": "MEDI_Protein_plate2_(BCA)_384_20260828_130227.xlsx [Standard curve]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Fit: Linear\""
+    },
+    {
+     "file": "MEDI_Carbs_plate1_(anthrone)_384_20260828_110002.xlsx [Results by well]",
+     "column": "MEDI: Carbs (anthrone) 384",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "MEDI_Carbs_plate1_(anthrone)_384_20260828_110002.xlsx [Results by well]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"OD(620)\""
+    },
+    {
+     "file": "MEDI_Carbs_plate1_(anthrone)_384_20260828_110002.xlsx [Results by well]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Concentration (ug/ml)\""
+    },
+    {
+     "file": "MEDI_Carbs_plate1_(anthrone)_384_20260828_110002.xlsx [Replicate statistics]",
+     "column": "MEDI: Carbs (anthrone) 384",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "MEDI_Carbs_plate1_(anthrone)_384_20260828_110002.xlsx [Replicate statistics]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"N\""
+    },
+    {
+     "file": "MEDI_Carbs_plate1_(anthrone)_384_20260828_110002.xlsx [Replicate statistics]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"CV\""
+    },
+    {
+     "file": "MEDI_Carbs_plate1_(anthrone)_384_20260828_110002.xlsx [Replicate statistics]",
+     "column": "...5",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Mean\""
+    },
+    {
+     "file": "MEDI_Carbs_plate1_(anthrone)_384_20260828_110002.xlsx [Standard curve]",
+     "column": "MEDI: Carbs (anthrone) 384",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 9 values cannot be parsed: \"Assay was completed successfully.\", \"Standard curve\", \"Data\", \"Fit\", \"Equation\", \"A\", \"B\", \"R²\", \"Concentration (ug/ml)\""
+    },
+    {
+     "file": "MEDI_Carbs_plate1_(anthrone)_384_20260828_110002.xlsx [Standard curve]",
+     "column": "MEDI: Carbs (anthrone) 384",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "MEDI_Carbs_plate1_(anthrone)_384_20260828_110002.xlsx [Standard curve]",
+     "column": "...2",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 4 values cannot be parsed: \"OD(620)\", \"Linear\", \"y = Ax + B\", \"Standards\""
+    },
+    {
+     "file": "MEDI_Carbs_plate1_(anthrone)_384_20260828_110002.xlsx [Standard curve]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Fit: Linear\""
+    },
+    {
+     "file": "MEDI_Carbs_plate2_(anthrone)_384_20260828_114657.xlsx [Results by well]",
+     "column": "MEDI: Carbs (anthrone) 384",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "MEDI_Carbs_plate2_(anthrone)_384_20260828_114657.xlsx [Results by well]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"OD(620)\""
+    },
+    {
+     "file": "MEDI_Carbs_plate2_(anthrone)_384_20260828_114657.xlsx [Results by well]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Concentration (ug/ml)\""
+    },
+    {
+     "file": "MEDI_Carbs_plate2_(anthrone)_384_20260828_114657.xlsx [Replicate statistics]",
+     "column": "MEDI: Carbs (anthrone) 384",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "MEDI_Carbs_plate2_(anthrone)_384_20260828_114657.xlsx [Replicate statistics]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"N\""
+    },
+    {
+     "file": "MEDI_Carbs_plate2_(anthrone)_384_20260828_114657.xlsx [Replicate statistics]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"CV\""
+    },
+    {
+     "file": "MEDI_Carbs_plate2_(anthrone)_384_20260828_114657.xlsx [Replicate statistics]",
+     "column": "...5",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Mean\""
+    },
+    {
+     "file": "MEDI_Carbs_plate2_(anthrone)_384_20260828_114657.xlsx [Standard curve]",
+     "column": "MEDI: Carbs (anthrone) 384",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 9 values cannot be parsed: \"Assay was completed successfully.\", \"Standard curve\", \"Data\", \"Fit\", \"Equation\", \"A\", \"B\", \"R²\", \"Concentration (ug/ml)\""
+    },
+    {
+     "file": "MEDI_Carbs_plate2_(anthrone)_384_20260828_114657.xlsx [Standard curve]",
+     "column": "MEDI: Carbs (anthrone) 384",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "MEDI_Carbs_plate2_(anthrone)_384_20260828_114657.xlsx [Standard curve]",
+     "column": "...2",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 4 values cannot be parsed: \"OD(620)\", \"Linear\", \"y = Ax + B\", \"Standards\""
+    },
+    {
+     "file": "MEDI_Carbs_plate2_(anthrone)_384_20260828_114657.xlsx [Standard curve]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Fit: Linear\""
+    },
+    {
+     "file": "MEDI_Protein_plate4_(BCA)_384_20260828_131404.xlsx",
+     "column": null,
+     "label": "Results by plate",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Protein_plate4_(BCA)_384_20260828_131404.xlsx",
+     "column": null,
+     "label": "Results by plate",
+     "detail": "25 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Protein_plate4_(BCA)_384_20260828_131404.xlsx",
+     "column": null,
+     "label": "Results by well",
+     "detail": "5 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Protein_plate4_(BCA)_384_20260828_131404.xlsx",
+     "column": null,
+     "label": "Results by well",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Protein_plate4_(BCA)_384_20260828_131404.xlsx",
+     "column": null,
+     "label": "Replicate statistics",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Protein_plate4_(BCA)_384_20260828_131404.xlsx",
+     "column": null,
+     "label": "Replicate statistics",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Protein_plate4_(BCA)_384_20260828_131404.xlsx",
+     "column": null,
+     "label": "Standard curve",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Protein_plate4_(BCA)_384_20260828_131404.xlsx",
+     "column": null,
+     "label": "Standard curve",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Protein_plate4_(BCA)_384_20260828_131404.xlsx",
+     "column": null,
+     "label": "Info",
+     "detail": "9 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Protein_plate4_(BCA)_384_20260828_131404.xlsx",
+     "column": null,
+     "label": "Info",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Lipids_plate2_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165254.xlsx",
+     "column": null,
+     "label": "Results by plate",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "Lipids_plate2_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165254.xlsx",
+     "column": null,
+     "label": "Results by plate",
+     "detail": "25 columns are empty or have a blank header."
+    },
+    {
+     "file": "Lipids_plate2_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165254.xlsx",
+     "column": null,
+     "label": "Results by well",
+     "detail": "5 fully empty rows inside the data range."
+    },
+    {
+     "file": "Lipids_plate2_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165254.xlsx",
+     "column": null,
+     "label": "Results by well",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "Lipids_plate2_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165254.xlsx",
+     "column": null,
+     "label": "Replicate statistics",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "Lipids_plate2_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165254.xlsx",
+     "column": null,
+     "label": "Replicate statistics",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "Lipids_plate2_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165254.xlsx",
+     "column": null,
+     "label": "Standard curve",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "Lipids_plate2_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165254.xlsx",
+     "column": null,
+     "label": "Standard curve",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "Lipids_plate2_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165254.xlsx",
+     "column": null,
+     "label": "Info",
+     "detail": "9 fully empty rows inside the data range."
+    },
+    {
+     "file": "Lipids_plate2_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165254.xlsx",
+     "column": null,
+     "label": "Info",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "MEDI_Carbs_plate4_(anthrone)_384_20260828_111607.xlsx",
+     "column": null,
+     "label": "Results by plate",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Carbs_plate4_(anthrone)_384_20260828_111607.xlsx",
+     "column": null,
+     "label": "Results by plate",
+     "detail": "25 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Carbs_plate4_(anthrone)_384_20260828_111607.xlsx",
+     "column": null,
+     "label": "Results by well",
+     "detail": "5 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Carbs_plate4_(anthrone)_384_20260828_111607.xlsx",
+     "column": null,
+     "label": "Results by well",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Carbs_plate4_(anthrone)_384_20260828_111607.xlsx",
+     "column": null,
+     "label": "Replicate statistics",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Carbs_plate4_(anthrone)_384_20260828_111607.xlsx",
+     "column": null,
+     "label": "Replicate statistics",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Carbs_plate4_(anthrone)_384_20260828_111607.xlsx",
+     "column": null,
+     "label": "Standard curve",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Carbs_plate4_(anthrone)_384_20260828_111607.xlsx",
+     "column": null,
+     "label": "Standard curve",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Carbs_plate4_(anthrone)_384_20260828_111607.xlsx",
+     "column": null,
+     "label": "Info",
+     "detail": "9 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Carbs_plate4_(anthrone)_384_20260828_111607.xlsx",
+     "column": null,
+     "label": "Info",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "MEDI_Protein_plate3_(BCA)_384_20260828_130822.xlsx",
+     "column": null,
+     "label": "Results by plate",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Protein_plate3_(BCA)_384_20260828_130822.xlsx",
+     "column": null,
+     "label": "Results by plate",
+     "detail": "25 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Protein_plate3_(BCA)_384_20260828_130822.xlsx",
+     "column": null,
+     "label": "Results by well",
+     "detail": "5 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Protein_plate3_(BCA)_384_20260828_130822.xlsx",
+     "column": null,
+     "label": "Results by well",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Protein_plate3_(BCA)_384_20260828_130822.xlsx",
+     "column": null,
+     "label": "Replicate statistics",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Protein_plate3_(BCA)_384_20260828_130822.xlsx",
+     "column": null,
+     "label": "Replicate statistics",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Protein_plate3_(BCA)_384_20260828_130822.xlsx",
+     "column": null,
+     "label": "Standard curve",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Protein_plate3_(BCA)_384_20260828_130822.xlsx",
+     "column": null,
+     "label": "Standard curve",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Protein_plate3_(BCA)_384_20260828_130822.xlsx",
+     "column": null,
+     "label": "Info",
+     "detail": "9 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Protein_plate3_(BCA)_384_20260828_130822.xlsx",
+     "column": null,
+     "label": "Info",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Lipids_plate1_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_164644.xlsx",
+     "column": null,
+     "label": "Results by plate",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "Lipids_plate1_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_164644.xlsx",
+     "column": null,
+     "label": "Results by plate",
+     "detail": "25 columns are empty or have a blank header."
+    },
+    {
+     "file": "Lipids_plate1_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_164644.xlsx",
+     "column": null,
+     "label": "Results by well",
+     "detail": "5 fully empty rows inside the data range."
+    },
+    {
+     "file": "Lipids_plate1_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_164644.xlsx",
+     "column": null,
+     "label": "Results by well",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "Lipids_plate1_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_164644.xlsx",
+     "column": null,
+     "label": "Replicate statistics",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "Lipids_plate1_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_164644.xlsx",
+     "column": null,
+     "label": "Replicate statistics",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "Lipids_plate1_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_164644.xlsx",
+     "column": null,
+     "label": "Standard curve",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "Lipids_plate1_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_164644.xlsx",
+     "column": null,
+     "label": "Standard curve",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "Lipids_plate1_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_164644.xlsx",
+     "column": null,
+     "label": "Info",
+     "detail": "9 fully empty rows inside the data range."
+    },
+    {
+     "file": "Lipids_plate1_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_164644.xlsx",
+     "column": null,
+     "label": "Info",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Lipids_plate4_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_170235.xlsx",
+     "column": null,
+     "label": "Results by plate",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "Lipids_plate4_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_170235.xlsx",
+     "column": null,
+     "label": "Results by plate",
+     "detail": "25 columns are empty or have a blank header."
+    },
+    {
+     "file": "Lipids_plate4_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_170235.xlsx",
+     "column": null,
+     "label": "Results by well",
+     "detail": "5 fully empty rows inside the data range."
+    },
+    {
+     "file": "Lipids_plate4_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_170235.xlsx",
+     "column": null,
+     "label": "Results by well",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "Lipids_plate4_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_170235.xlsx",
+     "column": null,
+     "label": "Replicate statistics",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "Lipids_plate4_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_170235.xlsx",
+     "column": null,
+     "label": "Replicate statistics",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "Lipids_plate4_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_170235.xlsx",
+     "column": null,
+     "label": "Standard curve",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "Lipids_plate4_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_170235.xlsx",
+     "column": null,
+     "label": "Standard curve",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "Lipids_plate4_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_170235.xlsx",
+     "column": null,
+     "label": "Info",
+     "detail": "9 fully empty rows inside the data range."
+    },
+    {
+     "file": "Lipids_plate4_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_170235.xlsx",
+     "column": null,
+     "label": "Info",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "MEDI_Protein_plate1_(BCA)_384_20260828_125707.xlsx",
+     "column": null,
+     "label": "Results by plate",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Protein_plate1_(BCA)_384_20260828_125707.xlsx",
+     "column": null,
+     "label": "Results by plate",
+     "detail": "25 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Protein_plate1_(BCA)_384_20260828_125707.xlsx",
+     "column": null,
+     "label": "Results by well",
+     "detail": "5 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Protein_plate1_(BCA)_384_20260828_125707.xlsx",
+     "column": null,
+     "label": "Results by well",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Protein_plate1_(BCA)_384_20260828_125707.xlsx",
+     "column": null,
+     "label": "Replicate statistics",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Protein_plate1_(BCA)_384_20260828_125707.xlsx",
+     "column": null,
+     "label": "Replicate statistics",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Protein_plate1_(BCA)_384_20260828_125707.xlsx",
+     "column": null,
+     "label": "Standard curve",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Protein_plate1_(BCA)_384_20260828_125707.xlsx",
+     "column": null,
+     "label": "Standard curve",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Protein_plate1_(BCA)_384_20260828_125707.xlsx",
+     "column": null,
+     "label": "Info",
+     "detail": "9 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Protein_plate1_(BCA)_384_20260828_125707.xlsx",
+     "column": null,
+     "label": "Info",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Nutrient data processing.xlsx",
+     "column": null,
+     "label": "Lipids1",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "MEDI_Carbs_plate3_(anthrone)_384_20260828_111025.xlsx",
+     "column": null,
+     "label": "Results by plate",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Carbs_plate3_(anthrone)_384_20260828_111025.xlsx",
+     "column": null,
+     "label": "Results by plate",
+     "detail": "25 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Carbs_plate3_(anthrone)_384_20260828_111025.xlsx",
+     "column": null,
+     "label": "Results by well",
+     "detail": "5 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Carbs_plate3_(anthrone)_384_20260828_111025.xlsx",
+     "column": null,
+     "label": "Results by well",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Carbs_plate3_(anthrone)_384_20260828_111025.xlsx",
+     "column": null,
+     "label": "Replicate statistics",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Carbs_plate3_(anthrone)_384_20260828_111025.xlsx",
+     "column": null,
+     "label": "Replicate statistics",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Carbs_plate3_(anthrone)_384_20260828_111025.xlsx",
+     "column": null,
+     "label": "Standard curve",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Carbs_plate3_(anthrone)_384_20260828_111025.xlsx",
+     "column": null,
+     "label": "Standard curve",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Carbs_plate3_(anthrone)_384_20260828_111025.xlsx",
+     "column": null,
+     "label": "Info",
+     "detail": "9 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Carbs_plate3_(anthrone)_384_20260828_111025.xlsx",
+     "column": null,
+     "label": "Info",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Lipids_plate3_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165751.xlsx",
+     "column": null,
+     "label": "Results by plate",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "Lipids_plate3_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165751.xlsx",
+     "column": null,
+     "label": "Results by plate",
+     "detail": "25 columns are empty or have a blank header."
+    },
+    {
+     "file": "Lipids_plate3_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165751.xlsx",
+     "column": null,
+     "label": "Results by well",
+     "detail": "5 fully empty rows inside the data range."
+    },
+    {
+     "file": "Lipids_plate3_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165751.xlsx",
+     "column": null,
+     "label": "Results by well",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "Lipids_plate3_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165751.xlsx",
+     "column": null,
+     "label": "Replicate statistics",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "Lipids_plate3_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165751.xlsx",
+     "column": null,
+     "label": "Replicate statistics",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "Lipids_plate3_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165751.xlsx",
+     "column": null,
+     "label": "Standard curve",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "Lipids_plate3_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165751.xlsx",
+     "column": null,
+     "label": "Standard curve",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "Lipids_plate3_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165751.xlsx",
+     "column": null,
+     "label": "Info",
+     "detail": "9 fully empty rows inside the data range."
+    },
+    {
+     "file": "Lipids_plate3_MEDI_Lipids_(sulfo-phospho-vanillin)_20260826_165751.xlsx",
+     "column": null,
+     "label": "Info",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "MEDI_Protein_plate2_(BCA)_384_20260828_130227.xlsx",
+     "column": null,
+     "label": "Results by plate",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Protein_plate2_(BCA)_384_20260828_130227.xlsx",
+     "column": null,
+     "label": "Results by plate",
+     "detail": "25 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Protein_plate2_(BCA)_384_20260828_130227.xlsx",
+     "column": null,
+     "label": "Results by well",
+     "detail": "5 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Protein_plate2_(BCA)_384_20260828_130227.xlsx",
+     "column": null,
+     "label": "Results by well",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Protein_plate2_(BCA)_384_20260828_130227.xlsx",
+     "column": null,
+     "label": "Replicate statistics",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Protein_plate2_(BCA)_384_20260828_130227.xlsx",
+     "column": null,
+     "label": "Replicate statistics",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Protein_plate2_(BCA)_384_20260828_130227.xlsx",
+     "column": null,
+     "label": "Standard curve",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Protein_plate2_(BCA)_384_20260828_130227.xlsx",
+     "column": null,
+     "label": "Standard curve",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Protein_plate2_(BCA)_384_20260828_130227.xlsx",
+     "column": null,
+     "label": "Info",
+     "detail": "9 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Protein_plate2_(BCA)_384_20260828_130227.xlsx",
+     "column": null,
+     "label": "Info",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "MEDI_Carbs_plate1_(anthrone)_384_20260828_110002.xlsx",
+     "column": null,
+     "label": "Results by plate",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Carbs_plate1_(anthrone)_384_20260828_110002.xlsx",
+     "column": null,
+     "label": "Results by plate",
+     "detail": "25 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Carbs_plate1_(anthrone)_384_20260828_110002.xlsx",
+     "column": null,
+     "label": "Results by well",
+     "detail": "5 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Carbs_plate1_(anthrone)_384_20260828_110002.xlsx",
+     "column": null,
+     "label": "Results by well",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Carbs_plate1_(anthrone)_384_20260828_110002.xlsx",
+     "column": null,
+     "label": "Replicate statistics",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Carbs_plate1_(anthrone)_384_20260828_110002.xlsx",
+     "column": null,
+     "label": "Replicate statistics",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Carbs_plate1_(anthrone)_384_20260828_110002.xlsx",
+     "column": null,
+     "label": "Standard curve",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Carbs_plate1_(anthrone)_384_20260828_110002.xlsx",
+     "column": null,
+     "label": "Standard curve",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Carbs_plate1_(anthrone)_384_20260828_110002.xlsx",
+     "column": null,
+     "label": "Info",
+     "detail": "9 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Carbs_plate1_(anthrone)_384_20260828_110002.xlsx",
+     "column": null,
+     "label": "Info",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "MEDI_Carbs_plate2_(anthrone)_384_20260828_114657.xlsx",
+     "column": null,
+     "label": "Results by plate",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Carbs_plate2_(anthrone)_384_20260828_114657.xlsx",
+     "column": null,
+     "label": "Results by plate",
+     "detail": "25 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Carbs_plate2_(anthrone)_384_20260828_114657.xlsx",
+     "column": null,
+     "label": "Results by well",
+     "detail": "5 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Carbs_plate2_(anthrone)_384_20260828_114657.xlsx",
+     "column": null,
+     "label": "Results by well",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Carbs_plate2_(anthrone)_384_20260828_114657.xlsx",
+     "column": null,
+     "label": "Replicate statistics",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Carbs_plate2_(anthrone)_384_20260828_114657.xlsx",
+     "column": null,
+     "label": "Replicate statistics",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Carbs_plate2_(anthrone)_384_20260828_114657.xlsx",
+     "column": null,
+     "label": "Standard curve",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Carbs_plate2_(anthrone)_384_20260828_114657.xlsx",
+     "column": null,
+     "label": "Standard curve",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "MEDI_Carbs_plate2_(anthrone)_384_20260828_114657.xlsx",
+     "column": null,
+     "label": "Info",
+     "detail": "9 fully empty rows inside the data range."
+    },
+    {
+     "file": "MEDI_Carbs_plate2_(anthrone)_384_20260828_114657.xlsx",
+     "column": null,
+     "label": "Info",
+     "detail": "1 column is empty or has a blank header."
     }
    ]
   }
