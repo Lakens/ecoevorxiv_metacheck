@@ -6,6 +6,7 @@
   "15448_v1",
   "15450_v1",
   "15554_v2",
+  "15564_v1",
   "15678_v1",
   "15855_v2",
   "15858_v1",
@@ -39046,6 +39047,329 @@
      "column": "LOCALITY",
      "label": "Whitespace",
      "detail": "1 value with leading/trailing whitespace: \"Windmill Park \""
+    }
+   ]
+  },
+  {
+   "id": "15564_v1",
+   "title": "A targeted metacollection of Nordic gardens reveals horticultural endemism of threatened woody plants",
+   "url": "https://ecoevorxiv.org/repository/view/15564/",
+   "published": "2026-10-30T14:02:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We classified 25 files: 21 data, 3 code, 1 unknown.\n-  We found 19 tabular data files and extracted 167 columns from 13 of them.\n-  We grouped the files into 2 study groups (ex1, ex2).\n-  6 tabular data files could not be read because they were not downloaded. This can happen for private repositories or failed downloads; you can also pass `local_path` to point at a local copy. We ran automated data-quality checks on 167 columns; 48 columns have at least one potential issue (22 columns with inconsistent category casing; 12 columns with no observed values (entirely empty); 11 columns with numeric values stored as text; 3 columns with leading/trailing whitespace; 2 columns whose name suggests personal information). 1 of 1 spreadsheet file has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "Nordic_compilied_name_match.csv",
+     "column": "fullName_verbatim",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: betula platyphylla/Betula platyphylla; ligustrum/Ligustrum; pinus rigida/Pinus rigida; prunus domestica/Prunus domestica; symphoricarpos albus/Symphoricarpos albus; abies alba/Abies alba; abies amabilis/Abies amabilis; abies balsamea/Abies balsamea; abies concolor…"
+    },
+    {
+     "file": "Nordic_compilied_name_match.csv",
+     "column": "fullName_verbatim",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: fullname). Review before sharing."
+    },
+    {
+     "file": "Nordic_compilied_name_match.csv",
+     "column": "scienticifName_verbatim",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Rhododendron [hybrid]/Rhododendron [HYBRID]; Ixia hybrid/Ixia Hybrid; Myosotis sylvatica 'Blue ball'/Myosotis sylvatica 'Blue Ball'; Nymphaea candida var. rosea/Nymphaea candida var. Rosea; Potentilla fruticosa 'Jackman's Variety'/Potentilla fruticosa 'Jackman's v…"
+    },
+    {
+     "file": "Nordic_compilied_name_match.csv",
+     "column": "authorship_verbatim",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hort./hort.; (Murray) Parl./(Murray) parl.; Ruiz & Pav./Ruiz & pav.; (Balf.f. & Forr.) Cullen/(Balf.f. & forr.) Cullen; (Mill.) Van Jaarsv./(Mill.) van Jaarsv.; (Hort. ex Cochet) Guillaumin/(hort. ex Cochet) Guillaumin; Hort. ex Bosse/hort. ex Bosse; Hort. ex Hook…"
+    },
+    {
+     "file": "Nordic_compilied_name_match.csv",
+     "column": "Matching_note",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Manual selection. Accepted name/manual selection. Accepted name; Manual selection./Manual Selection.; manual selection/Manual Selection; added to wfo/Added to WFO; Genus/genus; resolved./Resolved.; Exclude Cultivar/exclude cultivar; Needs Checked/needs checked; Ex…"
+    },
+    {
+     "file": "Nordic_compilied_name_match.csv",
+     "column": "Matching_note",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \" Spiraea flexuosa Rchb. A synonym of Spiraea decumbens W.D.J.Koch [Rosaceae, Rosales] 0 Spiraea flexuosa Raf. A synonym of Spiraea alba var. alba [Rosaceae, Rosales] 0 Spiraea flexuosa hort. This name has not been placed in taxonomy.\""
+    },
+    {
+     "file": "Nordic_fig_2_underlying_stats.csv",
+     "column": "null_fullName_verbatim",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: fullname). Review before sharing."
+    },
+    {
+     "file": "Nordic arboreta_all_accessions_20261030.xlsx [NAC_accessions_7_10_26]",
+     "column": "Current_Germplasm_Type",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Plant/plant"
+    },
+    {
+     "file": "Nordic arboreta_all_accessions_20261030.xlsx [NAC_accessions_7_10_26]",
+     "column": "Provenance_Type",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: W/w; Z/z; hp/HP"
+    },
+    {
+     "file": "Nordic arboreta_all_accessions_20261030.xlsx [NAC_accessions_7_10_26]",
+     "column": "External_Source",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Planted after 1985 origin unknown/Planted after 1985 Origin unknown; KEW/Kew; Göteborgs Botaniska trädgård/Göteborgs Botaniska Trädgård; Arboretet og Botanisk hage, Universitetet i Bergen, N-5259 Hjellestad, NOR/Arboretet og Botanisk hage, Universitetet i Bergen, …"
+    },
+    {
+     "file": "Nordic arboreta_all_accessions_20261030.xlsx [NAC_accessions_7_10_26]",
+     "column": "Collectors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hortus Botanicus nationalis/Hortus Botanicus Nationalis"
+    },
+    {
+     "file": "Nordic arboreta_all_accessions_20261030.xlsx [NAC_accessions_7_10_26]",
+     "column": "Collector_Numbers",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 93 values cannot be parsed: \"W 239\", \"AD 334 a\", \"BC 498 h\", \"AD 334 /355 f\", \"BC 491e\", \"G & S 02\", \"G & S 03\", \"G & S 04\", \"G & S 06\", \"G & S 07\""
+    },
+    {
+     "file": "Nordic arboreta_all_accessions_20261030.xlsx [NAC_accessions_7_10_26]",
+     "column": "Country",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: japan/Japan; china/China; greece/Greece; turkey/Turkey; romania/Romania"
+    },
+    {
+     "file": "Nordic arboreta_all_accessions_20261030.xlsx [NAC_accessions_7_10_26]",
+     "column": "County",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3229 values are missing."
+    },
+    {
+     "file": "Nordic arboreta_all_accessions_20261030.xlsx [NAC_accessions_7_10_26]",
+     "column": "Municipality",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hortus Botanicus/Hortus botanicus"
+    },
+    {
+     "file": "Nordic arboreta_all_accessions_20261030.xlsx [NAC_accessions_7_10_26]",
+     "column": "Locality",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Near Bishkek/near Bishkek"
+    },
+    {
+     "file": "Nordic arboreta_all_accessions_20261030.xlsx [NAC_accessions_7_10_26]",
+     "column": "Sampling_Protocol_Used",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3229 values are missing."
+    },
+    {
+     "file": "Nordic arboreta_all_accessions_20261030.xlsx [NAC_accessions_7_10_26]",
+     "column": "ABS_Regulations",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3229 values are missing."
+    },
+    {
+     "file": "Nordic arboreta_all_accessions_20261030.xlsx [NAC_accessions_7_10_26]",
+     "column": "Biosecurity_Regulations",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3229 values are missing."
+    },
+    {
+     "file": "Nordic arboreta_all_accessions_20261030.xlsx [NAC_accessions_7_10_26]",
+     "column": "CITES_Regulations",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3229 values are missing."
+    },
+    {
+     "file": "Nordic arboreta_all_accessions_20261030.xlsx [Sheet1]",
+     "column": "...3",
+     "label": "Empty column",
+     "detail": "Column is empty: all 433 values are missing."
+    },
+    {
+     "file": "Nordic arboreta_all_accessions_20261030.xlsx [Sheet1]",
+     "column": "Accs",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"Gardens\""
+    },
+    {
+     "file": "Nordic arboreta_all_accessions_20261030.xlsx [Sheet1]",
+     "column": "Names",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"Accs\""
+    },
+    {
+     "file": "Nordic arboreta_all_accessions_20261030.xlsx [Sheet1]",
+     "column": "Wild",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"Wild\""
+    },
+    {
+     "file": "Nordic arboreta_all_accessions_20261030.xlsx [Sheet1]",
+     "column": "W",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"W\""
+    },
+    {
+     "file": "Nordic arboreta_all_accessions_20261030.xlsx [Sheet1]",
+     "column": "sumW",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"Z\""
+    },
+    {
+     "file": "Nordic arboreta_all_accessions_20261030.xlsx [Sheet1]",
+     "column": "%W",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"Z2\""
+    },
+    {
+     "file": "Nordic arboreta_all_accessions_20261030.xlsx [Sheet1]",
+     "column": "Z",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"sumWZ\""
+    },
+    {
+     "file": "Nordic arboreta_all_accessions_20261030.xlsx [Sheet1]",
+     "column": "Z2",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"%WZ\""
+    },
+    {
+     "file": "Nordic arboreta_all_accessions_20261030.xlsx [Sheet2]",
+     "column": "...3",
+     "label": "Empty column",
+     "detail": "Column is empty: all 433 values are missing."
+    },
+    {
+     "file": "Nordic_accessions.csv",
+     "column": "Current_Germplasm_Type",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Plant/plant"
+    },
+    {
+     "file": "Nordic_accessions.csv",
+     "column": "Provenance_Type",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: W/w; Z/z; hp/HP"
+    },
+    {
+     "file": "Nordic_accessions.csv",
+     "column": "External_Source",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Planted after 1985 origin unknown/Planted after 1985 Origin unknown; KEW/Kew; Göteborgs Botaniska trädgård/Göteborgs Botaniska Trädgård; Arboretet og Botanisk hage, Universitetet i Bergen, N-5259 Hjellestad, NOR/Arboretet og Botanisk hage, Universitetet i Bergen, …"
+    },
+    {
+     "file": "Nordic_accessions.csv",
+     "column": "Collectors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hortus Botanicus nationalis/Hortus Botanicus Nationalis"
+    },
+    {
+     "file": "Nordic_accessions.csv",
+     "column": "Collector_Numbers",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 93 values cannot be parsed: \"W 239\", \"AD 334 a\", \"BC 498 h\", \"AD 334 /355 f\", \"BC 491e\", \"G & S 02\", \"G & S 03\", \"G & S 04\", \"G & S 06\", \"G & S 07\""
+    },
+    {
+     "file": "Nordic_accessions.csv",
+     "column": "Country",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: japan/Japan; china/China; greece/Greece; turkey/Turkey; romania/Romania"
+    },
+    {
+     "file": "Nordic_accessions.csv",
+     "column": "County",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Pointe-du-Lac/Pointe-du-lac"
+    },
+    {
+     "file": "Nordic_accessions.csv",
+     "column": "Municipality",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hortus Botanicus/Hortus botanicus"
+    },
+    {
+     "file": "Nordic_accessions.csv",
+     "column": "Locality",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Near Bishkek/near Bishkek"
+    },
+    {
+     "file": "Nordic_accessions.csv",
+     "column": "Sampling_Protocol_Used",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3896 values are missing."
+    },
+    {
+     "file": "Nordic_accessions.csv",
+     "column": "ABS_Regulations",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3896 values are missing."
+    },
+    {
+     "file": "Nordic_accessions.csv",
+     "column": "Biosecurity_Regulations",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3896 values are missing."
+    },
+    {
+     "file": "Nordic_accessions.csv",
+     "column": "CITES_Regulations",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3896 values are missing."
+    },
+    {
+     "file": "taxon.tsv",
+     "column": "scrutinizer",
+     "label": "Whitespace",
+     "detail": "4 values with leading/trailing whitespace: \"Ferns and Allies TEN - the Pteridophyte Phylogeny Group (PPG).: \", \"C. Matt Guilliams \", \"Pantamith Rattanakrajang \", \"The Conifer TEN: The World Flora Online classification for Cupressaceae is curated by the Conifer TEN. \""
+    },
+    {
+     "file": "taxon.tsv",
+     "column": "scrutinizerDate",
+     "label": "Empty column",
+     "detail": "Column is empty: all 453167 values are missing."
+    },
+    {
+     "file": "taxon.tsv",
+     "column": "referenceID",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 10818 values cannot be parsed: \"5452942,3874216,3995451\", \"5452942,3874215,3995454\", \"5452942,3874217,3995455\", \"5452942,3874214,3995457\", \"5452942,3874208,3995468\", \"5452942,3874194,3995473\", \"5452942,3874168,3995933\", \"5452942,3874174,3995936\", \"5452942,3874176,3995937\",…"
+    },
+    {
+     "file": "typematerial.tsv",
+     "column": "citation",
+     "label": "Whitespace",
+     "detail": "1913 values with leading/trailing whitespace: \"Holotype (E). R. Farrer 803. E00127295. \", \"Kew Gardens K000544667: \", \"Kew Gardens K000544666: \", \"Kew Gardens K001382422: \", \"Kew Gardens K001382424: \", \"Kew Gardens K001382423: \", \"Kew Gardens K001766253: \", \"Kew Gardens K000036274: \", \"Kew Gardens …"
+    },
+    {
+     "file": "deduplicated_ids_lookup.csv",
+     "column": "authors_string",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hort./hort."
+    },
+    {
+     "file": "deprecated_names_lookup.csv",
+     "column": "name_canonical",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Acacia microneura/Acacia Microneura; Anthurium Pachyneurium/Anthurium pachyneurium; Athyrium filix-femina/Athyrium Filix-femina; Campanula Heterophylla/Campanula heterophylla; Campanula scapiflorae/Campanula Scapiflorae; Cassia fistula/Cassia Fistula; Centaurea Ak…"
+    },
+    {
+     "file": "deprecated_names_lookup.csv",
+     "column": "authors_string",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: auct./Auct.; Van Jaarsv./van Jaarsv.; Marloth Ex Duthie/Marloth ex Duthie; hort./Hort.; Barroso/BARROSO; hort. ex H.Wendl./Hort. Ex H.Wendl.; Presl/PRESL; chapman/Chapman"
+    },
+    {
+     "file": "Nordic arboreta_all_accessions_20261030.xlsx",
+     "column": null,
+     "label": "NAC_accessions_7_10_26",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "Nordic arboreta_all_accessions_20261030.xlsx",
+     "column": null,
+     "label": "Sheet2",
+     "detail": "1 column is empty or has a blank header."
     }
    ]
   }
