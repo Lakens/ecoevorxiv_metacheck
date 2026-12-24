@@ -23,6 +23,7 @@
   "15832_v1",
   "15836_v2",
   "15839_v1",
+  "15840_v1",
   "15844_v1",
   "15845_v1",
   "15850_v1",
@@ -1684,6 +1685,47 @@
     {
      "sentence": "Statistically different pairwise comparisons (p < 0.05) are indicated by square brackets.",
      "mark": "p < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "15840_v1",
+   "title": "Noise as a global change driver: a meta-analysis of its fitness consequences for birds",
+   "url": "https://ecoevorxiv.org/repository/view/15840/",
+   "published": "2026-10-29T14:55:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 6 imprecise *p* values out of 41 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "In addition, we did not observe a decreasing effect of noise from direct fitness proxies to parental investment, morphology and growth, and physiology (Hypothesis 1, P.5; Table 1a; Figure 2E), and none of the four categories differed statistically significantly from each other (p-value > 0.351; R² marginal = 0.6%).",
+     "mark": "p-value > 0.351",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "In addition, we did not observe a decreasing variance effect of noise from direct fitness proxies to parental investment, morphology and growth, and physiology (Hypothesis 1, P.6; Table 1b; Figure 2F), but the category of parental investment showed a reduction in variance that was statistically significantly different from the categories direct fitness (p-value = 0.008) and morphology and growth (p-value = 0.039; all other comparisons p-value > 0.222).",
+     "mark": "p-value > 0.222",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Second, further exploring only studies using realistic noise sources for differences between types of noise sources (no directional prediction) did not show strong evidence for differences (SMD.H: Hypothesis 4, P.14; p-value > 0.678 for all comparisons; Table 2, Figure 3C; R² marginal = 0.5%).",
+     "mark": "p-value > 0.678",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Third, we explored whether noise effects differed between studies conducted in the wild versus in the laboratory, and for those in the lab, whether the negative effects of noise were stronger in captive-bred vs wild-caught populations, but found no clear evidence for any differences (SMD.H: Hypothesis 4, P.15; p-value > 0.575 for all comparisons; Table 2; R² marginal = 0.4%).",
+     "mark": "p-value > 0.575",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Finally, as predicted, studies measuring sound pressure levels inside versus at the entrance and outside the nest tended to find stronger negative effects of noise (Figure 3D), likely due to measurements inside the nest being more biologically relevant; however, none of the pair comparisons was statistically significant (SMD.H: Hypothesis 4, P.16; p-value > 0.310 for all comparisons; Table 2; R² marginal = 1.9%).",
+     "mark": "p-value > 0.310",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "We did not find statistical evidence that effect sizes differed depending on effect size origin, (i) independent control-treatment comparisons (k = 470, n = 43), (ii) dependent pre-and postexposure comparisons (k = 42, n = 10), and (iii) experimental gradients (k = 23, n = 3; p-value > 0.144 for all comparisons; Table S6, R² marginal = 2.3%).",
+     "mark": "p-value > 0.144",
      "note": "imprecise"
     }
    ]

@@ -23,6 +23,7 @@
   "15832_v1",
   "15836_v2",
   "15839_v1",
+  "15840_v1",
   "15844_v1",
   "15845_v1",
   "15850_v1",
@@ -39412,6 +39413,2345 @@
      "column": "lat",
      "label": "Geographic coordinates",
      "detail": "Column name suggests geographic coordinates. Review before sharing."
+    }
+   ]
+  },
+  {
+   "id": "15840_v1",
+   "title": "Noise as a global change driver: a meta-analysis of its fitness consequences for birds",
+   "url": "https://ecoevorxiv.org/repository/view/15840/",
+   "published": "2026-10-29T14:55:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We classified 150 files: 117 data, 17 code, 9 documentation, 7 materials.\n-  We found 109 tabular data files and extracted 930 columns from 13 of them.\n-  We grouped the files into 1 study group (pilot1), plus 1 collection-level file (README/ro-crate metadata).\n-  90 R workspace files (`.RData`/`.rda`/`.rds`) contain no reusable tabular data — only fitted models or saved session objects. Such files need R (and the exact packages used) to open and are not machine-readable. Share the underlying data as CSV (or a documented `.sav`/`.dta`) with a codebook so it can be reused without R: SMD_H_VCV.rds, SMD_H_VCV_H1_P3.rds, SMD_H_VCV_H1_P3_NoInt.rds, SMD_H_VCV_H1_P5.rds, SMD_H_VCV_H1_P5_NoInt.rds, SMD_H_VCV_H2_P7.rds, SMD_H_VCV_H2_P7_NoInt.rds, SMD_H_VCV_H2_P8.rds, SMD_H_VCV_H3_P10_P11.rds, SMD_H_VCV_H3_P12.rds, SMD_H_VCV_H3_P9.rds, SMD_H_VCV_H3_P9_NoInt.rds, SMD_H_VCV_H4_P13.rds, SMD_H_VCV_H4_P13_NoInt.rds, SMD_H_VCV_H4_P14.rds, SMD_H_VCV_H4_P14_NoInt.rds, ASanchez-Tojar/meta-analysis_noise_and_fitness-v.1.0.1.zip/ASanchez-Tojar-meta-analysis_noise_and_fitness-697f055/code/models/main_analyses/SMD_H_VCV_H4_P15.rds, SMD_H_VCV_H4_P15_NoInt.rds, SMD_H_VCV_H4_P16.rds, SMD_H_VCV_H4_P16_NoInt.rds, SMD_H_VCV_H5_P17.rds, SMD_H_VCV_H5_P18.rds, SMD_H_VCV_H5_P19.rds, SMD_H_VCV_H5_P19_NoInt.rds, SMD_H_VCV_all_in.rds, lnCVR_VCV.rds, lnCVR_VCV_H1_P3.rds, lnCVR_VCV_H1_P3_NoInt.rds, lnCVR_VCV_H1_P5.rds, lnCVR_VCV_H1_P5_NoInt.rds, SMD_H_VCV_ES_origin.rds, SMD_H_VCV_ES_origin_NoInt.rds, SMD_H_VCV_geary_test.rds, SMD_H_VCV_geary_test_NoInt.rds, SMD_H_VCV_publication_source.rds, SMD_H_VCV_publication_source_NoInt.rds, ASanchez-Tojar/meta-analysis_noise_and_fitness-v.1.0.1.zip/ASanchez-Tojar-meta-analysis_noise_and_fitness-697f055/code/models/supplementary_analyses/extra_SA/SMD_H_VCV_H4_P15.rds, SMD_H_VCV_H4_P16_SA_13.rds, SMD_H_VCV_H4_P16_SA_13_NoInt.rds, SMD_H_VCV_SA_1.rds, SMD_H_VCV_SA_10.rds, SMD_H_VCV_SA_11.rds, SMD_H_VCV_SA_12.rds, SMD_H_VCV_SA_2.rds, SMD_H_VCV_SA_3.rds, SMD_H_VCV_SA_4.rds, SMD_H_VCV_SA_5.rds, SMD_H_VCV_SA_6.rds, SMD_H_VCV_SA_7.rds, SMD_H_VCV_SA_8.rds, SMD_H_VCV_SA_9.rds, lnCVR_VCV_SA_15.rds, lnRR_VCV_SA_1.rds, lnRR_VCV.rds, lnRR_VCV_ES_origin.rds, lnRR_VCV_ES_origin_NoInt.rds, lnRR_VCV_H1_P3.rds, lnRR_VCV_H1_P3_NoInt.rds, lnRR_VCV_H1_P5.rds, lnRR_VCV_H1_P5_NoInt.rds, lnRR_VCV_H2_P7.rds, lnRR_VCV_H2_P7_NoInt.rds, lnRR_VCV_H2_P8.rds, lnRR_VCV_H3_P10_P11.rds, lnRR_VCV_H3_P12.rds, lnRR_VCV_H3_P9.rds, lnRR_VCV_H3_P9_NoInt.rds, lnRR_VCV_H4_P13.rds, lnRR_VCV_H4_P13_NoInt.rds, lnRR_VCV_H4_P14.rds, lnRR_VCV_H4_P14_NoInt.rds, lnRR_VCV_H4_P15.rds, lnRR_VCV_H4_P15_NoInt.rds, lnRR_VCV_H4_P16.rds, lnRR_VCV_H4_P16_NoInt.rds, lnRR_VCV_H5_P17.rds, lnRR_VCV_H5_P18.rds, lnRR_VCV_H5_P19.rds, lnRR_VCV_H5_P19_NoInt.rds, lnRR_VCV_all_in.rds, lnRR_VCV_geary_test.rds, lnRR_VCV_geary_test_NoInt.rds, lnRR_VCV_publication_source.rds, lnRR_VCV_publication_source_NoInt.rds, lnVR_VCV.rds, lnVR_VCV_H1_P3.rds, lnVR_VCV_H1_P3_NoInt.rds, lnVR_VCV_H1_P5.rds, lnVR_VCV_H1_P5_NoInt.rds, tree_McTavish2025.Rdata.\n-  6 files read as a table but are not a usable rectangular dataset (_aggregating screening records.xlsx: 75% of columns are free text, not variables; Search_str_Scopus.txt: 100% of columns are free text, not variables; Search_str_WoS.txt: 100% of columns are free text, not variables; Snowball.txt: 100% of columns are free text, not variables; Draft_noisemeta_datasheet_MASTER_20260705_Dictionary.csv: 100% of columns are free text, not variables; data_LICENSE.txt: the file has no data rows or columns). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: _aggregating screening records.xlsx, Search_str_Scopus.txt, Search_str_WoS.txt, Snowball.txt, Draft_noisemeta_datasheet_MASTER_20260705_Dictionary.csv, data_LICENSE.txt. We ran automated data-quality checks on 930 columns; 307 columns have at least one potential issue (112 columns with numeric values stored as text; 104 columns with values in a legacy (non-UTF-8) encoding; 76 columns with leading/trailing whitespace; 45 columns with inconsistent category casing; 18 columns with no observed values (entirely empty); 10 columns that look like geographic coordinates; 6 columns of free text that may contain personal detail; 4 columns whose values look like personal information; 4 columns whose name contains file-illegal characters or is excessively long). We detected demographic column for Age. 3 of 4 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header). 1 R file holds an R object, not a table, so metacheck read a table it found inside it; share the data as CSV: phylo_cor_McTavish2025.Rdata.",
+   "findings": [
+    {
+     "file": "Full_text_FinalDecisions.xlsx",
+     "column": "Paper.ID",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 2 values cannot be parsed: \"thesis_car\", \"thesis_cyr\""
+    },
+    {
+     "file": "Full_text_FinalDecisions.xlsx",
+     "column": "title",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 104 characters, 100% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Full_text_FinalDecisions.xlsx",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1625 characters, 96% distinct, 92% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Full_text_FinalDecisions.xlsx",
+     "column": "journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: General and Comparative Endocrinology/General and comparative endocrinology/GENERAL AND COMPARATIVE ENDOCRINOLOGY; PeerJ/PEERJ; Biology Letters/Biology letters; Journal of Applied Ecology/JOURNAL OF APPLIED ECOLOGY; Conservation Physiology/Conservation physiology;…"
+    },
+    {
+     "file": "Full_text_FinalDecisions.xlsx",
+     "column": "Paper.contain.own.primary.data..i.e..not.a.meta.analysis..theoretical..review.",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 78 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Full_text_FinalDecisions.xlsx",
+     "column": "Notes",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: data in Dryad/data in dryad"
+    },
+    {
+     "file": "Full_text_FinalDecisions.xlsx",
+     "column": "Comments",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: no data availability reported/No data availability reported; no explicit mention of data availability/No explicit mention of data availability; no data availability found/No data availability found"
+    },
+    {
+     "file": "Title_abstract_FinalDecisions.xlsx",
+     "column": "journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Journal of Applied Ecology/JOURNAL OF APPLIED ECOLOGY; General and Comparative Endocrinology/General and comparative endocrinology/GENERAL AND COMPARATIVE ENDOCRINOLOGY; Conservation Physiology/Conservation physiology; PeerJ/PEERJ; Biology Letters/Biology letters;…"
+    },
+    {
+     "file": "Title_abstract_FinalDecisions.xlsx",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (7 values, 0%); ip_address (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "Title_abstract_FinalDecisions.xlsx",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1440 characters, 98% distinct, 69% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Title_abstract_FinalDecisions.xlsx",
+     "column": "keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5679 values are missing."
+    },
+    {
+     "file": "Title_abstract_FinalDecisions.xlsx",
+     "column": "location",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5679 values are missing."
+    },
+    {
+     "file": "Title_abstract_FinalDecisions.xlsx",
+     "column": "issue",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5679 values are missing."
+    },
+    {
+     "file": "Title_abstract_FinalDecisions.xlsx",
+     "column": "pubmed_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5679 values are missing."
+    },
+    {
+     "file": "Title_abstract_FinalDecisions.xlsx",
+     "column": "pmc_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5679 values are missing."
+    },
+    {
+     "file": "Title_abstract_FinalDecisions.xlsx",
+     "column": "day",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5679 values are missing."
+    },
+    {
+     "file": "Decisions_2025-02-05.csv",
+     "column": "day",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2773 values are missing."
+    },
+    {
+     "file": "Decisions_2025-02-05.csv",
+     "column": "journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Journal of Applied Ecology/JOURNAL OF APPLIED ECOLOGY; Integrative and Comparative Biology/Integrative and comparative biology/INTEGRATIVE AND COMPARATIVE BIOLOGY; General and Comparative Endocrinology/General and comparative endocrinology/GENERAL AND COMPARATIVE …"
+    },
+    {
+     "file": "Decisions_2025-02-05.csv",
+     "column": "issue",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2773 values are missing."
+    },
+    {
+     "file": "Decisions_2025-02-05.csv",
+     "column": "authors",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2773 values are missing."
+    },
+    {
+     "file": "Decisions_2025-02-05.csv",
+     "column": "location",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2773 values are missing."
+    },
+    {
+     "file": "Decisions_2025-02-05.csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (5 values, 0%); ip_address (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "Decisions_2025-02-05.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1484 characters, 100% distinct, 78% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Decisions_2025-02-05.csv",
+     "column": "keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2773 values are missing."
+    },
+    {
+     "file": "Decisions_2025-02-05.csv",
+     "column": "pubmed_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2773 values are missing."
+    },
+    {
+     "file": "Decisions_2025-02-05.csv",
+     "column": "pmc_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2773 values are missing."
+    },
+    {
+     "file": "Ryyan_cobined_biblilist.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Terminal flourishes but not trills differ between urban and rural chaffinch song/Terminal flourishes but not trills differ between urban and rural Chaffinch song; Higher frequency of extra-pair offspring in urban than forest broods of great tits (Parus major)/High…"
+    },
+    {
+     "file": "Ryyan_cobined_biblilist.csv",
+     "column": "journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Integrative and Comparative Biology/Integrative and comparative biology/INTEGRATIVE AND COMPARATIVE BIOLOGY; General and Comparative Endocrinology/General and comparative endocrinology/GENERAL AND COMPARATIVE ENDOCRINOLOGY; Conservation Physiology/Conservation phy…"
+    },
+    {
+     "file": "Ryyan_cobined_biblilist.csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Potvin, Dominique A. and MacDougall-Shackleton, Scott A./Potvin, Dominique A. and Macdougall-Shackleton, Scott A."
+    },
+    {
+     "file": "Ryyan_cobined_biblilist.csv",
+     "column": "authors",
+     "label": "Whitespace",
+     "detail": "64 values with leading/trailing whitespace: \"Abate, Nicole Z2 - \", \"Arévalo Nally, Constanza Andrea Z2 - \", \"Ball, Justin S. Z2 - \", \"Bassett-Touchell, C. Audra Z2 - \", \"Bird, Alicia Kimberly Z2 - \", \"Blickley, Jessica Leigh Z2 - \", \"Brzeski, David Z2 - \", \"Çelebi, Seçkin Z2 - \", \"Chapman, Jessica …"
+    },
+    {
+     "file": "Ryyan_cobined_biblilist.csv",
+     "column": "location",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "Ryyan_cobined_biblilist.csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (21 values, 1%); ip_address (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "Ryyan_cobined_biblilist.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1536 characters, 84% distinct, 81% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Ryyan_cobined_biblilist.csv",
+     "column": "doi",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 10.1163/1568539x-bja10004/10.1163/1568539X-bja10004; 10.1016/b978-0-12-409548-9.11999-2/10.1016/B978-0-12-409548-9.11999-2; 10.1016/b978-0-12-804239-7.00070-6/10.1016/B978-0-12-804239-7.00070-6; 10.1093/beheco/arw139/10.1093/BEHECO/ARW139; 10.1111/j.1600-048x.2012…"
+    },
+    {
+     "file": "Ryyan_cobined_biblilist.csv",
+     "column": "pubmed_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3841 values are missing."
+    },
+    {
+     "file": "Ryyan_cobined_biblilist.csv",
+     "column": "pmc_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3841 values are missing."
+    },
+    {
+     "file": "subset_used_for_snowballing_2.csv",
+     "column": "authors",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Willems, Joshua Scott Z2 - \""
+    },
+    {
+     "file": "subset_used_for_snowballing_2.csv",
+     "column": "authors",
+     "label": "Mixed encoding",
+     "detail": "1 value is not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted it as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: in E…"
+    },
+    {
+     "file": "subset_used_for_snowballing_2.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1437 characters, 100% distinct, 79% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261005.xlsx",
+     "column": "PAPER INFO",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 4 values cannot be parsed: \"Study_ID\", \"rayyan number\", \"thesis_cyr\", \"thesis_car\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261005.xlsx",
+     "column": "...8",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Year\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261005.xlsx",
+     "column": "...13",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Lab/lab"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261005.xlsx",
+     "column": "...15",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 6 values cannot be parsed: \"Latitude_N\", \"decimal degrees\", \"39.513889 (rural)\", \"39.521111 (urban)\", \"NA\", \"45.0679241822411,\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261005.xlsx",
+     "column": "...16",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 5 values cannot be parsed: \"Longitude_E\", \"decimal degrees\", \"-119.737222 (rural)\", \"-119.833333 (urban)\", \"NA\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261005.xlsx",
+     "column": "...19",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 5 values cannot be parsed: \"Year_collection\", \"first year of data collection\", \"NA\", \"NA (between 2010-2012)\", \"2015-2016\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261005.xlsx",
+     "column": "...23",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 10 values cannot be parsed: \"Group_compar_YN\", \"is the study a group comparison (yes = 1, no= 0)\", \"1 (before-after, sequential design)\", \"NA (gradient)\", \"1 (before-after, sequential)\", \"1 (before-after, crossed design)\", \"1 (before-after sequential design)\", \"NA\", \"1 (be…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261005.xlsx",
+     "column": "...43",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: ng/ml/ng/mL; T/S ratio/t/s ratio"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261005.xlsx",
+     "column": "...47",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: J/j"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261005.xlsx",
+     "column": "...49",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 4 values cannot be parsed: \"1 = expected increase with higher noise, -1 = expected decrease with higher noise, ASSIGNED BY US\", \"NA\", \"NA (unclear based on paper)\", \"NA (unclear directional effect, testing to see if it \"disrupts\" incubation/nestling rythyms)\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261005.xlsx",
+     "column": "DATA FOR GROUP COMPARISONS",
+     "label": "Numeric as text",
+     "detail": "Column is 84% numeric but 7 values cannot be parsed: \"Mean_ctrl_group\", \"mean value in the control group\", \"NA\", \"NA (\" Net differences in prey deliveries for the 24-hr periods after and before noise manipulations (postmanipulation deliveries minus premanipulation deliveries; Fig. 8) were highly co…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261005.xlsx",
+     "column": "...51",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 4 values cannot be parsed: \"SD_ctrl_value\", \"NA\", \"NA (95% credible interval: 609.8 – 1057.9)\", \"NA (95% credible interval: 695.0 – 1029.5)\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261005.xlsx",
+     "column": "...52",
+     "label": "Numeric as text",
+     "detail": "Column is 84% numeric but 2 values cannot be parsed: \"SE_ctrl_value\", \"NA\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261005.xlsx",
+     "column": "...57",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 7 values cannot be parsed: \"Mean_expe_group\", \"mean value in the experimental group\", \"NA\", \"NA (\" Net differences in prey deliveries for the 24-hr periods after and before noise manipulations (postmanipulation deliveries minus premanipulation deliveries; Fig. 8) were high…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261005.xlsx",
+     "column": "...58",
+     "label": "Numeric as text",
+     "detail": "Column is 84% numeric but 4 values cannot be parsed: \"SD_expe_value\", \"NA\", \"NA (95% credible interval: 582.2 – 871.68)\", \"NA (95% credible interval: 209.5 – 613.2)\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261005.xlsx",
+     "column": "...59",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 2 values cannot be parsed: \"SE_expe_value\", \"NA\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261005.xlsx",
+     "column": "...65",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: log(ng/ml)/log(ng/mL); ng/mL/ng/ml; unitless/trt/unitless/Trt"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261005.xlsx",
+     "column": "...77",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: t/T; P/p"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261005.xlsx",
+     "column": "ADDITIONAL INFO FOR LMM/GLMM",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261005.xlsx",
+     "column": "...86",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Binomial (logit)/Binomial (Logit)"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261005.xlsx",
+     "column": "COMMENTS",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: table 1/Table 1; Result text/result text"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Study_ID",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 2 values cannot be parsed: \"thesis_cyr\", \"thesis_car\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Title",
+     "label": "Mixed encoding",
+     "detail": "18 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Authors",
+     "label": "Mixed encoding",
+     "detail": "245 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Lab_PI",
+     "label": "Mixed encoding",
+     "detail": "103 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Lab_Wild",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Lab/lab"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Captive_generation",
+     "label": "Mixed encoding",
+     "detail": "12 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Latitude_N",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 3 values cannot be parsed: \"39.513889 (rural)\", \"39.521111 (urban)\", \"45.0679241822411,\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Latitude_N",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Longitude_E",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 2 values cannot be parsed: \"-119.737222 (rural)\", \"-119.833333 (urban)\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Longitude_E",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Altitude",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 6 values cannot be parsed: \"1198 - 1754 m\", \"NA (near sea level)\", \"1,372  2,957 m\", \"350.7 - 401.7\", \"1340 (rural)\", \"1380 (urban)\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Altitude",
+     "label": "Mixed encoding",
+     "detail": "6 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Year_collection",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 2 values cannot be parsed: \"NA (between 2010-2012)\", \"2015-2016\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Pop_ID",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Michigan, USA (4 sites north east of Grand Rapids, \"\"Goodwillie Environmental School (42.998086 N, 85.461985 W, n = 30), Boulder Creek golf course (43.067277 N, 85.567631 W, n = 47), Egypt Valley golf course (43.0108721 N, 85.493340 W, n = 82), and Flat Ir…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Pop_ID",
+     "label": "Mixed encoding",
+     "detail": "60 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "LS_position",
+     "label": "Mixed encoding",
+     "detail": "252 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Noise_type",
+     "label": "Mixed encoding",
+     "detail": "63 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Group_compar_YN",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 7 values cannot be parsed: \"1 (before-after, sequential design)\", \"NA (gradient)\", \"1 (before-after, sequential)\", \"1 (before-after, crossed design)\", \"1 (before-after sequential design)\", \"1 (before-after sequential)\", \"0 (gradient/correlational study)\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "dB_measure",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"NA (\"\"Mean noise levels\"\" and \"\"Mean maximum noise levels\"\") \""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "dB_measure",
+     "label": "Mixed encoding",
+     "detail": "19 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "SPLm_pos",
+     "label": "Mixed encoding",
+     "detail": "135 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Broadcast_period",
+     "label": "Mixed encoding",
+     "detail": "58 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Ctrl_noise_min",
+     "label": "Numeric as text",
+     "detail": "Column is 84% numeric but 7 values cannot be parsed: \"23 (LEQ, W-weighted dB)\", \"NA (55 dBA min ambient noise level, but not comparable to playback treatment noise level)\", \"NA (70 dBA min ambient noise level, but not comparable to playback treatment noise level)\", \"44.4 (based on data from 1388125…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Ctrl_noise_min",
+     "label": "Mixed encoding",
+     "detail": "12 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Ctrl_noise_max",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 7 values cannot be parsed: \"42 (LEQ, W-weighted dB)\", \"NA (70 dBA max ambient noise level, but not comparable to playback treatment noise level)\", \"NA (88 dBA max ambient noise level, but not comparable to playback treatment noise level)\", \"68.7 (based on data from 1388125…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Ctrl_noise_max",
+     "label": "Mixed encoding",
+     "detail": "3 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Ctrl_noise_mean",
+     "label": "Numeric as text",
+     "detail": "Column is 81% numeric but 7 values cannot be parsed: \"NA (60 - 65 range given)\", \"NA (summary information provided, but not specific to the nests, exposures that have reproductive/nest provisioning data)\", \"65 (based on data from 138812525)\", \"NA (gradient study, \"\"Ambient noise levels, measured wh…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Ctrl_noise_mean",
+     "label": "Mixed encoding",
+     "detail": "52 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Ctrl_noise_SD",
+     "label": "Mixed encoding",
+     "detail": "39 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Ctrl_noise_SE",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 3 values cannot be parsed: \"0.82 (based on data from 138812525)\", \"0.5 (assumed SE based on information in other paper from the same experimental design)\", \"0.47 (assumed SE based on information in other paper from the same experimental design)\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Expe_noise_min",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"80 (this value is given in this study, but more specific values given in 138812525, i.e., 85 db minimum) \""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Expe_noise_max",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"90 (this value is given in this study, but more specific values given in 138812525, i.e., 93 dB maximum) \""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Expe_noise_mean",
+     "label": "Mixed encoding",
+     "detail": "41 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Expe_noise_SD",
+     "label": "Mixed encoding",
+     "detail": "30 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Expe_noise_SE",
+     "label": "Numeric as text",
+     "detail": "Column is 81% numeric but 8 values cannot be parsed: \"NA (may be calculated from the noise levels per nest)\", \"0.5 (based on 138812525)\", \"1.7 (assumed SE based on information in other paper from the same experimental design)\", \"1.65 (assumed SE based on information in other paper from the same exp…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "PB_period",
+     "label": "Mixed encoding",
+     "detail": "251 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Outcome",
+     "label": "Mixed encoding",
+     "detail": "25 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Outcome_unit",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: ng/ml/ng/mL; T/S ratio/t/s ratio"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Outcome_unit",
+     "label": "Mixed encoding",
+     "detail": "40 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Spl_time_after_noise",
+     "label": "Mixed encoding",
+     "detail": "67 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Repeated_trait_ID",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: J/j"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Outcome_expected_sign_authors",
+     "label": "Whitespace",
+     "detail": "111 values with leading/trailing whitespace: \" 1 (\"\"Human activity may disrupt normal physiological function by increasing heart rates, sometimes without an accompanying overt behavioral response (Kanwisher et al. 1978, MacArthur et al. 1982, Moen et al. 1982). Such changes in physiological functio…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Outcome_expected_sign_authors",
+     "label": "Mixed encoding",
+     "detail": "159 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Outcome_expected_sign_metaanalysis",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 2 values cannot be parsed: \"NA (unclear based on paper)\", \"NA (unclear directional effect, testing to see if it \"\"disrupts\"\" incubation/nestling rythyms)\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Mean_ctrl_group",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 4 values cannot be parsed: \"NA (\"\" Net differences in prey deliveries for the 24-hr periods after and before noise manipulations (postmanipulation deliveries minus premanipulation deliveries; Fig. 8) were highly correlated with stimulus distance (r2 = 0.76, n = 7 at 4 site…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Mean_ctrl_group",
+     "label": "Mixed encoding",
+     "detail": "1 value is not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted it as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: in E…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "SD_ctrl_value",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"NA (95% credible interval: 609.8  1057.9)\", \"NA (95% credible interval: 695.0  1029.5)\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "SD_ctrl_value",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "N_nests_ctrl",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 3 values cannot be parsed: \"43 or 40 (40 stated in the text, 43 calculated from figure 4, current estimate based on figure estimate)\", \"49 (number of successful nesting attempts, assuming this is their replication unit for summary stats)\", \"NA (31 total nests, data for ind…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "N_individuals_ctrl",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 2 values cannot be parsed: \"NA (160 chicks from 46 nests at 12-15 days of age)\", \"NA (unclear what the N for eggs used for each variable is, appears not to be averaged per individual)\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "N_individuals_ctrl",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "N_other_replication_unit_ctrl",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"54 (34 experimental groups, multiple nesting attempts measured over 2 years, so replicate considered at the nesting attempt level)\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Mean_expe_group",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 4 values cannot be parsed: \"NA (\"\" Net differences in prey deliveries for the 24-hr periods after and before noise manipulations (postmanipulation deliveries minus premanipulation deliveries; Fig. 8) were highly correlated with stimulus distance (r2 = 0.76, n = 7 at 4 site…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Mean_expe_group",
+     "label": "Mixed encoding",
+     "detail": "1 value is not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted it as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: in E…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "SD_expe_value",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"NA (95% credible interval: 582.2  871.68)\", \"NA (95% credible interval: 209.5  613.2)\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "SD_expe_value",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "N_nests_expe",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 3 values cannot be parsed: \"23 or 26 (26 stated in the text, 23 calculated from figure 4, current estimate based on figure estimate)\", \"79 (number of successful nests, assuming this is their replication unit for summary stats)\", \"NA (31 total nests, data for individuals an…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "N_individuals_expe",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 2 values cannot be parsed: \"NA (160 chicks from 46 nests at 12-15 days of age)\", \"NA (unclear what the N for eggs used for each variable is, appears not to be averaged per individual)\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "N_individuals_expe",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "N_other_replication_unit_expe",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 2 values cannot be parsed: \"96 (58 experimental groups, multiple nesting attempts measured over 2 years, so replicate considered at the nesting attempt level)\", \"96 (58 experimental groups, multiple nesting attempts measured over 2 years, so replicate considered at the nes…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Slope_unit",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: log(ng/ml)/log(ng/mL); ng/mL/ng/ml; unitless/trt/unitless/Trt"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Inferential_statistic",
+     "label": "Mixed encoding",
+     "detail": "5 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Inferential_statistic_Type",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: t/T; P/p"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Inferential_statistic_Type",
+     "label": "Mixed encoding",
+     "detail": "17 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Inferential_statistic_Origin",
+     "label": "Mixed encoding",
+     "detail": "4 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Inferential_statistic_comment",
+     "label": "Mixed encoding",
+     "detail": "12 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Inferential_statistic_sign",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \" -1 (originally entered as 1, but changes based on group means)\", \"NA (no test ststistics given, only parameter estiamates) \""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Model_N_fixef",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Model_distrib",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Binomial (logit)/Binomial (Logit)"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Model_comments",
+     "label": "Whitespace",
+     "detail": "6 values with leading/trailing whitespace: \"FE = age + TrT, RE = bird ID. \", \"CI calcualted using SE. RE = individual, nest, \", \"CI calcualted using SE. RE = nest, \", \"CI calcualted using SE. RE = nest, \", \"Model selection w. AIC. FE =sound Trt, RE = \", \"Model selection w. AIC. FE = Brood size + so…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "P_value",
+     "label": "Mixed encoding",
+     "detail": "4 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Data_in_paper",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: table 1/Table 1; Result text/result text"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Data_in_paper",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \" text (mean and SD), Figure 9 (se)\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Contact authors?",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"maybe, summary data for brain volume variables, as it was unclear if we followed the same processing steps. \""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Contact authors?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Notes",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \"male + female combined housing group, described in supplementary materials; \", \"modified the inferential direction based on summary statistics; considering these different varaibles, as under different conditions (i.e., time periods under non-treatment st…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261006.csv",
+     "column": "Notes",
+     "label": "Mixed encoding",
+     "detail": "15 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Study_ID",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 2 values cannot be parsed: \"thesis_cyr\", \"thesis_car\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Title",
+     "label": "Mixed encoding",
+     "detail": "18 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Authors",
+     "label": "Mixed encoding",
+     "detail": "245 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Lab_PI",
+     "label": "Mixed encoding",
+     "detail": "103 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Lab_Wild",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Lab/lab"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Captive_generation",
+     "label": "Mixed encoding",
+     "detail": "12 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Latitude_N",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 3 values cannot be parsed: \"39.513889 (rural)\", \"39.521111 (urban)\", \"45.0679241822411,\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Latitude_N",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Longitude_E",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 2 values cannot be parsed: \"-119.737222 (rural)\", \"-119.833333 (urban)\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Longitude_E",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Altitude",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 6 values cannot be parsed: \"1198 - 1754 m\", \"NA (near sea level)\", \"1,372  2,957 m\", \"350.7 - 401.7\", \"1340 (rural)\", \"1380 (urban)\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Altitude",
+     "label": "Mixed encoding",
+     "detail": "6 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Year_collection",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 2 values cannot be parsed: \"NA (between 2010-2012)\", \"2015-2016\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Pop_ID",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Michigan, USA (4 sites north east of Grand Rapids, \"\"Goodwillie Environmental School (42.998086 N, 85.461985 W, n = 30), Boulder Creek golf course (43.067277 N, 85.567631 W, n = 47), Egypt Valley golf course (43.0108721 N, 85.493340 W, n = 82), and Flat Ir…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Pop_ID",
+     "label": "Mixed encoding",
+     "detail": "60 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "LS_position",
+     "label": "Mixed encoding",
+     "detail": "252 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Noise_type",
+     "label": "Mixed encoding",
+     "detail": "63 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Group_compar_YN",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 7 values cannot be parsed: \"1 (before-after, sequential design)\", \"NA (gradient)\", \"1 (before-after, sequential)\", \"1 (before-after, crossed design)\", \"1 (before-after sequential design)\", \"1 (before-after sequential)\", \"0 (gradient/correlational study)\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "dB_measure",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"NA (\"\"Mean noise levels\"\" and \"\"Mean maximum noise levels\"\") \""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "dB_measure",
+     "label": "Mixed encoding",
+     "detail": "19 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "SPLm_pos",
+     "label": "Mixed encoding",
+     "detail": "135 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Broadcast_period",
+     "label": "Mixed encoding",
+     "detail": "58 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Ctrl_noise_min",
+     "label": "Numeric as text",
+     "detail": "Column is 84% numeric but 7 values cannot be parsed: \"23 (LEQ, W-weighted dB)\", \"NA (55 dBA min ambient noise level, but not comparable to playback treatment noise level)\", \"NA (70 dBA min ambient noise level, but not comparable to playback treatment noise level)\", \"44.4 (based on data from 1388125…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Ctrl_noise_min",
+     "label": "Mixed encoding",
+     "detail": "12 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Ctrl_noise_max",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 7 values cannot be parsed: \"42 (LEQ, W-weighted dB)\", \"NA (70 dBA max ambient noise level, but not comparable to playback treatment noise level)\", \"NA (88 dBA max ambient noise level, but not comparable to playback treatment noise level)\", \"68.7 (based on data from 1388125…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Ctrl_noise_max",
+     "label": "Mixed encoding",
+     "detail": "3 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Ctrl_noise_mean",
+     "label": "Numeric as text",
+     "detail": "Column is 81% numeric but 7 values cannot be parsed: \"NA (60 - 65 range given)\", \"NA (summary information provided, but not specific to the nests, exposures that have reproductive/nest provisioning data)\", \"65 (based on data from 138812525)\", \"NA (gradient study, \"\"Ambient noise levels, measured wh…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Ctrl_noise_mean",
+     "label": "Mixed encoding",
+     "detail": "52 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Ctrl_noise_SD",
+     "label": "Mixed encoding",
+     "detail": "39 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Ctrl_noise_SE",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 3 values cannot be parsed: \"0.82 (based on data from 138812525)\", \"0.5 (assumed SE based on information in other paper from the same experimental design)\", \"0.47 (assumed SE based on information in other paper from the same experimental design)\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Expe_noise_min",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"80 (this value is given in this study, but more specific values given in 138812525, i.e., 85 db minimum) \""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Expe_noise_max",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"90 (this value is given in this study, but more specific values given in 138812525, i.e., 93 dB maximum) \""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Expe_noise_mean",
+     "label": "Mixed encoding",
+     "detail": "41 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Expe_noise_SD",
+     "label": "Mixed encoding",
+     "detail": "30 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Expe_noise_SE",
+     "label": "Numeric as text",
+     "detail": "Column is 81% numeric but 8 values cannot be parsed: \"NA (may be calculated from the noise levels per nest)\", \"0.5 (based on 138812525)\", \"1.7 (assumed SE based on information in other paper from the same experimental design)\", \"1.65 (assumed SE based on information in other paper from the same exp…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "PB_period",
+     "label": "Mixed encoding",
+     "detail": "251 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Outcome",
+     "label": "Mixed encoding",
+     "detail": "25 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Outcome_unit",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: ng/ml/ng/mL; T/S ratio/t/s ratio"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Outcome_unit",
+     "label": "Mixed encoding",
+     "detail": "40 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Spl_time_after_noise",
+     "label": "Mixed encoding",
+     "detail": "67 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Repeated_trait_ID",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: J/j"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Outcome_expected_sign_authors",
+     "label": "Whitespace",
+     "detail": "111 values with leading/trailing whitespace: \" 1 (\"\"Human activity may disrupt normal physiological function by increasing heart rates, sometimes without an accompanying overt behavioral response (Kanwisher et al. 1978, MacArthur et al. 1982, Moen et al. 1982). Such changes in physiological functio…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Outcome_expected_sign_authors",
+     "label": "Mixed encoding",
+     "detail": "159 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Outcome_expected_sign_metaanalysis",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 2 values cannot be parsed: \"NA (unclear based on paper)\", \"NA (unclear directional effect, testing to see if it \"\"disrupts\"\" incubation/nestling rythyms)\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Mean_ctrl_group",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 4 values cannot be parsed: \"NA (\"\" Net differences in prey deliveries for the 24-hr periods after and before noise manipulations (postmanipulation deliveries minus premanipulation deliveries; Fig. 8) were highly correlated with stimulus distance (r2 = 0.76, n = 7 at 4 site…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Mean_ctrl_group",
+     "label": "Mixed encoding",
+     "detail": "1 value is not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted it as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: in E…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "SD_ctrl_value",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"NA (95% credible interval: 609.8  1057.9)\", \"NA (95% credible interval: 695.0  1029.5)\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "SD_ctrl_value",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "N_nests_ctrl",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 3 values cannot be parsed: \"43 or 40 (40 stated in the text, 43 calculated from figure 4, current estimate based on figure estimate)\", \"49 (number of successful nesting attempts, assuming this is their replication unit for summary stats)\", \"NA (31 total nests, data for ind…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "N_individuals_ctrl",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 2 values cannot be parsed: \"NA (160 chicks from 46 nests at 12-15 days of age)\", \"NA (unclear what the N for eggs used for each variable is, appears not to be averaged per individual)\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "N_individuals_ctrl",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "N_other_replication_unit_ctrl",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"54 (34 experimental groups, multiple nesting attempts measured over 2 years, so replicate considered at the nesting attempt level)\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Mean_expe_group",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 4 values cannot be parsed: \"NA (\"\" Net differences in prey deliveries for the 24-hr periods after and before noise manipulations (postmanipulation deliveries minus premanipulation deliveries; Fig. 8) were highly correlated with stimulus distance (r2 = 0.76, n = 7 at 4 site…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Mean_expe_group",
+     "label": "Mixed encoding",
+     "detail": "1 value is not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted it as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: in E…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "SD_expe_value",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"NA (95% credible interval: 582.2  871.68)\", \"NA (95% credible interval: 209.5  613.2)\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "SD_expe_value",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "N_nests_expe",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 3 values cannot be parsed: \"23 or 26 (26 stated in the text, 23 calculated from figure 4, current estimate based on figure estimate)\", \"79 (number of successful nests, assuming this is their replication unit for summary stats)\", \"NA (31 total nests, data for individuals an…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "N_individuals_expe",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 2 values cannot be parsed: \"NA (160 chicks from 46 nests at 12-15 days of age)\", \"NA (unclear what the N for eggs used for each variable is, appears not to be averaged per individual)\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "N_individuals_expe",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "N_other_replication_unit_expe",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 2 values cannot be parsed: \"96 (58 experimental groups, multiple nesting attempts measured over 2 years, so replicate considered at the nesting attempt level)\", \"96 (58 experimental groups, multiple nesting attempts measured over 2 years, so replicate considered at the nes…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Slope_unit",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: log(ng/ml)/log(ng/mL); ng/mL/ng/ml; unitless/trt/unitless/Trt"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Inferential_statistic",
+     "label": "Mixed encoding",
+     "detail": "5 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Inferential_statistic_Type",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: t/T; P/p"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Inferential_statistic_Type",
+     "label": "Mixed encoding",
+     "detail": "17 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Inferential_statistic_Origin",
+     "label": "Mixed encoding",
+     "detail": "4 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Inferential_statistic_comment",
+     "label": "Mixed encoding",
+     "detail": "12 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Inferential_statistic_sign",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \" -1 (originally entered as 1, but changes based on group means)\", \"NA (no test ststistics given, only parameter estiamates) \""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Model_N_fixef",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Model_distrib",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Binomial (logit)/Binomial (Logit)"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Model_comments",
+     "label": "Whitespace",
+     "detail": "6 values with leading/trailing whitespace: \"FE = age + TrT, RE = bird ID. \", \"CI calcualted using SE. RE = individual, nest, \", \"CI calcualted using SE. RE = nest, \", \"CI calcualted using SE. RE = nest, \", \"Model selection w. AIC. FE =sound Trt, RE = \", \"Model selection w. AIC. FE = Brood size + so…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "P_value",
+     "label": "Mixed encoding",
+     "detail": "4 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Data_in_paper",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: table 1/Table 1; Result text/result text"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Data_in_paper",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \" text (mean and SD), Figure 9 (se)\""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Contact authors?",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"maybe, summary data for brain volume variables, as it was unclear if we followed the same processing steps. \""
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Contact authors?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Notes",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \"male + female combined housing group, described in supplementary materials; \", \"modified the inferential direction based on summary statistics; considering these different varaibles, as under different conditions (i.e., time periods under non-treatment st…"
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261013.csv",
+     "column": "Notes",
+     "label": "Mixed encoding",
+     "detail": "15 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Study_ID",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"thesis_car\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Title",
+     "label": "Mixed encoding",
+     "detail": "10 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Lab_PI",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Hans Sabblekorn or Katharina Riebel \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Latitude_N",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Longitude_E",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Altitude",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 4 values cannot be parsed: \"1198 - 1754 m\", \"NA (near sea level)\", \"1340 (rural)\", \"1380 (urban)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Year_collection",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 2 values cannot be parsed: \"NA (between 2010-2012)\", \"2015-2016\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Pop_ID",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Michigan, USA (4 sites north east of Grand Rapids, \"\"Goodwillie Environmental School (42.998086 N, 85.461985 W, n = 30), Boulder Creek golf course (43.067277 N, 85.567631 W, n = 47), Egypt Valley golf course (43.0108721 N, 85.493340 W, n = 82), and Flat Ir…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Noise_type",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"anthropogenic noise \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Group_compar_YN",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 3 values cannot be parsed: \"1 (before-after, sequential design)\", \"1 (before-after, crossed design)\", \"0 (gradient/correlational study)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "dB_measure",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"NA (\"\"Mean noise levels\"\" and \"\"Mean maximum noise levels\"\") \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Ctrl_noise_min",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 7 values cannot be parsed: \"23 (LEQ, W-weighted dB)\", \"NA (55 dBA min ambient noise level, but not comparable to playback treatment noise level)\", \"NA (70 dBA min ambient noise level, but not comparable to playback treatment noise level)\", \"44.4 (based on data from 1388125…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Ctrl_noise_min",
+     "label": "Mixed encoding",
+     "detail": "5 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Ctrl_noise_max",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 7 values cannot be parsed: \"42 (LEQ, W-weighted dB)\", \"NA (70 dBA max ambient noise level, but not comparable to playback treatment noise level)\", \"NA (88 dBA max ambient noise level, but not comparable to playback treatment noise level)\", \"68.7 (based on data from 1388125…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Ctrl_noise_max",
+     "label": "Mixed encoding",
+     "detail": "3 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Ctrl_noise_mean",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 4 values cannot be parsed: \"65 (based on data from 138812525)\", \"NA (gradient study, \"\"Ambient noise levels, measured when no noise was playing at the field sites, were 43.55 ± 1.98 dBA at PCR and 38.9 ± 0.56 dBA at SFP\"\")\", \"NA (gradient \"\"spanning sound levels from 58.4 …"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Ctrl_noise_mean",
+     "label": "Mixed encoding",
+     "detail": "40 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Ctrl_noise_SD",
+     "label": "Mixed encoding",
+     "detail": "32 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Ctrl_noise_SE",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 3 values cannot be parsed: \"0.82 (based on data from 138812525)\", \"0.5 (assumed SE based on information in other paper from the same experimental design)\", \"0.47 (assumed SE based on information in other paper from the same experimental design)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Expe_noise_min",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"80 (this value is given in this study, but more specific values given in 138812525, i.e., 85 db minimum) \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Expe_noise_max",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"90 (this value is given in this study, but more specific values given in 138812525, i.e., 93 dB maximum) \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Expe_noise_SD",
+     "label": "Mixed encoding",
+     "detail": "30 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Expe_noise_SE",
+     "label": "Numeric as text",
+     "detail": "Column is 81% numeric but 7 values cannot be parsed: \"0.5 (based on 138812525)\", \"1.7 (assumed SE based on information in other paper from the same experimental design)\", \"1.65 (assumed SE based on information in other paper from the same experimental design)\", \"NA (unclear, as \"\"ambient noise\"\" at…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Repeated_trait_ID",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: J/j"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "N_nests_ctrl",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 3 values cannot be parsed: \"43 or 40 (40 stated in the text, 43 calculated from figure 4, current estimate based on figure estimate)\", \"49 (number of successful nesting attempts, assuming this is their replication unit for summary stats)\", \"NA (31 total nests, data for ind…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "N_other_replication_unit_ctrl",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"54 (34 experimental groups, multiple nesting attempts measured over 2 years, so replicate considered at the nesting attempt level)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "N_nests_expe",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 3 values cannot be parsed: \"23 or 26 (26 stated in the text, 23 calculated from figure 4, current estimate based on figure estimate)\", \"79 (number of successful nests, assuming this is their replication unit for summary stats)\", \"NA (31 total nests, data for individuals an…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "N_other_replication_unit_expe",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"96 (58 experimental groups, multiple nesting attempts measured over 2 years, so replicate considered at the nesting attempt level)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Slope",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 3 values cannot be parsed: \"0.068 (0.121)\", \"-0.099 (-0.745)\", \"NS\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Slope",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \" -0.099 (-0.745)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Slope_unit",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: log(ng/mL)/log(ng/ml); unitless/trt/unitless/Trt"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "N_nests_slope",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"83?\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "N_other_replication_unit_slope",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"659 (sample size for full model, but 4 treatment levels are included and this related to just 2)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Inferential_statistic",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 7 values cannot be parsed: \"0.18, 0.04\", \"< 0.51\", \"NS\", \"<0.01\", \">0.114\", \">0.153\", \"<0.0001\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Inferential_statistic",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \" < 0.51\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Inferential_statistic_Type",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: p/P; T/t"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Inferential_statistic_Type",
+     "label": "Mixed encoding",
+     "detail": "5 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Inferential_statistic_Origin",
+     "label": "Mixed encoding",
+     "detail": "3 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Inferential_statistic_comment",
+     "label": "Mixed encoding",
+     "detail": "12 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Inferential_statistic_sign",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"NA (no test ststistics given, only parameter estiamates) \", \" 1 (inferred from direction of effect estimate)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "CRI_low",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \" -0.213 (-0.16)\", \" -0.699 (-1.328)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Model_distrib",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Binomial (logit)/Binomial (Logit)"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Model_distrib",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Poisson \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Model_comments",
+     "label": "Whitespace",
+     "detail": "4 values with leading/trailing whitespace: \"FE = age + TrT, RE = bird ID. \", \"CI calcualted using SE. RE = nest, \", \"Model selection w. AIC. FE =sound Trt, RE = \", \"Model selection w. AIC. FE = Brood size + soud Trt, RE = \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "P_value",
+     "label": "Mixed encoding",
+     "detail": "4 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Data_in_paper",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: table 1/Table 1; Result text/result text"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Data_in_paper",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"raw data (https://data.mendeley.com/datasets/gz64tjzw4m/2) \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Contact.authors.",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"maybe, summary data for brain volume variables, as it was unclear if we followed the same processing steps. \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Notes",
+     "label": "Whitespace",
+     "detail": "7 values with leading/trailing whitespace: \"modified the inferential direction based on summary statistics; considering these different varaibles, as under different conditions (i.e., time periods under non-treatment stress). \", \"modified the inferential direction based on summary statistics \", \"ca…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Notes",
+     "label": "Mixed encoding",
+     "detail": "15 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Outcome_expected_sign_metaanalysis_comments",
+     "label": "Empty column",
+     "detail": "Column is empty: all 544 values are missing."
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Group_compar_YN_2",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 2 values cannot be parsed: \"1 (before-after, sequential design)\", \"0 (gradient/correlational study)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "dB_measure_2",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"NA \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Spl_time_after_noise_comments",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"We played noise continuously from day 3 to day 14 post-hatch, day 13, we collected blood samples, we removed five contour feathers from the flanks of the heavy and light focal nestling on day 14 post-hatch, we performed a PHA skin test (after Smits et al.,…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_1.csv",
+     "column": "Outcome_expected_sign_authors_comments",
+     "label": "Whitespace",
+     "detail": "4 values with leading/trailing whitespace: \"Chronic stress suppresses immune functions in birds and other vertebrates (22); thus, an impaired immune response can be indicative of a stressor. \", \"offspring of noise-stressed females may have elevatedoxidative damage, both of which could result in sho…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Study_ID",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"thesis_car\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Title",
+     "label": "Mixed encoding",
+     "detail": "10 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Lab_PI",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Hans Sabblekorn or Katharina Riebel \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Latitude_N",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Longitude_E",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Altitude",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 4 values cannot be parsed: \"1198 - 1754 m\", \"NA (near sea level)\", \"1340 (rural)\", \"1380 (urban)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Year_collection",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 2 values cannot be parsed: \"NA (between 2010-2012)\", \"2015-2016\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Pop_ID",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Michigan, USA (4 sites north east of Grand Rapids, \"\"Goodwillie Environmental School (42.998086 N, 85.461985 W, n = 30), Boulder Creek golf course (43.067277 N, 85.567631 W, n = 47), Egypt Valley golf course (43.0108721 N, 85.493340 W, n = 82), and Flat Ir…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Noise_type",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"anthropogenic noise \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Group_compar_YN",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 3 values cannot be parsed: \"1 (before-after, sequential design)\", \"1 (before-after, crossed design)\", \"0 (gradient/correlational study)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "dB_measure",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"NA (\"\"Mean noise levels\"\" and \"\"Mean maximum noise levels\"\") \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Ctrl_noise_min",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 7 values cannot be parsed: \"23 (LEQ, W-weighted dB)\", \"NA (55 dBA min ambient noise level, but not comparable to playback treatment noise level)\", \"NA (70 dBA min ambient noise level, but not comparable to playback treatment noise level)\", \"44.4 (based on data from 1388125…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Ctrl_noise_min",
+     "label": "Mixed encoding",
+     "detail": "5 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Ctrl_noise_max",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 7 values cannot be parsed: \"42 (LEQ, W-weighted dB)\", \"NA (70 dBA max ambient noise level, but not comparable to playback treatment noise level)\", \"NA (88 dBA max ambient noise level, but not comparable to playback treatment noise level)\", \"68.7 (based on data from 1388125…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Ctrl_noise_max",
+     "label": "Mixed encoding",
+     "detail": "3 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Ctrl_noise_mean",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 4 values cannot be parsed: \"65 (based on data from 138812525)\", \"NA (gradient study, \"\"Ambient noise levels, measured when no noise was playing at the field sites, were 43.55 ± 1.98 dBA at PCR and 38.9 ± 0.56 dBA at SFP\"\")\", \"NA (gradient \"\"spanning sound levels from 58.4 …"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Ctrl_noise_mean",
+     "label": "Mixed encoding",
+     "detail": "40 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Ctrl_noise_SD",
+     "label": "Mixed encoding",
+     "detail": "32 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Ctrl_noise_SE",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 3 values cannot be parsed: \"0.82 (based on data from 138812525)\", \"0.5 (assumed SE based on information in other paper from the same experimental design)\", \"0.47 (assumed SE based on information in other paper from the same experimental design)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Expe_noise_min",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"80 (this value is given in this study, but more specific values given in 138812525, i.e., 85 db minimum) \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Expe_noise_max",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"90 (this value is given in this study, but more specific values given in 138812525, i.e., 93 dB maximum) \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Expe_noise_SD",
+     "label": "Mixed encoding",
+     "detail": "30 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Expe_noise_SE",
+     "label": "Numeric as text",
+     "detail": "Column is 81% numeric but 7 values cannot be parsed: \"0.5 (based on 138812525)\", \"1.7 (assumed SE based on information in other paper from the same experimental design)\", \"1.65 (assumed SE based on information in other paper from the same experimental design)\", \"NA (unclear, as \"\"ambient noise\"\" at…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Repeated_trait_ID",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: J/j"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "N_nests_ctrl",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 3 values cannot be parsed: \"43 or 40 (40 stated in the text, 43 calculated from figure 4, current estimate based on figure estimate)\", \"49 (number of successful nesting attempts, assuming this is their replication unit for summary stats)\", \"NA (31 total nests, data for ind…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "N_other_replication_unit_ctrl",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"54 (34 experimental groups, multiple nesting attempts measured over 2 years, so replicate considered at the nesting attempt level)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "N_nests_expe",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 3 values cannot be parsed: \"23 or 26 (26 stated in the text, 23 calculated from figure 4, current estimate based on figure estimate)\", \"79 (number of successful nests, assuming this is their replication unit for summary stats)\", \"NA (31 total nests, data for individuals an…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "N_other_replication_unit_expe",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"96 (58 experimental groups, multiple nesting attempts measured over 2 years, so replicate considered at the nesting attempt level)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Slope",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 3 values cannot be parsed: \"0.068 (0.121)\", \"-0.099 (-0.745)\", \"NS\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Slope",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \" -0.099 (-0.745)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Slope_unit",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: log(ng/mL)/log(ng/ml); unitless/trt/unitless/Trt"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "N_nests_slope",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"83?\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "N_other_replication_unit_slope",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"659 (sample size for full model, but 4 treatment levels are included and this related to just 2)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Inferential_statistic",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 7 values cannot be parsed: \"0.18, 0.04\", \"< 0.51\", \"NS\", \"<0.01\", \">0.114\", \">0.153\", \"<0.0001\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Inferential_statistic",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \" < 0.51\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Inferential_statistic_Type",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: p/P; T/t"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Inferential_statistic_Type",
+     "label": "Mixed encoding",
+     "detail": "5 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Inferential_statistic_Origin",
+     "label": "Mixed encoding",
+     "detail": "3 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Inferential_statistic_comment",
+     "label": "Mixed encoding",
+     "detail": "12 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Inferential_statistic_sign",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"NA (no test ststistics given, only parameter estiamates) \", \" 1 (inferred from direction of effect estimate)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "CRI_low",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \" -0.213 (-0.16)\", \" -0.699 (-1.328)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Model_distrib",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Binomial (logit)/Binomial (Logit)"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Model_distrib",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Poisson \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Model_comments",
+     "label": "Whitespace",
+     "detail": "4 values with leading/trailing whitespace: \"FE = age + TrT, RE = bird ID. \", \"CI calcualted using SE. RE = nest, \", \"Model selection w. AIC. FE =sound Trt, RE = \", \"Model selection w. AIC. FE = Brood size + soud Trt, RE = \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "P_value",
+     "label": "Mixed encoding",
+     "detail": "4 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Data_in_paper",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Result text/result text"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Data_in_paper",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"raw data (https://data.mendeley.com/datasets/gz64tjzw4m/2) \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Contact.authors.",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"maybe, summary data for brain volume variables, as it was unclear if we followed the same processing steps. \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Notes",
+     "label": "Whitespace",
+     "detail": "7 values with leading/trailing whitespace: \"modified the inferential direction based on summary statistics; considering these different varaibles, as under different conditions (i.e., time periods under non-treatment stress). \", \"modified the inferential direction based on summary statistics \", \"ca…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Notes",
+     "label": "Mixed encoding",
+     "detail": "15 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Outcome_expected_sign_metaanalysis_comments",
+     "label": "Empty column",
+     "detail": "Column is empty: all 535 values are missing."
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Group_compar_YN_2",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 2 values cannot be parsed: \"1 (before-after, sequential design)\", \"0 (gradient/correlational study)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "dB_measure_2",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"NA \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Spl_time_after_noise_comments",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"We played noise continuously from day 3 to day 14 post-hatch, day 13, we collected blood samples, we removed five contour feathers from the flanks of the heavy and light focal nestling on day 14 post-hatch, we performed a PHA skin test (after Smits et al.,…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_2.csv",
+     "column": "Outcome_expected_sign_authors_comments",
+     "label": "Whitespace",
+     "detail": "4 values with leading/trailing whitespace: \"Chronic stress suppresses immune functions in birds and other vertebrates (22); thus, an impaired immune response can be indicative of a stressor. \", \"offspring of noise-stressed females may have elevatedoxidative damage, both of which could result in sho…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Study_ID",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"thesis_car\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Title",
+     "label": "Mixed encoding",
+     "detail": "10 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Lab_PI",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Hans Sabblekorn or Katharina Riebel \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Latitude_N",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Longitude_E",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Altitude",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 4 values cannot be parsed: \"1198 - 1754 m\", \"NA (near sea level)\", \"1340 (rural)\", \"1380 (urban)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Year_collection",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 2 values cannot be parsed: \"NA (between 2010-2012)\", \"2015-2016\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Pop_ID",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Michigan, USA (4 sites north east of Grand Rapids, \"\"Goodwillie Environmental School (42.998086 N, 85.461985 W, n = 30), Boulder Creek golf course (43.067277 N, 85.567631 W, n = 47), Egypt Valley golf course (43.0108721 N, 85.493340 W, n = 82), and Flat Ir…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Noise_type",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"anthropogenic noise \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Group_compar_YN",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 3 values cannot be parsed: \"1 (before-after, sequential design)\", \"1 (before-after, crossed design)\", \"0 (gradient/correlational study)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "dB_measure",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"NA (\"\"Mean noise levels\"\" and \"\"Mean maximum noise levels\"\") \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Ctrl_noise_min",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 7 values cannot be parsed: \"23 (LEQ, W-weighted dB)\", \"NA (55 dBA min ambient noise level, but not comparable to playback treatment noise level)\", \"NA (70 dBA min ambient noise level, but not comparable to playback treatment noise level)\", \"44.4 (based on data from 1388125…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Ctrl_noise_min",
+     "label": "Mixed encoding",
+     "detail": "5 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Ctrl_noise_max",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 7 values cannot be parsed: \"42 (LEQ, W-weighted dB)\", \"NA (70 dBA max ambient noise level, but not comparable to playback treatment noise level)\", \"NA (88 dBA max ambient noise level, but not comparable to playback treatment noise level)\", \"68.7 (based on data from 1388125…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Ctrl_noise_max",
+     "label": "Mixed encoding",
+     "detail": "3 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Ctrl_noise_mean",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 4 values cannot be parsed: \"65 (based on data from 138812525)\", \"NA (gradient study, \"\"Ambient noise levels, measured when no noise was playing at the field sites, were 43.55 ± 1.98 dBA at PCR and 38.9 ± 0.56 dBA at SFP\"\")\", \"NA (gradient \"\"spanning sound levels from 58.4 …"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Ctrl_noise_mean",
+     "label": "Mixed encoding",
+     "detail": "40 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Ctrl_noise_SD",
+     "label": "Mixed encoding",
+     "detail": "32 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Ctrl_noise_SE",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 3 values cannot be parsed: \"0.82 (based on data from 138812525)\", \"0.5 (assumed SE based on information in other paper from the same experimental design)\", \"0.47 (assumed SE based on information in other paper from the same experimental design)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Expe_noise_min",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"80 (this value is given in this study, but more specific values given in 138812525, i.e., 85 db minimum) \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Expe_noise_max",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"90 (this value is given in this study, but more specific values given in 138812525, i.e., 93 dB maximum) \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Expe_noise_SD",
+     "label": "Mixed encoding",
+     "detail": "30 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Expe_noise_SE",
+     "label": "Numeric as text",
+     "detail": "Column is 81% numeric but 7 values cannot be parsed: \"0.5 (based on 138812525)\", \"1.7 (assumed SE based on information in other paper from the same experimental design)\", \"1.65 (assumed SE based on information in other paper from the same experimental design)\", \"NA (unclear, as \"\"ambient noise\"\" at…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Repeated_trait_ID",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: J/j"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "N_nests_ctrl",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 3 values cannot be parsed: \"43 or 40 (40 stated in the text, 43 calculated from figure 4, current estimate based on figure estimate)\", \"49 (number of successful nesting attempts, assuming this is their replication unit for summary stats)\", \"NA (31 total nests, data for ind…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "N_other_replication_unit_ctrl",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"54 (34 experimental groups, multiple nesting attempts measured over 2 years, so replicate considered at the nesting attempt level)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "N_nests_expe",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 3 values cannot be parsed: \"23 or 26 (26 stated in the text, 23 calculated from figure 4, current estimate based on figure estimate)\", \"79 (number of successful nests, assuming this is their replication unit for summary stats)\", \"NA (31 total nests, data for individuals an…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "N_other_replication_unit_expe",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"96 (58 experimental groups, multiple nesting attempts measured over 2 years, so replicate considered at the nesting attempt level)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Slope",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 3 values cannot be parsed: \"0.068 (0.121)\", \"-0.099 (-0.745)\", \"NS\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Slope",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \" -0.099 (-0.745)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Slope_unit",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: log(ng/mL)/log(ng/ml); unitless/trt/unitless/Trt"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "N_nests_slope",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"83?\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "N_other_replication_unit_slope",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"659 (sample size for full model, but 4 treatment levels are included and this related to just 2)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Inferential_statistic",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 7 values cannot be parsed: \"0.18, 0.04\", \"< 0.51\", \"NS\", \"<0.01\", \">0.114\", \">0.153\", \"<0.0001\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Inferential_statistic",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \" < 0.51\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Inferential_statistic_Type",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: p/P; T/t"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Inferential_statistic_Type",
+     "label": "Mixed encoding",
+     "detail": "5 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Inferential_statistic_Origin",
+     "label": "Mixed encoding",
+     "detail": "3 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Inferential_statistic_comment",
+     "label": "Mixed encoding",
+     "detail": "12 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Inferential_statistic_sign",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"NA (no test ststistics given, only parameter estiamates) \", \" 1 (inferred from direction of effect estimate)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "CRI_low",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \" -0.213 (-0.16)\", \" -0.699 (-1.328)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Model_distrib",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Binomial (logit)/Binomial (Logit)"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Model_distrib",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Poisson \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Model_comments",
+     "label": "Whitespace",
+     "detail": "4 values with leading/trailing whitespace: \"FE = age + TrT, RE = bird ID. \", \"CI calcualted using SE. RE = nest, \", \"Model selection w. AIC. FE =sound Trt, RE = \", \"Model selection w. AIC. FE = Brood size + soud Trt, RE = \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "P_value",
+     "label": "Mixed encoding",
+     "detail": "4 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Data_in_paper",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Result text/result text"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Data_in_paper",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"raw data (https://data.mendeley.com/datasets/gz64tjzw4m/2) \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Contact.authors.",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"maybe, summary data for brain volume variables, as it was unclear if we followed the same processing steps. \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Notes",
+     "label": "Whitespace",
+     "detail": "7 values with leading/trailing whitespace: \"modified the inferential direction based on summary statistics; considering these different varaibles, as under different conditions (i.e., time periods under non-treatment stress). \", \"modified the inferential direction based on summary statistics \", \"ca…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Notes",
+     "label": "Mixed encoding",
+     "detail": "15 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Outcome_expected_sign_metaanalysis_comments",
+     "label": "Empty column",
+     "detail": "Column is empty: all 535 values are missing."
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Group_compar_YN_2",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 2 values cannot be parsed: \"1 (before-after, sequential design)\", \"0 (gradient/correlational study)\""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "dB_measure_2",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"NA \""
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Spl_time_after_noise_comments",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"We played noise continuously from day 3 to day 14 post-hatch, day 13, we collected blood samples, we removed five contour feathers from the flanks of the heavy and light focal nestling on day 14 post-hatch, we performed a PHA skin test (after Smits et al.,…"
+    },
+    {
+     "file": "noisemeta_datasheet_processed_3.csv",
+     "column": "Outcome_expected_sign_authors_comments",
+     "label": "Whitespace",
+     "detail": "4 values with leading/trailing whitespace: \"Chronic stress suppresses immune functions in birds and other vertebrates (22); thus, an impaired immune response can be indicative of a stressor. \", \"offspring of noise-stressed females may have elevatedoxidative damage, both of which could result in sho…"
+    },
+    {
+     "file": "Title_abstract_FinalDecisions.xlsx",
+     "column": null,
+     "label": "screening_title_abstract_def",
+     "detail": "6 columns are empty or have a blank header."
+    },
+    {
+     "file": "_aggregating screening records.xlsx",
+     "column": null,
+     "label": "Not a rectangular dataset",
+     "detail": "This file reads as a table but is not a usable dataset (75% of columns are free text, not variables). Store the data as a plain rectangular table (one header row, one column per variable) with a codebook."
+    },
+    {
+     "file": "_aggregating screening records.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "42 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "_aggregating screening records.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "5 fully empty rows inside the data range."
+    },
+    {
+     "file": "_aggregating screening records.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261005.xlsx",
+     "column": null,
+     "label": "Data",
+     "detail": "10313 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261005.xlsx",
+     "column": null,
+     "label": "Data",
+     "detail": "82 columns are empty or have a blank header."
+    },
+    {
+     "file": "Draft_noisemeta_datasheet_MASTER_20261005.xlsx",
+     "column": null,
+     "label": "Metadata",
+     "detail": "14 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "phylo_cor_McTavish2025.Rdata",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R workspace. metacheck read the table at `phylo_cor_new`; nothing else in the file was checked. Share the data in an open format such as CSV."
     }
    ]
   },

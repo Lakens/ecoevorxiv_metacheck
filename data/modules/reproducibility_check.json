@@ -23,6 +23,7 @@
   "15832_v1",
   "15836_v2",
   "15839_v1",
+  "15840_v1",
   "15844_v1",
   "15845_v1",
   "15850_v1",
@@ -7063,6 +7064,72 @@
     }
    ],
    "scripts": 1
+  },
+  {
+   "id": "15840_v1",
+   "title": "Noise as a global change driver: a meta-analysis of its fitness consequences for birds",
+   "url": "https://ecoevorxiv.org/repository/view/15840/",
+   "published": "2026-10-29T14:55:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "004_phylogeny.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(\"ggtree\") : there is no package called ‘ggtree’",
+     "missing_files": null
+    },
+    {
+     "file": "005_mean_analyses_SMD_H.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "006_mean_analyses_lnRR.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "010_sensitivity_analyses_main_effects.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "Metanoise_screening_2025-02-05.Rmd",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in `mutate()`: ℹ In argument: `Lena = sample_frac(0.75)`. Caused by error in `sample_frac()`: ! `tbl` must be a data frame, not the number 0.75.",
+     "missing_files": null
+    },
+    {
+     "file": "Metanoise_screening_2025-02-12.Rmd",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "sordelloetal_suppl.csv, decisions_rescreen_2025-02-11.csv"
+    },
+    {
+     "file": "Metanoise_screening_2025-02-27.Rmd",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "sordelloetal_suppl.csv, articles_decidedsecondround.ris, decisions_rescreen_2025-02-11.csv"
+    },
+    {
+     "file": "Metanoise_screening_2025-03-10.Rmd",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "sordelloetal_suppl.csv, articles_decidedsecondround.ris, articles.ris"
+    }
+   ],
+   "scripts": 16
   },
   {
    "id": "15839_v1",

@@ -23,6 +23,7 @@
   "15832_v1",
   "15836_v2",
   "15839_v1",
+  "15840_v1",
   "15844_v1",
   "15845_v1",
   "15850_v1",
@@ -1138,6 +1139,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 18 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "15840_v1",
+   "title": "Noise as a global change driver: a meta-analysis of its fitness consequences for birds",
+   "url": "https://ecoevorxiv.org/repository/view/15840/",
+   "published": "2026-10-29T14:55:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We parsed 239 variable definitions from codebook/README files.\n-  672 of 930 data columns (72%) are documented in a codebook; 258 are not.\n-  330 matched columns have a conflicting or ambiguous label that needs resolution.",
    "findings": []
   },
   {
