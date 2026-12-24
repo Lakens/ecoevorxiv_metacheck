@@ -15,6 +15,7 @@
   "15716_v1",
   "15718_v1",
   "15733_v1",
+  "15734_v2",
   "15788_v2",
   "15808_v1",
   "15813_v1",
@@ -7589,6 +7590,37 @@
     }
    ],
    "scripts": 66
+  },
+  {
+   "id": "15734_v2",
+   "title": "Spatial crime scripting and meso-level analyses of illegal pangolin trade",
+   "url": "https://ecoevorxiv.org/repository/view/15734/",
+   "published": "2026-10-28T15:47:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "Objective_1.Rmd",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: Cannot open \"C:/Users/eldayit/OneDrive - University of Maryland/Desktop/All files/Ventures/Pangolins_Gabon/AuxiliaryDatasets/Gabon_country_boundary_UNOCHA_EPSG5223_15kmBuffer.gpkg\"; The file doesn't seem to exist.",
+     "missing_files": null
+    },
+    {
+     "file": "Objective_3.Rmd",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: all(file.exists(stage_files)) is not TRUE",
+     "missing_files": null
+    },
+    {
+     "file": "Objective_2.ipynb",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "rasterio.errors.RasterioIOError: C:\\Users\\eldayit\\OneDrive - University of Maryland\\Desktop\\All files\\Ventures\\Pangolins_Gabon\\Output\\Objective_3/kde_stage_1.tif: No such file or directory",
+     "missing_files": "kde_stage_1.tif, kde_stage_2.tif, kde_stage_3.tif"
+    }
+   ],
+   "scripts": 3
   }
  ]
 }

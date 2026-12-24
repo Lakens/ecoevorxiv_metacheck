@@ -15,6 +15,7 @@
   "15716_v1",
   "15718_v1",
   "15733_v1",
+  "15734_v2",
   "15788_v2",
   "15808_v1",
   "15813_v1",
@@ -1727,6 +1728,22 @@
     {
      "sentence": "We did not find statistical evidence that effect sizes differed depending on effect size origin, (i) independent control-treatment comparisons (k = 470, n = 43), (ii) dependent pre-and postexposure comparisons (k = 42, n = 10), and (iii) experimental gradients (k = 23, n = 3; p-value > 0.144 for all comparisons; Table S6, R² marginal = 2.3%).",
      "mark": "p-value > 0.144",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "15734_v2",
+   "title": "Spatial crime scripting and meso-level analyses of illegal pangolin trade",
+   "url": "https://ecoevorxiv.org/repository/view/15734/",
+   "published": "2026-10-28T15:47:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 1 detected *p* value.",
+   "findings": [
+    {
+     "sentence": "We normalized each group's KDE by its total number of points (1/n) using the \"weights\" argument in the RStudio density.ppp(weights = ) 109 function. Resulting surfaces represented the relative spatial distribution of crime-stage locations perceived by each group rather than re�lecting differences in participation or reporting volume. Weighting each point ensured intensity maps had a volume integral equal to 1, and points normalized to respective sample sizes. A difference surface was computed as expert KDE minus community member KDE, where positive values indicated relatively greater expert density and negative values indicated relatively greater community member density. To compute the spatial distribution of the regions of signi�icant difference, we constructed a sampling distribution of the difference in intensity between groups at each grid-cell of approximate size of 2 km x 2 km via Monte Carlo simulation (n = 999). At each iteration, the group label was randomly shuf�led and intensity computed followed by a difference raster. This enabled consideration of the distribution of the difference in intensity at each 2km grid cell had the labeling of groups been inconsequential. The result was null hypothesis distribution. We used a two-sided test of independent statistical signi�icance for each grid cell. Cells with p < 0.05 were classi�ied as having signi�icantly higher community member density or signi�icantly higher expert density; all remaining cells were classi�ied as not signi�icant. The resulting stage-speci�ic signi�icance maps were exported as GeoPackage rasters. Objective 2. We constructed crime intensity maps for each of the 3 crime stages through KDE using the density.ppp 109 (https://paperpile.com/c/gzCXypyw/hunmS) function.",
+     "mark": "p < 0.05",
      "note": "imprecise"
     }
    ]
