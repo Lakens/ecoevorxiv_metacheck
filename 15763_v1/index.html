@@ -1,0 +1,1917 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: CHIRAL FLEXIBILITY IN INSECT PHEROMONES: WHY DO
+SOME SPECIES TOLERATE THE WRONG STEREOISOMER?</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: CHIRAL FLEXIBILITY IN INSECT PHEROMONES: WHY DO SOME SPECIES TOLERATE THE WRONG STEREOISOMER?">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/psyarxiv_metacheck/15763_v1/">
+<meta property="og:image" content="https://lakens.github.io/psyarxiv_metacheck/15763_v1/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: CHIRAL FLEXIBILITY IN INSECT PHEROMONES: WHY DO SOME SPECIES TOLERATE THE WRONG STEREOISOMER?">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+CHIRAL FLEXIBILITY IN INSECT PHEROMONES: WHY DO SOME SPECIES TOLERATE
+THE WRONG STEREOISOMER?
+</p>
+<p class="meta">
+2026-12-25 · Metacheck 0.6.1.32
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to fix</span></span><span class="count improve zero"><b>0</b><span>to check</span></span><span class="count decide zero"><b>0</b><span>to decide by
+hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>17</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="na">Not applicable <span class="n">(17)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Scale Check</p>
+</div>
+<div class="d">
+<p>We found no columns in the shared data that could be the items of a
+scale.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-17">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found: a statement that there are no data), so we do not
+expect an ethics statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>Data sharing is not applicable to this article as no datasets were
+generated or analysed during the current study.</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 62 of 63 references; 1 had no DOI. No references with
+comments in PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 62 of 63 references; 1 had no DOI. No citations to
+articles in the RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-17">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 62 of 63 references; 1 had no DOI. No citations to
+articles in the FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The module also finds the registration numbers of other study
+registries in the text and links of the article
+(<code>registration_ids()</code>): ClinicalTrials.gov, ISRCTN, the EU
+registers (EudraCT, CTIS), the WHO’s primary clinical trial registries
+(ANZCTR, ChiCTR, DRKS, CTRI, jRCT and UMIN, PACTR, IRCT, the Netherlands
+Trial Register, ReBEC, CRiS, TCTR and others), PROSPERO and INPLASY, the
+AEA RCT Registry, EGAP, RIDIE, PreclinicalTrials.eu and the Animal Study
+Registry. These are named in the report with a link to the record where
+one can be made, and returned as <code>registrations</code>; they are
+not counted in <code>preregistration</code>. The summary table gives
+their number (<code>registrations_other</code>) and the numbers
+themselves (<code>registration_ids</code>). The study’s own
+registrations on ClinicalTrials.gov (<code>ctgov_info()</code>, up to
+100 in one request), ISRCTN (<code>isrctn_info()</code>, up to 40 in one
+request), DRKS (<code>drks_info()</code>, one request every 10 seconds),
+the EU Clinical Trials Register (<code>euctr_info()</code>, up to 5 in
+one request), CTIS (<code>ctis_info()</code>, one request each), the AEA
+RCT Registry (<code>aea_info()</code>, one request each),
+PreclinicalTrials.eu (<code>pcte_info()</code>, all in one request), the
+Animal Study Registry (<code>asr_info()</code>, its DataCite metadata),
+INPLASY (<code>inplasy_info()</code>, the protocol’s PDF) , PROSPERO
+(<code>prospero_info()</code>, one request each) and, from a snapshot of
+the WHO ICTRP when there is one (<code>ictrp_info()</code>, no
+requests), the other registries of the WHO network (ANZCTR, ChiCTR,
+CRiS, CTRI, jRCT and UMIN, IRCT, PACTR, the Dutch register and others)
+are read. For ClinicalTrials.gov the report gives when each was
+registered and the study started, the sample size and the primary
+outcomes; ClinicalTrials.gov gives the current version of a
+registration, which may have been changed since the study started. For
+ISRCTN, which keeps the earlier text of a changed item, it gives when
+the trial was registered and recruitment started, which items have
+changed, and the primary outcomes as registered. For PROSPERO, which
+keeps every version, it gives when the review was registered and
+started, how far the review was when it was registered, which items have
+changed since, and the main outcomes as registered. They are returned as
+<code>registration_info</code>, and <code>registered_after_start</code>
+in the summary table counts those registered after the study started
+(for a review on PROSPERO: after data extraction had started), which
+makes the check yellow. The content of the other registries is not read
+yet.</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>In the table, <code>sample_size_text</code> is the answer about the
+sample size as it was written, and <code>sample_size</code> the sample
+size as a whole number only when the whole answer is one (“120”,
+“1,200”; not “14 people”), as the other registries give it.</p>
+<p>If you want to extend the package to be able to download information
+from other registries, reach out to the Metacheck development team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module checks the p-values in the running text of the manuscript
+and in the cells of its tables: a p-value written out in a cell, and the
+values in a column whose heading names a p-value. Tables for which no
+caption was found are skipped. The notes below a table are read as well;
+the module tries to leave them out (see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module checks the p-values in the running text of the manuscript
+and in the cells of its tables: a p-value written out in a cell, and the
+values in a column whose heading names a p-value. Tables for which no
+caption was found are skipped.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module’s language model steps (file types, column concepts and
+measurement levels, study groups) are blocked for now, whatever
+<code>llm_use()</code> or the <code>llm</code> argument says: they do
+not add enough to run them currently (#893), so everything described
+below as done with <code>llm_use(TRUE)</code> is done by the rules
+alone.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>The language model steps that FIND scales (the instruments the paper
+names, matching groups of columns to them, and scales the model makes up
+from the columns) are blocked for now, whatever <code>llm_use()</code>
+or the <code>llm</code> argument says: measured on 2026-12-13, the model
+found scales no better than the rules. Naming the scales the rules found
+still uses the model, with <code>llm_use(TRUE)</code>,
+<code>llm = TRUE</code> or <code>llm_scale_names = TRUE</code>.</p>
+<p><strong>Finding and naming scales: what works.</strong> What authors
+can do so that the scales in their data are found and named
+(<code>extract_scales = TRUE</code>), with how often each worked on
+1,361 scales labelled by hand in 303 shared data files (measured
+2026-12-13 with <code>scale_method = &quot;rule&quot;</code> and no LLM; the
+selection rule’s weights were fitted on these files, so the rates are
+somewhat optimistic; scienceverse-database,
+work/scale_eval/35_best_practices.R):</p>
+<ul>
+<li>Name the item columns of a scale with one shared start and the item
+number (<code>DASS_1</code> to <code>DASS_21</code>, <code>pi1</code> to
+<code>pi7</code>). Such scales were found 84% of the time, other scales
+43%.</li>
+<li>Give the wording of each item: as variable labels in the data file
+(SPSS .sav, Stata .dta, jamovi .omv, JASP .jasp), in a codebook, or in
+the Qualtrics .qsf file. With numbered columns, 94% of the scales were
+found, against 78% without the wording.</li>
+<li>Define the instrument in the paper with its abbreviation (“the
+Depression Anxiety Stress Scales (DASS-21)”), and begin the item columns
+with that same abbreviation. Only then does metacheck name a scale
+without an LLM: 81% of such scales with numbered columns were found and
+named correctly, 25% of those without numbered columns (16 scales), and
+1% or less of the scales the paper gives no abbreviation for. With the
+item wording as well, 10 of 10 scales (in 4 data files) were found and
+named, too few to promise it.</li>
+<li>A subscale’s columns can add its name after the abbreviation
+(<code>DASS_Stress_1</code>): an English word there is added to the
+scale’s name (“Depression Anxiety Stress Scales: Stress”). Not measured
+yet.</li>
+<li>Without the paper’s abbreviation, a scale is named, with low
+confidence, by the English words its column names begin with
+(<code>National_Identification_1</code>: “National Identification”); 9%
+of all scales were found and named correctly that way.</li>
+</ul>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Scale Check works
+</summary>
+<div class="fold">
+<p>This module reports the scales in the shared data: the sets of
+columns that are the items of one questionnaire. It lists the scales it
+recognised, and the columns that could be a scale but that it could not
+recognise as one, with what the authors can do so that they are
+recognised. When the data files hold columns but no scale and no
+experimental task was found, it gives general advice on how to make
+scales and tasks findable. It says nothing when there are no data
+files.</p>
+<p>The scales are found by <code>codebook_check</code> (its
+<code>extract_scales = TRUE</code>), from the columns and files of
+<code>data_check</code>: the names of the columns, their answers, the
+labels of a codebook, the authors’ scripts and stored scores propose
+sets of columns, and a selection rule keeps the likely scales (see
+<code>codebook_check</code> for what makes a scale easy to find and
+name). When <code>codebook_check</code> ran with
+<code>extract_scales = TRUE</code> before this module in the same run
+(<code>report()</code>, <code>report_module_run()</code>), its results
+are used and nothing is read again; give it
+<code>scale_report = FALSE</code> there, so that the scales are reported
+once, by this module. Otherwise this module runs
+<code>codebook_check</code> itself, which reads the data again.</p>
+<p>The result is “na” when no set of columns could be a scale (“info”,
+with the general advice, when the data files hold columns and
+<code>codebook_check</code> also saw no file with the columns of an
+experimental task), green when every scale found was matched with high
+confidence to a named instrument and no file has rating columns left
+over, and yellow when something could be a scale but was not recognised
+as one: a set of columns without a name or with a name of medium or low
+confidence, a set named after what the paper says it measures and not
+after an instrument (scale_source “topic”), a score without its items,
+or a file with five or more rating columns that are in no scale.</p>
+<p>Returns the scales as <code>scales_osd</code> (OpenScales records,
+OSD 1.1.0), which [repo_file_metadata()] writes into the RO-Crate,
+<code>table</code> (one row per scale), <code>scale_unassigned</code>
+(per data file, the rating columns in no scale) and
+<code>scale_groups_dropped</code> (sets of columns proposed and
+rejected).</p>
+<p>Under the scales, the module reports the experimental tasks that
+<code>codebook_check</code> found in the trial-level data files (its
+<code>extract_tasks</code>): the name of each task and where it comes
+from, its files, its response-time and accuracy columns and its phases,
+and feedback on the names of the files: files that do not say which task
+they hold, files of one folder that only their names keep apart
+(possibly one task), files with the same trials as another (raw and
+processed versions), and files in which only a column tells tasks or
+experiments apart. The first two make the result yellow. No numbers of
+participants or trials are given, as a report does not download every
+file of a task. The tasks are returned as <code>tasks</code> (one row
+per task) and <code>task_feedback</code> (one row per finding).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-scale-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+scale_check module have unknown error rates. Carefully evaluate the
+output of this module.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>metacheck looks for a newer FLoRA once a day (see
+<code>FLoRA()</code>), and <code>FLoRA_update()</code> looks at once.
+For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Many insect pheromones are chiral, and receivers respond to non-natural stereoisomers in strikingly different ways: some are completely inhibited by a few per cent of the antipode, some ignore it, some require both enantiomers, and at least one responds more strongly to stereoisomers it does not produce. These response types were catalogued two decades ago, and the most common of them, a non-natural enantiomer that neither attracts nor inhibits, was recognised as allowing racemic lures in practice. What remains unclear is why a given species falls into one response type rather than another. We define chiral flexibility as behavioural tolerance of, or dependence on, stereoisomers other than the natural one, distinguish it from failure to detect the antipode, and reassemble the evidence across Coleoptera, Hemiptera and Lepidoptera. We then evaluate three classes of explanation. First, receptor architecture: broadly and narrowly tuned receptors coexist in the same antenna, and behavioural fidelity is weighted centrally rather than fixed at the periphery. Second, biosynthesis: in stink bugs the terpene synthase is stereospecific while the natural stereoisomeric blend is set by later steps, and in termites a single amino acid substitution shifts the enantiomeric composition of an enzyme&#x27;s product. Third, community context: fidelity is often, though not always, tight where a synchronously active species uses the antipode. We examine methodological artefacts that can mimic flexibility, show that the cost of enantiopure lures depends on whether plants supply the insect&#x27;s configuration, and propose comparative tests within clades.</p>
+<h3>INTRODUCTION</h3>
+<p>Chirality pervades insect pheromones. Since the first enantioselective syntheses of the 1970s made pure stereoisomers available for bioassay, the relationship between absolute configuration and bioactivity has been studied in well over a hundred species. Mori (2007) reviewed about 140 chiral pheromones and classified their stereochemistry-bioactivity relationships into ten categories. These range from a single active enantiomer whose antipode does not inhibit, through antipodal inhibition, to cases in which both enantiomers are required, or a mixture outperforms the single enantiomer. The first category was the most common, accounting for about 60% of the pheromones reviewed, and Mori noted that pheromones in this category can be used as racemates in practical applications.</p>
+<p>Mori&#x27;s categories describe what receivers do. The categories do not explain why a given species falls into one category rather than another, and the prospects Mori outlined concerned analytical methods rather than causes. The only causal remark in that review attributes the weak activity of the natural German cockroach pheromone stereoisomer to biosynthetic restriction (see below). Sims et al. (2022) reviewed enantiomeric discrimination by odorant-binding proteins and odorant receptors. They found few clear examples of discrimination by these peripheral proteins, noted that some receptors respond to several enantiomers of a pheromone component, and recommended that binding and receptor studies include both enantiomers of chiral ligands.</p>
+<p>Although their review addressed the molecular capacity for discrimination, why behavioural responses to stereoisomers differ among species was outside its scope.</p>
+<p>The applied literature on stink bugs has meanwhile adopted the word flexibility. Leskey et al. (2015) concluded that attraction to non-pheromonal stereoisomers, and the absence of inhibition by them, increase the flexibility of developing pheromone products for the brown marmorated stink bug, Halyomorpha halys. Weber et al. (2020) likewise described the insensitivity of H. halys to component ratios as giving flexibility for cost-efficient synthesis. In both cases the word flexibility refers to lure manufacture. Here we use chiral flexibility for a property of the signalling system itself. A species shows chiral flexibility when (i) adding a non-natural stereoisomer to the natural pheromone at a biologically relevant proportion does not reduce the behavioural response, (ii) a mixture of stereoisomers is as active as, or more active than, the natural composition, or (iii) the response requires more than one stereoisomer. We distinguish this from inertness, in which the antipode is barely detected at the antenna and has no behavioural effect (Dickens and Mori 1989). Tolerating a stereoisomer that is detected and failing to detect it at all are different phenomena, and they are likely to have different explanations. This review argues that (i) receiver responses to stereoisomers are taxonomically and ecologically patterned rather than noise, once methodological artefacts are excluded; (ii) the pattern has identifiable receptor-level, biosynthetic and ecological explanations; (iii) it has economic consequences for lure production; and (iv) it has never been tested comparatively within a clade, which is the principal gap.</p>
+<p>A FRAMEWORK FOR RECEIVER RESPONSES TO STEREOISOMERS Table 1 groups the cases discussed in this review by the behavioural effect of the non-natural 68 stereoisomer, with the corresponding category of Mori (2007). Two departures from Mori&#x27;s 69 scheme are deliberate. First, Mori&#x27;s most common category, a single active enantiomer with a 70 non-inhibitory antipode, combines two situations that electrophysiology can separate: an 71 antipode that is not detected (inert) and one that is detected but behaviourally neutral (tolerated). 72 Second, we list separately cases in which the natural stereoisomer is unknown, because tolerance 73 of an unnatural stereoisomer cannot be assessed without knowing which one is natural. 74</p>
+<h3>STRICT FIDELITY: WHERE THE ANTIPODE MATTERS</h3>
+<p>The cases that established the importance of stereochemistry are robust, and they remain the benchmark against which flexibility must be measured. Females of the Osaka beetle, Anomala osakana, produce (S,Z)-5-(1-decenyl)oxacyclopentan-2-one [(S)-japonilure]. In field tests, catches in traps baited with the (S)-enantiomer were completely inhibited by adding only 5% of the (R)-enantiomer, and the (R)-enantiomer alone did not differ from unbaited traps (Leal 1996).</p>
+<p>The Japanese beetle, Popillia japonica, uses the same compound with the roles reversed: it produces and responds to (R)-japonilure and is inhibited by (S) (Leal 1996). The copper green chafer, A. corpulenta, also uses (R)-japonilure, with (S) acting as a behavioural antagonist (Wang et al. 2026).</p>
+<p>Bark beetles provide parallel cases. In California, Ips pini did not respond to synthetic racemic ipsdienol in the laboratory or field, whereas (-)-ipsdienol, the naturally produced enantiomer, was as attractive as males boring in ponderosa pine. The (+)-enantiomer interrupted the response to a natural source, and ipsdienol containing only 5% of (+) was virtually inactive (Birch et al. 1980). (+)-Ipsdienol is a pheromone component of the competing species I. paraconfusus (Vité et al. 1978). Idaho I. pini likewise produces (-)-ipsdienol, and its laboratory response to it is inhibited by (+)-ipsdienol (Lanier et al. 1980). The ambrosia beetle</p>
+<p>Gnathotrichus retusus produces at least 99% optically pure (S)-sulcatol. Its females responded to (S)-sulcatol of 100, 99 and 98% purity but not to mixtures containing more than 2% of the (R)enantiomer, and racemic sulcatol was unattractive (Borden et al. 1980).</p>
+<p>Among moths, male gypsy moths (Lymantria dispar, reported as Porthetria dispar) responded in large numbers to (+)-disparlure but only in low numbers to (-)-disparlure or to both enantiomers together, and the inhibitory effect increased with the proportion of (-) (Vité et al. 1976). In the geometrid Agriopis aurantiaria, the antipode of the natural (3S,4R)epoxynonadecadiene caught no males and drastically reduced catches when added to the natural enantiomer (Szőcs et al. 1993).</p>
+<p>These cases share a feature: in most, a sympatric species, or another population of the same species, uses the antipode. We return to this under Community Context. They are the most often cited cases, but by Mori&#x27;s (2007) tally, they are not the most common response type.</p>
+<h3>RELAXED FIDELITY: THE COUNTER-CASES</h3>
+<p>Heteroptera. Stink bugs provide the most extensively documented cluster of relaxed fidelity cases. Souza et al. (2025) compiled the chemical compounds reported for nearly ninety pentatomid taxa, including sex and aggregation pheromones for 53 species, and used pheromone characters to infer the phylogenetic position of three species. The chemical ecology of H. halys has been reviewed by Weber et al. (2017). Many of these pheromones are stereochemically complex bisabolane sesquiterpenes, and this complexity forced researchers to test stereoisomeric mixtures. Khrimian et al. (2014b) developed a rhodium-catalysed asymmetric route to all stereoisomers of 1,10-bisaboladien-3-ol and 10,11-epoxy-1-bisabolen-3-ol, confirming configurations by X-ray crystallography. Using enantioselective GC, they identified (3S,6S,7R,10S)-and (3R,6S,7R,10S)-10,11-epoxy-1-bisabolen-3-ol as the main components of the male-produced aggregation pheromone of H. halys. Both attracted females, males and nymphs in the field. Mixtures of eight stereoisomers containing these two components were also attractive, indicating that additional stereoisomers did not hinder attraction, and the authors noted that relatively inexpensive mixtures could therefore be used. Leskey et al. (2015) extended this with the compound (10,11-epoxy-1-bisabolen-3-ol) that can exist as 16 stereoisomers, of which the natural pheromone is a 3.5:1 mixture of (3S,6S,7R,10S) and (3R,6S,7R,10S). Some treatments containing none of the natural components were moderately active in the field, indicating that certain stereoisomers resemble the pheromone closely enough to trigger a response. Mixtures containing the pheromone components remained highly attractive in the presence of multiple unnatural stereoisomers, and captures were dosedependent for pheromonal and non-pheromonal lures alike. Unnatural stereoisomers of the H. halys pheromone therefore did more than fail to interfere: some attracted bugs on their own, and none reduced attraction to the natural components.</p>
+<p>Halyomorpha halys is also attracted to methyl (2E,4E,6Z)-decatrienoate (MDT), the pheromone of Plautia stali, a stink bug that is sympatric with H. halys in Asia. MDT also synergises attraction to the H. halys pheromone. Weber et al. (2020) found that captures were relatively insensitive to the ratio of pheromone to MDT, provided both were present. Captures tracked the loading of the major (3S,6S,7R,10S) stereoisomer but were relatively insensitive to the minor (3R,6S,7R,10S) stereoisomer. The receiver therefore largely ignores a stereoisomer that the producer makes, a point we return to under Biosynthetic Origin of Stereochemistry. In collaborative trials in the United States and Europe, pheromone loading affected captures more than MDT loading, and lower pheromone loading could be offset by more MDT, which is cheaper to produce (Leskey et al. 2021).</p>
+<p>The harlequin bug, Murgantia histrionica, uses two stereoisomers of the same compound, (3S,6S,7R,10S)-and (3S,6S,7R,10R)-10,11-epoxy-1-bisabolen-3-ol, produced in a 1.4:1 ratio (Khrimian et al. 2014a). The two species thus share a carbon skeleton and ring configuration but differ in which stereocentre varies within the natural blend: C3 in H. halys and C10 in M. histrionica.</p>
+<p>Not every stink bug system has been resolved stereochemically. Males of the sloe bug, Dolycoris baccarum, produce α-bisabolol, trans-α-bergamotene and β-bisabolene in a ratio of 100:10:3 (Yang et al. 2019). In the field, (±)-α-bisabolol alone attracted adults, and its activity was synergised by trans-α-bergamotene but not by (S)-β-bisabolene. A 10:1 blend of the two active compounds was less attractive than caged live males, and the authors concluded that the absolute configuration of the natural components remains undetermined. Whether the shortfall reflects stereochemistry or missing components remains unclear.</p>
+<p>Beyond Heteroptera. The ambrosia beetle G. sulcatus produces its aggregation pheromone, sulcatol, as a 65:35 mixture of (S)-(+)-and (R)-(-)-enantiomers, determined by NMR of Mosher ester derivatives of material from boring dust (Byrne et al. 1974). In laboratory and field bioassays, the beetles responded only when both enantiomers were present; neither enantiomer alone was more attractive than solvent controls (Borden et al. 1976). This was the first demonstration that the enantiomers of an attractive pheromone can act synergistically. Borden et al. (1976) also reported a greater response to racemic sulcatol than to the natural 65:35 ratio, but the same group later attributed that result to experimental artefact (Borden et al. 1980). Their more extensive tests showed synergism at every ratio containing at least 10% of either enantiomer in the laboratory, a field response when as little as 1 or 2% of (R) was present, and no differences among stimuli containing at least 25% of either enantiomer. G. sulcatus is therefore the clearest documented case of a broad ratio plateau. Its congener G. retusus, as described above, is at the opposite extreme.</p>
+<p>Ips pini spans both extremes within a single species. Idaho and California populations produce (-)-ipsdienol and are inhibited by (+) (Birch et al. 1980; Lanier et al. 1980). New York beetles produce (+)-and (-)-ipsdienol in a 65:35 ratio, respond much more strongly to (+) than to (-), and in the field responded best to a 50:50 mixture (Lanier et al. 1980). Reciprocal hybrids between New York and Idaho beetles resembled New York beetles, and the genes controlling the difference were not sex-linked. In Wisconsin and Michigan, blends of 75:25 or 50:50 (+):(-) caught the most I. pini in both years at both sites, and a 25:75 blend also caught more than controls (Herms et al. 1991). The clerid predator Thanasimus dubius, which uses ipsdienol as a kairomone, was attracted to all blends tested, and prey and predator preferences varied between sites and years. Herms et al. (1991) noted that this lability has consequences for mass trapping with a single blend.</p>
+<p>In the bean beetle, Acanthoscelides obtectus, males produce methyl (E,R)-2,4,5tetradecatrienoate with a smaller amount of the (S)-enantiomer, at about 9:1 (Mohan-Kumar et al. 2025). The pure (R)-enantiomer was active in electroantennography alone, in the 9:1 blend and in the racemate, whereas the pure (S)-enantiomer was inactive. In an olfactometer, females responded only to (R), and the pure (R)-enantiomer was as active as the 9:1 blend. Adding (S) at up to 10% had no effect, but adding it in equal proportion, with the amount of (R) held constant, enhanced female preference. The authors did not determine the proportion at which (S) shifts from inactive to synergistic, and they have not yet tested the result in the field. They proposed racemic material as the basis for surveillance.</p>
+<p>The boll weevil, Anthonomus grandis, illustrates inertness rather than tolerance (Dickens and Mori 1989). The electroantennogram threshold for (+)-grandisol was 100 to 1000 times lower than for its antipode, and (-)-grandisol elicited single-cell responses only at very high doses. In the field, (+)-grandisol combined with the three other pheromone components was significantly more attractive than the same blend with (-)-grandisol, whose low activity could be attributed to the other components alone. Adding (-)-to (+)-grandisol at equal dosage produced only slight, non-significant inhibition. The antipode is therefore barely perceived and behaviourally neutral.</p>
+<p>These conclusions rest on single-sensillum recordings from only two neurons tested with the pure enantiomers, and the authors cautioned that (-)-grandisol-specific cells could not yet be excluded.</p>
+<p>Moth congeners of strict species show that an antipode can be either inert or tolerated. The nun moth, L. monacha (reported as Porthetria monacha), responded to increasing concentrations of (+)-disparlure regardless of the addition of (-)-disparlure, which drastically suppresses the spongy moth (Klimetzek et al. 1976). Single-sensillum recordings later showed that in the spongy moth neighbouring receptor cells respond to (+)-and (-)-disparlure respectively, whereas in the nun moth both cells respond to (+)-disparlure, and electroantennograms show no sensitivity to (-)-disparlure (Hansen 1984). The antipode is therefore inert for the nun moth rather than tolerated. Among winter-flying geometrids, A. marginaria was attracted to (3Z,9Z)-(6S,7R)-epoxynonadecadiene, and adding the (6R,7S)-enantiomer did not affect its captures, whereas it reduced captures of Erannis defoliaria, which uses the same (6S,7R)-epoxide as its pheromone (Szőcs et al. 1993). The pheromone produced by A. marginaria females has not been identified, so this is tolerance of an attractant rather than of the natural pheromone. Between these extremes, Colotois pennaria and E. defoliaria each use one enantiomer of the same epoxide; each pure enantiomer attracted only conspecific males, and the racemate caught significantly fewer males of both species than the corresponding pure enantiomer (Szőcs et al. 1993).</p>
+<p>Tolerance can also depend on the amount of antipode present. The southern pine engraver, I. calligraphus, responded to its two-component pheromone of ipsdienol and cis-verbenol only when the (S)-enantiomer of cis-verbenol was present. (R)-cis-Verbenol did not significantly alter the response when released in amounts comparable to (S), but it drastically suppressed the response at a tenfold or greater excess (Vité et al. 1976).</p>
+<p>At the far end of the spectrum, the natural stereoisomer can be the least active one. Females of the German cockroach, Blattella germanica, produce (3S,11S)-3,11-dimethylnonacosan-2-one as a contact sex pheromone. At high doses all four stereoisomers elicited courtship from every male tested, but at physiologically relevant doses the natural isomer was the least effective (Eliyahu et al. 2004). This is the first reported case of a natural stereoisomer being less active than stereoisomers that do not occur naturally. A related hydrocarbon, 3,11-dimethylnonacosane, has recently been synthesised as all four stereoisomers; all triggered aggregation in Y-tube, semifield and electroantennogram assays, with the (3S,11S)-isomer most active (Zhou et al. 2026).</p>
+<p>The odorant-binding proteins OBP39 and OBP40 bound (3S,11S)-3,11-dimethylnonacosane, and silencing either abolished antennal responses and reduced aggregation. Because the configuration produced by the cockroach is not known, and the compound had not previously been validated as a pheromone component, this result cannot yet be read as tolerance of unnatural stereoisomers.</p>
+<p>Cues Rather than Signals. Kairomones differ from pheromones in that the emitter is not selected to communicate, so receiver responses to their stereoisomers are not shaped by signalreceiver coevolution. They nevertheless show the same range of responses. In Aedes aegypti and Culex quinquefasciatus, a maxillary palp olfactory neuron responded more strongly to (R)-than to (S)-1-octen-3-ol at doses from 10⁻⁹ to 10⁻⁶ g in both species (Cook et al. 2011). Behaviourally, Ae. aegypti showed increased attraction only to the (R)-enantiomer, and an 84:16 (R:S) mixture, based on the ratio in cattle breath, had no positive effect. In Cx. quinquefasciatus, the 84:16 mixture reduced non-sustained flight at seven of the doses tested, suggesting an excitatory effect, whereas at the highest dose the treatments containing (R) reduced relative attraction and the (S)enantiomer did not. The two species thus differ in behavioural response to the same enantiomers, and in Culex the sign of the response depends on dose. In Anopheles gambiae, the labellumexpressed receptor AgamOr29 was activated by (R)-linalool and, with a lower EC₅₀, by a linalool mixture of undetermined enantiomeric composition (Huff and Pitts 2019). Pure (S)-linalool was not tested, and the authors inferred that (S) is probably the more effective ligand.</p>
+<h3>IS IT REAL? METHODOLOGICAL CAUTIONS</h3>
+<p>Any apparent tolerance of an unnatural stereoisomer must first be distinguished from contamination. No synthetic chiral compound is perfectly pure: japonilure had not been obtained above 99% optical purity when Leal (1996) noted that an antennal response to such a sample may come from receptors tuned to the minor antipode, and he therefore used chiral GCelectroantennographic detection to deliver each enantiomer free of its antipode. Szőcs et al.</p>
+<p>(1993) worked with epoxides of about 95% ee, with detection limits for the minor enantiomer of 0.5 to 1% in synthetic samples and 2 to 3% in gland extracts, and they cautioned that responses attributed to the unnatural enantiomer might have been evoked by trace natural enantiomer.</p>
+<p>Traces matter because receivers can be exquisitely sensitive to them: 5% of the antipode abolished response in A. osakana (Leal 1996) and virtually eliminated it in Californian I. pini (Birch et al. 1980), and G. sulcatus responded when 1 to 2% of (R)-sulcatol was present (Borden et al. 1980). Borden et al. (1980) themselves concluded that their results showed the fallibility of experiments using pheromones of less than 100% optical purity.</p>
+<p>Early reports of antipode activity have been overturned on exactly these grounds. Mori et al. (1978) reported that synthetic (-)-grandisol of 91 to 98% optical purity was as active as the isolated natural pheromone component in laboratory assays with female boll weevils. Dickens and Mori (1989) attributed that result to enantiomers that were not optically pure and to reliance on a few no-choice laboratory assays. Vité et al. (1976) warned that racemates used to mimic pheromones produced naturally as single enantiomers can give misleading results, because an inhibitory antipode may act only above a threshold concentration. Their observation that inhibition required a higher saturation of receptor sites than attraction led them to suggest that this explains why low concentrations of optically impure synthetics often mimic pheromones successfully.</p>
+<p>The natural composition must also be measured reliably. Plummer et al. (1976) described two methods then available, Mosher ester derivatives and chiral lanthanide shift reagents, applied to 50 to 500 µg of natural material. Values reported as 100% therefore mean optically pure within detection limits. Receptor-level data carry their own caveat: the enantioselectivity of the I. typographus receptor ItypOR46 was lower when it was expressed in Xenopus oocytes than in HEK cells (Yuvaraj et al. 2021), so selectivity measured in a single heterologous system should be treated as provisional.</p>
+<p>We suggest that a case should be classed as chiral flexibility only when (i) the natural stereoisomeric composition has been determined with a stated detection limit; (ii) the non-natural stereoisomer has been tested at graded proportions, including excess, and not only as a racemate; (iii) the purity of the synthetic material is reported; and (iv) behaviour has been measured in the field or in a choice assay.</p>
+<p>Electrophysiology is additionally needed to distinguish tolerance from inertness. Few of the cases in Table 1 meet all four criteria and meeting them should be a priority.</p>
+<h3>MECHANISMS</h3>
+<p>Receptor Architecture. The existence of receptors tuned to each enantiomer within a single antenna was first suggested for scarabs by chiral GC-electroantennographic detection: antennae of both A. osakana and P. japonica responded to both enantiomers of japonilure, more strongly to the enantiomer produced by conspecific females (Leal 1996). RNA interference knockdown of either receptor reduced male attraction to (R)-japonilure, and knockdown of both abolished it. The broadly tuned receptor therefore contributes to attraction, not only to antagonism. Of three orthologous receptors in P. japonica, PjapOR42 and PjapOR37 were strictly selective for (R)-japonilure, whereas PjapOR39 responded to both enantiomers and more strongly to the antagonist (S). The authors suggested that PjapOR39 may mediate the antagonism. The P. japonica data come only from oocyte recordings, which carries the caveat noted under Methodological Cautions.</p>
+<p>These results suggest that strict and flexible responses need not reflect different receptor repertoires. Both can arise from narrowly and broadly tuned receptors weighted differently.</p>
+<p>Several lines of evidence indicate that the weighting occurs centrally. In Ips, single-sensillum recordings found two receptor cell types, each specialised to one enantiomer of ipsdienol, with no synergistic or inhibitory interaction between enantiomers at the level of the receptor cell (Mustaparta et al. 1980). Ips paraconfusus had most of its ipsdienol cells keyed to (+) and western I. pini most keyed to (-), consistent with the species&#x27; behaviour. Eastern I. pini, however, also had more (-) than (+) cells, even though this population produces mostly (+)-ipsdienol and requires both enantiomers; the cell counts were small (nine to eleven cells per group) and the eastern difference was not statistically robust. Because the receptor systems of the two I. pini populations appeared similar while their behaviour differed, Lanier et al. (1980) concluded that the difference is governed centrally. Behavioural interruption by the opposite enantiomer, without inhibition at the receptor neuron, points the same way (Birch et al. 1980).</p>
+<p>The strongest evidence comes from the geometrids.</p>
+<p>Szőcs et al. (1993) measured electroantennogram dose-response slopes for the natural and unnatural enantiomers in three species (five antennae each). The slope ratio was about 3.2 in C. pennaria (25.26 vs 7.86), 2.4 in E. defoliaria (30.36 vs 12.74), and 5.1 in A. marginaria (21.21 vs 4.15). The species whose behaviour tolerates the antipode therefore showed the sharpest peripheral discrimination of the three.</p>
+<p>Peripheral discrimination and behavioural fidelity can evidently be decoupled, and behavioural valence may depend on which channels are recruited and how they are weighted rather than on how cleanly the antenna resolves the enantiomers.</p>
+<p>Receptor studies from other systems suggest how broad tuning could arise. In the spruce bark beetle, I. typographus, ItypOR46 responds to (S)-ipsenol and ItypOR49 to (R)-ipsdienol; responses to the antipodes were attributed to trace impurity (Yuvaraj et al. 2021).</p>
+<p>Homology modelling and docking predicted a binding cleft in ItypOR46 in which the ligands interact with Tyr84 and Thr205, and site-directed mutagenesis supported the importance of these residues, with hydrogen bonding appearing key to binding. In Spodoptera, the pheromone receptor SlitOR5 of S. littoralis is narrowly tuned to (Z,E)-9,11-tetradecadienyl acetate, whereas its orthologues in S. exigua and S. frugiperda are broadly tuned to several pheromone compounds (Li et al. 2023). Ancestral gene resurrection showed that narrow tuning evolved in only one of two copies produced by a duplication, through changes at eight binding-pocket positions. These ligands are geometric and positional isomers rather than enantiomers, but the result shows that broad tuning can be ancestral and narrow tuning derived. It is therefore our interpretation, rather than a finding of that study, that relaxed stereochemical fidelity need not represent degradation of a once-strict system. The cryo-transmission electron microscopy structure of MhOR5 from the jumping bristletail Machilis hrabei, a homotetrameric odorant-gated ion channel, showed that eugenol and DEET are recognised through distributed hydrophobic interactions within the same geometrically simple pocket, and mutating single pocket residues reconfigured the receptor&#x27;s tuning (del Mármol et al. 2021). The authors noted that such a pocket relaxes orientational constraints on ligands. MhOR5 is not a pheromone receptor and its ligands are achiral, but a pocket of this kind offers a plausible structural basis for accepting both enantiomers of a ligand.</p>
+<p>Structures of odorant receptor-Orco complexes from two mosquitoes and the pea aphid have since shown that a single tuning receptor subunit assembles with three Orco subunits, and that activation of this one subunit can open the channel (Wang et al. 2024; Zhao et al. 2024).</p>
+<p>Mapping experimentally identified functional residues from receptors of several insect orders, including I. typographus, onto the structure of the pea aphid receptor ApisOR5 revealed recurring hotspots within the binding pocket (Li et al. 2026). Structures of a receptor bound to each enantiomer of a chiral pheromone would show directly how one pocket accepts or rejects mirror-image ligands.</p>
+<p>Dose. Several of the cases above show that the effect of an unnatural stereoisomer depends on its amount. In I. calligraphus, (R)-cis-verbenol was neutral at amounts comparable to the pheromone but suppressive at a tenfold excess (Vité et al. 1976). In the gypsy moth, a small proportion of (-)-disparlure was less repressive than the racemate, and a higher proportion drastically reduced the response. Vité et al. (1976) concluded that inhibition by the unnatural enantiomer requires greater receptor-site saturation than attraction by the pheromone. In G.</p>
+<p>sulcatus, stimuli containing more than 97% (R)-sulcatol elicited no response, which Borden et al. (1980) interpreted as inhibition by high concentrations of (R). In Cx. quinquefasciatus, treatments containing (R)-1-octen-3-ol reduced relative attraction only at the highest dose (Cook et al. 2011).</p>
+<p>At the antenna, discrimination between enantiomers improves with dose. In all three geometrids examined by Szőcs et al. (1993), electroantennogram responses to the two enantiomers were similar at low doses and diverged at higher doses, because the natural enantiomer had the steeper dose-response slope. This runs against the intuition that higher doses should blur discrimination by recruiting more receptors.</p>
+<p>Studies with achiral odorants show how behavioural valence can change with concentration.</p>
+<p>In adult Drosophila melanogaster, apple cider vinegar is attractive at low concentration through the activation of two glomeruli, DM1 and VA2, whereas a higher concentration excites an additional glomerulus whose activation results in reduced attraction (Semmelhack and Wang 2009). Drosophila larvae show the reverse pattern for (E)-2-hexenal, which is aversive at low concentration and attractive at higher concentration (Perry et al. 2024). At low concentration, activation of the neuron expressing Or7a alone drives avoidance, and at higher concentrations additional attraction-conveying neurons, those activated by odorants known to activate Or42a and Or85c, override it. In both cases, valence changes because different receptor channels are recruited, not because any single receptor changes. In the seven-spot ladybird, Coccinella septempunctata, butyl salicylate attracted females at 10 µg and repelled them at 100 µg, with corresponding effects on predation (Liang et al. 2026). The receptor CsepOR1, the most highly expressed of 24 odorant receptors in the antennae, was narrowly tuned to butyl salicylate among 362 odorants tested. Whether additional receptors are recruited at the higher dose was not tested, so this case may or may not fit the recruitment model. None of these studies used chiral compounds, and whether enantiomeric discrimination by a receiver changes with dose in the same way remains to be tested directly.</p>
+<h3>Biosynthetic Origin of Stereochemistry.</h3>
+<p>The possibility that biosynthesis limits stereochemical precision was raised when the first pheromone enantiomeric ratio was measured. Byrne et al. (1974), finding that G. sulcatus produces sulcatol as a 65:35 mixture of enantiomers, noted that if the beetle makes all of it, the situation appears wasteful, requiring either an enzyme of low specificity or a useless enzyme, unless both enantiomers are perceived. Naturally produced enantiomeric mixtures are not unusual. Plummer et al. (1976) reported trans-verbenol from the southern pine beetle, Dendroctonus frontalis, as a 60:40 (+):(-) mixture and seudenol from the Douglas-fir beetle, D. pseudotsugae, as a racemic (50:50) mixture, alongside sulcatol at 65:35 (+):(-). Eastern I. pini produces (+)-and (-)-ipsdienol at 65:35 (Lanier et al. 1980), A.</p>
+<p>obtectus produces its pheromone at about 9:1 (R):(S) (Mohan-Kumar et al. 2025), and M. histrionica and H. halys each produce two stereoisomers (Khrimian et al. 2014a (Khrimian et al. , 2014b)). The only explicit biosynthetic explanation in Mori (2007) is for the German cockroach, whose natural pheromone stereoisomer is the least active of four: Mori attributed this to stereochemical restriction during biosynthesis.</p>
+<p>The enzymes responsible for insect terpenoid pheromones are now being identified, which makes the question testable. Insect terpene synthases evolved independently of those of plants, fungi and bacteria, from trans-isoprenyl diphosphate synthases (IDSs). In the flea beetle Phyllotreta striolata, whose male-produced aggregation pheromone includes (6R,7S)-himachala-9,11-diene, crude protein extracts showed terpene synthase activity only with (Z,E)-farnesyl diphosphate [(Z,E)-FPP] as substrate (Beran et al. 2016). No sequences resembling plant, fungal or bacterial terpene synthases were found in the transcriptome, but nine divergent trans-IDS-like transcripts were identified, four of whose products had terpene synthase activity. Recombinant PsTPS1 converted (Z,E)-FPP to a mixture of sesquiterpenes including the pheromone, and RNA interference knockdown reduced pheromone emission. The same enzyme converted (Z,Z)-FPP to (R)-β-bisabolene, so its stereochemical output depends on its substrate. Conserved exon-intron structures indicated descent from trans-IDS ancestors. In male I. pini, a geranyl diphosphate synthase regulated by juvenile hormone III is expressed almost exclusively in the anterior midgut, the site of pheromone biosynthesis, establishing de novo synthesis of monoterpene pheromone components rather than modification of dietary precursors (Gilg et al. 2005). Because geranyl diphosphate is achiral, the configuration of ipsdienol is set further downstream. The myrcene hydroxylases CYP9T1 and CYP9T2, from I. confusus and western I. pini, produce ipsdienol of intermediate enantiomeric composition, about 80:20 (-):(+), whereas western I. pini responds to a blend of about 97:3, implying a further adjustment of the ratio (Figueroa-Teran et al. 2012 and references therein). Figueroa-Teran et al. (2012) identified an ipsdienol dehydrogenase (IDOLDH), expressed mainly in the anterior midgut of fed males, that oxidised racemic and (4R)-ipsdienol to ipsdienone but did not use (4S)-ipsdienol as a substrate. They proposed that this enzyme, together with stereospecific reduction of ipsdienone, tunes the enantiomeric ratio of ipsdienol. In Ips, as in the stink bugs discussed below, the stereochemistry of the final pheromone therefore appears to be set by enzymes acting after the carbon skeleton has been formed.</p>
+<p>In stink bugs, the stereospecific step is known, and it is not where the natural stereoisomeric blend is determined. The harlequin bug enzyme MhTPS converts (E,E)-FPP stereospecifically to (1S,6S,7R)-sesquipiperitol, whose C6 and C7 configurations match those of the pheromone (Lancaster et al. 2018). MhTPS is expressed in the tissue lining the abdominal sternites of mature males, and RNA interference confirmed its role in pheromone production. It derives from a trans-IDS progenitor, and structure-guided mutagenesis identified residues critical to its activity.</p>
+<p>Sesquipiperitol also occurs in plants, indicating convergent evolution. In the southern green stink bug, Nezara viridula, the FPP synthase NvFPPS produces (E,E)-FPP, and the IDS-type terpene synthase NvTPS converts it to (+)-(S,Z)-α-bisabolene (Lancaster et al. 2019). This is the presumed precursor of the sex pheromone, a 3:1 mixture of transand cis-(Z)-α-bisabolene epoxides in the population studied. The epoxidation is thought to be catalysed by a cytochrome P450 that has not yet been identified. The H. halys enzyme HhTPS1 produces sesquipiperitol with the same (1S,6S,7R) configuration as MhTPS (Rebholz et al. 2023). IDS-type terpene synthases arose at the onset of pentatomid evolution more than 100 million years ago, coinciding with the rise of flowering plants, and have since diversified little, in contrast to plant terpene synthases. A similar evolution occurred independently in beetles.</p>
+<p>Taken together, these results locate the variable stereocentres downstream of the terpene synthase. In each species, the terpene synthase makes a single stereoisomer, yet the natural pheromone contains two: differing at C10, the epoxidised carbon, in M. histrionica; differing at C3 in H. halys; and a trans/cis epoxide pair in N. viridula. Because HhTPS1 makes a single stereoisomer, at least one of the two H. halys components must acquire its configuration in a later step. Rebholz et al. (2023) reached a compatible conclusion: a few conserved terpene synthase genes, together with a small number of subsequent isomerisation and epoxidation steps, generate species-specific isomeric blends. None of those later enzymes has yet been characterised. The observation that H. halys captures are largely insensitive to the minor stereoisomer (Weber et al. 2020) suggests a case in which biosynthetic imprecision at a downstream step is matched by receiver indifference at the same stereocentre.</p>
+<p>Termites show that the enantiomeric composition of the product from a terpene synthase can itself evolve readily. A family of terpene synthases arose by duplication of geranylgeranyl diphosphate synthase in the ancestor of the Neoisoptera, with transposable elements enriched at these loci (Horáček et al. 2026). Within this family, EneoC from Embiratermes neotenicus produces pure (3R,6E)-nerolidol, the queen pheromone, whereas EneoE produces racemic (6E)nerolidol, and NtGGPPS6 from Nasutitermes takasagoensis produces 65% of the (R)enantiomer. A single substitution in NtGGPPS6, T152I, raised this to 91% (R), close to the selectivity of EneoC, and also abolished its ability to cyclise geranylgeranyl diphosphate to neocembrene. The enantiomeric ratio a species produces is therefore an evolvable trait that single mutations can shift. EneoC produces the queen pheromone in vivo, as shown by RNA interference; it is strongly upregulated in queens, ranks among the most abundant queen proteins, and is expressed only in the queen epidermis, within mitochondria-derived structures in class 1 secretory cells (Štáfková et al. 2026). EneoC and the FPP synthase EneoB both carry mitochondrial targeting sequences, suggesting that they are colocalised, and eggs acquire the pheromone from queens rather than synthesising it.</p>
+<p>Terpene synthases have also originated independently in Lepidoptera. In Heliconius melpomene, HmelOS synthesises the anti-aphrodisiac (E)-β-ocimene in vitro, whereas its orthologue in H. cydno, which lacks the compound, showed no activity, indicating a coding rather than regulatory difference (Darragh et al. 2021). These enzymes group with geranyl and geranylgeranyl diphosphate synthases rather than with the terpene synthases of Hemiptera and Coleoptera. (E)-β-Ocimene is not chiral, so this case bears on the independent origin of insect terpene synthases rather than on stereochemistry. Terpene synthases and pathways across animals have been reviewed by Tholl et al. (2023), who proposed that modification of substratebinding motifs in canonical IDS proteins facilitated the transition to terpene synthase function early in insect evolution.</p>
+<h3>ECOLOGICAL AND EVOLUTIONARY EXPLANATIONS</h3>
+<p>Community Context. Borden et al. (1976) suggested that synergistic or enantiomer-specific responses could provide reproductive isolation between species that use different enantiomers or enantiomeric ratios of the same compound. Borden et al. (1980) tested this with sympatric Gnathotrichus species: G. retusus produces and responds to (S)-sulcatol and is inhibited by (R), whereas G. sulcatus requires both. In the field, each species was trapped preferentially by its own stimulus, and the authors noted that the two species rarely inhabit the same host. In California, I. pini and I. paraconfusus each produce an enantiomer of ipsdienol that interrupts the other&#x27;s response, a system of mutual interruption that prevents even chance encounters (Birch et al. 1980).</p>
+<p>The geometrids offer the most direct comparison. C. pennaria and E. defoliaria use opposite enantiomers of the same epoxide, share habitats, have partially overlapping flight periods and coincide in their diurnal rhythm of calling and mating (Szőcs et al. 1993). For E. defoliaria, the (6R,7S)-enantiomer used by C. pennaria reduced captures, whereas for the late winter/early spring-flying A. marginaria, which is attracted to the same (6S,7R)-epoxide as E. defoliaria, it did not. Szőcs et al. (1993) suggested that this difference reflects species specificity in the communication channel: C. pennaria flies at the same time as E. defoliaria, whereas no species using the (6R,7S)-enantiomer was found during the flight period of A. marginaria. In this view, fidelity is tight when a synchronous species uses the antipode and relaxed when none does. The same study, however, contains a case the hypothesis does not explain: A. aurantiaria is strongly antagonised by its antipode, even though no species using (3R,4S)-epoxynonadecadiene during its flight period was identified. The community-context hypothesis is therefore supported by one comparison within this group but not by the other, and it predicts, rather than yet demonstrates, a general pattern. Stereochemistry is also not the only isolating mechanism in these systems: A. osakana flies mainly in the hour after sunset whereas P. japonica is active mainly in daylight (Leal 1996).</p>
+<p>This view places chiral signals within the broader literature on the evolution of pheromone channels. Sex pheromones have traditionally been viewed as species-recognition signals under stabilising selection, but variation in signals and responses within and between populations is now recognised as a possible driver of divergence, through its effects on mate choice and gene flow (De Pasqual et al. 2021). Female signals and male preferences can change together, but identifying the genes underlying such variation remains difficult (Groot et al. 2016). In noctuid moths, direct evidence linking molecular changes in biosynthesis and reception to lineage divergence remains limited (Cao et al. 2026). Across 99 drosophilid species, pheromones and their olfactory channels evolve rapidly and independently (Khallaf et al. 2021), and in the leaf beetle Galerucella grisescens, divergence in female cuticular wax between flight-capable and flightless populations is accompanied by divergent male preference (Chiba et al. 2025). None of these studies addresses stereochemistry directly, although De Pasqual et al. (2021) cite a mutation in an enzyme that changes the stereochemistry of a pheromone component as an example of a saltational evolutionary change, the kind of change that Horáček et al. (2026) produced experimentally with a single amino acid substitution. The chiral systems reviewed here offer an unusually clean test, because the signal difference is confined to configuration.</p>
+<p>Signal Complexity. Leal (1996) proposed that the partial tolerance shown by C. pennaria and E. defoliaria arises because, in these species, the chiral compound is only one component of a multicomponent pheromone, so an antagonistic effect of the antipode might be better tolerated than in a single-component system. On this hypothesis, species with single-component pheromones must carry all their specificity in stereochemistry and cannot tolerate the antipode.</p>
+<p>Existing data partially support this hypothesis. Single-component systems include the strictest cases: A. osakana (Leal 1996) and G. retusus, for which fractionation gave no evidence of more than one attractive compound (Borden et al. 1980). Multicomponent systems include tolerant or inert cases: the boll weevil, whose four-component pheromone was not significantly inhibited by the antipode of grandisol (Dickens and Mori 1989), and H. halys, whose response is synergised by MDT and is largely insensitive to the minor stereoisomer (Weber et al. 2020). The geometrids, whose epoxides act with hydrocarbons that are not attractive alone but enhance captures (Szőcs et al. 1993), show reduced but not abolished responses to the racemate. There are exceptions. G. sulcatus uses a single compound yet tolerates a wide range of enantiomeric ratios (Borden et al. 1980), and I. calligraphus uses a two-component pheromone yet is suppressed by an excess of (R)-cis-verbenol (Vité et al. 1976). A formal test would require a comparative analysis that controls for phylogeny and sympatry.</p>
+<h3>APPLIED CONSEQUENCES</h3>
+<p>How receivers respond to stereoisomers matters economically because stereoselective synthesis often dominates the cost of chiral lures. Where fidelity is relaxed, mixtures of stereoisomers can replace the enantiopure compound. This is already practice for H. halys, for which mixtures containing the pheromone components and non-natural stereoisomers remain attractive (Khrimian et al. 2014b; Leskey et al. 2015), captures are insensitive to the minor stereoisomer (Weber et al. 2020), and pheromone loading can be traded against the cheaper synergist (Leskey et al. 2021). Borden et al. (1980) concluded that racemic sulcatol could be used with confidence against G. sulcatus, for which a pheromone-based suppression programme was already operating in a commercial sawmill, and Mohan-Kumar et al. (2025) proposed racemic material for bean beetle surveillance. Mori (2007) made the general point that pheromones whose antipodes are non-inhibitory can be deployed as racemates.</p>
+<p>The cost of enantiopure material, however, depends less on chirality as such and more on whether a cheap natural source can supply the insect&#x27;s configuration. Leptotriene, a sesquiterpene produced by males of the leaf-footed bugs Leptoglossus zonatus and L. occidentalis, has the same (1S,8R) configuration as plant-derived (-)-(E)-β-caryophyllene, from which it can be synthesised cheaply (Millar et al. 2022). While leptotriene elicits responses in both sexes, its role as a pheromone remains unconfirmed in the field. By contrast, Aldrich et al. (1993) found that males of the banana-spotting bug, Amblypelta lutescens lutescens, release male-specific monoterpenes and sesquiterpenes, apparently from cells in the cuticular epidermis rather than from the metathoracic scent glands, which are not sexually dimorphic in this species. The major nerolidol and the epoxide attracted males, females and nymphs in a mango orchard. New sesquiterpenes continue to be described from coreids, and each raises the same question: is the enantiopure compound needed, or would a mixture serve? We therefore predict that relaxed fidelity will be most valuable in systems whose configuration is opposite to that commonly available from plants.</p>
+<p>For practical use, we suggest that the substitution of a mixture for an enantiopure compound should be justified by the evidence standard proposed under Methodological Cautions, together with two applied checks. The first is whether a sympatric species uses the antipode, since a racemic lure could then fail through inhibition, as in I. pini and G. retusus, or attract non-target species. The second is whether the response is stable across sites and years, which Herms et al. (1991) found it was not for I. pini and its predator.</p>
+<h3>OUTSTANDING QUESTIONS AND A COMPARATIVE AGENDA</h3>
+<p>The central gap is that the three classes of explanation have never been tested against one another within a single clade. Doing so requires, for a set of related species, the natural stereoisomeric composition, the receiver&#x27;s behavioural response to graded stereoisomer proportions, receptor-level data distinguishing inert from tolerated stereoisomers, the stereoselectivity of the relevant biosynthetic enzymes, and the presence of synchronously active species using the antipode. Each hypothesis makes a distinct prediction. Receptor weighting predicts that fidelity varies with the relative representation or central weighting of broadly tuned receptors, independent of periphery-level discrimination, as the geometrid data suggest.</p>
+<p>Biosynthetic constraint predicts that receivers tolerate variation at stereocentres that the producer sets imprecisely, and not at stereocentres it sets precisely. Community context predicts that fidelity is tightest where a synchronous species uses the antipode.</p>
+<p>Two groups are already close to supporting such a test. In Ips, strict and flexible populations and species occur together, single-sensillum recording data on enantiomer-specific receptor cells exist (Mustaparta et al. 1980), enantiomer-selective odorant receptors have been characterised (Yuvaraj et al. 2021), the early steps of pheromone biosynthesis are known (Gilg et al. 2005), and candidate enzymes that set the enantiomeric composition of ipsdienol have been identified (Figueroa-Teran et al. 2012). What is missing is a comparison of these enzymes, and of receptor representation, between strict and flexible populations. In Pentatomidae, the stereospecific terpene synthases of three species are characterised (Lancaster et al. 2018 (Lancaster et al. , 2019;; Rebholz et al. 2023), stereoisomer libraries exist for the bisabolane pheromones (Khrimian et al. 2014a (Khrimian et al. , 2014b)), and receiver tolerance has been measured for H. halys (Leskey et al. 2015; Weber et al. 2020). The enzymes that set the variable stereocentres downstream of the terpene synthase are the obvious next target. A specific prediction is that receiver tolerance should be greatest at those stereocentres. In the geometrids, identifying the pheromone of A. marginaria and searching for species that use (3R,4S)-epoxynonadecadiene during the flight period of A. aurantiaria would test the community-context hypothesis directly.</p>
+<h3>CONCLUSIONS</h3>
+<p>The ways in which insects respond to non-natural stereoisomers have been well catalogued, and the most common response, indifference to the antipode, has long been exploited in practice.</p>
+<p>What has been missing is an explanation of why species differ. The evidence reviewed here indicates that the answer lies in at least three places: how narrowly and broadly tuned receptors are weighted centrally; which biosynthetic steps set each stereocentre, and how precisely; and whether a synchronous species uses the antipode.</p>
+<p>Each explanation is supported by some systems, contradicted by others and untested in many. Resolving their relative importance will require comparative studies within clades that combine behaviour, receptor physiology and enzymology. Such studies would also tell practitioners, in advance, which pheromones can be deployed as cheaper stereoisomeric mixtures.</p>
+<h3>Use of Artificial Intelligence.</h3>
+<p>We used a generative AI tool to check statements against the cited sources and to assist with revising the text. The authors reviewed and edited all content, verified it against the original publications, and take full responsibility for the final text.</p>
+<h3>Data Availability.</h3>
+<p>Data sharing is not applicable to this article as no datasets were generated or analysed during the current study.</p>
+<h3>References</h3>
+<p>Aldrich JR, Waite GK, Moore C, Payne JA, Lusby WR, Kochansky JP (1993) Male-specific volatiles from nearctic and Australasian true bugs (Heteroptera: Coreidae and Alydidae). J Chem Ecol 19:2767-2781. https://doi.org/10.1007/BF00980582</p>
+<p>Beran F, Rahfeld P, Luck K, Nagel R, Vogel H, Wielsch N, Irmisch S, Ramasamy S, Gershenzon J, Heckel DG, Köllner TG (2016) Novel family of terpene synthases evolved from trans-isoprenyl diphosphate synthases in a flea beetle. Proc Natl Acad Sci USA 113:2922-2927. https://doi.org/10.1073/pnas.1523468113</p>
+<p>Birch MC, Light DM, Wood DL, Browne LE, Silverstein RM, Bergot BJ, Ohloff G, West JR, Young JC (1980) Pheromonal attraction and allomonal interruption of Ips pini in California by the two enantiomers of ipsdienol. J Chem Ecol 6:703-717. https://doi.org/10.1007/BF00987680</p>
+<p>Borden JH, Chong L, McLean JA, Slessor KN, Mori K (1976) Gnathotrichus sulcatus: synergistic response to enantiomers of the aggregation pheromone sulcatol. Science 192:894-896. https://doi.org/10.1126/science.1273573</p>
+<p>Borden JH, Handley JR, McLean JA, Silverstein RM, Chong L, Slessor KN, Johnston BD, Schuler HR (1980) Enantiomer-based specificity in pheromone communication by two sympatric Gnathotrichus species (Coleoptera: Scolytidae). J Chem Ecol 6:445-456. https://doi.org/10.1007/BF01402921</p>
+<p>Byrne KJ, Swigar AA, Silverstein RM, Borden JH, Stokkink E (1974) Sulcatol: population aggregation pheromone in the scolytid beetle, Gnathotrichus sulcatus. J Insect Physiol 20:1895-1900. https://doi.org/10.1016/0022-1910(74)90096-1</p>
+<p>Cao S, Liu Y, Tong Z-Y, Hao X-Y, Huang S-Q (2026) Divergence of pheromone communication systems in noctuid moths: from biosynthesis to recognition. J Syst Evol. https://doi.org/10.1111/jse.70085</p>
+<p>Chiba Y, Nomura Y, Hori M (2025) Divergence in cuticular wax profiles generates partial behavioural isolation between leaf beetle populations with different dispersal traits. Biol Lett 21:20250105. https://doi.org/10.1098/rsbl.2025.0105</p>
+<p>Cook JI, Majeed S, Ignell R, Pickett JA, Birkett MA, Logan JG (2011) Enantiomeric selectivity in behavioural and electrophysiological responses of Aedes aegypti and Culex quinquefasciatus mosquitoes. Bull Entomol Res 101:541-550. https://doi.org/10.1017/S0007485311000162</p>
+<p>Darragh K, Orteu A, Black D, Byers KJRP, Szczerbowski D, Warren IA, Rastas P, Pinharanda A, Davey JW, Garza SF, Abondano Almeida D, Merrill RM, McMillan WO, Schulz S, Jiggins CD (2021) A novel terpene synthase controls differences in anti-aphrodisiac pheromone production between closely related Heliconius butterflies. PLoS Biol 19:e3001022. https://doi.org/10.1371/journal.pbio.3001022</p>
+<p>De Pasqual C, Groot AT, Mappes J, Burdfield-Steel E (2021) Evolutionary importance of intraspecific variation in sex pheromones. Trends Ecol Evol 36:848-859. https://doi.org/10.1016/j.tree.2021.05.005</p>
+<p>del Mármol J, Yedlin MA, Ruta V (2021) The structural basis of odorant recognition in insect olfactory receptors. Nature 597:126-131. https://doi.org/10.1038/s41586-021-03794-8</p>
+<p>Dickens JC, Mori K (1989) Receptor chirality and behavioral specificity of the boll weevil, Anthonomus grandis Boh. (Coleoptera: Curculionidae), for its pheromone, (+)-grandisol. J Chem Ecol 15:517-528. https://doi.org/10.1007/BF01014697</p>
+<p>Eliyahu D, Mori K, Takikawa H, Leal WS, Schal C (2004) Behavioral activity of stereoisomers and a new component of the contact sex pheromone of female German cockroach, Blattella germanica. J Chem Ecol 30:1839-1848. https://doi.org/10.1023/B:JOEC.0000042405.05895.3a</p>
+<p>Figueroa-Teran R, Welch WH, Blomquist GJ, Tittiger C (2012) Ipsdienol dehydrogenase (IDOLDH): a novel oxidoreductase important for Ips pini pheromone production. Insect Biochem Mol Biol 42:81-90. https://doi.org/10.1016/j.ibmb.2011.10.009</p>
+<p>Gilg AB, Bearfield JC, Tittiger C, Welch WH, Blomquist GJ (2005) Isolation and functional expression of an animal geranyl diphosphate synthase and its role in bark beetle pheromone biosynthesis. Proc Natl Acad Sci USA 102:9760-9765. https://doi.org/10.1073/pnas.0503277102</p>
+<p>Groot AT, Dekker T, Heckel DG (2016) The genetic basis of pheromone evolution in moths. Annu Rev Entomol 61:99-117. https://doi.org/10.1146/annurev-ento-010715-023638</p>
+<p>Hansen K (1984) Discrimination and production of disparlure enantiomers by the gypsy moth and the nun moth. Physiol Entomol 9:9-18. https://doi.org/10.1111/j.1365-3032.1984.tb00676.x</p>
+<p>Herms DA, Haack RA, Ayres BD (1991) Variation in semiochemical-mediated prey-predator interaction: Ips pini (Scolytidae) and Thanasimus dubius (Cleridae). J Chem Ecol 17:515- 524. https://doi.org/10.1007/BF00982122</p>
+<p>Horáček N, Lukšan O, Rebholz Z, Harant K, Pohl R, Mutabdžija-Nedelcheva L, Hellemans S, Jungwirth D, Křivánek J, Amirianová A, Kyjaková P, Bourguignon T, Tholl D, Hanus R, Štáfková J (2026) Expansion of the geranylgeranyl pyrophosphate synthase gene family underlies the evolution of terpenoid biosynthesis in termites. PLoS Biol 24:e3003648. https://doi.org/10.1371/journal.pbio.3003648</p>
+<p>Huff RM, Pitts RJ (2019) An odorant receptor from Anopheles gambiae that demonstrates enantioselectivity to the plant volatile, linalool. PLoS One 14:e0225637. https://doi.org/10.1371/journal.pone.0225637</p>
+<p>Khallaf MA, Cui R, Weißflog J, Erdogmus M, Svatoš A, Dweck HKM, Valenzano DR, Hansson BS, Knaden M (2021) Large-scale characterization of sex pheromone communication systems in Drosophila. Nat Commun 12:4165. https://doi.org/10.1038/s41467-021-24395-z</p>
+<p>Khrimian A, Fay HAC, Guzman F, Chauhan K, Moore C, Aldrich JR (2012) Pheromone of the banana-spotting bug, Amblypelta lutescens lutescens Distant (Heteroptera: Coreidae): identification, synthesis, and field bioassay. Psyche 2012:536149. https://doi.org/10.1155/2012/536149</p>
+<p>Khrimian A, Shirali S, Vermillion KE, Siegler MA, Guzman F, Chauhan K, Aldrich JR, Weber DC (2014a) Determination of the stereochemistry of the aggregation pheromone of harlequin bug, Murgantia histrionica. J Chem Ecol 40:1260-1268. https://doi.org/10.1007/s10886-014-0521-2</p>
+<p>Khrimian A, Zhang A, Weber DC, Ho H-Y, Aldrich JR, Vermillion KE, Siegler MA, Shirali S, Guzman F, Leskey TC (2014b) Discovery of the aggregation pheromone of the brown marmorated stink bug (Halyomorpha halys) through the creation of stereoisomeric libraries of 1-bisabolen-3-ols. J Nat Prod 77:1708-1717. https://doi.org/10.1021/np5003753</p>
+<p>Klimetzek D, Loskant G, Vité JP, Mori K (1976) Disparlure: differences in pheromone perception between gypsy moth and nun moth. Naturwissenschaften 63:581-582. https://doi.org/10.1007/BF00622803</p>
+<p>Lancaster J, Khrimian A, Young S, Lehner B, Luck K, Wallingford A, Ghosh SKB, Zerbe P, Muchlinski A, Marek PE, Sparks ME, Tokuhisa JG, Tittiger C, Köllner TG, Weber DC, Gundersen-Rindal DE, Kuhar TP, Tholl D (2018) De novo formation of an aggregation pheromone precursor by an isoprenyl diphosphate synthase-related terpene synthase in the harlequin bug. Proc Natl Acad Sci USA 115:E8634-E8641. https://doi.org/10.1073/pnas.1800008115</p>
+<p>Lancaster J, Lehner B, Khrimian A, Muchlinski A, Luck K, Köllner TG, Weber DC, Gundersen- Rindal DE, Tholl D (2019) An IDS-type sesquiterpene synthase produces the pheromone precursor (Z)-α-bisabolene in Nezara viridula. J Chem Ecol 45:187-197. https://doi.org/10.1007/s10886-018-1019-0</p>
+<p>Lanier GN, Classon A, Stewart T, Piston JJ, Silverstein RM (1980) Ips pini: the basis for interpopulational differences in pheromone biology. J Chem Ecol 6:677-687. https://doi.org/10.1007/BF00987678</p>
+<p>Le TC, Chauhan KR (2014) Simple and short synthesis of trans-(R)-nerolidol, a pheromone component of fruit spotting bug. Nat Prod Commun 9:297-298. https://doi.org/10.1177/1934578X1400900302</p>
+<p>Leal WS (1996) Chemical communication in scarab beetles: reciprocal behavioral agonist- antagonist activities of chiral pheromones. Proc Natl Acad Sci USA 93:12112-12115. https://doi.org/10.1073/pnas.93.22.12112</p>
+<p>Leskey TC, Khrimian A, Weber DC, Aldrich JC, Short BD, Lee D-H, Morrison WR (2015) Behavioral responses of the invasive Halyomorpha halys (Stål) to traps baited with stereoisomeric mixtures of 10,11-epoxy-1-bisabolen-3-ol. J Chem Ecol 41:418-429. https://doi.org/10.1007/s10886-015-0566-x</p>
+<p>Leskey TC, Andrews H, Bády A, Benvenuto L, Bernardinelli I, Blaauw B, Bortolotti PP, Bosco L, Di Bella E, Hamilton G, Kuhar T, Ludwick D, Maistrello L, Malossini G, Nannini R, Nixon LJ, Pasqualini E, Preti M, Short BD, Spears L, Tavella L, Vétek G, Wiman N (2021) Refining pheromone lures for the invasive Halyomorpha halys (Hemiptera: Pentatomidae) through collaborative trials in the United States and Europe. J Econ Entomol 114:1666-1673. https://doi.org/10.1093/jee/toab088</p>
+<p>Li Z, Baruah A, Bhamidipati S, Montagné N, Jacquin-Joly E, Meslin C (2026) Molecular bases of insect odorant receptor function: specificity and evolution. Biol Rev 101:1036-1049. https://doi.org/10.1002/brv.70114</p>
+<p>Li Z, Capoduro R, Bastin-Héline L, Zhang S, Sun D, Lucas P, Dabir-Moghaddam D, François M-C, Liu Y, Wang G, Jacquin-Joly E, Montagné N, Meslin C (2023) A tale of two copies: evolutionary trajectories of moth pheromone receptors. Proc Natl Acad Sci USA 120:e2221166120. https://doi.org/10.1073/pnas.2221166120</p>
+<p>Liang Q, Tang M, Wu J, Qi Y, Chen J, Yang J, Ma Y, Guo H (2026) Deorphanization of the odorant receptor CsepOR1 identifies a biphasic behavioral modulator in Coccinella septempunctata (Coleoptera: Coccinellidae). Pest Manag Sci 82:7809-7820. https://doi.org/10.1002/ps.70842</p>
+<p>Menut C, Lamaty G, Amvam Zollo PH, Abondo R, Bessière J-M (1994) Aromatic plants of tropical Central Africa. XII. Fruit essential oil of Aframomum pruinosum Gagnepain. A potential source of (E)-(R)-nerolidol. J Essent Oil Res 6:13-16. https://doi.org/10.1080/10412905.1994.9698317</p>
+<p>Millar JG, Zou Y, Hall DR, Halloran S, Pajares JA, Ponce-Herrero L, Shates T, Wilson H, Daane KM (2022) Identification and synthesis of leptotriene, a unique sesquiterpene hydrocarbon from males of the leaffooted bugs Leptoglossus zonatus and L. occidentalis. J Nat Prod 85:2062-2070. https://doi.org/10.1021/acs.jnatprod.2c00470</p>
+<p>Mohan-Kumar A, Thomas G, Withall DM, Caulfield JC, Vuts J (2025) Pheromone stereochemical specificity in the biology of the bean beetle Acanthoscelides obtectus. Agric For Entomol 27:564-572. https://doi.org/10.1111/afe.12685</p>
+<p>Mori K (2007) Significance of chirality in pheromone science. Bioorg Med Chem 15:7505- 7523. https://doi.org/10.1016/j.bmc.2007.08.040</p>
+<p>Mori K, Tamada S, Hedin PA (1978) (-)-Grandisol, the antipode of the boll weevil pheromone, is biologically active. Naturwissenschaften 65:653-654. https://doi.org/10.1007/BF00401911</p>
+<p>Mustaparta H, Angst ME, Lanier GN (1980) Receptor discrimination of enantiomers of the aggregation pheromone ipsdienol, in two species of Ips. J Chem Ecol 6:689-701. https://doi.org/10.1007/BF00987679</p>
+<p>Nguikwie SK, Nyegue MA, Ndoye-Foe Belinga F, Ngono Ngane RA, Romestand B, Kouzayha A, Casabianca H, Amvam Zollo PH, Menut C (2013) The chemical composition and antibacterial activities of the essential oils from three Aframomum species from Cameroon, and their potential as sources of (E)-(R)-nerolidol. Nat Prod Commun 8:829-834. https://doi.org/10.1177/1934578X1300800638</p>
+<p>Perry S, Clark JT, Ngo P, Ray A (2024) Receptors underlying an odorant&#x27;s valence across concentrations in Drosophila larvae. J Exp Biol 227:jeb247215. https://doi.org/10.1242/jeb.247215</p>
+<p>Plummer EL, Stewart TE, Byrne K, Pearce GT, Silverstein RM (1976) Determination of the enantiomeric composition of several insect pheromone alcohols. J Chem Ecol 2:307-331. https://doi.org/10.1007/BF00988280</p>
+<p>Rebholz Z, Lancaster J, Larose H, Khrimian A, Luck K, Sparks ME, Gendreau KL, Shewade L, Köllner TG, Weber DC, Gundersen-Rindal DE, O&#x27;Maille P, Morozov AV, Tholl D (2023) Ancient origin and conserved gene function in terpene pheromone and defense evolution of stink bugs and hemipteran insects. Insect Biochem Mol Biol 152:103879. https://doi.org/10.1016/j.ibmb.2022.103879</p>
+<p>Semmelhack JL, Wang JW (2009) Select Drosophila glomeruli mediate innate olfactory attraction and aversion. Nature 459:218-223. https://doi.org/10.1038/nature07983</p>
+<p>Sims C, Birkett MA, Withall DM (2022) Enantiomeric discrimination in insects: the role of OBPs and ORs. Insects 13:368. https://doi.org/10.3390/insects13040368</p>
+<p>Souza JPA, Jorge IR, dos Santos AT, Figueiredo L, Rosa BB, Paladini A, Zarbin PHG (2025) A comprehensive survey of stink bug pheromones: extraction, identification, synthesis, biosynthesis, and phylogenetic insights. Chem Rec 25:e202400140. https://doi.org/10.1002/tcr.202400140</p>
+<p>Štáfková J, Horáček N, Lukšan O, Hadravová R, Ulrychová L, Křivánek J, Harant K, Costa- Leonardo AM, Hanus R (2026) EneoC, a queen-specific terpene synthase, produces the queen pheromone in epidermal secretory cells of Embiratermes neotenicus queens. Insect Biochem Mol Biol 194:104631. https://doi.org/10.1016/j.ibmb.2026.104631</p>
+<p>Szőcs G, Tóth M, Francke W, Schmidt F, Philipp P, König WA, Mori K, Hansson BS, Löfstedt C (1993) Species discrimination in five species of winter-flying geometrids (Lepidoptera) based on chirality of semiochemicals and flight season. J Chem Ecol 19:2721-2735. https://doi.org/10.1007/BF00980703</p>
+<p>Tholl D, Rebholz Z, Morozov AV, O&#x27;Maille PE (2023) Terpene synthases and pathways in animals: enzymology and structural evolution in the biosynthesis of volatile infochemicals. Nat Prod Rep 40:766-793. https://doi.org/10.1039/d2np00076h</p>
+<p>Vité JP, Klimetzek D, Loskant G, Hedden R, Mori K (1976) Chirality of insect pheromones: response interruption by inactive antipodes. Naturwissenschaften 63:582-583. https://doi.org/10.1007/BF00622804</p>
+<p>Vité JP, Ohloff G, Billings RF (1978) Pheromonal chirality and integrity of aggregation response in southern species of the bark beetle Ips sp. Nature 272:817-818. https://doi.org/10.1038/272817a0</p>
+<p>Wang Y, Qiu L, Wang B, Guan Z, Dong Z, Zhang J, Cao S, Yang L, Wang B, Gong Z, Zhang L, Ma W, Liu Z, Zhang D, Wang G, Yin P (2024) Structural basis for odorant recognition of the insect odorant receptor OR-Orco heterocomplex. Science 384:1453-1460. https://doi.org/10.1126/science.adn6881</p>
+<p>Wang Y, Feng K, Ke H, Dong H, Li K, Ren B, Luo C, Qu C, Wang R, Yin J, Leal WS (2026) Pheromone receptors for japonilure in Anomala corpulenta and Popillia japonica. Proc Natl Acad Sci USA 123:e2532942123. https://doi.org/10.1073/pnas.2532942123</p>
+<p>Weber DC, Morrison WR III, Khrimian A, Rice KB, Leskey TC, Rodriguez-Saona C, Nielsen AL, Blaauw BR (2017) Chemical ecology of Halyomorpha halys: discoveries and applications. J Pest Sci 90:989-1008. https://doi.org/10.1007/s10340-017-0876-6</p>
+<p>Weber DC, Morrison WR III, Khrimian A, Rice KB, Short BD, Herlihy MV, Leskey TC (2020) Attractiveness of pheromone components with and without the synergist, methyl (2E,4E,6Z)- 2,4,6-decatrienoate, to brown marmorated stink bug (Hemiptera: Pentatomidae). J Econ Entomol 113:712-719. https://doi.org/10.1093/jee/toz312</p>
+<p>Yang CY, Seo MH, Lee SC (2019) Male-produced aggregation pheromone of the sloe bug, Dolycoris baccarum L. (Hemiptera: Heteroptera: Pentatomidae). J Chem Ecol 45:818-822. https://doi.org/10.1007/s10886-019-01110-3</p>
+<p>Yuvaraj JK, Roberts RE, Sonntag Y, Hou X-Q, Grosse-Wilde E, Machara A, Zhang D-D, Hansson BS, Johanson U, Löfstedt C, Andersson MN (2021) Putative ligand binding sites of two functionally characterized bark beetle odorant receptors. BMC Biol 19:16. https://doi.org/10.1186/s12915-020-00946-6</p>
+<p>Zhao J, Chen AQ, Ryu J, del Mármol J (2024) Structural basis of odor sensing by insect heteromeric odorant receptors. Science 384:1460-1467. https://doi.org/10.1126/science.adn6384</p>
+<p>Zhou Y, Wang J, Li X, Wang J, Zhang Y, Fu X, Qi Y, Han J, Zhang F, Bian Q, Zhong J, Shan C, Zhang J (2026) Integrating stereoselective synthesis and molecular-behavioral approaches to characterize aggregation pheromone in the German cockroach. Insect Biochem Mol Biol 192:104580. https://doi.org/10.1016/j.ibmb.2026.104580STATEMENTSANDDECLARATIONS</p>
+<p>Funding. Project BY23000 was funded through Hort Innovation Frontiers with co-investment from Macquarie University and contributions from the Australian Government. Competing Interests. The authors have no relevant financial or non-financial interests to disclose. Author Contributions. SJP conceived the review, performed the literature search and wrote the first draft. AK and BH performed the literature search and provided summaries. SEL critically revised the analysis of plant-derived sources of chiral compounds in the section on applied consequences. KCP critically revised the sections on receptor architecture, dose and methodological cautions. All authors read and approved the final manuscript.</p>
+<p>Earlier single-sensillum recording work had found scarab pheromone receptors responsive only to the natural enantiomer, and Leal argued that the electroantennogram response to the antipode indicated separate receptors. Thirty years later, Wang et al. (2026) identified these receptors. Single sensillum recordings in A. corpulenta revealed two sensillum types, one narrowly tuned to (R)-japonilure and one responding to both enantiomers, with lower sensitivity to (S). In two-electrode voltage clamp recordings, AcorOR18 was selective for (R)-japonilure, whereas AcorOR29 was activated by both enantiomers, and the two receptors appear to be expressed in different sensillum types.</p>
+<p>component in A. l. lutescens and in the Nearctic coreid L. phyllopus is (3R)-(E)-nerolidol, whereas plants commonly produce (3S)-(E)-nerolidol. Natural sources of the (R)-enantiomer are few. About 90% of the fruit essential oil of the Cameroonian Aframomum pruinosum is (E)nerolidol, identified as the (R)-enantiomer from the optical rotation of the oil(Menut et al. 1994), and the seed essential oils of A. pruinosum and two congeners contain more than 88% (3R)-(E)nerolidol(Nguikwie et al. 2013). The termite Embiratermes neotenicus also produces (3R,6E)nerolidol as a queen pheromone(Horáček et al. 2026; Štáfková et al. 2026). None of these has been developed as a commercial source, and the (R)-enantiomer is instead synthesised, for example in three steps from (E,E)-farnesol via Sharpless asymmetric epoxidation(Le and Chauhan 2014).Khrimian et al. (2012) identified a further male-specific component of A. l. lutescens, (R,E,E)-α-farnesene-10,11-oxide, and confirmed that males produce a single enantiomer of each chiral component. They synthesised (3R)-(E)-nerolidol by a four-step route using Sharpless asymmetric epoxidation (93% ee) and the epoxide by asymmetric dihydroxylation of a sulfolene (95% ee), and showed that a blend of (E,E)-α-farnesene, (3R)-(E)-</p>
+<p>TABLE 1 BEHAVIOURAL RESPONSES OF RECEIVERS TO NON-NATURAL STEREOISOMERS OF THEIRAnomalaCategories C and D both fall within Mori&#x27;s category 4.1; they are distinguished here by electrophysiological evidence of whether the antipode is detected Two features of Table1frame the rest of the review. Strict antagonism and relaxed fidelity occur within the same genera (Ips, Gnathotrichus and Agriopis and its relatives) and even within osakana ((S)-japonilure; 5% (R) completely inhibited field catches); Popillia japonica and A. corpulenta ((R)-japonilure; (S) antagonistic); Californian and Idaho Ips pini ((-)-ipsdienol; about 5% (+) virtually eliminated attraction); Gnathotrichus retusus ((S)sulcatol; no response above 2% (R)); Agriopis aurantiaria ((3S,4R)-epoxide); Lymantria dispar ((+)disparlure)Leal 1996; Wang et al. 2026; Birch et al. 1980; Lanier et al. 1980; Borden et al. 1980; Szőcs et al. 1993; Vité et al. b 4.1Anthonomus grandis ((+)-grandisol; EAG threshold 100-1000× higher for (-); no significant inhibition in the field); Lymantria monacha ((+)-disparlure; unaffected by (-); no antennal sensitivity to (-))a Section numbers of the stereochemistry-bioactivity categories in Mori (2007) b one species (Ips pini). The pattern is therefore not a property of high-rank taxa. In addition, the distinction between inert and tolerated antipodes has been tested electrophysiologically in only a handful of species.</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
