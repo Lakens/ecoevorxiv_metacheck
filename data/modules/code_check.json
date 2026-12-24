@@ -8,6 +8,7 @@
   "15554_v2",
   "15678_v1",
   "15855_v2",
+  "15858_v1",
   "15862_v1",
   "15864_v1",
   "15865_v1",
@@ -1207,6 +1208,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 1 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code file.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "15858_v1",
+   "title": "Urban greenspace drivers of bird species richness differ between migratory and resident species across the full-annual cycle",
+   "url": "https://ecoevorxiv.org/repository/view/15858/",
+   "published": "2026-10-30T14:04:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 19 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://github.com/Global-Ecology-Research-Group/Levi_et_al-2026-Ornithological- (could not be listed: invalid or inaccessible GitHub repository).\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   }
  ]

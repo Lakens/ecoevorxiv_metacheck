@@ -8,6 +8,7 @@
   "15554_v2",
   "15678_v1",
   "15855_v2",
+  "15858_v1",
   "15862_v1",
   "15864_v1",
   "15865_v1",
@@ -6959,6 +6960,72 @@
     }
    ],
    "scripts": 1
+  },
+  {
+   "id": "15858_v1",
+   "title": "Urban greenspace drivers of bird species richness differ between migratory and resident species across the full-annual cycle",
+   "url": "https://ecoevorxiv.org/repository/view/15858/",
+   "published": "2026-10-30T14:04:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "1_prepare_ebird_data.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": "species_br.rds, species_md.rds, species_pb.rds"
+    },
+    {
+     "file": "5_1_models_area_ghmi_isolation_keep_X.r",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in initialize(...) : Invalid path to Chrome",
+     "missing_files": null
+    },
+    {
+     "file": "5_models_area_ghmi_isolation.r",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in initialize(...) : Invalid path to Chrome",
+     "missing_files": null
+    },
+    {
+     "file": "6b_ghmi_figure.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'ghmi_emmip_data' not found",
+     "missing_files": null
+    },
+    {
+     "file": "code_for_figure_1.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in loadNamespace(x) : there is no package called ‘rnaturalearthhires’",
+     "missing_files": null
+    },
+    {
+     "file": "misc_correlation_plot_sampling_effort.r",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in `vec_size()`: ! `x` must be a vector, not a <sfc_MULTIPOLYGON> object. ✖ Detected incompatible scalar S3 list. To be treated as a vector, the object must explicitly inherit from <list> or should implement a `vec_proxy()` method. Class: <sfc_MULTIPOLYGON/sfc>. ℹ If this object comes from a …",
+     "missing_files": null
+    },
+    {
+     "file": "misc_florida_counties.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error: ! Download failed with both HTTP and FTP; check your internet connection or the status of the Census Bureau website at https://www2.census.gov/geo/tiger/ or ftp://ftp2.census.gov/geo/tiger/. ℹ HTTP: Unable to connect to www2.census.gov after 3 attempts. ℹ Couldn't resolve host name [www2.cen…",
+     "missing_files": null
+    },
+    {
+     "file": "misc_species_richness.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'species_table' not found",
+     "missing_files": null
+    }
+   ],
+   "scripts": 19
   }
  ]
 }

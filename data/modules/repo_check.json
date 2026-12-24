@@ -8,6 +8,7 @@
   "15554_v2",
   "15678_v1",
   "15855_v2",
+  "15858_v1",
   "15862_v1",
   "15864_v1",
   "15865_v1",
@@ -997,6 +998,16 @@
    "report_page": true,
    "light": "red",
    "summary": "-  We found 17 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 17 file naming problems to fix.\n-  We left out 14 files that do not belong in a repository: operating system (14). Remove them from the repository.",
+   "findings": []
+  },
+  {
+   "id": "15858_v1",
+   "title": "Urban greenspace drivers of bird species richness differ between migratory and resident species across the full-annual cycle",
+   "url": "https://ecoevorxiv.org/repository/view/15858/",
+   "published": "2026-10-30T14:04:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We could not check 1 repository: https://github.com/Global-Ecology-Research-Group/Levi_et_al-2026-Ornithological- (invalid or inaccessible GitHub repository).\n-  We found 91 files in 2 repositories. The paper cites https://github.com/Global-Ecology-Research-Group/Levi_et_al-2026-Ornithological- only in its reference list; we checked it as the authors' deposit for this paper. Linking it in the data availability statement as well makes it easier to find.\n-  The paper links to or names a repository registered at re3data.org (United States Census Bureau), which we list but cannot read.\n-  We found 1 README file and 0 repositories without READMEs.\n-  We found 1 file naming problem to fix.\n-  We left out 2 files that do not belong in a repository: operating system (2). Remove them from the repository.",
    "findings": []
   }
  ]

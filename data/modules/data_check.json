@@ -8,6 +8,7 @@
   "15554_v2",
   "15678_v1",
   "15855_v2",
+  "15858_v1",
   "15862_v1",
   "15864_v1",
   "15865_v1",
@@ -38704,6 +38705,347 @@
      "column": null,
      "label": "Info",
      "detail": "1 column is empty or has a blank header."
+    }
+   ]
+  },
+  {
+   "id": "15858_v1",
+   "title": "Urban greenspace drivers of bird species richness differ between migratory and resident species across the full-annual cycle",
+   "url": "https://ecoevorxiv.org/repository/view/15858/",
+   "published": "2026-10-30T14:04:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not list every file of 1 repository, so the checks did not see all its files: https://github.com/Global-Ecology-Research-Group/Levi_et_al-2026-Ornithological- (could not be listed: invalid or inaccessible GitHub repository).\n-  We classified 91 files: 41 data, 20 code, 17 documentation, 13 materials.\n-  We found 20 tabular data files and extracted 423 columns from 20 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 423 columns; 52 columns have at least one potential issue (27 columns that look like geographic coordinates; 11 columns with inconsistent category casing; 10 columns with leading/trailing whitespace; 3 columns whose values look like personal information; 2 columns with numeric values stored as text; 1 column whose name suggests personal information; 1 column whose name contains file-illegal characters or is excessively long).",
+   "findings": [
+    {
+     "file": "AVONET1_BirdLife.csv",
+     "column": "Min.Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "AVONET1_BirdLife.csv",
+     "column": "Max.Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "AVONET1_BirdLife.csv",
+     "column": "Centroid.Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "AVONET1_BirdLife.csv",
+     "column": "Centroid.Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "final_avonet.RDS",
+     "column": "COMMON.NAME",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (4 values, 0%). Review before sharing."
+    },
+    {
+     "file": "final_avonet.RDS",
+     "column": "LATITUDE",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "final_avonet.RDS",
+     "column": "LONGITUDE",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "final_avonet.RDS",
+     "column": "LOCALITY",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Robbins Park \""
+    },
+    {
+     "file": "final_avonet.RDS",
+     "column": "Park_Addre",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 10000 BISCAYNE BLVD/10000 Biscayne Blvd"
+    },
+    {
+     "file": "migratory_data.rds",
+     "column": "LATITUDE",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "migratory_data.rds",
+     "column": "LONGITUDE",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "migratory_data.rds",
+     "column": "LOCALITY",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Robbins Park \""
+    },
+    {
+     "file": "migratory_data.rds",
+     "column": "Park_Addre",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 10000 BISCAYNE BLVD/10000 Biscayne Blvd"
+    },
+    {
+     "file": "residential_data.rds",
+     "column": "LATITUDE",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "residential_data.rds",
+     "column": "LONGITUDE",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "residential_data.rds",
+     "column": "LOCALITY",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Robbins Park \""
+    },
+    {
+     "file": "residential_data.rds",
+     "column": "Park_Addre",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 10000 BISCAYNE BLVD/10000 Biscayne Blvd"
+    },
+    {
+     "file": "GHMI.csv",
+     "column": "system:index",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "GHMI.csv",
+     "column": "Park_Addre",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 10000 Biscayne Blvd/10000 BISCAYNE BLVD; 19999 W Country Club Dr/19999 W COUNTRY CLUB DR; 10900 JACK NICKLAUS DR/10900 Jack Nicklaus Dr"
+    },
+    {
+     "file": "GHMI.csv",
+     "column": "Park_Loc_1",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: PALM BEACH COUNTY/Palm Beach County; City of Coconut Creek/CITY OF COCONUT CREEK; Broward County/BROWARD COUNTY; City of Fort Lauderdale/CITY OF FORT LAUDERDALE; City of Miami/CITY OF MIAMI; MIAMI/Miami; MIAMI DADE COUNTY/Miami Dade County; City of Miami Beach/CIT…"
+    },
+    {
+     "file": "GHMI.csv",
+     "column": "Park_Local",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: PALM BEACH COUNTY/Palm Beach County; City of Coconut Creek/CITY OF COCONUT CREEK; Broward County/BROWARD COUNTY; City of Fort Lauderdale/CITY OF FORT LAUDERDALE; City of Miami/City of miami/CITY OF MIAMI; City of Sweetwater/CITY OF SWEETWATER; City of North Miami/…"
+    },
+    {
+     "file": "GHMI.csv",
+     "column": "Park_Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: MacFarlane Linear Park/Macfarlane Linear Park"
+    },
+    {
+     "file": "GHMI.csv",
+     "column": "Park_Zip",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: zip). Review before sharing."
+    },
+    {
+     "file": "distance_to_nearest_greenspace_parkserve.RDS",
+     "column": "Park_Addre",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 10000 BISCAYNE BLVD/10000 Biscayne Blvd; 10900 JACK NICKLAUS DR/10900 Jack Nicklaus Dr; 19999 W COUNTRY CLUB DR/19999 W Country Club Dr"
+    },
+    {
+     "file": "final_shapefile_clean.RDS",
+     "column": "LATITUDE",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "final_shapefile_clean.RDS",
+     "column": "LONGITUDE",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "final_shapefile_clean.RDS",
+     "column": "LOCALITY",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"West Ridge Open Space Preserve \""
+    },
+    {
+     "file": "final_shapefile_clean_x.RDS",
+     "column": "LATITUDE",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "final_shapefile_clean_x.RDS",
+     "column": "LONGITUDE",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "park_counts.rds",
+     "column": "LATITUDE",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "park_counts.rds",
+     "column": "LONGITUDE",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "park_counts.rds",
+     "column": "LOCALITY",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"West Ridge Open Space Preserve \""
+    },
+    {
+     "file": "park_counts_x.rds",
+     "column": "LATITUDE",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "park_counts_x.rds",
+     "column": "LONGITUDE",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "filtered_br.rds",
+     "column": "COMMON.NAME",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (5 values, 0%). Review before sharing."
+    },
+    {
+     "file": "filtered_br.rds",
+     "column": "LONGITUDE",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "filtered_br.rds",
+     "column": "LOCALITY",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Dania Beach, Fl/Dania Beach, FL; Fort Lauderdale/fort lauderdale; Woodmont Natural Area/woodmont natural area; home/Home; Fern Forest/fern forest; Mills Pond Park/mills pond park; Markham Park/Markham park/markham park; Fort Lauderdale area/Fort Lauderdale Area; B…"
+    },
+    {
+     "file": "filtered_br.rds",
+     "column": "LOCALITY",
+     "label": "Whitespace",
+     "detail": "34 values with leading/trailing whitespace: \"Robbins Park \", \"Lake Emerald \", \"Century Village \", \" Brian Piccolo Park \", \"Davie Rd/84 intersection \", \"Pond by Fashion Mall \", \"FLIA US1 \", \"Markham Park campground and nature trail \", \"Windmill Park \", \"West Ridge Open Space Preserve \""
+    },
+    {
+     "file": "filtered_br.rds",
+     "column": "LOCALITY",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (8 values, 0%). Review before sharing."
+    },
+    {
+     "file": "filtered_br.rds",
+     "column": "OBSERVATION.COUNT",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 8 values cannot be parsed: \"X\", \"L1161428\", \"L1874513\", \"West Miramar WCA\", \"L6307021\", \"Chapel Trail Park And Nature Preserve, Pembroke Pines US-FL 26.02884, -80.41261\", \"Broward\", \"Pompano Beach Pier\""
+    },
+    {
+     "file": "filtered_md.rds",
+     "column": "LATITUDE",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "filtered_md.rds",
+     "column": "LONGITUDE",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "filtered_md.rds",
+     "column": "LOCALITY",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Everglades NP--Research Road (near entrance) \""
+    },
+    {
+     "file": "filtered_md.rds",
+     "column": "OBSERVATION.COUNT",
+     "label": "Numeric as text",
+     "detail": "Column is 80% numeric but 1 value cannot be parsed: \"X\""
+    },
+    {
+     "file": "filtered_pb.rds",
+     "column": "LATITUDE",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "filtered_pb.rds",
+     "column": "LONGITUDE",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "filtered_pb.rds",
+     "column": "LOCALITY",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Arthur R Marshall Loxahatchee NWR \""
+    },
+    {
+     "file": "all_points.rds",
+     "column": "LATITUDE",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "all_points.rds",
+     "column": "LONGITUDE",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "all_points.rds",
+     "column": "LOCALITY",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Tree Tops Park/Tree tops park; Pine island ridge/Pine Island Ridge; Deerfield Beach/Deerfield beach; Richardson Park/Richardson park; richardson historic park/Richardson Historic Park; Royal Palm Park/Royal palm park; Fort Lauderdale Beach/Fort Lauderdale beach; N…"
+    },
+    {
+     "file": "all_points.rds",
+     "column": "LOCALITY",
+     "label": "Whitespace",
+     "detail": "7 values with leading/trailing whitespace: \"Windmill Park \", \"US-Florida-Coconut Creek-NW 51st Ave \", \"West Ridge Open Space Preserve \", \" Brian Piccolo Park \", \"Robbins Park \", \"US-FL-Lake Worth-Bryant Park \", \"US-FL-Tequesta-Coral Cove Park \""
+    },
+    {
+     "file": "all_points.rds",
+     "column": "Park_Addre",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 10000 BISCAYNE BLVD/10000 Biscayne Blvd"
+    },
+    {
+     "file": "all_points_x.rds",
+     "column": "LATITUDE",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "all_points_x.rds",
+     "column": "LONGITUDE",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "all_points_x.rds",
+     "column": "LOCALITY",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Windmill Park \""
     }
    ]
   }
