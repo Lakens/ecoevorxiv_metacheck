@@ -20,6 +20,7 @@
   "15819_v2",
   "15832_v1",
   "15836_v2",
+  "15839_v1",
   "15844_v1",
   "15845_v1",
   "15850_v1",
@@ -1135,6 +1136,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 18 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "15839_v1",
+   "title": "Reef fish biodiversity guarantees productivity",
+   "url": "https://ecoevorxiv.org/repository/view/15839/",
+   "published": "2026-10-29T14:54:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We parsed 21 variable definitions from codebook/README files.\n-  44 of 336 data columns (13%) are documented in a codebook; 292 are not.\n-  18 matched columns have a conflicting or ambiguous label that needs resolution.",
    "findings": []
   }
  ]

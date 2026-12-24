@@ -20,6 +20,7 @@
   "15819_v2",
   "15832_v1",
   "15836_v2",
+  "15839_v1",
   "15844_v1",
   "15845_v1",
   "15850_v1",
@@ -1245,6 +1246,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 1 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code file.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "15839_v1",
+   "title": "Reef fish biodiversity guarantees productivity",
+   "url": "https://ecoevorxiv.org/repository/view/15839/",
+   "published": "2026-10-29T14:54:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 67 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in 011_quimbayo_timeFISH.R, 014_andradibrown_utila.R, 017_brandl_uaecryptic.R, 020_noaa_micronesia.R, 021_noaa_strs.R, 022_noaa_puertorico.R, 023_nievesortiz_puertorico.R, 025_friedlander_costarica.R, 027_friedlander_palau.R, 028_barneche_global.R, 031_crane_ulithi.R, 032_carvalho_wakatobi.R, 033_jennings_fiji.R, 036_noaa_sefsc.R, 051_usvi_tcrmp.R, 052_noaa_pacificramp2000.R, 054_RLS.R, 056_noaa_pacificramp2000.R, 060_smallhornwest_tonga.R, 093_debrauwer_lucipara.R, 104_brandl_crypticflux_belize.R, 104_brandl_crypticflux_lizard.R, 104_brandl_crypticflux_moorea.R, 110_brandl_farms_hawaii.R, 110_brandl_farms_saudi.R, 114_gavrielbelmaker_aqaba.R, 127_philippines_liloan.R, 129_reefsyn_alcatrazes.R, 129_reefsyn_arraial.R, 129_reefsyn_broceanic.R, 129_reefsyn_oceanic.R, 129_reefsyn_trindade.R, 130_protectWPS_philippines.R, 131_bluealliance_pemba.R, 131_bluealliance_philippines.R, 132_robinson_WCS.R, 133_hadjhhammou_SERF.R, 134_richardson_lirs.R, 135_emslie_aims.R, 136_noaa_crcp_usvi.R, 72_AlvarezFililp_Caribbean.R, BT436_hoey_karimunjawa.R, BT437_hoey_aceh.r, BT45_moorea_lter.R, BT692_grahamwilson_seychelles.R, 08_models.r, 09_nullmodel.r, figures.R.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   },
   {

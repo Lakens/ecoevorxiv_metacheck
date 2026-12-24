@@ -20,6 +20,7 @@
   "15819_v2",
   "15832_v1",
   "15836_v2",
+  "15839_v1",
   "15844_v1",
   "15845_v1",
   "15850_v1",
@@ -7060,6 +7061,464 @@
     }
    ],
    "scripts": 1
+  },
+  {
+   "id": "15839_v1",
+   "title": "Reef fish biodiversity guarantees productivity",
+   "url": "https://ecoevorxiv.org/repository/view/15839/",
+   "published": "2026-10-29T14:54:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "001_dyiigurra_macro.r",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! '../../lizard_fish_data/output/lizard_uvc_clean.csv' does not exist in current working directory: '/sandbox/assembly_wrangling'.",
+     "missing_files": "lizard_uvc_clean.csv"
+    },
+    {
+     "file": "011_quimbayo_timeFISH.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "ecy22-0768_timefish_census_data.csv, ecy22-0768_timefish_location_information.csv, ecy22-0768_timefish_taxonomic_information.csv"
+    },
+    {
+     "file": "012_alzate_gorgona.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘data_originals/012_template_Alzate_Gorgona_AA.xlsx’",
+     "missing_files": "012_template_alzate_gorgona_aa.xlsx"
+    },
+    {
+     "file": "014_andradibrown_utila.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'data_originals/014_andradibrown_honduras/pone.0156641.s002.csv' does not exist in current working directory: '/sandbox/assembly_wrangling'.",
+     "missing_files": "pone.0156641.s002.csv, coords.csv"
+    },
+    {
+     "file": "017_brandl_uaecryptic.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'data_originals/017_brandl_UAEcryptic/UAE18_RawData_Comms.csv' does not exist in current working directory: '/sandbox/assembly_wrangling'.",
+     "missing_files": "uae18_rawdata_comms.csv"
+    },
+    {
+     "file": "020_noaa_micronesia.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "occurrence.txt, extendedmeasurementorfact.txt, event.txt, sitemeta.csv"
+    },
+    {
+     "file": "021_noaa_strs.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'data_originals/021_noaa_pacificstrs/occurrence.txt' does not exist in current working directory: '/sandbox/assembly_wrangling'.",
+     "missing_files": "occurrence.txt, event.txt, extendedmeasurementorfact.txt"
+    },
+    {
+     "file": "022_noaa_puertorico.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error: ! 'data_originals/CRCP_Reef_Fish_Surveys_Puerto_Rico_9da3_c6c5_1e35.csv' does not exist in current working directory: '/sandbox/assembly_wrangling'.",
+     "missing_files": "crcp_reef_fish_surveys_puerto_rico_9da3_c6c5_1e35.csv"
+    },
+    {
+     "file": "025_friedlander_costarica.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error: `path` does not exist: ‘./data_originals/025_friedlander_costarica/Osa_fish_data_Datadryad.xlsx’",
+     "missing_files": "osa_fish_data_datadryad.xlsx"
+    },
+    {
+     "file": "027_friedlander_palau.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error: `path` does not exist: ‘data_originals/027_friedlander_palau.xlsx’",
+     "missing_files": "027_friedlander_palau.xlsx"
+    },
+    {
+     "file": "028_barneche_global.R",
+     "outcome": "not_parsed",
+     "reason": "syntax",
+     "message": null,
+     "missing_files": "data.csv, 028_offshore_sw_atlantic_noronha_obs.csv"
+    },
+    {
+     "file": "031_crane_ulithi.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'data_originals/031_crane_ulithi/table1_sites.csv' does not exist in current working directory: '/sandbox/assembly_wrangling'.",
+     "missing_files": "table1_sites.csv, manualsitematch.csv"
+    },
+    {
+     "file": "032_carvalho_wakatobi.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘data_originals/032_carvalho_indonesia/fish_size_spectra_data.xlsx’",
+     "missing_files": "fish_size_spectra_data.xlsx, drivers_size_spectra_data.csv"
+    },
+    {
+     "file": "033_jennings_fiji.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'data_originals/033_jennings_fiji/sitescoords.csv' does not exist in current working directory: '/sandbox/assembly_wrangling'.",
+     "missing_files": "sitescoords.csv"
+    },
+    {
+     "file": "036_noaa_sefsc.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in getSampleData(years = 1999:2023, regions = c(\"DRY TORT\", \"FLA KEYS\", : could not find function \"getSampleData\"",
+     "missing_files": null
+    },
+    {
+     "file": "051_usvi_tcrmp.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘dataset_originals/051_usvi_tcrmp/TCRMP_Master_Fish_Census_Aug2022.xlsx’",
+     "missing_files": "tcrmp_master_fish_census_aug2022.xlsx"
+    },
+    {
+     "file": "052_noaa_pacificramp2000.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'data_originals/052_noaa_pacificramp2000/occurrence.txt' does not exist in current working directory: '/sandbox/assembly_wrangling'.",
+     "missing_files": "occurrence.txt, event.txt, extendedmeasurementorfact.txt"
+    },
+    {
+     "file": "054_RLS.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'data_originals/054_RLS_2024April/IMOS_-_National_Reef_Monitoring_Network_Sub-Facility_-_Global_reef_fish_abundance_and_biomass.csv' does not exist in current working directory: '/sandbox/assembly_wrangling'.",
+     "missing_files": "imos_-_national_reef_monitoring_network_sub-facility_-_global_reef_fish_abundance_and_biomass.csv"
+    },
+    {
+     "file": "056_noaa_pacificramp2000.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'data_originals/052_noaa_pacificramp2000/occurrence.txt' does not exist in current working directory: '/sandbox/assembly_wrangling'.",
+     "missing_files": "occurrence.txt, event.txt, extendedmeasurementorfact.txt"
+    },
+    {
+     "file": "060_smallhornwest_tonga.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘dataset_originals/060_smallhornwest_tonga/tonga_reef_fish_surveys_2017_2018_fishbelt_25_05_28.xlsx’",
+     "missing_files": "tonga_reef_fish_surveys_2017_2018_fishbelt_25_05_28.xlsx, tonga_reef_fish_surveys_2023_2024_fishbelt_25_05_28.xlsx, macro_reef_fish_sp.csv"
+    },
+    {
+     "file": "093_debrauwer_lucipara.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘./data_originals/093_debrauwer_Lucipara data.xlsx’",
+     "missing_files": "093_debrauwer_lucipara data.xlsx"
+    },
+    {
+     "file": "104_brandl_crypticflux_belize.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘data_originals/104_brandl_crypticflux.xlsx’",
+     "missing_files": "104_brandl_crypticflux.xlsx"
+    },
+    {
+     "file": "104_brandl_crypticflux_lizard.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘data_originals/104_brandl_crypticflux.xlsx’",
+     "missing_files": "104_brandl_crypticflux.xlsx"
+    },
+    {
+     "file": "104_brandl_crypticflux_moorea.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘data_originals/104_brandl_crypticflux.xlsx’",
+     "missing_files": "104_brandl_crypticflux.xlsx"
+    },
+    {
+     "file": "110_brandl_farms_hawaii.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘data_originals/110_brandl_farms/farms_alldata.xlsx’",
+     "missing_files": "farms_alldata.xlsx"
+    },
+    {
+     "file": "110_brandl_farms_panama.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘data_originals/110_brandl_farms/farms_alldata.xlsx’",
+     "missing_files": "farms_alldata.xlsx"
+    },
+    {
+     "file": "110_brandl_farms_saudi.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘data_originals/110_brandl_farms/farms_alldata.xlsx’",
+     "missing_files": "farms_alldata.xlsx"
+    },
+    {
+     "file": "113_alzate_malpelo.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘data_originals/Fish surveys_MMPalacios.xlsx’",
+     "missing_files": "fish surveys_mmpalacios.xlsx"
+    },
+    {
+     "file": "114_gavrielbelmaker_aqaba.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘dataset_originals/114_gavrielbelmaker_aqaba/114_GavrielBelmaker_Aqaba_obs.xlsx’",
+     "missing_files": "114_gavrielbelmaker_aqaba_obs.xlsx"
+    },
+    {
+     "file": "122_SIFkoester_aldabra.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘data_originals/122_SIFkoester_aldabra/Data_extended_surveys.xlsx’",
+     "missing_files": "data_extended_surveys.xlsx, occurrence.txt"
+    },
+    {
+     "file": "127_philippines_liloan.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "occurrence.txt"
+    },
+    {
+     "file": "129_reefsyn_alcatrazes.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'data_originals/129_ReefSYN/alcatrazes/occurrence.txt' does not exist in current working directory: '/sandbox/assembly_wrangling'.",
+     "missing_files": "occurrence.txt, event.txt, measurementorfacts.txt"
+    },
+    {
+     "file": "129_reefsyn_arraial.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'data_originals/129_reefsyn/arraial/occurrence.txt' does not exist in current working directory: '/sandbox/assembly_wrangling'.",
+     "missing_files": "occurrence.txt, event.txt, measurementorfacts.txt"
+    },
+    {
+     "file": "129_reefsyn_broceanic.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'data_originals/129_ReefSYN/brazilian/occurrence.txt' does not exist in current working directory: '/sandbox/assembly_wrangling'.",
+     "missing_files": "occurrence.txt, event.txt, measurementorfacts.txt"
+    },
+    {
+     "file": "129_reefsyn_oceanic.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'data_originals/129_reefsyn/oceanic/occurrence.txt' does not exist in current working directory: '/sandbox/assembly_wrangling'.",
+     "missing_files": "occurrence.txt, event.txt, measurementorfact.txt"
+    },
+    {
+     "file": "129_reefsyn_trindade.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'data_originals/129_reefsyn/trindade/occurrence.txt' does not exist in current working directory: '/sandbox/assembly_wrangling'.",
+     "missing_files": "occurrence.txt, event.txt, measurementorfacts.txt"
+    },
+    {
+     "file": "130_protectWPS_philippines.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘data_originals/130_protectWPS_Philippines/ProducDiv_datatemplate_ph_jpc.xlsx’",
+     "missing_files": "producdiv_datatemplate_ph_jpc.xlsx, producdiv_datatemplate_ph_corva3_jpc.xlsx, producdiv_datatemplate_ph_denrric_jpc.xlsx, producdiv_datatemplate_ph_protect-wps_jpc.xlsx, producdiv_datatemplate_ph_wwf_jpc.xlsx"
+    },
+    {
+     "file": "131_bluealliance_pemba.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘./data_originals/131_bluealliance_pemba/BA_FVC raw_TZN_for CC.xlsx’",
+     "missing_files": "ba_fvc raw_tzn_for cc.xlsx, sites.csv"
+    },
+    {
+     "file": "131_bluealliance_philippines.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘data_originals/131_bluealliance_philippines/BA_FVCraw.xlsx’",
+     "missing_files": "ba_fvcraw.xlsx, sites.csv"
+    },
+    {
+     "file": "132_robinson_WCS.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! './dataset_originals/132_robinson_WCS/fish_individuals.csv' does not exist in current working directory: '/sandbox/assembly_wrangling'.",
+     "missing_files": "fish_individuals.csv"
+    },
+    {
+     "file": "133_hadjhhammou_SERF.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'dataset_originals/133_hadjhammou_serf/SERF_FishSizeData_TL.csv' does not exist in current working directory: '/sandbox/assembly_wrangling'.",
+     "missing_files": "serf_fishsizedata_tl.csv"
+    },
+    {
+     "file": "134_richardson_lirs.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘dataset_originals/134_richardson_lirs/FishData_CherChow_LizardIsland_2015-2018.xlsx’",
+     "missing_files": null
+    },
+    {
+     "file": "135_emslie_aims.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": "fish_for_cher.rdata"
+    },
+    {
+     "file": "136_noaa_crcp_usvi.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error: ! 'data_originals/CRCP_Reef_Fish_Surveys_USVI_a7c0_4ddd_f99e.csv' does not exist in current working directory: '/sandbox/assembly_wrangling'.",
+     "missing_files": "crcp_reef_fish_surveys_usvi_a7c0_4ddd_f99e.csv"
+    },
+    {
+     "file": "72_AlvarezFililp_Caribbean.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘data_originals/072_alvarezfilip_caribbean/072_AlvarezFilip_Caribbean.xlsx’",
+     "missing_files": "072_alvarezfilip_caribbean.xlsx, sites coordinates_alvarez-filip et al 2011 ecosphere.xlsx"
+    },
+    {
+     "file": "BT436_hoey_karimunjawa.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'data_originals/BT436_hoey_karimunjawa/Karimunjawa_fish surveys.csv' does not exist in current working directory: '/sandbox/assembly_wrangling'.",
+     "missing_files": "karimunjawa_fish surveys.csv"
+    },
+    {
+     "file": "BT437_hoey_aceh.r",
+     "outcome": "not_parsed",
+     "reason": "syntax",
+     "message": null,
+     "missing_files": "aceh fish census_2010-19_data for cher_headerfix.xlsx, bt437_coords.csv"
+    },
+    {
+     "file": "BT45_moorea_lter.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'data_originals/BT45_moorea_lter/MCR_LTER_Annual_Fish_Survey_20230615.csv' does not exist in current working directory: '/sandbox/assembly_wrangling'.",
+     "missing_files": "mcr_lter_annual_fish_survey_20230615.csv"
+    },
+    {
+     "file": "BT640_opwall_utila.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘dataset_originals/BT640_opwall_utila/Honduras_SVS_MASTER_no_formulae.xlsx’",
+     "missing_files": "honduras_svs_master_no_formulae.xlsx, honduras_sitecodes.csv"
+    },
+    {
+     "file": "BT692_grahamwilson_seychelles.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'data_originals/BT692_grahamwilson_seychelles/Graham_Wilson Seychelles FISH data_BioTIME.csv' does not exist in current working directory: '/sandbox/assembly_wrangling'.",
+     "missing_files": "graham_wilson seychelles fish data_biotime.csv"
+    },
+    {
+     "file": "clean_data.r",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'macro_reef_fish_obs.csv' does not exist in current working directory: '/sandbox'.",
+     "missing_files": "macro_reef_fish_obs.csv, 060_patch.csv, af_hawaii_fromdbarneche_dates.xlsx"
+    },
+    {
+     "file": "compile.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'NA' does not exist in current working directory: '/sandbox'.",
+     "missing_files": null
+    },
+    {
+     "file": "01_gridding.r",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! './src/macro_reef_fish_cleanfixed.csv' does not exist in current working directory: '/sandbox'.",
+     "missing_files": "macro_reef_fish_cleanfixed.csv, macro_reef_fish_meta.csv, dt_species_clean.csv"
+    },
+    {
+     "file": "02_diversity.r",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error: object 'dt_rareass' not found",
+     "missing_files": null
+    },
+    {
+     "file": "03_prodtrait_compile.r",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error: ! 'src/dt_species.csv' does not exist in current working directory: '/sandbox'.",
+     "missing_files": "manual_traits_sandbox.csv, manual_missing_troph.csv, manual_traits_full.csv, missing_g.csv"
+    },
+    {
+     "file": "04_sst_compile.r",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! './src/macro_reef_fish_cleanfixed.csv' does not exist in current working directory: '/sandbox'.",
+     "missing_files": null
+    },
+    {
+     "file": "05_fishprod.r",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in eval(e, envir = env) : object 'dt_rareass' not found",
+     "missing_files": null
+    },
+    {
+     "file": "06_predictors.r",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: Cannot open \"../src/market_gravity/GravityFullPolygons.shp\"; The file doesn't seem to exist.",
+     "missing_files": null
+    },
+    {
+     "file": "07_temporal.r",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: Cannot open \"../src/market_gravity/GravityFullPolygons.shp\"; The file doesn't seem to exist.",
+     "missing_files": null
+    },
+    {
+     "file": "08_models.r",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: Cannot open \"../src/market_gravity/GravityFullPolygons.shp\"; The file doesn't seem to exist.",
+     "missing_files": null
+    },
+    {
+     "file": "09_nullmodel.r",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in eval(e, envir = env) : object 'vars_single' not found",
+     "missing_files": "dt_null.rdata"
+    },
+    {
+     "file": "10_sensitivity.r",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": "model_vars.rdata"
+    },
+    {
+     "file": "figure_supp.r",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'src/dt_single.csv' does not exist in current working directory: '/sandbox/analysis'.",
+     "missing_files": null
+    },
+    {
+     "file": "figures.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection to 'https://gist.githubusercontent.com/cherfychow/e9ae890fd16f4c86730748c067feee2b/raw/218784603602ef3f738dee9006b8e7ae1a70e9e0/cherulean.R'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 66
   }
  ]
 }

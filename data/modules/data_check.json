@@ -20,6 +20,7 @@
   "15819_v2",
   "15832_v1",
   "15836_v2",
+  "15839_v1",
   "15844_v1",
   "15845_v1",
   "15850_v1",
@@ -39409,6 +39410,1469 @@
      "column": "lat",
      "label": "Geographic coordinates",
      "detail": "Column name suggests geographic coordinates. Review before sharing."
+    }
+   ]
+  },
+  {
+   "id": "15839_v1",
+   "title": "Reef fish biodiversity guarantees productivity",
+   "url": "https://ecoevorxiv.org/repository/view/15839/",
+   "published": "2026-10-29T14:54:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We classified 99 files: 22 data, 67 code, 7 documentation, 3 materials.\n-  We found 17 tabular data files and extracted 336 columns from 17 of them.\n-  We grouped the files into 7 study groups (ex1, ex2, ex3, ex4, ex5, ex6, ex7), plus 4 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 336 columns; 135 columns have at least one potential issue (128 columns with numeric values stored as text; 103 columns whose name contains file-illegal characters or is excessively long; 4 columns that look like geographic coordinates; 1 column with inconsistent category casing; 1 column with no observed values (entirely empty)). 4 of 7 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "vars_single.csv",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "vars_single.csv",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "vars_time.csv",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "vars_time.csv",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Palau_benthicdata_Dryad.xlsx",
+     "column": "Group",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: green algae/Green algae; Hydrarians/hydrarians; Mollusc/mollusc"
+    },
+    {
+     "file": "benthic composition summary data.xlsx",
+     "column": "...2",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"year\""
+    },
+    {
+     "file": "benthic composition summary data.xlsx",
+     "column": "Acropora thicket",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"thicket\""
+    },
+    {
+     "file": "benthic composition summary data.xlsx",
+     "column": "Table coral (Acropora)",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"table\""
+    },
+    {
+     "file": "benthic composition summary data.xlsx",
+     "column": "Mounding 1 coral",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"mound1\""
+    },
+    {
+     "file": "benthic composition summary data.xlsx",
+     "column": "Mounding 2 coral",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"mound2\""
+    },
+    {
+     "file": "benthic composition summary data.xlsx",
+     "column": "Simple branching coral",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"simple\""
+    },
+    {
+     "file": "benthic composition summary data.xlsx",
+     "column": "Complex branching coral",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"complex\""
+    },
+    {
+     "file": "benthic composition summary data.xlsx",
+     "column": "Encrusting coral",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"encrust\""
+    },
+    {
+     "file": "benthic composition summary data.xlsx",
+     "column": "Solitary coral",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"solitary\""
+    },
+    {
+     "file": "benthic composition summary data.xlsx",
+     "column": "Columnar coral",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"columnar\""
+    },
+    {
+     "file": "benthic composition summary data.xlsx",
+     "column": "Montipora",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Montipora\""
+    },
+    {
+     "file": "benthic composition summary data.xlsx",
+     "column": "Stony coral TOTAL (minus Montipora inv)",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"total-Mont\""
+    },
+    {
+     "file": "benthic composition summary data.xlsx",
+     "column": "Soft corals",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"soft\""
+    },
+    {
+     "file": "benthic composition summary data.xlsx",
+     "column": "Encrusting fleshy algae",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"EFA\""
+    },
+    {
+     "file": "benthic composition summary data.xlsx",
+     "column": "Macroalgae",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"macroalg\""
+    },
+    {
+     "file": "benthic composition summary data.xlsx",
+     "column": "Turf",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"turf\""
+    },
+    {
+     "file": "benthic composition summary data.xlsx",
+     "column": "CCA w/ turf",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "benthic composition summary data.xlsx",
+     "column": "CCA",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"CCA\""
+    },
+    {
+     "file": "benthic composition summary data.xlsx",
+     "column": "Cyanobacteria",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"cyanobac\""
+    },
+    {
+     "file": "benthic composition summary data.xlsx",
+     "column": "Other sessile inverts",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"sessinvert\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "...3",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2052 values are missing."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"transect is 50m long each way; 5m wide in one direction and 1m wide returning\", \"transect width\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "...6",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Size (mm)\", \"size\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "7/3/12 AM   Transect Number:     1  / Crest off Ulithi Resort - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 2 values cannot be parsed: \"Number of individuals at given size\", \"UAR\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "7/3/12 AM   Transect Number:     1  / Crest off Ulithi Resort - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"); a length of 71 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "7/3/12  PM        Transect Number:     2  / Falalop Men's House - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 2 values cannot be parsed: \"Number of individuals at given size\", \"FMH\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "7/3/12  PM        Transect Number:     2  / Falalop Men's House - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"); a length of 73 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "7/4/12  AM  Transect Number:     3  / Gailab channel - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 2 values cannot be parsed: \"Number of individuals at given size\", \"Giil'ab Channel\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "7/4/12  AM  Transect Number:     3  / Gailab channel - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "7/4/12  PM  Transect Number:     4  / Gailab wall in front of station - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 2 values cannot be parsed: \"Number of individuals at given size\", \"Giil'ab Wall\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "7/4/12  PM  Transect Number:     4  / Gailab wall in front of station - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"); a length of 79 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "7/6/12  PM  Transect Number:     5  / Loosiap wall in front of station - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 2 values cannot be parsed: \"Number of individuals at given size\", \"W. L'oosiyep Wall\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "7/6/12  PM  Transect Number:     5  / Loosiap wall in front of station - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"); a length of 80 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "7/6/12  PM  Transect Number:     6  / Bullbull wall - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 2 values cannot be parsed: \"Number of individuals at given size\", \"Bulbul Wall\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "7/6/12  PM  Transect Number:     6  / Bullbull wall - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "7/7/12  PM  Transect Number:     7  / Mogmog - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 2 values cannot be parsed: \"Number of individuals at given size\", \"Mogmog\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "7/7/12  PM  Transect Number:     7  / Mogmog - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "7/7/12  PM  Transect Number:     8  / Asor - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 2 values cannot be parsed: \"Number of individuals at given size\", \"Asor\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "7/7/12  PM  Transect Number:     8  / Asor - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Pigelelel - Transect 1 - 7/6/13 - 1:00pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Pigelelel\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Pigelelel - Transect 1 - 7/6/13 - 1:00pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Pigelelel - Transect 2 - 7/6/13 - 1:45pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Pigelelel\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Pigelelel - Transect 2 - 7/6/13 - 1:45pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Lam - Transect 1 - 7/6/13 - 10:30am - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Lam\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Lam - Transect 1 - 7/6/13 - 10:30am - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Lam - Transect 2 - 7/6/13 - 11:15am - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Lam\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Lam - Transect 2 - 7/6/13 - 11:15am - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Song - Transect 1 - 7/6/2013 - 3:15pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Song\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Song - Transect 1 - 7/6/2013 - 3:15pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Song - Transect 2 - 7/6/2013 - 3:45pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Song\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Song - Transect 2 - 7/6/2013 - 3:45pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Potangeras - Transect 1 - 7/7/13 - 11:00am - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Potangeras\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Potangeras - Transect 1 - 7/7/13 - 11:00am - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Potangeras - Transect 2 - 7/7/13 - 2:45pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Potangeras\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Potangeras - Transect 2 - 7/7/13 - 2:45pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Mogmog - over Montipora - Transect 1 - 7/4/2013 - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Mogmog (cabbage)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Mogmog - over Montipora - Transect 1 - 7/4/2013 - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Mogmog - over Porites rus - Transect 2 - 7/4/2013 - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Mogmog (P. rus)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Mogmog - over Porites rus - Transect 2 - 7/4/2013 - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Mogmog - poisonous reef - Transect 1 - 7/4/2013 - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Mogmog\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Mogmog - poisonous reef - Transect 1 - 7/4/2013 - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Mogmog - poisonous reef - Transect 2 - 7/4/2013 - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Mogmog\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Mogmog - poisonous reef - Transect 2 - 7/4/2013 - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Sohloi - Transect 1 - 7/7/13 - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Sohloi\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Sohloi - Transect 1 - 7/7/13 - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Sohloi - Transect 2 - 7/7/13 - 1:00pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Sohloi\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Sohloi - Transect 2 - 7/7/13 - 1:00pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Asor - Transect 1 - 7/3/2013 - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Asor\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Asor - Transect 1 - 7/3/2013 - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Asor - Transect 2 - 7/3/2013 - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"Asor\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Asor - Transect 2 - 7/3/2013 - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Asor (Lamor) - Transect 1 - 7/5/2013 - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Asor (Lamor)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Asor (Lamor) - Transect 1 - 7/5/2013 - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Asor (Lamor) - Transect 2 - 7/5/2013 - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Asor (Lamor)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Asor (Lamor) - Transect 2 - 7/5/2013 - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop runway west (N of W end) - Transect 1 - 7/10/13 - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Falalop (runway W)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop runway west (N of W end) - Transect 1 - 7/10/13 - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 65 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop runway west (N of W end) - Transect 2 - 7/10/13 - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Falalop (runway W)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop runway west (N of W end) - Transect 2 - 7/10/13 - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 65 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop runway southwest (S of W end) - Transect 1 - 7/10/13 - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Falalop (runway SW)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop runway southwest (S of W end) - Transect 1 - 7/10/13 - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 70 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop runway southwest (S of W end) - Transect 2 - 7/10/13 - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Falalop (runway SW)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop runway southwest (S of W end) - Transect 2 - 7/10/13 - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 70 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop Men's House - Transect 1 - 7/10/13 - 2:30pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Falalop (FMH)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop Men's House - Transect 1 - 7/10/13 - 2:30pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop Men's House - Transect 2 - 7/10/13 - 3:30pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Falalop (FMH)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop Men's House - Transect 2 - 7/10/13 - 3:30pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 1 - 7/1/2013 - 1pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Falalop (UAR1)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 1 - 7/1/2013 - 1pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 1 - 7/3/2013 - 9:30am - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Falalop (UAR1)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 1 - 7/3/2013 - 9:30am - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"); a length of 66 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 1 - 7/5/2013 - 9:30am - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Falalop (UAR1)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 1 - 7/5/2013 - 9:30am - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"); a length of 66 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 2 - 7/5/2013 - 10:30am - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Falalop (UAR2)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 2 - 7/5/2013 - 10:30am - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"); a length of 67 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 1 - 7/9/2013 - 3:30pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Falalop (UAR1)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 1 - 7/9/2013 - 3:30pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"); a length of 66 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 2 - 7/9/2013 - 3:00pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Falalop (UAR2)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 2 - 7/9/2013 - 3:00pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"); a length of 66 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 2 - 7/11/2013 - 2:35pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Falalop (UAR2)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 2 - 7/11/2013 - 2:35pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"); a length of 67 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Federai - Transect 1 - 7/8/13 - 11:15am - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Federai\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Federai - Transect 1 - 7/8/13 - 11:15am - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Federai - Transect 2 - 7/8/13 - 12:00pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Federai\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Federai - Transect 2 - 7/8/13 - 12:00pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Giil'ab - Transect 1 - 7/2/2013- 11:30am - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Giil'ab Wall\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Giil'ab - Transect 1 - 7/2/2013- 11:30am - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Giil'ab - Transect 2 - 7/2/2013 - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Giil'ab Wall\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Giil'ab - Transect 2 - 7/2/2013 - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Giil'ab - Transect 3 - 7/2/2013 - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Giil'ab Wall\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Giil'ab - Transect 3 - 7/2/2013 - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Giil'ab - Transect 4 - 7/2/2013 - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Giil'ab Wall\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Giil'ab - Transect 4 - 7/2/2013 - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Loosiyep - Transect 1 - 7/11/13 - 10:30am - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Loosiyep Crest\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Loosiyep - Transect 1 - 7/11/13 - 10:30am - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Loosiyep - Transect 2 - 7/11/13 - 11:15am - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Loosiyep Crest\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Loosiyep - Transect 2 - 7/11/13 - 11:15am - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Bulbul- Transect 1 - 7/11/13 - 12:00pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Bulbul Crest\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Bulbul- Transect 1 - 7/11/13 - 12:00pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Bulbul- Transect 2 - 7/11/13 - 12:45pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Bulbul Crest\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Bulbul- Transect 2 - 7/11/13 - 12:45pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Yealil - Transect 1 - 7/8/13 - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Yealil\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Yealil - Transect 1 - 7/8/13 - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Yealil - Transect 2 - 7/8/13 - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Yealil\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Yealil - Transect 2 - 7/8/13 - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 3 - 7/8/2014 - 5:20pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Falalop (UAR3)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 3 - 7/8/2014 - 5:20pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"); a length of 66 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 3 - 7/8/2014 - 6:00pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Falalop (UAR3)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 3 - 7/8/2014 - 6:00pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"); a length of 66 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 1 - 7/2/2014 - 2:00pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Falalop (UAR1)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 1 - 7/2/2014 - 2:00pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"); a length of 66 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 1 - 7/8/2014 - 12:15pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Falalop (UAR1)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 1 - 7/8/2014 - 12:15pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"); a length of 67 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 1 - 7/8/2014 - 11:30am - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Falalop (UAR1)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 1 - 7/8/2014 - 11:30am - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"); a length of 67 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 2 - 7/8/2014 - 11:50am - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Falalop (UAR2)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 2 - 7/8/2014 - 11:50am - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"); a length of 67 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 2 - 7/8/2014 - 12:40pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Falalop (UAR2)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 2 - 7/8/2014 - 12:40pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"); a length of 67 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 2 - 7/8/2014 - 5:40pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Falalop (UAR2)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 2 - 7/8/2014 - 5:40pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"); a length of 66 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 35 ft. deep - 7/9/2014 - 7:30am - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Falalop (UARd1)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Ulithi Adventure Resort - Transect 35 ft. deep - 7/9/2014 - 7:30am - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"); a length of 76 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop Men's House - Transect 1 - 7/9/14 - 1:30pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Falalop (FMH)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop Men's House - Transect 1 - 7/9/14 - 1:30pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop Men's House - Transect 2 - 7/9/14 - 2:10pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Falalop (FMH)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop Men's House - Transect 2 - 7/9/14 - 2:10pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop Runway Southwest - Transect 1 - 7/10/14 - 5:20pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Falalop (RunSW)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop Runway Southwest - Transect 1 - 7/10/14 - 5:20pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"); a length of 66 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop Runway Southwest - Transect 2 - 7/10/14 - 5:45pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Falalop (RunSW)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop Runway Southwest - Transect 2 - 7/10/14 - 5:45pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"); a length of 66 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop Runway West - Transect 1 - 7/12/14 - 4:30pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Falalop (RunW)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop Runway West - Transect 1 - 7/12/14 - 4:30pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop Runway West - Transect 2 - 7/12/14 - 5:10pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Falalop (RunW)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop Runway West - Transect 2 - 7/12/14 - 5:10pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop Corner (between runway W and OIHS, at corner) - Transect 1 - 7/10/14 - 4:22pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"Falalop (FPS)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop Corner (between runway W and OIHS, at corner) - Transect 1 - 7/10/14 - 4:22pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"); a length of 95 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop Corner (between runway W and OIHS, at corner) - Transect 2 - 7/10/14 - 4:40pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Falalop (FPS)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Falalop Corner (between runway W and OIHS, at corner) - Transect 2 - 7/10/14 - 4:40pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"); a length of 95 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Outer Islands High School - Transect 1 - 7/5/14 - 1:50 pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"Falalop (OIHS)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Outer Islands High School - Transect 1 - 7/5/14 - 1:50 pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"); a length of 67 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Outer Islands High School - Transect 2 - 7/5/14 - 1:50 pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"Falalop (OIHS)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Outer Islands High School - Transect 2 - 7/5/14 - 1:50 pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"); a length of 67 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Asor Matalyoch - Transect 1 - 7/11/14 - 4:40pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Asor (Matalyoch)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Asor Matalyoch - Transect 1 - 7/11/14 - 4:40pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Asor Matalyoch - Transect 2 - 7/11/14 - 5:10pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Asor (Matalyoch)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Asor Matalyoch - Transect 2 - 7/11/14 - 5:10pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Asor landing - Transect 1 - 7/11/14 - 3:30pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Asor (landing)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Asor landing - Transect 1 - 7/11/14 - 3:30pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Asor landing - Transect 2 - 7/11/14 - 4:00pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Asor (landing)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Asor landing - Transect 2 - 7/11/14 - 4:00pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Sohloi - Transect 1 - 7/11/14 - 11:50am - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Sohloi\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Sohloi - Transect 1 - 7/11/14 - 11:50am - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Sohloi - Transect 2 - 7/11/14 - 12:15pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Sohloi\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Sohloi - Transect 2 - 7/11/14 - 12:15pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Mogmog - Transect 1 - 7/11/14 - 1:15pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Mogmog (landing)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Mogmog - Transect 1 - 7/11/14 - 1:15pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Mogmog - Transect 2 - 7/11/14 - 1:50pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Mogmog (landing)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Mogmog - Transect 2 - 7/11/14 - 1:50pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Yealil - Transect 1 - 7/7/14 - 10:00am - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Yealil (outside)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Yealil - Transect 1 - 7/7/14 - 10:00am - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Yealil - Transect 2 - 7/7/14 - 10:40am - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Yealil (outside)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Yealil - Transect 2 - 7/7/14 - 10:40am - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Yealil - Transect 3 - 7/7/14 - 35 feet depth - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Yealil - 35 feet deep\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Yealil - Transect 3 - 7/7/14 - 35 feet depth - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Yealil Inside - Transect 1 - 7/13/14 - 11:40am - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Yealil Inside\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Yealil Inside - Transect 1 - 7/13/14 - 11:40am - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Yealil Inside - Transect 2 - 7/13/14 - 12:20pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Yealil Inside\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Yealil Inside - Transect 2 - 7/13/14 - 12:20pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Federai Men's House - Transect 1 - 7/6/14 - 4:00pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Federai (landing)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Federai Men's House - Transect 1 - 7/6/14 - 4:00pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Federai Men's House - Transect 2 - 7/6/14 - 4:20pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Federai (landing)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Federai Men's House - Transect 2 - 7/6/14 - 4:20pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Mas Inside - Transect 1 - 7/13/14 - 2:22pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Mas Inside\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Mas Inside - Transect 1 - 7/13/14 - 2:22pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Mas Inside - Transect 2 - 7/13/14 - 2:22pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Mas Inside\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Mas Inside - Transect 2 - 7/13/14 - 2:22pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Mas Outside - Transect 1 - 7/13/14 - 4:00pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Mas Outside\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Mas Outside - Transect 1 - 7/13/14 - 4:00pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Mas Outside - Transect 2 - 7/13/14 - 4:30pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Mas Outside\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Mas Outside - Transect 2 - 7/13/14 - 4:30pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Bulbul - Transect 1 - 7/12/14 - 1:10pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Bulbul\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Bulbul - Transect 1 - 7/12/14 - 1:10pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Bulbul - Transect 2 - 7/12/14 - 1:50pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Bulbul\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Bulbul - Transect 2 - 7/12/14 - 1:50pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Loosiyep - Transect 1 - 7/12/14 -11:15am - Giacomo...98",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Loosiyep\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Loosiyep - Transect 1 - 7/12/14 -11:15am - Giacomo...98",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Loosiyep - Transect 1 - 7/12/14 -11:15am - Giacomo...99",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Loosiyep\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Loosiyep - Transect 1 - 7/12/14 -11:15am - Giacomo...99",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Giil'ab - Transect 1 - 7/12/14 -9:20am - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Giil'ab Wall\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Giil'ab - Transect 1 - 7/12/14 -9:20am - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Giil'ab - Transect 2 - 7/12/14 -9:50am - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Giil'ab Wall\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Giil'ab - Transect 2 - 7/12/14 -9:50am - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Pig - Transect 1 - 7/6/14 - 10:20am - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Pig (Inside)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Pig - Transect 1 - 7/6/14 - 10:20am - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Pig - Transect 2 - 7/6/14 - 11:00am - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Pig (Inside)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Pig - Transect 2 - 7/6/14 - 11:00am - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Pig - Transect 3 - 7/6/14 - 11:30am - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Pig (Inside)\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Pig - Transect 3 - 7/6/14 - 11:30am - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Yoch Warang - Transect 1 - 7/6/14 -12:30pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Yoch Warang\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Yoch Warang - Transect 1 - 7/6/14 -12:30pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Yoch Warang - Transect 2 - 7/6/14 -1:10pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Yoch Warang\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Yoch Warang - Transect 2 - 7/6/14 -1:10pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Fetabul - Transect 1 - 7/6/14 - 2:40pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Fetabul\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Fetabul - Transect 1 - 7/6/14 - 2:40pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Fetabul - Transect 2 - 7/6/14 - 3:05pm - Giacomo",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Fetabul\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "Fetabul - Transect 2 - 7/6/14 - 3:05pm - Giacomo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "...109",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"a\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "...110",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"b\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "...112",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"SUM\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "...113",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Size (mm)\", \"L\""
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": "L in centimeters",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Weight in grams\", \"W=a(L^b)\""
+    },
+    {
+     "file": "Data_extended_surveys_corrected_Oct2024.xlsx",
+     "column": null,
+     "label": "Explanations",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "Data_indicator_surveys_corrected_Oct2024.xlsx",
+     "column": null,
+     "label": "Explanations",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "benthic composition summary data.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "12 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "fish_transects_2012_13_14.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "11 columns are empty or have a blank header."
     }
    ]
   },
