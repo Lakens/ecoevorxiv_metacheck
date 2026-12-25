@@ -13,6 +13,7 @@
   "15596_v3",
   "15598_v2",
   "15599_v2",
+  "15606_v1",
   "15608_v1",
   "15612_v1",
   "15613_v1",
@@ -587,6 +588,21 @@
     {
      "sentence": "This value represents the smallest effect size that can be found to be statistically significant at a given alpha level for a given pedigree, and approximates the effect size for which the statistical power is 50%. Simulations were performed as above, this time with a simulated h 2 of 0. The sampling distribution of the ĥ2 from these datasets represents the null distribution.",
      "note": "Not found: the statistical test, the sample size, the alpha level, the effect size, the software."
+    }
+   ]
+  },
+  {
+   "id": "15606_v1",
+   "title": "The social environment shapes fitness through indirect genetic effects in spotted hyenas",
+   "url": "https://ecoevorxiv.org/repository/view/15606/",
+   "published": "2026-10-21T09:00:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "To evaluate the ability of the variance-partitioning model to recover direct additive genetic, indirect genetic, indirect environmental, maternal, temporal, clan and spatial variance components, we also conducted simulation-based power analyses. We generated 100 datasets using the observed pedigree, social association matrix, home-range overlap matrix, fixed effects and sample size, with parameters set from randomly drawn posterior samples of the fitted empirical models. Each simulated dataset was refitted with the corresponding model, and coverage was assessed from the proportion of simulati…",
+     "note": "Not found: the statistical test, the alpha level, the power, the effect size, the effect size metric, the software."
     }
    ]
   }

@@ -13,6 +13,7 @@
   "15596_v3",
   "15598_v2",
   "15599_v2",
+  "15606_v1",
   "15608_v1",
   "15612_v1",
   "15613_v1",
@@ -1491,6 +1492,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: github.com/bielasilva/comparative_fungi_pine_needle (could not be listed: invalid or inaccessible GitHub repository).",
+   "findings": []
+  },
+  {
+   "id": "15606_v1",
+   "title": "The social environment shapes fitness through indirect genetic effects in spotted hyenas",
+   "url": "https://ecoevorxiv.org/repository/view/15606/",
+   "published": "2026-10-21T09:00:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 8 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  1 code file was not checked; the report names it and says why.\n-  1 code file (weightedJac.R) had no comments.\n-  setwd() calls were found.\n-  Libraries/imports were loaded in multiple places in IGE_models_SRI.R.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   },
   {

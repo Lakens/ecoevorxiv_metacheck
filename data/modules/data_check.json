@@ -13,6 +13,7 @@
   "15596_v3",
   "15598_v2",
   "15599_v2",
+  "15606_v1",
   "15608_v1",
   "15612_v1",
   "15613_v1",
@@ -51836,6 +51837,23 @@
      "column": "unknown",
      "label": "Numeric as text",
      "detail": "Column is 94% numeric but 1 value cannot be parsed: \"2+\""
+    }
+   ]
+  },
+  {
+   "id": "15606_v1",
+   "title": "The social environment shapes fitness through indirect genetic effects in spotted hyenas",
+   "url": "https://ecoevorxiv.org/repository/view/15606/",
+   "published": "2026-10-21T09:00:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 25 files: 6 data, 13 code, 6 documentation.\n-  We found 6 tabular data files and extracted 5156 columns from 4 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata).\n-  2 files read as a table but are not a usable rectangular dataset (table1_R1.csv: 100% of columns are free text, not variables; table2_R1.csv: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: table1_R1.csv, table2_R1.csv. We ran automated data-quality checks on 5156 columns; 1 column has at least one potential issue (1 column whose name suggests personal information). We detected demographic column for Gender.",
+   "findings": [
+    {
+     "file": "lifehistory_clans_anon.csv",
+     "column": "birth_year",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: birthyear). Review before sharing."
     }
    ]
   },
