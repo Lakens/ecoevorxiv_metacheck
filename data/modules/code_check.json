@@ -8,6 +8,7 @@
   "15489_v2",
   "15554_v2",
   "15564_v1",
+  "15571_v1",
   "15598_v2",
   "15608_v1",
   "15612_v1",
@@ -1476,6 +1477,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 5 R, 95 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 16 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/j5s4h (could not be listed: private).\n-  28 code files (UnitTestTool.py, deme_0000000_spatial_energy.m, deme_0000001_spatial_energy.m, deme_spatial_resource_deme_ResB.m, deme_spatial_sleep.m, resource_ResA.m, resource_ResB.m, 2024-03-07.ipynb, 2024-03-13.ipynb, adaptive-evolution-rate.ipynb, coding-density-vs-duplications.ipynb, CreateAnalyzeConfig.py, RunGeneDuplicationAvidaAnalysisScript.py, generateMutationMasks.py, test_getMutationMasks.py, runExperiment.py, runInfoAnalysis.py, CodingSiteGeneratorHPCCCopy.py, CreateAnalyzeConfig.py, RunGeneDuplicationAvidaAnalysisScript.py, test_createDatAnalyzeCfg.py, test_getGenome.py, test_getLength.py, test_getTaskCodingSitesOverRun.py, test_getTasks.py, test_knockItOut.py, test_knockoutDatFile.py, testPrep.py) had no comments.\n-  setwd() calls were found.\n-  Libraries/imports were loaded in multiple places in testrunner.py, GeneDupeRExplorations.Rmd, ZE3GeneDupeLalejiniEtAlReplicationRMarkdown.Rmd, ZE3GeneDupeLogic25RMarkdown.Rmd, ZE3GeneDupeLalejiniEtAlReplicationRMarkdown.Rmd, DoubleKnockoutResults.Rmd.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  A list of Python packages was found (requirements.in, requirements.txt).",
+   "findings": []
+  },
+  {
+   "id": "15571_v1",
+   "title": "Functional gene content of fungi in a pine needle disease system largely reflects their phylogeny",
+   "url": "https://ecoevorxiv.org/repository/view/15571/",
+   "published": "2026-10-21T10:29:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: github.com/bielasilva/comparative_fungi_pine_needle (could not be listed: invalid or inaccessible GitHub repository).",
    "findings": []
   }
  ]
