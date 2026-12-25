@@ -9,6 +9,7 @@
   "15554_v2",
   "15564_v1",
   "15613_v1",
+  "15614_v2",
   "15625_v4",
   "15627_v5",
   "15641_v3",
@@ -50622,6 +50623,77 @@
    "light": "yellow",
    "summary": "-  We could not list every file of 1 repository, so the checks did not see all its files: OSF.IO/BFWMY (could not be listed: private).\n-  We classified 5 files: 1 data, 2 code, 2 documentation.\n-  We found 1 tabular data file and extracted 3 columns from 1 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 3 columns and found no issues.",
    "findings": []
+  },
+  {
+   "id": "15614_v2",
+   "title": "Human-mediated community assembly reshapes urban phytochemical diversity",
+   "url": "https://ecoevorxiv.org/repository/view/15614/",
+   "published": "2026-10-23T11:36:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 62 files: 30 data, 30 code, 2 documentation.\n-  We found 30 tabular data files and extracted 87778 columns from 28 of them.\n-  We grouped the files into 2 study groups (ex1, ex2), plus 2 collection-level files (README/ro-crate metadata).\n-  2 R workspace files (`.RData`/`.rda`/`.rds`) contain no reusable tabular data — only fitted models or saved session objects. Such files need R (and the exact packages used) to open and are not machine-readable. Share the underlying data as CSV (or a documented `.sav`/`.dta`) with a codebook so it can be reused without R: 02_processed.zip/02_processed/phyto_funct_dist.RData, KPerrelet/human_phytochemical_assembly-v.0.zip/KPerrelet-human_phytochemical_assembly-8088a78/02_processed.zip/02_processed/phyto_funct_dist.RData. We ran automated data-quality checks on 87778 columns; 10 columns have at least one potential issue (10 columns whose name contains file-illegal characters or is excessively long).",
+   "findings": [
+    {
+     "file": "01_raw.zip/01_raw/flora_mat.csv",
+     "column": "Malus domestica \"\"Idared\"\"",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"\"\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "01_raw.zip/01_raw/flora_mat.csv",
+     "column": "Rosa \"\"Little Mozart\"\"",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"\"\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "01_raw.zip/01_raw/flower_vocs.csv",
+     "column": "row m/z",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "02_processed.zip/02_processed/flower_mtb_df.csv",
+     "column": "Rosa \"\"Little Mozart\"\"",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"\"\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "02_processed.zip/02_processed/leaf_mtb_df.csv",
+     "column": "Malus domestica \"\"Idared\"\"",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"\"\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "KPerrelet/human_phytochemical_assembly-v.0.zip/KPerrelet-human_phytochemical_assembly-8088a78/01_raw.zip/01_raw/flora_mat.csv",
+     "column": "Malus domestica \"\"Idared\"\"",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"\"\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "KPerrelet/human_phytochemical_assembly-v.0.zip/KPerrelet-human_phytochemical_assembly-8088a78/01_raw.zip/01_raw/flora_mat.csv",
+     "column": "Rosa \"\"Little Mozart\"\"",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"\"\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "KPerrelet/human_phytochemical_assembly-v.0.zip/KPerrelet-human_phytochemical_assembly-8088a78/01_raw.zip/01_raw/flower_vocs.csv",
+     "column": "row m/z",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "KPerrelet/human_phytochemical_assembly-v.0.zip/KPerrelet-human_phytochemical_assembly-8088a78/02_processed.zip/02_processed/flower_mtb_df.csv",
+     "column": "Rosa \"\"Little Mozart\"\"",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"\"\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "KPerrelet/human_phytochemical_assembly-v.0.zip/KPerrelet-human_phytochemical_assembly-8088a78/02_processed.zip/02_processed/leaf_mtb_df.csv",
+     "column": "Malus domestica \"\"Idared\"\"",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"\"\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    }
+   ]
   },
   {
    "id": "15627_v5",
