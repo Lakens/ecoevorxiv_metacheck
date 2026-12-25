@@ -8,6 +8,7 @@
   "15489_v2",
   "15554_v2",
   "15564_v1",
+  "15608_v1",
   "15612_v1",
   "15613_v1",
   "15614_v2",
@@ -8629,6 +8630,282 @@
     }
    ],
    "scripts": 221
+  },
+  {
+   "id": "15608_v1",
+   "title": "Gene duplications potentiate adaptive evolution of complex traits",
+   "url": "https://ecoevorxiv.org/repository/view/15608/",
+   "published": "2026-10-21T15:56:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "ZE3GeneDupeLogic25RMarkdown.Rmd",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in data$Information.Concentration/names(data) : non-numeric argument to binary operator",
+     "missing_files": null
+    },
+    {
+     "file": "DoubleKnockoutResults.Rmd",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "2024-03-07.ipynb",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "urllib.error.URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (https://osf.io/s36qy/download)",
+     "missing_files": null
+    },
+    {
+     "file": "2024-03-13.ipynb",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "urllib.error.URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (https://osf.io/ftb8m/download)",
+     "missing_files": null
+    },
+    {
+     "file": "adaptive-evolution-rate-nodirect.ipynb",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'teeplot'",
+     "missing_files": null
+    },
+    {
+     "file": "adaptive-evolution-rate.ipynb",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'teeplot'",
+     "missing_files": null
+    },
+    {
+     "file": "coding-density-vs-duplications.ipynb",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'teeplot'",
+     "missing_files": null
+    },
+    {
+     "file": "fig-3-static.ipynb",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'teeplot'",
+     "missing_files": null
+    },
+    {
+     "file": "gain-mechanism.ipynb",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'teeplot'",
+     "missing_files": null
+    },
+    {
+     "file": "hard-task-gain.ipynb",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'teeplot'",
+     "missing_files": null
+    },
+    {
+     "file": "indel-effect-nulldist-long.ipynb",
+     "outcome": "not_parsed",
+     "reason": "syntax",
+     "message": null,
+     "missing_files": null
+    },
+    {
+     "file": "indel-effect-nulldist.ipynb",
+     "outcome": "not_parsed",
+     "reason": "syntax",
+     "message": null,
+     "missing_files": null
+    },
+    {
+     "file": "num-coding-sites.ipynb",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'teeplot'",
+     "missing_files": null
+    },
+    {
+     "file": "robustness-poisson.ipynb",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'teeplot'",
+     "missing_files": null
+    },
+    {
+     "file": "robustness.ipynb",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'teeplot'",
+     "missing_files": null
+    },
+    {
+     "file": "robustness2-poisson.ipynb",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'teeplot'",
+     "missing_files": null
+    },
+    {
+     "file": "robustness2.ipynb",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'teeplot'",
+     "missing_files": null
+    },
+    {
+     "file": "FinalDominantDataTidier.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/cameronhaynes/Documents/VSCodeGitProjects/AvidaGeneDupe/experiments/2022-2-4-PaperDuplicationWMod/testResults'",
+     "missing_files": null
+    },
+    {
+     "file": "LineageDataTidier.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/cameronhaynes/Documents/VSCodeGitProjects/AvidaGeneDupe/experiments/2022-2-4-PaperDuplicationWMod/testResults'",
+     "missing_files": null
+    },
+    {
+     "file": "LineageDataTidierHPCCCopy.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/scratch/zamanlh_root/zamanlh0/clhaynes'",
+     "missing_files": null
+    },
+    {
+     "file": "TaskCountDataTidier.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/cameronhaynes/Documents/VSCodeGitProjects/AvidaGeneDupe/experiments/2022-2-4-PaperDuplicationWMod/testResults'",
+     "missing_files": null
+    },
+    {
+     "file": "TaskNumberGetter.ipynb",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/cameronhaynes/Documents/VSCodeGitProjects/AvidaGeneDupe/experiments/2022-2-4-PaperDuplicationWMod/testResults'",
+     "missing_files": null
+    },
+    {
+     "file": "FinalDominantDataTidierHPCCCopyMod.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "NotADirectoryError: [Errno 20] Not a directory: './experimentName'",
+     "missing_files": null
+    },
+    {
+     "file": "FinalDominantInformationGathererDataTidier.py",
+     "outcome": "not_parsed",
+     "reason": "syntax",
+     "message": null,
+     "missing_files": null
+    },
+    {
+     "file": "chaynes2019/chaynes2019-AvidaGeneDupe-b2ffd00/experiments/2022-2-4-PaperDuplicationWMod/testResults/FinalDominantInformationGathererDataTidierHPCCCopy.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "NotADirectoryError: [Errno 20] Not a directory: '/sandbox/chaynes2019/chaynes2019-AvidaGeneDupe-b2ffd00/experiments/2022-2-4-PaperDuplicationWMod/testResults/experimentName'",
+     "missing_files": null
+    },
+    {
+     "file": "chaynes2019/chaynes2019-AvidaGeneDupe-b2ffd00/experiments/2022-3-29-PaperDuplication/AssociatedScripts/CodingSiteGeneratorHPCCCopy.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "CreateAnalyzeConfig.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "chaynes2019/chaynes2019-AvidaGeneDupe-b2ffd00/experiments/2022-3-29-PaperDuplication/AssociatedScripts/DoubleKnockoutGeneratorRunByRunHPCCCopy.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/chaynes2019/chaynes2019-AvidaGeneDupe-b2ffd00/experiments/2022-3-29-PaperDuplication/AssociatedScripts/data/detail_MostNumerous.dat'",
+     "missing_files": null
+    },
+    {
+     "file": "chaynes2019/chaynes2019-AvidaGeneDupe-b2ffd00/experiments/2022-3-29-PaperDuplication/AssociatedScripts/RunGeneDuplicationAvidaAnalysisScript.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "chaynes2019/chaynes2019-AvidaGeneDupe-b2ffd00/experiments/2022-5-21-LalejiniEtAlReplicationHighReplicateCount/SBatchGeneratorHighReplicateCount.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/cameronhaynes/Documents/ZE3/currentRandomSeed.txt'",
+     "missing_files": null
+    },
+    {
+     "file": "chaynes2019/chaynes2019-AvidaGeneDupe-b2ffd00/experiments/2022-5-21-LalejiniEtAlWLogic25HighReplicateCount/SBatchGeneratorHighReplicateCount.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/cameronhaynes/Documents/ZE3/currentRandomSeed.txt'",
+     "missing_files": null
+    },
+    {
+     "file": "chaynes2019/chaynes2019-AvidaGeneDupe-b2ffd00/experiments/2022-5-4-LalejiniEtAlWLinearReward/LocalSBatchGenerator.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/cameronhaynes/Documents/ZE3/currentRandomSeed.txt'",
+     "missing_files": null
+    },
+    {
+     "file": "chaynes2019/chaynes2019-AvidaGeneDupe-b2ffd00/experiments/2022-5-5-LalejiniEtAlWLogic25/AssociatedScripts/DoubleKnockoutGeneratorHPCCCopy.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "NotADirectoryError: [Errno 20] Not a directory: '/sandbox/chaynes2019/chaynes2019-AvidaGeneDupe-b2ffd00/avida/run_tests/data/informationAnalyzer.cfg'",
+     "missing_files": null
+    },
+    {
+     "file": "chaynes2019/chaynes2019-AvidaGeneDupe-b2ffd00/experiments/2022-5-5-LalejiniEtAlWLogic25/AssociatedScripts/DoubleKnockoutGeneratorRunByRunHPCCCopy.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/chaynes2019/chaynes2019-AvidaGeneDupe-b2ffd00/experiments/2022-5-5-LalejiniEtAlWLogic25/AssociatedScripts/data/detail_MostNumerous.dat'",
+     "missing_files": null
+    },
+    {
+     "file": "InfoAnalyzerGenerator.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/chaynes2019/chaynes2019-AvidaGeneDupe-b2ffd00/experiments/2022-5-5-LalejiniEtAlWLogic25/AssociatedScripts/data/detail_MostNumerous.dat'",
+     "missing_files": null
+    },
+    {
+     "file": "chaynes2019/chaynes2019-AvidaGeneDupe-b2ffd00/experiments/2022-5-5-LalejiniEtAlWLogic25/LocalSBatchGenerator.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/cameronhaynes/Documents/ZE3/currentRandomSeed.txt'",
+     "missing_files": null
+    },
+    {
+     "file": "chaynes2019/chaynes2019-AvidaGeneDupe-b2ffd00/experiments/2024-3-14-StarterGenomeWithNOP-X/AssociatedScripts/CodingSiteGeneratorHPCCCopy.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "chaynes2019/chaynes2019-AvidaGeneDupe-b2ffd00/experiments/2024-3-14-StarterGenomeWithNOP-X/AssociatedScripts/RunGeneDuplicationAvidaAnalysisScript.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    }
+   ],
+   "scripts": 86
   }
  ]
 }

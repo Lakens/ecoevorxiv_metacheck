@@ -8,6 +8,7 @@
   "15489_v2",
   "15554_v2",
   "15564_v1",
+  "15608_v1",
   "15612_v1",
   "15613_v1",
   "15614_v2",
@@ -1876,6 +1877,62 @@
     {
      "sentence": "This hypothesis was supported: the two suitability surfaces were strongly and significantly correlated (Pearson r = 0.792; Spearman W = 0.799; p < 0.05; r_obs = 0.721, null = -0.015 ± 0.235, p = 0.001).",
      "mark": "p < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "15608_v1",
+   "title": "Gene duplications potentiate adaptive evolution of complex traits",
+   "url": "https://ecoevorxiv.org/repository/view/15608/",
+   "published": "2026-10-21T15:56:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 9 imprecise *p* values out of 24 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "In evolutionary trials, slip-duplicate replicates allowing duplications did evolve more adaptive traits than under baseline conditions (median 9 vs. 7 traits; two-tailed Mann-Whitney U test, W = 562.5, Bonferroni-adjusted p << 0.0001; Figure 2a).",
+     "mark": "p << 0.0001",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "By contrast, the larger genome control failed to match duplication in promoting complex 4-and 5-NAND traits (Fisher's exact tests; 36/60 vs. 24/60, p < 0.05 [4 components]; 10/30 vs. 2/30, p < 0.03 [5 components]; Figure 3).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "By contrast, the larger genome control failed to match duplication in promoting complex 4-and 5-NAND traits (Fisher's exact tests; 36/60 vs. 24/60, p < 0.05 [4 components]; 10/30 vs. 2/30, p < 0.03 [5 components]; Figure 3).",
+     "mark": "p < 0.03",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "However, slip-scramble still underperformed full-fledged slip-duplicate, tested via 100 additional trials to avoid multiple comparison (two-tailed Mann-Whitney U test, W = 4305; Bonferroni-adjusted p < 0.02).",
+     "mark": "p < 0.02",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Despite short-term robustness gains, however, gene duplication accrued many more critical coding sites over the long term -3.5× as many as baseline conditions by generation 600 (Mann-Whitney U test, U = 854, p << 0.0001; Figure 5a).",
+     "mark": "p << 0.0001",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Despite comparable active coding sites, however, gene duplication accumulated 2.1× more vestigial coding sites (i.e., previously, but no longer, coding) compared to the long-genome control (Mann-Whitney U test, U = 630, p < 0.01; Figure 5b).",
+     "mark": "p < 0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Two-tailed Kruskal-Wallis tests indicate significant between-treatment variation in both genome size (H = 130, p << 0.001) and number of task coding sites (H = 135, p << 0.001).",
+     "mark": "p << 0.001",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Two-tailed Kruskal-Wallis tests indicate significant between-treatment variation in both genome size (H = 130, p << 0.001) and number of task coding sites (H = 135, p << 0.001).",
+     "mark": "p << 0.001",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Similarly, the number of coding sites for metabolic tasks is significantly smaller under the Slip-NOP treatment compared to Slip-scramble (54 ± SD 10 vs. 88 ± SD 24 sites, U = 811, p < 0.001) and Slip-duplication treatments (54 ± SD 10 vs. 107 ± SD 23 sites, U = 894, p < 0.001); the number of task coding sites is also significantly smaller under the Slip-scramble treatment compared to Slip-duplication (U = 654, p < 0.01).",
+     "mark": "p < 0.01",
      "note": "imprecise"
     }
    ]
