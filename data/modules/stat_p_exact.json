@@ -4,6 +4,7 @@
  "looked_at": [
   "15075_v1",
   "15166_v1",
+  "15242_v1",
   "15354_v5",
   "15437_v2",
   "15438_v1",
@@ -2286,6 +2287,77 @@
    "findings": [
     {
      "sentence": "Specifically, Chthamalus dalli barnacle beds facilitated lower richness communities compared to most other biogenic habitats (emmeans; P < 0.05; see also Figs. S2 and S3).",
+     "mark": "P < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "15242_v1",
+   "title": "The role of environmental gradients in the ontogenetic shift of wood traits from seedlings to adults in two temperate tree species",
+   "url": "https://ecoevorxiv.org/repository/view/15242/",
+   "published": "2026-10-13T10:33:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 12 imprecise *p* values out of 52 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "In sugar maple, four out of six traits, lumen fraction (F), vessel number (VN), vessel diameter (Dh), and vessel reinforcement index ((t/b) 2 ), differed significantly among developmental stages (one-way ANOVA, P ≤ 0.03; Table 2; Figure 3), whereas fiber cell wall thickness (FWT) and theoretical maximum conductivity (Ks) did not differ (one-way ANOVA, P > 0.05).",
+     "mark": "P ≤ 0.03",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "In sugar maple, four out of six traits, lumen fraction (F), vessel number (VN), vessel diameter (Dh), and vessel reinforcement index ((t/b) 2 ), differed significantly among developmental stages (one-way ANOVA, P ≤ 0.03; Table 2; Figure 3), whereas fiber cell wall thickness (FWT) and theoretical maximum conductivity (Ks) did not differ (one-way ANOVA, P > 0.05).",
+     "mark": "P > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "In Dh, seedlings and saplings did not differ, but adult vessels were 19% smaller than both (Tukey HSD, P ≤ 0.02).",
+     "mark": "P ≤ 0.02",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "In yellow birch, all six wood traits differed among developmental stages (one-way ANOVA, P < 0.05; Table 2; Figure 3).",
+     "mark": "P < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Specifically, FWT decreased by 10% across ontogeny, while F and VN increased by 40% and 58%, respectively (Tukey HSD, P ≤ 0.03).",
+     "mark": "P ≤ 0.03",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "In sugar maple, the irradiance experienced by each developmental stages differed significantly from one another, increasing from 6% in seedlings to 8% in saplings to 39% in adults (Tukey HSD, P ≤ 0.03).",
+     "mark": "P ≤ 0.03",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "In yellow birch, seedlings and saplings experienced similar irradiance (6 and 10%, respectively, P > 0.05) and both stages experienced significantly lower irradiance than adults (37%; Tukey HSD, P < 0.001).",
+     "mark": "P > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Even for traits where the model explained significant total variance (e.g., VN and F in sugar maple), the unique effect of irradiance was negligible, with R² < 0.04 in all traits (Table 4; P > 0.05).",
+     "mark": "P > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Even within developmental stages, where the correlation between irradiance and height was weak (|R² | ≤ 0.3), irradiance did not explain variation in wood traits in either species (R² < 0.05, P > 0.05), indicating that even though irradiance increases across ontogeny, it does not drive shifts in wood trait variation.",
+     "mark": "P > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "To test if water availability affected trait variation, we regressed each trait as a function of ΨPD and none of the relationships were significant (P > 0.05).",
+     "mark": "P > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure 3. Mean wood trait trajectories of sugar maple (Acer saccharum) and yellow birch (Betula alleghaniensis) across seedling, sapling, and adult developmental stages. Values represent z-scored trait means (n = 13 -20) and each line represents one trait. Pairwise significance among developmental stages is indicated with Tukey letters (a, b, c; P < 0.05). Nonsignificant differences are represented by grey and dashed lines. VN = vessel number (vessel # ⋅ mm -2 ), F = lumen fraction (%), (t/b)2 = vessel reinforcement index, FWT = fiber cell wall thickness (µm), Ks = theoretical maximum xylem-specific conductivity (m 2 ⋅ s -1 ⋅ MPa -1 ), Dh = hydraulically weighted vessel diameter (µm).",
+     "mark": "P < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure 8. Redundancy analyses (RDA) of wood traits as a function of log10-transformed irradiance (%) and, log10-transformed height (m), and predawn leaf water potential (YPD; MPa) for sugar maple (Acer saccharum) and yellow birch (Betula alleghaniensis). Arrows represent loadings for wood traits (black), of log10-transformed irradiance (blue), and log10transformed height (blue). YPD explained no variation and is not shown. Arrow length reflects the strength of each variable's contribution of axes of variation (RDA1 and RDA2) and arrow direction shows the relationships among traits and predictor variables. The percentage of variance explained by RDA1 and RDA2 is shown in parentheses. In both species, only RDA1 is significant (P < 0.05).",
      "mark": "P < 0.05",
      "note": "imprecise"
     }
