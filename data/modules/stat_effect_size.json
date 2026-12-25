@@ -7,6 +7,7 @@
   "15242_v1",
   "15354_v5",
   "15381_v3",
+  "15415_v1",
   "15437_v2",
   "15438_v1",
   "15439_v1",
@@ -897,6 +898,22 @@
      "sentence": "Figure 3: Effects of ITNs compared with UTNs. Shown are: the average infection prevalence I h /N h for t ∈ [0, 5000] with outcomes saved and averaged over increments ∆t = 0.1 (first row); representative time series for the ITN (second row); and UTN scenarios (third row). For much of the c-parameter space, UTNs outperforms ITNs in reducing I h /N h . θ = 0.08 and all other parameters are fixed at their default values (see Section S1 of the SI).",
      "mark": "t = 0.1",
      "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "15415_v1",
+   "title": "Where are the hake going? How age, environmental signals, and shelf habitat shape Pacific Hake (Merluccius productus) summer distribution",
+   "url": "https://ecoevorxiv.org/repository/view/15415/",
+   "published": "2026-10-13T10:30:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "All effect sizes were reported, but some appear inconsistent with the test statistic. This can be because the effect size is not clearly labeled (e.g., d, instead of d_rm), because the effect sizes is not reported with enough precisions (e.g., 0.3 instead of 0.32), or because the effect size is incorrectly reported.",
+   "findings": [
+    {
+     "sentence": "A linear model of the deviance residuals by year was significant at the p<0.1 level, but not at the p<0.05 level (R² = 0.17, F(1,14) = 3.992, p = 0.066, Fig. 8c).",
+     "mark": "F(1,14) = 3.992",
+     "note": "The effect size R² = 0.17 does not fit the test. No match under R-squared of the whole model from F and dfs. Tolerance = 0.01. A no-match can occur when the R-squared belongs to another model, or when fewer than 2 decimal places are reported."
     }
    ]
   }

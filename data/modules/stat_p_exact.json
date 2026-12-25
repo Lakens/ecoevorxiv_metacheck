@@ -7,6 +7,7 @@
   "15242_v1",
   "15354_v5",
   "15381_v3",
+  "15415_v1",
   "15437_v2",
   "15438_v1",
   "15439_v1",
@@ -2360,6 +2361,47 @@
     {
      "sentence": "Figure 8. Redundancy analyses (RDA) of wood traits as a function of log10-transformed irradiance (%) and, log10-transformed height (m), and predawn leaf water potential (YPD; MPa) for sugar maple (Acer saccharum) and yellow birch (Betula alleghaniensis). Arrows represent loadings for wood traits (black), of log10-transformed irradiance (blue), and log10transformed height (blue). YPD explained no variation and is not shown. Arrow length reflects the strength of each variable's contribution of axes of variation (RDA1 and RDA2) and arrow direction shows the relationships among traits and predictor variables. The percentage of variance explained by RDA1 and RDA2 is shown in parentheses. In both species, only RDA1 is significant (P < 0.05).",
      "mark": "P < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "15415_v1",
+   "title": "Where are the hake going? How age, environmental signals, and shelf habitat shape Pacific Hake (Merluccius productus) summer distribution",
+   "url": "https://ecoevorxiv.org/repository/view/15415/",
+   "published": "2026-10-13T10:30:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 6 imprecise *p* values out of 10 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "A forward model selection process was used, testing each parameter in the model individually, and only including the parameter in more complicated models if it was a statistically significant predictor at the p<.05 level.",
+     "mark": "p<.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The locations of trawls with age-1 hake (n = 209) in positive and negative PDO years was also bimodal, with different mean latitudes (tstat = -2.9, p<.01, df = 262) and different emphasis on the two modes; the larger age-1 mode occurred in negative, cooler PDO years and was further south, while in positive, warmer PDO years, the larger age-1 mode was further north (Fig. 3b).",
+     "mark": "p<.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "A linear model of the deviance residuals by year was significant at the p<0.1 level, but not at the p<0.05 level (R² = 0.17, F(1,14) = 3.992, p = 0.066, Fig. 8c).",
+     "mark": "p<0.1",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "A linear model of the deviance residuals by year was significant at the p<0.1 level, but not at the p<0.05 level (R² = 0.17, F(1,14) = 3.992, p = 0.066, Fig. 8c).",
+     "mark": "p<0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The total area occupied by hake in the survey (Fig. 9) showed a decrease over time (Mann-Kendall's tau test with Sen's slope, slope = -554.5, p<0.01).",
+     "mark": "p<0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The GAM model of the percent of hake in Canada, including an interaction between the PDO and mean age term, was tested, but the interaction was not significant (p<0.48).",
+     "mark": "p<0.48",
      "note": "imprecise"
     }
    ]
