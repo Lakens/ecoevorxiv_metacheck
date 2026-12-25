@@ -9,6 +9,7 @@
   "15554_v2",
   "15564_v1",
   "15644_v4",
+  "15646_v1",
   "15672_v1",
   "15678_v1",
   "15684_v1",
@@ -1357,6 +1358,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 9 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  install.packages() calls were found.\n-  All libraries/imports were loaded in one block.\n-  A pinned R/package environment was found (renv.lock, sessionInfo).",
+   "findings": []
+  },
+  {
+   "id": "15646_v1",
+   "title": "SORTEE five years on: taking stock of the Society for Open, Reliable, and Transparent Ecology and Evolutionary biology",
+   "url": "https://ecoevorxiv.org/repository/view/15646/",
+   "published": "2026-10-23T11:57:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 1 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code file.\n-  We could not list every file of 1 repository, so the checks did not see all its files: OSF.IO/BFWMY (could not be listed: private).\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   }
  ]
