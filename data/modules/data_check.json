@@ -5,6 +5,7 @@
   "15075_v1",
   "15166_v1",
   "15354_v5",
+  "15437_v2",
   "15438_v1",
   "15439_v1",
   "15440_v1",
@@ -52357,6 +52358,47 @@
      "column": null,
      "label": "MEAN_GROUPS",
      "detail": "2 fully empty rows inside the data range."
+    }
+   ]
+  },
+  {
+   "id": "15437_v2",
+   "title": "Occurrence records recover moth flight timing but compress interannual phenological variation",
+   "url": "https://ecoevorxiv.org/repository/view/15437/",
+   "published": "2026-10-13T10:59:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not list every file of 1 repository, so the checks did not see all its files: https://repository.rothamsted.ac.uk/id/eprint/32078 (could not be listed: unfound).\n-  We classified 118 files: 63 data, 22 code, 12 documentation, 21 output.\n-  We found 63 tabular data files and extracted 621 columns from 61 of them.\n-  We grouped the files into 1 study group (ex1), plus 5 collection-level files (README/ro-crate metadata).\n-  2 files read as a table but are not a usable rectangular dataset (package_versions.csv: 100% of columns are free text, not variables; ris_species_synonyms.csv: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: package_versions.csv, ris_species_synonyms.csv. We ran automated data-quality checks on 621 columns; 5 columns have at least one potential issue (4 columns that look like geographic coordinates; 1 column whose name suggests personal information).",
+   "findings": [
+    {
+     "file": "ris_trap_points.csv",
+     "column": "latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ris_trap_points.csv",
+     "column": "longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "gbif_points.csv",
+     "column": "longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "gbif_points.csv",
+     "column": "latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "gbif_zip_species_counts_0085903.csv",
+     "column": "zip",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: zip). Review before sharing."
     }
    ]
   }
