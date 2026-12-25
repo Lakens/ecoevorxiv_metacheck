@@ -5,6 +5,7 @@
   "15075_v1",
   "15448_v1",
   "15450_v1",
+  "15477_v1",
   "15489_v2",
   "15541_v1",
   "15544_v1",
@@ -9454,6 +9455,37 @@
     }
    ],
    "scripts": 3
+  },
+  {
+   "id": "15477_v1",
+   "title": "Stridulation rate as a thermometer in Tettigonia viridissima: a season-long automated record and a test against archive recordings",
+   "url": "https://ecoevorxiv.org/repository/view/15477/",
+   "published": "2026-10-15T11:16:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "build_submission.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "reportlab.pdfbase.ttfonts.TTFError: Can't open file \"/usr/share/fonts/truetype/dejavu/DejaVuSans-Oblique.ttf\"",
+     "missing_files": null
+    },
+    {
+     "file": "xenocanto_test.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "xenocanto_test.py: error: the following arguments are required: step",
+     "missing_files": null
+    },
+    {
+     "file": "chirp_structure.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "chirp_structure.py: error: the following arguments are required: clips",
+     "missing_files": null
+    }
+   ],
+   "scripts": 10
   }
  ]
 }
