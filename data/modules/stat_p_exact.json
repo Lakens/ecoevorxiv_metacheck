@@ -372,9 +372,31 @@
   "16948_v2",
   "16953_v1",
   "16962_v1",
+  "16989_v1",
   "16994_v1"
  ],
  "papers": [
+  {
+   "id": "16989_v1",
+   "title": "Adaptive temporal matching of mate search effort to reproductive pulses in termites",
+   "url": "https://ecoevorxiv.org/repository/view/16989/",
+   "published": "2026-12-25T21:23:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 imprecise *p* values out of 23 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "There was a significant difference in searching activities among hours after light-on (or clock time for DD) across all light conditions (GLMM, LD: χ²5 = 202, P < 0.001; shifted: χ²5 = 82, P < 0.001; DD: χ²5 = 12.3, P = 0.031; Fig. 4B), without a significant effect of sex (P > 0.24 for all).",
+     "mark": "P > 0.24",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure 4. Relationship between changes in light conditions and termite searching activity. (A) Overview of changes in search activity. After the light-dark cycle was shifted by 4 hours, termites rapidly adjusted their exploratory activity to the new light-dark cycle (*: P < 0.05). (B) Mean search activity at each time point during each experimental period. Points and error bars show mean ± SE across individual mean searching rates, pooled across sexes. Within each condition, groups labeled without sharing letters differ significantly (GLMM; Tukey-adjusted P < 0.05).",
+     "mark": "P < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
   {
    "id": "16936_v1",
    "title": "Flammability testing of species from endangered ecological communities identifies both conservation and fire mitigation benefits",
