@@ -14,6 +14,7 @@
   "15511_v1",
   "15516_v1",
   "15519_v1",
+  "15520_v1",
   "15521_v1",
   "15522_v1",
   "15526_v1",
@@ -9498,6 +9499,436 @@
     }
    ],
    "scripts": 10
+  },
+  {
+   "id": "15520_v1",
+   "title": "Bird community change only partially matches landscape habitat change across five decades in North America",
+   "url": "https://ecoevorxiv.org/repository/view/15520/",
+   "published": "2026-10-15T09:31:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "00_BBS Initial Cleaning_updated.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "01_Creating spatial BBS routes.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: Cannot open \"~/share/groups/mas/01_projects/iUpdate/Beta Diversity with Pao_paper//00_Data/Raw/USACANAB.shp\"; The file doesn't seem to exist.",
+     "missing_files": null
+    },
+    {
+     "file": "02_BBS Final Cleaning.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "03_Determining Sample Size.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "04_BBS Conversion to site x species matrix.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "00_Generating_polygons_cookies.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: [vect] file does not exist: Site x Species Matrices_20250505_by4/BBS_Rtes_Point.shp",
+     "missing_files": "cookies_routes_assembled_20252305.rdata"
+    },
+    {
+     "file": "1_1 Estimating EH - pairs-4routes.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "cookies_routes_assembled_20252305.rdata"
+    },
+    {
+     "file": "1_2 Estimating alpha beta gamma - pairs.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: Cannot open \"Site x Species Matrices_20250505_by4/BBS_Rtes_Point.shp\"; The file doesn't seem to exist.",
+     "missing_files": "bbs_rtes_point.shp, cookies_routes_assembled_20252305.rdata"
+    },
+    {
+     "file": "1_3 Estimating alpha beta gamma - 4routes.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: Cannot open \"Site x Species Matrices_20250505_by4/BBS_Rtes_Point.shp\"; The file doesn't seem to exist.",
+     "missing_files": "bbs_rtes_point.shp, cookies_routes_assembled_20252305.rdata"
+    },
+    {
+     "file": "00_Projecting_Conusb.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: [rast] cannot open this file as a SpatRaster: ~/share/groups/mas_data/00_data/original/CONUS backcasting/CONUS_Backcasting_y1992.tif (GDAL) ~/share/groups/mas_data/00_data/original/CONUS backcasting/CONUS_Backcasting_y1992.tif: No such file or directory",
+     "missing_files": null
+    },
+    {
+     "file": "01_Resample_NLCD_250m.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: [rast] cannot open this file as a SpatRaster: ~/share/groups/mas/01_projects/iUpdate/Beta Diversity with Pao_paper/00_Data/processed/Land_cover/CONUS_Backcasting_proj_y1992.tif (GDAL) ~/share/groups/mas/01_projects/iUpdate/Beta Diversity with Pao_paper/00_Data/processed/Land_cover/CONUS_Back…",
+     "missing_files": null
+    },
+    {
+     "file": "03_Crossvalidation of NLCD and Conusb.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: Cannot open \"/sandbox/cookies_routes_assembled_20252305.shp\"; The source could be corrupt or not supported. See `st_drivers()` for a list of supported formats.",
+     "missing_files": null
+    },
+    {
+     "file": "04_Evaluation of Crossvalidation.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: Cannot open \"cookies_routes_assembled_20252305.shp\"; The file doesn't seem to exist.",
+     "missing_files": null
+    },
+    {
+     "file": "04_Visualization of Crossvalidation.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "05_Reclassify_based_on_accuracy.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: [rast] cannot open this file as a SpatRaster: ~/share/groups/mas_data/00_data/processed/NLCD_USA_250m/Reclassified to match CONUS_back/NA (GDAL) ~/share/groups/mas_data/00_data/processed/NLCD_USA_250m/Reclassified to match CONUS_back/NA: No such file or directory",
+     "missing_files": null
+    },
+    {
+     "file": "06_RE-Crossvalidation of NLCD and Conusb.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: Cannot open \"cookies_routes_assembled_20252305.shp\"; The file doesn't seem to exist.",
+     "missing_files": null
+    },
+    {
+     "file": "07_RE-Evaluation of Crossvalidation.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: Cannot open \"cookies_routes_assembled_20252305.shp\"; The file doesn't seem to exist.",
+     "missing_files": null
+    },
+    {
+     "file": "08_RE-Visualization of Crossvalidation.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "09_Relating_NLCD_and_CONUS_to_BBS_routes.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: Cannot open \"BBS_Rtes_Linestring.shp\"; The file doesn't seem to exist.",
+     "missing_files": null
+    },
+    {
+     "file": "10_Aggregating land cover_area_for BBS routes.R",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error in file(file, \"rt\") : invalid 'description' argument",
+     "missing_files": null
+    },
+    {
+     "file": "10_Aggregating land cover_proportions_ for BBS routes.R",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error in file(file, \"rt\") : invalid 'description' argument",
+     "missing_files": null
+    },
+    {
+     "file": "01_Main modelling_4routes.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "02_Model Diagnostics_4routes.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "03_Main_modelling_4routes_without_outliers.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "01_Main modelling_pairs.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "02_Model Diagnostics.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "03_Main_modelling_pairs_without_outliers.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "04_Extracting Trend means and CIs_main model.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "05_Converting Trend mean and CI to percent change.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "00_Defining species and abundances.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "01_Wrangling abundances and habitat associations.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "02_Preparing data for modeling.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "03_Habitat association model.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "04_Habitat association model_wo house sparrow.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Figure 2a_S16a.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Figure 2b_S16c.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Figure 2d.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Figure 3 Post pred hab associations.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Figure 4_Metacommunity and Hab Assoc Plot.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(ggmagnify) : there is no package called ‘ggmagnify’",
+     "missing_files": null
+    },
+    {
+     "file": "Figure 5 - Land cover change by metacommunity.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(ggmagnify) : there is no package called ‘ggmagnify’",
+     "missing_files": null
+    },
+    {
+     "file": "Figure 6 - Distance shifted.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(ggmagnify) : there is no package called ‘ggmagnify’",
+     "missing_files": null
+    },
+    {
+     "file": "Figure S1 - Map of routes and cookies.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: Cannot open \"~/share/groups/mas/01_projects/iUpdate/Beta Diversity with Pao_paper//00_Data/Processed/BBS/Sample_1973to2021_by4/BBS_Rtes_Linestring.shp\"; The file doesn't seem to exist.",
+     "missing_files": null
+    },
+    {
+     "file": "Figure S10_Trend posterior means and CIs.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Figure S11 - Pareto K_pairs.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Figure S11-14 - Slopes v Polygon extent.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Figure S12b_pairs_wo_outliers.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Figure S12d_pairs_wo_outliers.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Figure S12f_pairs_wo_outliers.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Figure S13_dist_pairs_wo_outliers.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Figure S14a_four_routes.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Figure S14b_four_routes_wo_outliers.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Figure S14c_four_routes.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Figure S14d_four_routes_wo_outliers.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Figure S14f_four_routes_wo_outliers.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Figure S15 - Pareto K_4routes.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Figure S16_dist_4routes.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Figure S16_dist_4routes_wo_outliers.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Figure S17_Rel Ab Changes for 6 hab assoc species.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Figure S18 Post pred hab associations house sparrow.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Figure S19 - Rel Ab Change vs Hab Assoc by species.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": null
+    }
+   ],
+   "scripts": 65
   },
   {
    "id": "15354_v5",
