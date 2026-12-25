@@ -3,6 +3,7 @@
  "module": "reproducibility_check",
  "looked_at": [
   "15075_v1",
+  "15166_v1",
   "15354_v5",
   "15448_v1",
   "15450_v1",
@@ -9954,6 +9955,86 @@
     }
    ],
    "scripts": 5
+  },
+  {
+   "id": "15166_v1",
+   "title": "Changepoint detection methods as a practical tool for assessment of ecological restoration",
+   "url": "https://ecoevorxiv.org/repository/view/15166/",
+   "published": "2026-10-14T07:28:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "Rewild_distribution_change_AMOC.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in FUN(X[[i]], ...) : object 'y.ctr' not found",
+     "missing_files": null
+    },
+    {
+     "file": "Rewild_distribution_change_BOCPD.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "Rewild_distribution_change_Forecast.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "Rewild_trend_change_AMOC.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "Rewild_trend_change_AMOC_AR1.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in rand.gen(n.start, ...) : invalid arguments",
+     "missing_files": null
+    },
+    {
+     "file": "Rewild_trend_change_BOCPD.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "Rewild_trend_change_Forecast.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "Simulation_figures_and_tables.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "README.Rmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in find.package(package, lib.loc) : there is no package called ‘changepoint.forecast’",
+     "missing_files": null
+    },
+    {
+     "file": "critValTable.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in simCritVal(samples = samples, alpha = alpha[j], detector = \"CUSUM\", : could not find function \"simCritVal\"",
+     "missing_files": null
+    }
+   ],
+   "scripts": 12
   }
  ]
 }
