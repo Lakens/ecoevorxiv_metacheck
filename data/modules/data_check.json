@@ -15,6 +15,7 @@
   "15612_v1",
   "15613_v1",
   "15614_v2",
+  "15618_v2",
   "15619_v3",
   "15625_v4",
   "15627_v5",
@@ -51800,6 +51801,41 @@
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: github.com/bielasilva/comparative_fungi_pine_needle (could not be listed: invalid or inaccessible GitHub repository).",
    "findings": []
+  },
+  {
+   "id": "15618_v2",
+   "title": "Fair-weather friends: Group size boosts reproduction in wet, cool years in a cooperative breeder",
+   "url": "https://ecoevorxiv.org/repository/view/15618/",
+   "published": "2026-10-21T09:55:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 3 files: 2 data, 1 documentation.\n-  We found 2 tabular data files and extracted 48 columns from 2 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 48 columns; 4 columns have at least one potential issue (3 columns with no observed values (entirely empty); 1 column with numeric values stored as text). We detected demographic column for Gender.",
+   "findings": [
+    {
+     "file": "Apostlebird excluded groups.csv",
+     "column": "sex.ratio",
+     "label": "Empty column",
+     "detail": "Column is empty: all 59 values are missing."
+    },
+    {
+     "file": "Apostlebird excluded groups.csv",
+     "column": "females",
+     "label": "Empty column",
+     "detail": "Column is empty: all 59 values are missing."
+    },
+    {
+     "file": "Apostlebird excluded groups.csv",
+     "column": "males",
+     "label": "Empty column",
+     "detail": "Column is empty: all 59 values are missing."
+    },
+    {
+     "file": "Apostlebird excluded groups.csv",
+     "column": "unknown",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"2+\""
+    }
+   ]
   }
  ]
 }
