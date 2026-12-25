@@ -370,9 +370,48 @@
   "16944_v1",
   "16946_v1",
   "16948_v2",
-  "16953_v1"
+  "16953_v1",
+  "16962_v1"
  ],
  "papers": [
+  {
+   "id": "16962_v1",
+   "title": "Niche conservatism and habitat suitability determine potential spread of non-native birds in protected areas",
+   "url": "https://ecoevorxiv.org/repository/view/16962/",
+   "published": "2026-12-25T21:04:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "R1_Data preparation_2024.Rmd",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: dir.exists(paths = path) is not TRUE",
+     "missing_files": null
+    },
+    {
+     "file": "R2_Niche modelling_runXspecies.Rmd",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in .local(x, ...) : no filenames supplied",
+     "missing_files": "firstrecords_dataset_public_v4.0.csv"
+    },
+    {
+     "file": "R3_SDM_global.Rmd",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error in file(con, \"rb\") : invalid 'description' argument",
+     "missing_files": null
+    },
+    {
+     "file": "R4_Species richness_CONAF.Rmd",
+     "outcome": "not_parsed",
+     "reason": "syntax",
+     "message": null,
+     "missing_files": "conaf_protected areas.xlsx"
+    }
+   ],
+   "scripts": 4
+  },
   {
    "id": "16948_v2",
    "title": "PhenoBees: bridging phylogenetic practice and semantic data models in entomological research",

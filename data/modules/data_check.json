@@ -370,9 +370,765 @@
   "16944_v1",
   "16946_v1",
   "16948_v2",
-  "16953_v1"
+  "16953_v1",
+  "16962_v1"
  ],
  "papers": [
+  {
+   "id": "16962_v1",
+   "title": "Niche conservatism and habitat suitability determine potential spread of non-native birds in protected areas",
+   "url": "https://ecoevorxiv.org/repository/view/16962/",
+   "published": "2026-12-25T21:04:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We classified 28 files: 14 data, 10 code, 2 documentation, 2 materials.\n-  We found 6 tabular data files and extracted 214 columns from 6 of them.\n-  We grouped the files into 1 study group (ex1), plus 2 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 214 columns; 106 columns have at least one potential issue (82 columns with no observed values (entirely empty); 12 columns with inconsistent category casing; 10 columns with leading/trailing whitespace; 6 columns that look like geographic coordinates; 2 columns of free text that may contain personal detail; 2 columns whose name suggests personal information; 2 columns whose values look like personal information). 2 of 2 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...5",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...8",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "Obligatory",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 1%). Review before sharing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "Obligatory",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 104 characters, 97% distinct, 24% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...12",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...13",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...14",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...18",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...19",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...20",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...21",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...22",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...23",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...24",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...25",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...26",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...27",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...28",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...29",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...30",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...31",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...32",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...33",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...34",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...35",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...36",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...37",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...38",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...39",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...40",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...41",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...42",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...43",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...44",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...45",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...46",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...47",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...48",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...49",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": "...50",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "data/Encuesta IEB CONAF_24-09-2026_final_cleaned.csv",
+     "column": "Nombre",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: nombre). Review before sharing."
+    },
+    {
+     "file": "data/Encuesta IEB CONAF_24-09-2026_final_cleaned.csv",
+     "column": "station_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Administración/ADMINISTRACIÓN; Administracion/administracion"
+    },
+    {
+     "file": "data/Encuesta IEB CONAF_24-09-2026_final_cleaned.csv",
+     "column": "bird",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Order Columbiformes - Paloma (Columba livia), todas macrozonas, \""
+    },
+    {
+     "file": "data/Encuesta IEB CONAF_24-09-2026_final_cleaned.csv",
+     "column": "sector",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: El Trumao/el trumao"
+    },
+    {
+     "file": "data/Encuesta IEB CONAF_24-09-2026_final_cleaned.csv",
+     "column": "sector",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \"Chacay, los pangues \", \"Lote N° 1,2,3 de la reserva \", \"Paine Grande, Portería Serrano y Administración \""
+    },
+    {
+     "file": "data/Encuesta IEB CONAF_24-09-2026_final_cleaned.csv",
+     "column": "GPS",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: no/No/NO; No tengo/no tengo"
+    },
+    {
+     "file": "data/Encuesta IEB CONAF_24-09-2026_final_cleaned.csv",
+     "column": "GPS",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data/Encuesta IEB CONAF_24-09-2026_final_cleaned.csv",
+     "column": "other_comment_behaviour",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: No/no"
+    },
+    {
+     "file": "data/Encuesta IEB CONAF_24-09-2026_final_cleaned.csv",
+     "column": "other_comment_behaviour",
+     "label": "Whitespace",
+     "detail": "5 values with leading/trailing whitespace: \"Las aves rapaces hacen un control biológico, ya que las cotorras argentinas llegan a la puerta del Parque y al sector del Maitén que es el primero, más arriba ya no pasan y desaparecen en un par de días. El tema es que puede haber trasmisión de enfermedad…"
+    },
+    {
+     "file": "data/Encuesta IEB CONAF_24-09-2026_final_cleaned.csv",
+     "column": "reasons",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Puede trasmitir enfermedades, para otras aves pequeñas o para las rapaces. \""
+    },
+    {
+     "file": "data/Encuesta IEB CONAF_24-09-2026_final_cleaned.csv",
+     "column": "threat",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Competencia por alimento/competencia por alimento; Compite con otras especies/compite con otras especies"
+    },
+    {
+     "file": "data/Encuesta IEB CONAF_24-09-2026_final_cleaned.csv",
+     "column": "threat",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"Competencia con especies nativas, transmisión de enfermedades, ruido, puede afectar la dinámica ecológica, etc. \", \"Se asocia a sectores de queñoales y roquedales, tiende a establecer cuando hay contaminación por soya en la ruta 11 ch al interior del parq…"
+    },
+    {
+     "file": "data/Encuesta IEB CONAF_24-09-2026_final_cleaned.csv",
+     "column": "other_comments",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: No/no/NO"
+    },
+    {
+     "file": "data/occurrences_filtered_final.csv",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data/occurrences_filtered_final.csv",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...5",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...8",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "Obligatory",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 1%). Review before sharing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "Obligatory",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 104 characters, 97% distinct, 24% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...12",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...13",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...14",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...18",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...19",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...20",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...21",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...22",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...23",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...24",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...25",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...26",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...27",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...28",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...29",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...30",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...31",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...32",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...33",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...34",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...35",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...36",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...37",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...38",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...39",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...40",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...41",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...42",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...43",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...44",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...45",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...46",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...47",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...48",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...49",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": "...50",
+     "label": "Empty column",
+     "detail": "Column is empty: all 132 values are missing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/data/Encuesta IEB CONAF_24-09-2026_final_cleaned.csv",
+     "column": "Nombre",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: nombre). Review before sharing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/data/Encuesta IEB CONAF_24-09-2026_final_cleaned.csv",
+     "column": "station_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Administración/ADMINISTRACIÓN; Administracion/administracion"
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/data/Encuesta IEB CONAF_24-09-2026_final_cleaned.csv",
+     "column": "bird",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Order Columbiformes - Paloma (Columba livia), todas macrozonas, \""
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/data/Encuesta IEB CONAF_24-09-2026_final_cleaned.csv",
+     "column": "sector",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: El Trumao/el trumao"
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/data/Encuesta IEB CONAF_24-09-2026_final_cleaned.csv",
+     "column": "sector",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \"Chacay, los pangues \", \"Lote N° 1,2,3 de la reserva \", \"Paine Grande, Portería Serrano y Administración \""
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/data/Encuesta IEB CONAF_24-09-2026_final_cleaned.csv",
+     "column": "GPS",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: no/No/NO; No tengo/no tengo"
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/data/Encuesta IEB CONAF_24-09-2026_final_cleaned.csv",
+     "column": "GPS",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/data/Encuesta IEB CONAF_24-09-2026_final_cleaned.csv",
+     "column": "other_comment_behaviour",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: No/no"
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/data/Encuesta IEB CONAF_24-09-2026_final_cleaned.csv",
+     "column": "other_comment_behaviour",
+     "label": "Whitespace",
+     "detail": "5 values with leading/trailing whitespace: \"Las aves rapaces hacen un control biológico, ya que las cotorras argentinas llegan a la puerta del Parque y al sector del Maitén que es el primero, más arriba ya no pasan y desaparecen en un par de días. El tema es que puede haber trasmisión de enfermedad…"
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/data/Encuesta IEB CONAF_24-09-2026_final_cleaned.csv",
+     "column": "reasons",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Puede trasmitir enfermedades, para otras aves pequeñas o para las rapaces. \""
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/data/Encuesta IEB CONAF_24-09-2026_final_cleaned.csv",
+     "column": "threat",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Competencia por alimento/competencia por alimento; Compite con otras especies/compite con otras especies"
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/data/Encuesta IEB CONAF_24-09-2026_final_cleaned.csv",
+     "column": "threat",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"Competencia con especies nativas, transmisión de enfermedades, ruido, puede afectar la dinámica ecológica, etc. \", \"Se asocia a sectores de queñoales y roquedales, tiende a establecer cuando hay contaminación por soya en la ruta 11 ch al interior del parq…"
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/data/Encuesta IEB CONAF_24-09-2026_final_cleaned.csv",
+     "column": "other_comments",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: No/no/NO"
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/data/occurrences_filtered_final.csv",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/data/occurrences_filtered_final.csv",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": null,
+     "label": "Tabelle1",
+     "detail": "459 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": null,
+     "label": "Tabelle1",
+     "detail": "216 merged ranges (I15:K15, D16:E16, G16:H16, I16:K16, I11:K11) break the rectangular grid."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": null,
+     "label": "Tabelle1",
+     "detail": "44 fully empty rows inside the data range."
+    },
+    {
+     "file": "ODMAP_Table.xlsx",
+     "column": null,
+     "label": "Tabelle1",
+     "detail": "11 columns are empty or have a blank header."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": null,
+     "label": "Tabelle1",
+     "detail": "459 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": null,
+     "label": "Tabelle1",
+     "detail": "216 merged ranges (I15:K15, D16:E16, G16:H16, I16:K16, I11:K11) break the rectangular grid."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": null,
+     "label": "Tabelle1",
+     "detail": "44 fully empty rows inside the data range."
+    },
+    {
+     "file": "annemarievdmarel/nonnative-birds-niche-sdm-chile-v0.0.zip/annemarievdmarel-nonnative-birds-niche-sdm-chile-c4d1f09/ODMAP_Table.xlsx",
+     "column": null,
+     "label": "Tabelle1",
+     "detail": "11 columns are empty or have a blank header."
+    }
+   ]
+  },
   {
    "id": "16948_v2",
    "title": "PhenoBees: bridging phylogenetic practice and semantic data models in entomological research",
