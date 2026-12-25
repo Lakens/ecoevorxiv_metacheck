@@ -9,6 +9,7 @@
   "15477_v1",
   "15489_v2",
   "15498_v1",
+  "15516_v1",
   "15519_v1",
   "15521_v1",
   "15522_v1",
@@ -51905,6 +51906,233 @@
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: gitlab.lifewatch.dev/lfw024-donana-digital-twin (could not be listed: invalid or inaccessible GitLab repository).",
    "findings": []
+  },
+  {
+   "id": "15516_v1",
+   "title": "Parasitism of an intertidal foundation species: Allometric scaling and environmental constraints on trematode distribution in barnacles across biological scales",
+   "url": "https://ecoevorxiv.org/repository/view/15516/",
+   "published": "2026-10-14T07:27:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 1 file: 1 data.\n-  We found 1 tabular data file and extracted 131 columns from 1 of them.\n-  We grouped the files into 1 study group (ex1). We ran automated data-quality checks on 131 columns; 22 columns have at least one potential issue (22 columns with numeric values stored as text). 1 of 1 spreadsheet file has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "data-maritrema-gratiosum.xlsx [barn_morphology]",
+     "column": "barnacle_opercular_length_mm",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx [barn_morphology]",
+     "column": "barnacle_opercular_width_mm",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx [barn_morphology]",
+     "column": "cysts_count",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx [barn_morphology]",
+     "column": "barnacle_wet_weight_mg",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx [barn_morphology]",
+     "column": "no_cysts_per_mg",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx [repro_output]",
+     "column": "barnacle_somatic_tissue_mg",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx [repro_output]",
+     "column": "brood_mass_mg",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx [repro_output]",
+     "column": "cysts_count",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx [repro_output]",
+     "column": "no_cysts_per_mg",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx [repro_output]",
+     "column": "RO_ratio_brood_to_somatic",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx [shore_height]",
+     "column": "barnacle_wet_weight_mg",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx [shore_height]",
+     "column": "cysts_count",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx [shore_height]",
+     "column": "no_cysts_per_mg",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx [burrard_inlet]",
+     "column": "wet_weight_initial_mg",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx [burrard_inlet]",
+     "column": "wet_weight_final_mg",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx [burrard_inlet]",
+     "column": "cysts_count",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx [burrard_inlet]",
+     "column": "infection_status",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx [burrard_inlet]",
+     "column": "wet_weight_barnacle_mg",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx [burrard_inlet]",
+     "column": "cyst_mg",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx [vancouver_island]",
+     "column": "day",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"18-23\""
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx [vancouver_island]",
+     "column": "cysts_small_count",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx [vancouver_island]",
+     "column": "cysts_large_count",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx",
+     "column": null,
+     "label": "site_codes",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx",
+     "column": null,
+     "label": "cyst_morphology",
+     "detail": "19 columns are empty or have a blank header."
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx",
+     "column": null,
+     "label": "barn_morphology",
+     "detail": "9 columns are empty or have a blank header."
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx",
+     "column": null,
+     "label": "repro_output",
+     "detail": "45 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx",
+     "column": null,
+     "label": "repro_output",
+     "detail": "17 columns are empty or have a blank header."
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx",
+     "column": null,
+     "label": "position_on_mussel",
+     "detail": "8 columns are empty or have a blank header."
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx",
+     "column": null,
+     "label": "substratum_type",
+     "detail": "1 cell uses fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx",
+     "column": null,
+     "label": "substratum_type",
+     "detail": "11 columns are empty or have a blank header."
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx",
+     "column": null,
+     "label": "shore_height",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx",
+     "column": null,
+     "label": "shore_height",
+     "detail": "13 columns are empty or have a blank header."
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx",
+     "column": null,
+     "label": "laser_level",
+     "detail": "19 columns are empty or have a blank header."
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx",
+     "column": null,
+     "label": "burrard_inlet",
+     "detail": "19 columns are empty or have a blank header."
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx",
+     "column": null,
+     "label": "vancouver_island",
+     "detail": "5 columns are empty or have a blank header."
+    },
+    {
+     "file": "data-maritrema-gratiosum.xlsx",
+     "column": null,
+     "label": "temperature",
+     "detail": "2 columns are empty or have a blank header."
+    }
+   ]
   }
  ]
 }
