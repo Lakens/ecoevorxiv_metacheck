@@ -10,6 +10,7 @@
   "15564_v1",
   "15571_v1",
   "15576_v1",
+  "15596_v3",
   "15598_v2",
   "15599_v2",
   "15608_v1",
@@ -51835,6 +51836,29 @@
      "column": "unknown",
      "label": "Numeric as text",
      "detail": "Column is 94% numeric but 1 value cannot be parsed: \"2+\""
+    }
+   ]
+  },
+  {
+   "id": "15596_v3",
+   "title": "Latitude and evolutionary history shape the global distribution of migratory butterflies",
+   "url": "https://ecoevorxiv.org/repository/view/15596/",
+   "published": "2026-10-21T08:42:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 87 files: 9 data, 75 code, 3 documentation.\n-  We found 8 tabular data files and extracted 534 columns from 7 of them.\n-  We grouped the files into 2 study groups (ex1, ex2), plus 1 collection-level file (README/ro-crate metadata).\n-  1 tabular data file could not be read because it was not downloaded. This can happen for private repositories or failed downloads; you can also pass `local_path` to point at a local copy. We ran automated data-quality checks on 534 columns and found no issues. 2 R files hold an R object, not a table, so metacheck read a table it found inside them; share the data as CSV: community_1deg.rds, community_ea.rds.",
+   "findings": [
+    {
+     "file": "community_1deg.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `comm_tree` (one of 2 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "community_ea.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `comm_tree` (one of 2 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
     }
    ]
   }

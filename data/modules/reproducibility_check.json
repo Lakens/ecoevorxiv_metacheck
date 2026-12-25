@@ -10,6 +10,7 @@
   "15564_v1",
   "15571_v1",
   "15576_v1",
+  "15596_v3",
   "15598_v2",
   "15599_v2",
   "15608_v1",
@@ -8911,6 +8912,485 @@
     }
    ],
    "scripts": 86
+  },
+  {
+   "id": "15596_v3",
+   "title": "Latitude and evolutionary history shape the global distribution of migratory butterflies",
+   "url": "https://ecoevorxiv.org/repository/view/15596/",
+   "published": "2026-10-21T08:42:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "01_species.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in fread(file.path(RAW, \"gbif_sql_species_names.csv\")) : File './data_raw/gbif_sql_species_names.csv' does not exist or is non-readable. getwd()=='/sandbox'",
+     "missing_files": "gbif_sql_species_names.csv, gbif_names.csv, migratory_568.csv, sql_name_map.csv"
+    },
+    {
+     "file": "02_seasonal_models.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": "land.rds, realm_m.rds, clim_current.rds, effort_kde.rds"
+    },
+    {
+     "file": "03_record_matched.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": "land.rds, realm_m.rds, clim_current.rds, effort_kde.rds"
+    },
+    {
+     "file": "04_parity_check.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(con, \"r\") : cannot open the connection",
+     "missing_files": "parity_species.txt"
+    },
+    {
+     "file": "05_maxsss_maps.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": "land.rds, realm_m.rds, clim_current.rds, effort_kde.rds"
+    },
+    {
+     "file": "06_pair_tables.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": "land.rds, realm_m.rds"
+    },
+    {
+     "file": "07_qc.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": "land.rds"
+    },
+    {
+     "file": "08_season_tables.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds"
+    },
+    {
+     "file": "09_family_fix.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "10_tropical_slope.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "season_table_all.csv"
+    },
+    {
+     "file": "11_realm_family_ci.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "season_table_all.csv"
+    },
+    {
+     "file": "12_outside_niche.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "species_table_all.csv"
+    },
+    {
+     "file": "13_latitude_profile.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds, species_table_all.csv, effort_kde.rds"
+    },
+    {
+     "file": "14_seasonal_transitions.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds, species_table_all.csv"
+    },
+    {
+     "file": "15_profile_bootstrap.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds, species_table_all.csv"
+    },
+    {
+     "file": "16_wingspan.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "season_table_all.csv, species_all.csv"
+    },
+    {
+     "file": "17_landuse_layers.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds"
+    },
+    {
+     "file": "18_richness_gam.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": "land.rds, clim_current.rds, effort_kde.rds"
+    },
+    {
+     "file": "19_genus_slopes.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "season_table_all.csv"
+    },
+    {
+     "file": "20_specification_curve.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "season_table_all.csv"
+    },
+    {
+     "file": "21_components_thinned.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds"
+    },
+    {
+     "file": "22_model_performance.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds, realm_m.rds, clim_current.rds, effort_kde.rds, species_table_all.csv"
+    },
+    {
+     "file": "23_components.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "24_cell_test.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds, species_table_all.csv"
+    },
+    {
+     "file": "25_components_tests.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "26_family_tests.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "season_table_all.csv"
+    },
+    {
+     "file": "27_listed_regions.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "species_table_all.csv, season_table_all.csv"
+    },
+    {
+     "file": "28_extrapolation_pairs.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds, season_table_all.csv"
+    },
+    {
+     "file": "29_realms.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds, season_table_all.csv"
+    },
+    {
+     "file": "30_sample_dependence.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "season_table_all.csv"
+    },
+    {
+     "file": "31_profile_matched.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds, species_table_all.csv"
+    },
+    {
+     "file": "32_listing_bias.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds, species_table_all.csv, migratory_568.csv, gbif_names.csv"
+    },
+    {
+     "file": "33_observed_range.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds, realm_m.rds"
+    },
+    {
+     "file": "34_observed_trim.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds, realm_m.rds"
+    },
+    {
+     "file": "35_one_niche.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds, species_table_all.csv"
+    },
+    {
+     "file": "36_evidence_tiers.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "migratory_568.csv, gbif_names.csv, season_table_all.csv"
+    },
+    {
+     "file": "37_peak_latitude.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds, species_table_all.csv, migratory_568.csv, gbif_names.csv, season_table_all.csv"
+    },
+    {
+     "file": "38_resource_niche.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds, res_current.rds"
+    },
+    {
+     "file": "39_pair_tropical_member.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "40_listing_quantitative.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds, species_table_all.csv, migratory_568.csv, gbif_names.csv, species_all.csv"
+    },
+    {
+     "file": "41_nodaylen_models.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: Sys.getenv(\"FIT_SET\") == \"nodaylen\" is not TRUE",
+     "missing_files": "land.rds, realm_m.rds, clim_current.rds, effort_kde.rds"
+    },
+    {
+     "file": "42_repair_refits.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": "land.rds, realm_m.rds, clim_current.rds, effort_kde.rds, species_all.csv"
+    },
+    {
+     "file": "43_ss_clip_masks.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds"
+    },
+    {
+     "file": "44_trop_nonlinear.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds, season_table_all.csv, realm_m.rds"
+    },
+    {
+     "file": "45_geometry_null_groups.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds, season_table_all.csv, realm_m.rds"
+    },
+    {
+     "file": "46_season_cv.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds, realm_m.rds, clim_current.rds, effort_kde.rds, species_table_all.csv"
+    },
+    {
+     "file": "47_trait_adjusted.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "species_table_all.csv, hosts_butterflies.csv, season_table_all.csv"
+    },
+    {
+     "file": "48_repair_tests.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds"
+    },
+    {
+     "file": "49_placebo_listing.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds, realm_m.rds, species_all.csv"
+    },
+    {
+     "file": "50_placebo_thinned.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": "land.rds, realm_m.rds, clim_current.rds, effort_kde.rds"
+    },
+    {
+     "file": "51_components_mechanism.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds"
+    },
+    {
+     "file": "52_profile_range_weighted.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds, species_table_all.csv"
+    },
+    {
+     "file": "53_profile_shared_null.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds, species_table_all.csv"
+    },
+    {
+     "file": "54_nodaylen_compare.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds"
+    },
+    {
+     "file": "55_ss_clip_compare.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "land.rds, species_table_all.csv"
+    },
+    {
+     "file": "56_pair_trop_genus.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "realm_m.rds, land.rds, season_table_all.csv"
+    },
+    {
+     "file": "57_pair_lat_bins.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "realm_m.rds, land.rds, season_table_all.csv"
+    },
+    {
+     "file": "58_thinning_coverage.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "59_check_numbers.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "60_genus_tree.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "ntdegen359_fossils_smith_brown_strategya.tre"
+    },
+    {
+     "file": "61_genus_placebo.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "62_trait_evolution_inputs.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "64_main_figures.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "species_table_all.csv, season_table_all.csv"
+    },
+    {
+     "file": "65_tree_figure.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "ntdegen359_fossils_smith_brown_strategya.tre"
+    },
+    {
+     "file": "66_si_figures.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "gam_terms_lufrac.csv, gam_moran_lufrac.csv, gam_role_comparison_lufrac.csv, wingspan_range_models.csv, species_table_all.csv"
+    },
+    {
+     "file": "67_si_tables.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: CLIPPED is not TRUE",
+     "missing_files": "species_table_all.csv, migratory_568.csv, gbif_names.csv, season_table_all.csv, gam_terms_lufrac.csv, wingspan_range_models.csv"
+    },
+    {
+     "file": "63_trait_evolution.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'sbi_A.csv'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 73
   }
  ]
 }
