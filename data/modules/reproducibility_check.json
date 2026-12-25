@@ -11,6 +11,7 @@
   "15612_v1",
   "15613_v1",
   "15614_v2",
+  "15619_v3",
   "15625_v4",
   "15627_v5",
   "15641_v3",
@@ -8276,6 +8277,184 @@
     }
    ],
    "scripts": 15
+  },
+  {
+   "id": "15619_v3",
+   "title": "Gaussian processes on phylogenies: a kernel framework for building, checking and comparing models of trait evolution",
+   "url": "https://ecoevorxiv.org/repository/view/15619/",
+   "published": "2026-10-22T15:30:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "capabilities.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(phylogp) : there is no package called ‘phylogp’",
+     "missing_files": null
+    },
+    {
+     "file": "21_mammal_trees_lco.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(phylogp) : there is no package called ‘phylogp’",
+     "missing_files": "mamphy_dnaonly_4098sp_ndexp_sample100.trees, mamphy_dnaonly_4098sp_ndexp_mcc.tre"
+    },
+    {
+     "file": "06_figures.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "24_mammal_figures.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(phylogp) : there is no package called ‘phylogp’",
+     "missing_files": null
+    },
+    {
+     "file": "18_mammal_geography.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "pantheria_1-0_wr05_aug2008.txt"
+    },
+    {
+     "file": "03_equivalence_pglmm.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "05_mammal_brain.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": "mamphy_dnaonly_4098sp_ndexp_mcc.tre"
+    },
+    {
+     "file": "25_subtree_sims.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(phylogp) : there is no package called ‘phylogp’",
+     "missing_files": "mamphy_dnaonly_4098sp_ndexp_mcc.tre"
+    },
+    {
+     "file": "13_ratetime_divergence_check.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "08_replicated_sims.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "16_relaxed_reloo.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "14_equivalence_trees.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "02_equivalence_extensions.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "19_mammal_sensitivity.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": "pantheria_1-0_wr05_aug2008.txt"
+    },
+    {
+     "file": "15_stan_timing.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "07_mammal_figures.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "23_extra_models.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(phylogp) : there is no package called ‘phylogp’",
+     "missing_files": "mamphy_dnaonly_4098sp_ndexp_mcc.tre"
+    },
+    {
+     "file": "10_extra_sims.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "01_equivalence_univariate.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "20_mammal_reanalysis.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(phylogp) : there is no package called ‘phylogp’",
+     "missing_files": "mamphy_dnaonly_4098sp_ndexp_mcc.tre"
+    },
+    {
+     "file": "17_mammal_reloo.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "04_new_kernels.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(cmdstanr) : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    },
+    {
+     "file": "22_rhat_check.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(phylogp) : there is no package called ‘phylogp’",
+     "missing_files": null
+    },
+    {
+     "file": "run_all.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in run(s) : R/01_equivalence_univariate.R failed; see results/logs/01_equivalence_univariate.log",
+     "missing_files": null
+    }
+   ],
+   "scripts": 94
   },
   {
    "id": "15649_v1",

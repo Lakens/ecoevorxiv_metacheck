@@ -11,6 +11,7 @@
   "15612_v1",
   "15613_v1",
   "15614_v2",
+  "15619_v3",
   "15625_v4",
   "15627_v5",
   "15641_v3",
@@ -50855,6 +50856,485 @@
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: 10.5281/zenodo.23503185 (could not be listed: unfound).",
    "findings": []
+  },
+  {
+   "id": "15619_v3",
+   "title": "Gaussian processes on phylogenies: a kernel framework for building, checking and comparing models of trait evolution",
+   "url": "https://ecoevorxiv.org/repository/view/15619/",
+   "published": "2026-10-22T15:30:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 1401 files: 1099 data, 267 code, 25 documentation, 6 materials, 4 unknown.\n-  We found 1096 tabular data files and extracted 2005 columns from 153 of them.\n-  792 data files were not read. They belong to 31 groups of many data files of the same kind and similar size in one folder; we read 3 of each group, and as these had the same columns, we took the others to have the same.\n-  We grouped the files into 4 study groups (ex1, ex2, ex3, ex4), plus 9 collection-level files (README/ro-crate metadata).\n-  148 tabular data files could not be read because they were not downloaded. This can happen for private repositories or failed downloads; you can also pass `local_path` to point at a local copy.\n-  Repository https://doi.org/10.5281/zenodo.23472071 exceeds the 500 MB per-repository budget: fetched the smallest archive members up to the cap, 148 members omitted. Raise `max_download_size` to include more.\n-  3 R workspace files (`.RData`/`.rda`/`.rds`) contain no reusable tabular data — only fitted models or saved session objects. Such files need R (and the exact packages used) to open and are not machine-readable. Share the underlying data as CSV (or a documented `.sav`/`.dta`) with a codebook so it can be reused without R: multioptimum_ou.rds, mammal_geography.rds, mammal_sensitivity_marine.rds. We ran automated data-quality checks on 2005 columns; 32 columns have at least one potential issue (31 columns with no observed values (entirely empty); 1 column with inconsistent category casing). 46 R files hold an R object, not a table, so metacheck read a table it found inside them; share the data as CSV: mammal_stage_bayes_lambda.rds, replicated_sims.rds, mammal_results.rds, mammal_stage_ratetime.rds, mammal_stage_varslope.rds, benchmark_runtime.rds, sim_tree_info.rds, mammal_reanalysis_summary.rds, mammal_stage_bayes_EB.rds, fossil_identifiability.rds, mammal_sensitivity_domestic.rds, new_kernels.rds, mammal_stage_relaxed.rds, replicated_sims_v1.rds, mammal_stage_bayes_OUrandomRoot.rds, mammal_reloo.rds, equiv_extensions.rds, equiv_pglmm.rds, lco_bm_white.rds, fit_quad_varslope_t.rds, fit_varslope_t.rds, data.rds, lco_quad_varslope_t.rds, fit_bm_hetero.rds, fit_quad_bm_white.rds, fit_quad_varslope.rds, lco_quad_bm_t.rds, fit_quad_bm_t.rds, fit_varslope_hetero.rds, fit_relaxed_hetero.rds, fit_varslope.rds, fit_bm_t.rds, fit_quad_relaxed.rds, fit_bm_white.rds, lco_quad_relaxed.rds, fit_relaxed.rds, comparison.rds, extra_sims.rds, equiv_bayes.rds, mammal_data.rds, mammal_stage_bayes_BM.rds, bm_white_tree003.rds, bm_white_tree100.rds, quad_bm_t_tree044.rds, quad_bm_t_tree041.rds, bm_white_tree052.rds.",
+   "findings": [
+    {
+     "file": "relaxed_jump_016.rds",
+     "column": "rank_cor",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "relaxed_jump_001.rds",
+     "column": "rank_cor",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "relaxed_jump_030.rds",
+     "column": "rank_cor",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "equiv_trees.rds",
+     "column": "error",
+     "label": "Empty column",
+     "detail": "Column is empty: all 375 values are missing."
+    },
+    {
+     "file": "polytomy_OUrandomRoot.rds",
+     "column": "error",
+     "label": "Empty column",
+     "detail": "Column is empty: all 20 values are missing."
+    },
+    {
+     "file": "nonclock_BM.rds",
+     "column": "theta_phylolm",
+     "label": "Empty column",
+     "detail": "Column is empty: all 20 values are missing."
+    },
+    {
+     "file": "nonclock_BM.rds",
+     "column": "theta_gp",
+     "label": "Empty column",
+     "detail": "Column is empty: all 20 values are missing."
+    },
+    {
+     "file": "nonclock_BM.rds",
+     "column": "error",
+     "label": "Empty column",
+     "detail": "Column is empty: all 20 values are missing."
+    },
+    {
+     "file": "fossil_BM.rds",
+     "column": "theta_phylolm",
+     "label": "Empty column",
+     "detail": "Column is empty: all 20 values are missing."
+    },
+    {
+     "file": "fossil_BM.rds",
+     "column": "theta_gp",
+     "label": "Empty column",
+     "detail": "Column is empty: all 20 values are missing."
+    },
+    {
+     "file": "fossil_BM.rds",
+     "column": "error",
+     "label": "Empty column",
+     "detail": "Column is empty: all 20 values are missing."
+    },
+    {
+     "file": "varslope_null_30.rds",
+     "column": "slope_cor",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "relaxed_null_16.rds",
+     "column": "rank_cor",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "code_data_results.zip/results/subtree_sims/relaxed_null_01.rds",
+     "column": "rank_cor",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "relaxed_null_30.rds",
+     "column": "rank_cor",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "varslope_null_16.rds",
+     "column": "slope_cor",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "code_data_results.zip/results/subtree_sims/varslope_null_01.rds",
+     "column": "slope_cor",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "lco_bm_white.rds",
+     "column": "p_kfold",
+     "label": "Empty column",
+     "detail": "Column is empty: all 28 values are missing."
+    },
+    {
+     "file": "lco_quad_varslope_t.rds",
+     "column": "p_kfold",
+     "label": "Empty column",
+     "detail": "Column is empty: all 28 values are missing."
+    },
+    {
+     "file": "lco_quad_bm_t.rds",
+     "column": "p_kfold",
+     "label": "Empty column",
+     "detail": "Column is empty: all 28 values are missing."
+    },
+    {
+     "file": "lco_quad_relaxed.rds",
+     "column": "p_kfold",
+     "label": "Empty column",
+     "detail": "Column is empty: all 28 values are missing."
+    },
+    {
+     "file": "comparison.rds",
+     "column": "diag_diff",
+     "label": "Empty column",
+     "detail": "Column is empty: all 12 values are missing."
+    },
+    {
+     "file": "comparison.rds",
+     "column": "diag_elpd",
+     "label": "Empty column",
+     "detail": "Column is empty: all 12 values are missing."
+    },
+    {
+     "file": "relaxed_null_026.rds",
+     "column": "rank_cor",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "varslope_null_001.rds",
+     "column": "slope_cor",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "relaxed_null_050.rds",
+     "column": "rank_cor",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "varslope_null_050.rds",
+     "column": "slope_cor",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "varslope_null_026.rds",
+     "column": "slope_cor",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "code_data_results.zip/results/sims/relaxed_null_001.rds",
+     "column": "rank_cor",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "BrainAllometry_Supplement_Data.csv",
+     "column": "Sex",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Both/both"
+    },
+    {
+     "file": "vignette.rds",
+     "column": "Depends",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3 values are missing."
+    },
+    {
+     "file": "vignette.rds",
+     "column": "Keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3 values are missing."
+    },
+    {
+     "file": "mammal_stage_bayes_lambda.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `bayes$summary` (one of 3 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "replicated_sims.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `space_effect` (one of 8 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "mammal_results.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `data` (one of 27 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "mammal_stage_ratetime.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `ratetime` (one of 4 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "mammal_stage_varslope.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `varslope$orders` (one of 4 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "benchmark_runtime.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `bench` (one of 2 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "sim_tree_info.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `B` (one of 4 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "mammal_reanalysis_summary.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `subtree_sims` (one of 57 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "mammal_stage_bayes_EB.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `bayes$summary` (one of 3 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "fossil_identifiability.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `sim` (one of 4 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "mammal_sensitivity_domestic.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `lambda` (one of 4 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "new_kernels.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `space$shares` (one of 21 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "mammal_stage_relaxed.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `relaxed$summary` (one of 3 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "replicated_sims_v1.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `varslope_effect` (one of 8 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "mammal_stage_bayes_OUrandomRoot.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `bayes$summary` (one of 3 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "mammal_reloo.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `fixes`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "equiv_extensions.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `anc$tab` (one of 8 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "equiv_pglmm.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `bernoulli$draws` (one of 4 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "lco_bm_white.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `lco$pointwise` (one of 2 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "fit_quad_varslope_t.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `slopes` (one of 8 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "fit_varslope_t.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `slopes` (one of 8 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "data.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `dat` (one of 2 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "lco_quad_varslope_t.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `lco$pointwise` (one of 2 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "fit_bm_hetero.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `summary` (one of 7 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "fit_quad_bm_white.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `summary` (one of 7 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "fit_quad_varslope.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `slopes` (one of 8 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "lco_quad_bm_t.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `lco$pointwise` (one of 2 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "fit_quad_bm_t.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `summary` (one of 7 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "fit_varslope_hetero.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `slopes` (one of 8 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "fit_relaxed_hetero.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `rates` (one of 8 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "fit_varslope.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `slopes` (one of 8 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "fit_bm_t.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `summary` (one of 7 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "fit_quad_relaxed.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `rates` (one of 8 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "fit_bm_white.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `summary` (one of 7 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "lco_quad_relaxed.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `lco$pointwise` (one of 2 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "fit_relaxed.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `rates` (one of 8 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "comparison.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `compare` (one of 2 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "extra_sims.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `space_weak` (one of 9 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "equiv_bayes.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `delta$draws` (one of 18 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "mammal_data.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `dat` (one of 6 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "mammal_stage_bayes_BM.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `bayes$summary` (one of 3 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "bm_white_tree003.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `draws`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "bm_white_tree100.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `draws`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "quad_bm_t_tree044.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `draws`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "quad_bm_t_tree041.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `draws`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "bm_white_tree052.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `draws`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    }
+   ]
   }
  ]
 }

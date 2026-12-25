@@ -11,6 +11,7 @@
   "15612_v1",
   "15613_v1",
   "15614_v2",
+  "15619_v3",
   "15625_v4",
   "15627_v5",
   "15641_v3",
@@ -1433,6 +1434,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: 10.5281/zenodo.23503185 (could not be listed: unfound).",
+   "findings": []
+  },
+  {
+   "id": "15619_v3",
+   "title": "Gaussian processes on phylogenies: a kernel framework for building, checking and comparing models of trait evolution",
+   "url": "https://ecoevorxiv.org/repository/view/15619/",
+   "published": "2026-10-22T15:30:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 103 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files. Repository https://doi.org/10.5281/zenodo.23472071 exceeds the 500 MB per-repository budget: fetched the smallest archive members up to the cap, 148 members omitted. Raise `max_download_size` to include more.\n-  11 code files (testthat.R, test-check.R, test-kernels.R, test-loo-group.R, test-stancode.R, testthat.R, test-check.R, test-kernels.R, test-loo-group.R, test-stancode.R, supplement_multioptimum.qmd) had no comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   },
   {
