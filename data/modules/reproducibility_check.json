@@ -10,6 +10,7 @@
   "15448_v1",
   "15450_v1",
   "15456_v2",
+  "15462_v4",
   "15477_v1",
   "15489_v2",
   "15497_v1",
@@ -10038,6 +10039,142 @@
     }
    ],
    "scripts": 12
+  },
+  {
+   "id": "15462_v4",
+   "title": "Who reads the Earth's archives? Geography, Income, and the Uneven Evidence Base for a Shared Planet",
+   "url": "https://ecoevorxiv.org/repository/view/15462/",
+   "published": "2026-10-13T13:54:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "00_load.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: Shared dataset not found. Looked in: /sandbox/data, //data, /sandbox/script Download the archive to share/data/, or set PAPER_DATA_DIR.",
+     "missing_files": "config_aliases.json, worldbank_gdp_pc_ppp_const2021.csv, worldbank_population.csv"
+    },
+    {
+     "file": "check_values.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: Shared dataset not found. Looked in: /sandbox/data, //data, /sandbox/script Download the archive to share/data/, or set PAPER_DATA_DIR.",
+     "missing_files": null
+    },
+    {
+     "file": "fig1_geography.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: Shared dataset not found. Looked in: /sandbox/data, //data, /sandbox/script Download the archive to share/data/, or set PAPER_DATA_DIR.",
+     "missing_files": null
+    },
+    {
+     "file": "fig1_wedge.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: Shared dataset not found. Looked in: /sandbox/data, //data, /sandbox/script Download the archive to share/data/, or set PAPER_DATA_DIR.",
+     "missing_files": null
+    },
+    {
+     "file": "fig2_income.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: Shared dataset not found. Looked in: /sandbox/data, //data, /sandbox/script Download the archive to share/data/, or set PAPER_DATA_DIR.",
+     "missing_files": null
+    },
+    {
+     "file": "fig3_network.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: Shared dataset not found. Looked in: /sandbox/data, //data, /sandbox/script Download the archive to share/data/, or set PAPER_DATA_DIR.",
+     "missing_files": null
+    },
+    {
+     "file": "fig3b_penetration.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: Shared dataset not found. Looked in: /sandbox/data, //data, /sandbox/script Download the archive to share/data/, or set PAPER_DATA_DIR.",
+     "missing_files": null
+    },
+    {
+     "file": "figS6_nine_class_network.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: Shared dataset not found. Looked in: /sandbox/data, //data, /sandbox/script Download the archive to share/data/, or set PAPER_DATA_DIR.",
+     "missing_files": null
+    },
+    {
+     "file": "figS7_growth.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: Shared dataset not found. Looked in: /sandbox/data, //data, /sandbox/script Download the archive to share/data/, or set PAPER_DATA_DIR.",
+     "missing_files": null
+    },
+    {
+     "file": "main_tests.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: Shared dataset not found. Looked in: /sandbox/data, //data, /sandbox/script Download the archive to share/data/, or set PAPER_DATA_DIR.",
+     "missing_files": null
+    },
+    {
+     "file": "tableS1_goals_by_period.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: Shared dataset not found. Looked in: /sandbox/data, //data, /sandbox/script Download the archive to share/data/, or set PAPER_DATA_DIR.",
+     "missing_files": null
+    },
+    {
+     "file": "tableS2_scaling.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: Shared dataset not found. Looked in: /sandbox/data, //data, /sandbox/script Download the archive to share/data/, or set PAPER_DATA_DIR.",
+     "missing_files": null
+    },
+    {
+     "file": "tableS3_data_quality.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: Shared dataset not found. Looked in: /sandbox/data, //data, /sandbox/script Download the archive to share/data/, or set PAPER_DATA_DIR.",
+     "missing_files": null
+    },
+    {
+     "file": "tableS4_archive_contrasts.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: Shared dataset not found. Looked in: /sandbox/data, //data, /sandbox/script Download the archive to share/data/, or set PAPER_DATA_DIR.",
+     "missing_files": null
+    },
+    {
+     "file": "tableS5_normalisation.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: Shared dataset not found. Looked in: /sandbox/data, //data, /sandbox/script Download the archive to share/data/, or set PAPER_DATA_DIR.",
+     "missing_files": null
+    },
+    {
+     "file": "tableS7_prisma.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: Shared dataset not found. Looked in: /sandbox/data, //data, /sandbox/script Download the archive to share/data/, or set PAPER_DATA_DIR.",
+     "missing_files": null
+    },
+    {
+     "file": "tableS8_review_robustness.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: Shared dataset not found. Looked in: /sandbox/data, //data, /sandbox/script Download the archive to share/data/, or set PAPER_DATA_DIR.",
+     "missing_files": null
+    },
+    {
+     "file": "plot_fig3a_sankey.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Run fig3_network.R first.",
+     "missing_files": null
+    }
+   ],
+   "scripts": 18
   }
  ]
 }

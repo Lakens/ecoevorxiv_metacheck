@@ -10,6 +10,7 @@
   "15448_v1",
   "15450_v1",
   "15456_v2",
+  "15462_v4",
   "15477_v1",
   "15489_v2",
   "15497_v1",
@@ -1598,6 +1599,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 12 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  2 code files (README.Rmd, critValTable.R) had no comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "15462_v4",
+   "title": "Who reads the Earth's archives? Geography, Income, and the Uneven Evidence Base for a Shared Planet",
+   "url": "https://ecoevorxiv.org/repository/view/15462/",
+   "published": "2026-10-13T13:54:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 17 R, 1 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  A list of Python packages was found (requirements.txt).",
    "findings": []
   },
   {
