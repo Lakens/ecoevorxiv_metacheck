@@ -371,9 +371,69 @@
   "16946_v1",
   "16948_v2",
   "16953_v1",
-  "16962_v1"
+  "16962_v1",
+  "16994_v1"
  ],
  "papers": [
+  {
+   "id": "16994_v1",
+   "title": "Rainfall pulses and temperature drive population dynamics across dung beetle species in a dryland",
+   "url": "https://ecoevorxiv.org/repository/view/16994/",
+   "published": "2026-12-25T21:37:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "1_abundance_data.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "3_camera_trap_data.R",
+     "outcome": "not_downloaded",
+     "reason": "download",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "4_temperature_data.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(predvars, data, env) : object 'Temp' not found",
+     "missing_files": null
+    },
+    {
+     "file": "5_covariates.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in df[, c(\"occ\", \"date\")] : object of type 'closure' is not subsettable",
+     "missing_files": null
+    },
+    {
+     "file": "6_model_code.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "7_posterior_summaries.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "simulations_file_2.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    }
+   ],
+   "scripts": 9
+  },
   {
    "id": "16962_v1",
    "title": "Niche conservatism and habitat suitability determine potential spread of non-native birds in protected areas",

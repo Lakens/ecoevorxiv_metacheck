@@ -371,9 +371,717 @@
   "16946_v1",
   "16948_v2",
   "16953_v1",
-  "16962_v1"
+  "16962_v1",
+  "16994_v1"
  ],
  "papers": [
+  {
+   "id": "16994_v1",
+   "title": "Rainfall pulses and temperature drive population dynamics across dung beetle species in a dryland",
+   "url": "https://ecoevorxiv.org/repository/view/16994/",
+   "published": "2026-12-25T21:37:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We classified 46 files: 36 data, 9 code, 1 documentation.\n-  We found 34 tabular data files and extracted 223 columns from 13 of them.\n-  20 data files were not read. They belong to a group of many data files of the same kind and similar size in one folder; we read 3 of each group, and as these had the same columns, we took the others to have the same.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata).\n-  1 tabular data file could not be read because it was not downloaded. This can happen for private repositories or failed downloads; you can also pass `local_path` to point at a local copy. We ran automated data-quality checks on 223 columns; 103 columns have at least one potential issue (93 columns with numeric values stored as text; 12 columns whose name contains file-illegal characters or is excessively long; 7 columns with no observed values (entirely empty); 2 columns that look like geographic coordinates; 1 column with inconsistent category casing; 1 column with leading/trailing whitespace).",
+   "findings": [
+    {
+     "file": "dung_beetle_numbers_02_04_2024.csv",
+     "column": "time",
+     "label": "Empty column",
+     "detail": "Column is empty: all 384 values are missing."
+    },
+    {
+     "file": "dung_beetle_numbers_15_04_2025.csv",
+     "column": "time",
+     "label": "Empty column",
+     "detail": "Column is empty: all 384 values are missing."
+    },
+    {
+     "file": "dung_beetle_numbers_16_12_2025.csv",
+     "column": "time",
+     "label": "Empty column",
+     "detail": "Column is empty: all 192 values are missing."
+    },
+    {
+     "file": "dung_beetle_numbers_25_11_2025.csv",
+     "column": "time",
+     "label": "Empty column",
+     "detail": "Column is empty: all 384 values are missing."
+    },
+    {
+     "file": "dung_beetle_numbers_27_01_2026.csv",
+     "column": "time",
+     "label": "Empty column",
+     "detail": "Column is empty: all 384 values are missing."
+    },
+    {
+     "file": "dung_beetle_numbers_31_10_2025.csv",
+     "column": "time",
+     "label": "Empty column",
+     "detail": "Column is empty: all 384 values are missing."
+    },
+    {
+     "file": "dung_beetle_numbers_31_12_2024.csv",
+     "column": "time",
+     "label": "Empty column",
+     "detail": "Column is empty: all 384 values are missing."
+    },
+    {
+     "file": "rain_gauge_data_new.csv",
+     "column": "RainfallComment",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Not Checked/Not checked"
+    },
+    {
+     "file": "rain_gauge_data_new.csv",
+     "column": "RainfallComment",
+     "label": "Whitespace",
+     "detail": "6 values with leading/trailing whitespace: \"River flooded Denver the whole riverbank \", \"Beaker holder cracked underneath \", \"Holder cracked underneath \", \"Small dead bat in lid of rain gauge \", \"May have already been checked \", \"**average rain from two days (10/02 and 11/02) collected on 11/02. \""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "Temp - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "High Temp - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "Low Temp - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "Hum - %",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "High Hum - %",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "Low Hum - %",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "Dew Point - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "High Dew Point - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "Low Dew Point - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "Wet Bulb - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "High Wet Bulb - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "Low Wet Bulb - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "Avg Wind Speed - m/s",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "Avg Wind Speed - m/s",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "Wind Run - m",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "High Wind Speed - m/s",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "High Wind Speed - m/s",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "Wind Chill - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "Low Wind Chill - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "Heat Index - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "High Heat Index - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "Thw Index - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "High Thw Index - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "Low Thw Index - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "Thsw Index - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "High Thsw Index - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "Low Thsw Index - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "High Rain Rate - mm",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "Solar Rad - W/m^2",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "Solar Rad - W/m^2",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "High Solar Rad - W/m^2",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "High Solar Rad - W/m^2",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "Solar Energy - Ly",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "Heating Degree Days",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-1-26_00-00_1_Year_1780312014_v2.csv",
+     "column": "Cooling Degree Days",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "Temp - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "High Temp - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "Low Temp - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "Hum - %",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "High Hum - %",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "Low Hum - %",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "Dew Point - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "High Dew Point - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "Low Dew Point - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "Wet Bulb - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "High Wet Bulb - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "Low Wet Bulb - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "Avg Wind Speed - m/s",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "Avg Wind Speed - m/s",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "Wind Run - m",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "High Wind Speed - m/s",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "High Wind Speed - m/s",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "Wind Chill - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "Low Wind Chill - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "Heat Index - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "High Heat Index - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "Thw Index - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "High Thw Index - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "Low Thw Index - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "Thsw Index - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "High Thsw Index - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "Low Thsw Index - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "High Rain Rate - mm",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "Solar Rad - W/m^2",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "Solar Rad - W/m^2",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "High Solar Rad - W/m^2",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "High Solar Rad - W/m^2",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "Solar Energy - Ly",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "Heating Degree Days",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-3-25_00-00_1_Year_1770178908_v2.csv",
+     "column": "Cooling Degree Days",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "Temp - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "High Temp - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "Low Temp - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "Hum - %",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "High Hum - %",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "Low Hum - %",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "Dew Point - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "High Dew Point - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "Low Dew Point - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "Wet Bulb - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "High Wet Bulb - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "Low Wet Bulb - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "Avg Wind Speed - m/s",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "Avg Wind Speed - m/s",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "Wind Run - m",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "High Wind Speed - m/s",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "High Wind Speed - m/s",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "Wind Chill - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "Low Wind Chill - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "Heat Index - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "High Heat Index - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "Thw Index - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "High Thw Index - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "Low Thw Index - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "Thsw Index - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 81% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "High Thsw Index - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "Low Thsw Index - °C",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "High Rain Rate - mm",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "Solar Rad - W/m^2",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "Solar Rad - W/m^2",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "High Solar Rad - W/m^2",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "High Solar Rad - W/m^2",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "Solar Energy - Ly",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "Heating Degree Days",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "KRC_RV_1-4-24_00-00_1_Year_1758006797_v2.csv",
+     "column": "Cooling Degree Days",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"--\""
+    },
+    {
+     "file": "Camera_Activity_by_day_DF.csv",
+     "column": "longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Camera_Activity_by_day_DF.csv",
+     "column": "latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    }
+   ]
+  },
   {
    "id": "16962_v1",
    "title": "Niche conservatism and habitat suitability determine potential spread of non-native birds in protected areas",
