@@ -16,6 +16,7 @@
   "15641_v3",
   "15644_v4",
   "15646_v1",
+  "15649_v1",
   "15670_v2",
   "15672_v1",
   "15676_v1",
@@ -8275,6 +8276,170 @@
     }
    ],
    "scripts": 15
+  },
+  {
+   "id": "15649_v1",
+   "title": "Vert-NSM: neural shape models for shape completion, classification, and landmark-free morphometrics of vertebrate specimens",
+   "url": "https://ecoevorxiv.org/repository/view/15649/",
+   "published": "2026-10-22T15:03:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "classify_vertebrae.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'pymskt'",
+     "missing_files": null
+    },
+    {
+     "file": "classify_vertebrae_legacy.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'pymskt'",
+     "missing_files": null
+    },
+    {
+     "file": "PCA_tSNE_UMAP.ipynb",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'latent_codes/2000.pth'",
+     "missing_files": null
+    },
+    {
+     "file": "glassboxUMAP.ipynb",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'latent_codes/3000.pth'",
+     "missing_files": null
+    },
+    {
+     "file": "isomap_video.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'open3d'",
+     "missing_files": null
+    },
+    {
+     "file": "GMM_spearman_mesh_grid.ipynb",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'open3d'",
+     "missing_files": null
+    },
+    {
+     "file": "LDA_paper_fig.ipynb",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'open3d'",
+     "missing_files": null
+    },
+    {
+     "file": "PCA_tSNE_UMAP_paper_figs.ipynb",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'open3d'",
+     "missing_files": null
+    },
+    {
+     "file": "build_downsample_val_ds.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "No model_params_config.json in ../run_10spec",
+     "missing_files": null
+    },
+    {
+     "file": "check_lm_data.ipynb",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'pymskt'",
+     "missing_files": null
+    },
+    {
+     "file": "classification_figures.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'pymskt'",
+     "missing_files": null
+    },
+    {
+     "file": "classification_tables.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'pymskt'",
+     "missing_files": null
+    },
+    {
+     "file": "classify_vertebrae_inference_fig.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'pymskt'",
+     "missing_files": null
+    },
+    {
+     "file": "downsample_figure.ipynb",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: No chamfer CSVs found under any of ['../run_10spec', '../run_30spec', '../run_50spec', '../run_70spec', '../run_v72']",
+     "missing_files": null
+    },
+    {
+     "file": "latent_interp_figs.ipynb",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'open3d'",
+     "missing_files": null
+    },
+    {
+     "file": "life_hist_grid_fig.ipynb",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'open3d'",
+     "missing_files": null
+    },
+    {
+     "file": "morphol_disparity_lms_latents.ipynb",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'pymskt'",
+     "missing_files": "disparity_dimcheck_family.csv, disparity_dimcheck_trait.csv"
+    },
+    {
+     "file": "network_architecture_icons.ipynb",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: File (/home/k.wolcott/NSM/nsm/vertebrae_meshes/agamidae_agama_atra_uf180711_01-c3.vtk) not found",
+     "missing_files": null
+    },
+    {
+     "file": "render_landmarks.ipynb",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'pymskt'",
+     "missing_files": null
+    },
+    {
+     "file": "shape_completion_figures.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "No chamfer CSVs found in .",
+     "missing_files": null
+    },
+    {
+     "file": "shape_completion_table.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "No chamfer CSVs found",
+     "missing_files": null
+    },
+    {
+     "file": "shape_completion.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'pymskt'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 221
   }
  ]
 }

@@ -16,6 +16,7 @@
   "15641_v3",
   "15644_v4",
   "15646_v1",
+  "15649_v1",
   "15670_v2",
   "15672_v1",
   "15676_v1",
@@ -1432,6 +1433,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: 10.5281/zenodo.23503185 (could not be listed: unfound).",
+   "findings": []
+  },
+  {
+   "id": "15649_v1",
+   "title": "Vert-NSM: neural shape models for shape completion, classification, and landmark-free morphometrics of vertebrate specimens",
+   "url": "https://ecoevorxiv.org/repository/view/15649/",
+   "published": "2026-10-22T15:03:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 222 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  22 code files (FossilNsmCommon.py, __init__.py, __init__.py, __init__.py, __init__.py, __init__.py, train_encoder.py, __init__.py, shape_completion_table.py, ply_to_vtk.py, setup.py, test_lr_schedules.py, setup.py, test_remove_overlapping_points.py, test_adaptive_meshing.py, test_interpolate.py, test_model_structure.py, conftest.py, test_gpu.py, test_import_paths.py, test_losses.py, test_weight_schedules.py) had no comments.\n-  Libraries/imports were loaded in multiple places in Classification.py, FossilNsmCommon.py, sdf_dataset.py, plotting.py, main.py, train_deep_sdf_multi_surface_orig.py, train_deep_sdf_orig.py, train_deep_sdf.py, train_deep_sdf_contrastive.py, train_deep_sdf_hierarchy.py, train_deep_sdf_multi_head.py, utils.py, SurfaceToolbox.py, align_fossil_morphoweave.py, align_model_to_ssm.py, create_partial_meshes.py, PCA_tSNE_UMAP.ipynb, PCs_by_vert.ipynb, cca_mesh_grid.py, cover_image.ipynb, glassboxUMAP.ipynb, pc_mesh_grid.py, pc_video_1way.py, tSNE_kde_LDA.ipynb, classification_demo.ipynb, shape_completion_demo.ipynb, evaluate_shape_completion.py, classify.py, evaluation.py, interpretation.py, metric_learning.py, run_utils.py, test_spine_position.py, test_taxonomy.py, train.py, visualize.py, inspect_fossil_results.ipynb, interpolate_landmarks.ipynb, downsample_figure.ipynb, latent_interp_figs.ipynb, fossilize.py, preprocess_fossilized.py, shape_completion_slicer.py, test_shape_completion.py, train_model.py, correspondence_metrics.py, main.py, train_deep_sdf.py, utils.py, test_default_config_sync.py, test_default_config_trains.py, test_interpolate.py, test_mesh_contracts.py, test_loader.py, test_model_options.py, test_model_structure.py, test_cartilage_func.py, test_reconstruct_mesh.py, _harness.py, test_dataset_cache.py, test_model_roundtrip.py, test_reconstruction_regression.py, test_training_regression.py, test_caller_object_mutation.py, test_lr_schedules.py, test_optional_wandb.py, test_packaging.py, test_train_epoch.py.\n-  A list of Python packages was found (requirements-dev.txt, requirements-viz.txt, requirements.txt, pyproject.toml, requirements-dev.txt, requirements.txt, requirements_april.9.2024.txt).",
    "findings": []
   }
  ]

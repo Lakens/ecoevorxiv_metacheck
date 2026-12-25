@@ -16,6 +16,7 @@
   "15641_v3",
   "15644_v4",
   "15646_v1",
+  "15649_v1",
   "15670_v2",
   "15672_v1",
   "15676_v1",
@@ -1202,6 +1203,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We could not check 1 repository: 10.5281/zenodo.23503185 (unfound).\n-  We found 0 files in 1 repository.\n-  We found 0 README files and 0 repositories without READMEs.",
+   "findings": []
+  },
+  {
+   "id": "15649_v1",
+   "title": "Vert-NSM: neural shape models for shape completion, classification, and landmark-free morphometrics of vertebrate specimens",
+   "url": "https://ecoevorxiv.org/repository/view/15649/",
+   "published": "2026-10-22T15:03:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We found 316 files in 2 repositories.\n-  The paper links to or names a repository registered at re3data.org (MorphoSource), which we list but cannot read.\n-  We found 8 README files and 0 repositories without READMEs.\n-  We could not classify 2 files.\n-  We found 9 files with a naming suggestion.\n-  We left out 7 files that do not belong in a repository: compiled Python files (7). Remove them from the repository.",
    "findings": []
   }
  ]
