@@ -5,6 +5,7 @@
   "15075_v1",
   "15166_v1",
   "15354_v5",
+  "15438_v1",
   "15439_v1",
   "15444_v1",
   "15448_v1",
@@ -1439,6 +1440,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 131 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "15438_v1",
+   "title": "Selection Effects Associated with Leaf Area and Stomatal Density Drive Productivity of Young Temperate Tree Communities Under Different Water Exclusion Treatments",
+   "url": "https://ecoevorxiv.org/repository/view/15438/",
+   "published": "2026-10-13T12:43:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We parsed 32 variable definitions from codebook/README files.\n-  70 of 136 data columns (51%) are documented in a codebook; 66 are not.",
    "findings": []
   }
  ]

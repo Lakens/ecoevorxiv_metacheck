@@ -5,6 +5,7 @@
   "15075_v1",
   "15166_v1",
   "15354_v5",
+  "15438_v1",
   "15439_v1",
   "15444_v1",
   "15448_v1",
@@ -52153,6 +52154,167 @@
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://github.com/MariaVoigt/ETA (could not be listed: invalid or inaccessible GitHub repository).",
    "findings": []
+  },
+  {
+   "id": "15438_v1",
+   "title": "Selection Effects Associated with Leaf Area and Stomatal Density Drive Productivity of Young Temperate Tree Communities Under Different Water Exclusion Treatments",
+   "url": "https://ecoevorxiv.org/repository/view/15438/",
+   "published": "2026-10-13T12:43:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 5 files: 5 data.\n-  We found 5 tabular data files and extracted 136 columns from 5 of them.\n-  We grouped the files into 1 study group (ex1). We ran automated data-quality checks on 136 columns; 5 columns have at least one potential issue (3 columns with numeric values stored as text; 2 columns with leading/trailing whitespace; 1 column with inconsistent category casing). 3 of 3 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "Tree_Trait_Task_Force_BDD_1.3.txt",
+     "column": "APA",
+     "label": "Whitespace",
+     "detail": "5 values with leading/trailing whitespace: \"Meza, G., & Angelina, H. (2017). Propiedades mecánicas del ulcumano (Retrophyllum rospigliosii) procedente de una plantación de 32 años de edad asociado a cultivo de café, en Villa Rica – Perú [Thesis, Universidad Nacional Agraria La Molina]. http://repos…"
+    },
+    {
+     "file": "BDD_SylvCiT_2025.xlsx [BDD_SylvCiT]",
+     "column": "Drought_tol_fac",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Drought_tol\""
+    },
+    {
+     "file": "BDD_SylvCiT_2025.xlsx [BDD_SylvCiT]",
+     "column": "Shade_tol_fac",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Shade_tol\""
+    },
+    {
+     "file": "BDD_SylvCiT_2025.xlsx [BDD_SylvCiT]",
+     "column": "Flood_tol_fac",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Flood_tol\""
+    },
+    {
+     "file": "Tree_Trait_Task_Force_BDD_1.5.txt",
+     "column": "APA",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Savi, T., Tintner, J., da Sois, L., Grabner, M., Petit, G., & Rosner, S. (2018). The potential of Mid-Infrared spectroscopy for prediction of wood density and vulnerability to embolism in woody angiosperms. Tree Physiology, 39(3), 503-510. https://doi.org/10.1093/…"
+    },
+    {
+     "file": "Tree_Trait_Task_Force_BDD_1.5.txt",
+     "column": "APA",
+     "label": "Whitespace",
+     "detail": "5 values with leading/trailing whitespace: \"Meza, G., & Angelina, H. (2017). Propiedades mecánicas del ulcumano (Retrophyllum rospigliosii) procedente de una plantación de 32 años de edad asociado a cultivo de café, en Villa Rica – Perú [Thesis, Universidad Nacional Agraria La Molina]. http://repos…"
+    },
+    {
+     "file": "Tree_Functional_Trait_Application_Project_V1_2021_02_03.xlsx",
+     "column": null,
+     "label": "METADATA",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Tree_Functional_Trait_Application_Project_V1_2021_02_03.xlsx",
+     "column": null,
+     "label": "METADATA",
+     "detail": "5 merged ranges (A1:B1, A5:B5, A8:B8, A4:B4, A7:B7) break the rectangular grid."
+    },
+    {
+     "file": "Tree_Functional_Trait_Application_Project_V1_2021_02_03.xlsx",
+     "column": null,
+     "label": "METADATA",
+     "detail": "10 fully empty rows inside the data range."
+    },
+    {
+     "file": "Tree_Functional_Trait_Application_Project_V1_2021_02_03.xlsx",
+     "column": null,
+     "label": "METADATA",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Tree_Functional_Trait_Application_Project_V1_2021_02_03.xlsx",
+     "column": null,
+     "label": "DATA_NA_imputed",
+     "detail": "898 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Tree_Functional_Trait_Application_Project_V1_2021_02_03.xlsx",
+     "column": null,
+     "label": "FG_mean",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Tree_Functional_Trait_Application_Project_V1_2021_02_03.xlsx",
+     "column": null,
+     "label": "FG_mean",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "Tree_Functional_Trait_Application_Project_V2_East_Quebec_Montreal.xlsx",
+     "column": null,
+     "label": "METADATA",
+     "detail": "3 merged ranges (A1:B1, A8:B8, A9:B9) break the rectangular grid."
+    },
+    {
+     "file": "Tree_Functional_Trait_Application_Project_V2_East_Quebec_Montreal.xlsx",
+     "column": null,
+     "label": "METADATA",
+     "detail": "9 fully empty rows inside the data range."
+    },
+    {
+     "file": "Tree_Functional_Trait_Application_Project_V2_East_Quebec_Montreal.xlsx",
+     "column": null,
+     "label": "METADATA",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "Tree_Functional_Trait_Application_Project_V2_East_Quebec_Montreal.xlsx",
+     "column": null,
+     "label": "mean_classe",
+     "detail": "50 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Tree_Functional_Trait_Application_Project_V2_East_Quebec_Montreal.xlsx",
+     "column": null,
+     "label": "mean_group",
+     "detail": "90 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "BDD_SylvCiT_2025.xlsx",
+     "column": null,
+     "label": "MetaData",
+     "detail": "4 fully empty rows inside the data range."
+    },
+    {
+     "file": "BDD_SylvCiT_2025.xlsx",
+     "column": null,
+     "label": "MetaData",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "BDD_SylvCiT_2025.xlsx",
+     "column": null,
+     "label": "BDD_SylvCiT",
+     "detail": "162 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "BDD_SylvCiT_2025.xlsx",
+     "column": null,
+     "label": "MEAN_CLASSES",
+     "detail": "48 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "BDD_SylvCiT_2025.xlsx",
+     "column": null,
+     "label": "MEAN_CLASSES",
+     "detail": "3 fully empty rows inside the data range."
+    },
+    {
+     "file": "BDD_SylvCiT_2025.xlsx",
+     "column": null,
+     "label": "MEAN_GROUPS",
+     "detail": "24 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "BDD_SylvCiT_2025.xlsx",
+     "column": null,
+     "label": "MEAN_GROUPS",
+     "detail": "2 fully empty rows inside the data range."
+    }
+   ]
   }
  ]
 }
