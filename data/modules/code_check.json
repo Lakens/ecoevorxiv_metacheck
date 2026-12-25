@@ -13,6 +13,7 @@
   "15678_v1",
   "15684_v1",
   "15688_v1",
+  "15690_v2",
   "15716_v1",
   "15718_v1",
   "15722_v1",
@@ -1345,6 +1346,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 1 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code file.\n-  All your code files had comments.\n-  install.packages() calls were found.\n-  All libraries/imports were loaded in one block.\n-  A pinned R/package environment was found (sessionInfo).",
+   "findings": []
+  },
+  {
+   "id": "15690_v2",
+   "title": "From Temperate to Boreal -- Untangling the Importance of Environment, Space, and Species Co-distributions in Forest Plant Distributions",
+   "url": "https://ecoevorxiv.org/repository/view/15690/",
+   "published": "2026-10-23T12:06:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 9 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  install.packages() calls were found.\n-  All libraries/imports were loaded in one block.\n-  A pinned R/package environment was found (renv.lock, sessionInfo).",
    "findings": []
   }
  ]

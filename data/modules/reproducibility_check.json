@@ -13,6 +13,7 @@
   "15678_v1",
   "15684_v1",
   "15688_v1",
+  "15690_v2",
   "15716_v1",
   "15718_v1",
   "15722_v1",
@@ -7746,6 +7747,23 @@
     }
    ],
    "scripts": 1
+  },
+  {
+   "id": "15690_v2",
+   "title": "From Temperate to Boreal -- Untangling the Importance of Environment, Space, and Species Co-distributions in Forest Plant Distributions",
+   "url": "https://ecoevorxiv.org/repository/view/15690/",
+   "published": "2026-10-23T12:06:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "1_main.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(HMSC) : there is no package called ‘HMSC’",
+     "missing_files": null
+    }
+   ],
+   "scripts": 9
   }
  ]
 }
