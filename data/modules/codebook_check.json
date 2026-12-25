@@ -24,6 +24,7 @@
   "15734_v2",
   "15738_v1",
   "15741_v2",
+  "15752_v1",
   "15753_v2",
   "15760_v1",
   "15763_v1",
@@ -1198,6 +1199,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 9 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "15752_v1",
+   "title": "ArHa: A globally standardised, relational database of arenavirus and hantavirus sampling in wild small mammal populations",
+   "url": "https://ecoevorxiv.org/repository/view/15752/",
+   "published": "2026-10-25T13:53:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We parsed 166 variable definitions from codebook/README files.\n-  632 of 2547 data columns (25%) are documented in a codebook; 1915 are not.\n-  17 matched columns have a conflicting or ambiguous label that needs resolution.",
    "findings": []
   },
   {

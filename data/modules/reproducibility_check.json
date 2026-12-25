@@ -24,6 +24,7 @@
   "15734_v2",
   "15738_v1",
   "15741_v2",
+  "15752_v1",
   "15753_v2",
   "15760_v1",
   "15763_v1",
@@ -7749,6 +7750,345 @@
     }
    ],
    "scripts": 1
+  },
+  {
+   "id": "15752_v1",
+   "title": "ArHa: A globally standardised, relational database of arenavirus and hantavirus sampling in wild small mammal populations",
+   "url": "https://ecoevorxiv.org/repository/view/15752/",
+   "published": "2026-10-25T13:53:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "00_01_apply_corrections.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'combined_data_v2' not found",
+     "missing_files": null
+    },
+    {
+     "file": "00_load_data.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `map()` at sandbox/R/00_load_data.R:196:3: ℹ In index: 1. ℹ With name: inclusion_full_text. Caused by error: ! '/sandbox/data/raw_data/2026-10-20_v2_inclusion_full_text.csv' does not exist.",
+     "missing_files": null
+    },
+    {
+     "file": "01_01_clean_citations.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'analysis_date' not found",
+     "missing_files": null
+    },
+    {
+     "file": "02_01_clean_descriptive.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'analysis_date' not found",
+     "missing_files": null
+    },
+    {
+     "file": "03_01_clean_rodent.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'analysis_date' not found",
+     "missing_files": null
+    },
+    {
+     "file": "03_02_create_taxa_matching_host.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'analysis_date' not found",
+     "missing_files": null
+    },
+    {
+     "file": "03_03_clean_rodent_taxa.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'analysis_date' not found",
+     "missing_files": null
+    },
+    {
+     "file": "03_04_clean_coords.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readRDS(con, refhook = refhook) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "03_05_clean_locality.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readRDS(con, refhook = refhook) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "03_06_clean_rodent_temporal.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readRDS(con, refhook = refhook) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "03_07_clean_trapping_effort.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readRDS(con, refhook = refhook) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "03_08_impute_nondetections.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readRDS(con, refhook = refhook) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "03_09_impute_trap_effort.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readRDS(con, refhook = refhook) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "04_01_clean_pathogen.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'analysis_date' not found",
+     "missing_files": null
+    },
+    {
+     "file": "05_01_clean_sequences.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'analysis_date' not found",
+     "missing_files": null
+    },
+    {
+     "file": "05_02_enrich_sequence_data.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readRDS(con, refhook = refhook) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "05_03_resolve_duplicates.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readRDS(con, refhook = refhook) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "06_01_generate_qa_report.qmd",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readRDS(con, refhook = refhook) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "07_finalise_database.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readRDS(con, refhook = refhook) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "08_build_dwca.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(con, \"r\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "09_figures.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in here(\"data\", \"data_release\", \"parquet\") : could not find function \"here\"",
+     "missing_files": null
+    },
+    {
+     "file": "99_01_readme_figures.qmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(ggtree) : there is no package called ‘ggtree’",
+     "missing_files": null
+    },
+    {
+     "file": "99_02_cross_study_duplicates.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! '/sandbox/data/duplicate_check/ArHa_duplicate_records.csv' does not exist.",
+     "missing_files": "arha_duplicate_records.csv"
+    },
+    {
+     "file": "99_03_zenodo_bundle.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in eval(e, envir = env) : Tag v1.2 does not exist. Commit, tag the release commit, then rerun.",
+     "missing_files": null
+    },
+    {
+     "file": "99_cophylogenyHanta.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(ggtree) : there is no package called ‘ggtree’",
+     "missing_files": "mamphy_fullposterior_bdvr_completed_5911sp_topocons_ndexp_mcc_v2_target.tre, taxonomy_mamphy_5911species.csv"
+    },
+    {
+     "file": "99_prisma_fig.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readRDS(con, refhook = refhook) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "figures_other_projects.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readRDS(con, refhook = refhook) : cannot open the connection",
+     "missing_files": "rodent_spatial.rds"
+    },
+    {
+     "file": "misc.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(seqinr) : there is no package called ‘seqinr’",
+     "missing_files": "ft_169_supp_1.csv, ft_169_supp_2.csv, ft_169_supp_3.csv, ft_188_t1.csv, ft_188_t2.xlsx, ft_188_locations.csv, ft_188_sequences.csv, ft_206_seq.gb, ft_231_arctos.xlsx, ft_233_sampling.csv, ft_275_seq.gb, ft_544_supp_2.csv, ft_545_data.xlsx, ft_586_path.xlsx, ft_725_sampling.csv, viral_sequences_ft_725.txt, host_sequences_ft_725.txt"
+    },
+    {
+     "file": "prune_upham_trees.R",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error in eval(e, envir = env) : Usage: Rscript prune_upham_trees.R <upham_tree> <hanta_matrix_csv> <arena_matrix_csv> <out_dir> <prefix>",
+     "missing_files": null
+    },
+    {
+     "file": "run_cophylogeny_arena.R",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error in eval(e, envir = env) : Usage: Rscript run_cophylogeny_arena.R <assoc_matrix_csv> <host_tree_nwk> <virus_tree_mcc> <ncbi_map_csv> <out_dir>",
+     "missing_files": null
+    },
+    {
+     "file": "run_cophylogeny_hanta.R",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error in eval(e, envir = env) : Usage: Rscript run_cophylogeny_hanta.R <assoc_matrix_csv> <host_tree_nwk> <virus_tree_mcc> <ncbi_map_csv> <out_dir>",
+     "missing_files": null
+    },
+    {
+     "file": "app.R",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": null,
+     "missing_files": null
+    },
+    {
+     "file": "01_createSequenceDatasetCophylo.ipynb",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "KeyError: 'species'",
+     "missing_files": null
+    },
+    {
+     "file": "01_sequencedataInsights.ipynb",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "NameError: name 'right_text' is not defined",
+     "missing_files": null
+    },
+    {
+     "file": "99_Cophylogeny_plot.ipynb",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "AttributeError: module 'baltic' has no attribute 'loadNewick'. Did you mean: 'load_newick'?",
+     "missing_files": null
+    },
+    {
+     "file": "GetLatestPathogen.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "RuntimeError: Rscript not found on PATH. Provide rscript_bin or fix PATH.",
+     "missing_files": null
+    },
+    {
+     "file": "RodentTaxa.ipynb",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/ricardorivero/Documents/GitHub/arenavirus_hantavirus/data/test_data/host_data.csv'",
+     "missing_files": "host_data.csv"
+    },
+    {
+     "file": "RodentTaxa_Example.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "RuntimeError: Rscript not found on PATH. Provide rscript_bin or fix PATH.",
+     "missing_files": "host_data.csv"
+    },
+    {
+     "file": "ClassifyArenas.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'ete3'",
+     "missing_files": null
+    },
+    {
+     "file": "ClassifyHantas.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'ete3'",
+     "missing_files": null
+    },
+    {
+     "file": "TaxonomyReconciler.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "TaxonomyReconciler.py: error: the following arguments are required: --input, --output",
+     "missing_files": null
+    },
+    {
+     "file": "build_interaction_matrices.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "build_interaction_matrices.py: error: the following arguments are required: --pathogen, --host, --out-dir",
+     "missing_files": null
+    },
+    {
+     "file": "cophylo_figure.ipynb",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "AttributeError: module 'baltic' has no attribute 'loadNewick'. Did you mean: 'load_newick'?",
+     "missing_files": null
+    },
+    {
+     "file": "prep_cophylogeny_arena.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "prep_cophylogeny_arena.py: error: the following arguments are required: --matrix, --out-dir",
+     "missing_files": null
+    },
+    {
+     "file": "prep_cophylogeny_hanta.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "prep_cophylogeny_hanta.py: error: the following arguments are required: --matrix, --out-dir",
+     "missing_files": null
+    },
+    {
+     "file": "preprocess_arenaviridae.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "preprocess_arenaviridae.py: error: the following arguments are required: --input-fasta, --output-fasta",
+     "missing_files": null
+    },
+    {
+     "file": "preprocess_hantaviridae.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "preprocess_hantaviridae.py: error: the following arguments are required: --input-fasta, --output-fasta",
+     "missing_files": null
+    }
+   ],
+   "scripts": 65
   },
   {
    "id": "15690_v2",

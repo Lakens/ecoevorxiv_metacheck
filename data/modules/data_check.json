@@ -24,6 +24,7 @@
   "15734_v2",
   "15738_v1",
   "15741_v2",
+  "15752_v1",
   "15753_v2",
   "15760_v1",
   "15763_v1",
@@ -44309,6 +44310,3467 @@
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://figshare.com/s/2a54afd1445027b6450d (could not be listed: private share link (figshare.com/s/...) cannot be resolved without a browser).",
    "findings": []
+  },
+  {
+   "id": "15752_v1",
+   "title": "ArHa: A globally standardised, relational database of arenavirus and hantavirus sampling in wild small mammal populations",
+   "url": "https://ecoevorxiv.org/repository/view/15752/",
+   "published": "2026-10-25T13:53:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 466 files: 215 data, 74 code, 40 documentation, 75 materials, 60 output, 2 unknown.\n-  We found 189 tabular data files and extracted 2547 columns from 167 of them.\n-  8 data files were not read. They belong to a group of many data files of the same kind and similar size in one folder; we read 3 of each group, and as these had the same columns, we took the others to have the same.\n-  We grouped the files into 2 study groups (ex1, ex2), plus 4 collection-level files (README/ro-crate metadata).\n-  6 tabular data files could not be read because they were not downloaded. This can happen for private repositories or failed downloads; you can also pass `local_path` to point at a local copy.\n-  Repository https://github.com/DidDrog11/arenavirus_hantavirus exceeds the 500 MB per-repository budget: downloaded the smallest files up to the cap, 6 files omitted. Raise `max_download_size` to include more.\n-  7 files read as a table but are not a usable rectangular dataset (ft_177_s2.csv: 100% of columns are free text, not variables; gadm36_adm0_r3_pk.rds: 100% of columns are free text, not variables; gadm36_adm0_r5_pk.rds: 100% of columns are free text, not variables; iucn_match.rds: 100% of columns are free text, not variables; data/matching/virus_names_matching.csv: 64% of columns are free text and 71% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset; associatedViralSpecies_cophylo.txt: 100% of columns are free text, not variables; ArHa_v1.2_pipeline.zip/arenavirus_hantavirus-v1.2/data/matching/virus_names_matching.csv: 64% of columns are free text and 71% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: ft_177_s2.csv, gadm36_adm0_r3_pk.rds, gadm36_adm0_r5_pk.rds, iucn_match.rds, data/matching/virus_names_matching.csv, associatedViralSpecies_cophylo.txt, ArHa_v1.2_pipeline.zip/arenavirus_hantavirus-v1.2/data/matching/virus_names_matching.csv. We ran automated data-quality checks on 2547 columns; 500 columns have at least one potential issue (168 columns with inconsistent category casing; 146 columns that look like geographic coordinates; 86 columns with no observed values (entirely empty); 84 columns with numeric values stored as text; 14 columns whose values look like personal information; 10 columns whose name suggests personal information; 8 columns whose name contains file-illegal characters or is excessively long; 5 columns with values in a legacy (non-UTF-8) encoding; 2 columns with leading/trailing whitespace). We detected demographic columns for Age, Gender. 12 of 20 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header). 15 R files hold an R object, not a table, so metacheck read a table it found inside them; share the data as CSV: 2024-02-01_data.rds, 2024-03-26_data.rds, 2024-05-01_data.rds, 2024-08-14_data.rds, 2024-10-04_data.rds, gadm41_ALB_1_pk.rds, gadm41_ALB_2_pk.rds, Project_ArHa_database_2025-08-20.rds, Project_ArHa_database_2025-08-25.rds, gadm36_adm0_r3_pk.rds, gadm36_adm0_r5_pk.rds, 2023-08-24_data.rds, 2024-04-19_v3_data.rds, 2024-05-01_v2_data.rds, 2024-05-01_v3_data.rds.",
+   "findings": [
+    {
+     "file": "Python/Taxonomy/LookupTables/arenaviridae_ncbi_taxonomy_lookup.tsv",
+     "column": "taxid",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: taxid). Review before sharing."
+    },
+    {
+     "file": "Python/Taxonomy/LookupTables/hantaviridae_ncbi_taxonomy_lookup.tsv",
+     "column": "taxid",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: taxid). Review before sharing."
+    },
+    {
+     "file": "Arenas.csv",
+     "column": "Submitters",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Ly,H., Liang,Y./LY,H., LIANG,Y."
+    },
+    {
+     "file": "Arenas.csv",
+     "column": "Organization",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Instituto Oswaldo Cruz - FIOCRUZ, Laboratorio de Hantaviroses e Rickettsioses/Instituto Oswaldo Cruz - Fiocruz, Laboratorio de Hantaviroses E Rickettsioses"
+    },
+    {
+     "file": "Hantas.csv",
+     "column": "Submitters",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hewson,R., Dowall,S., Kennedy,E., Carroll,M./HEWSON,R., DOWALL,S., KENNEDY,E., CARROLL,M."
+    },
+    {
+     "file": "Hantas.csv",
+     "column": "Organization",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: State Research Center of Virology and Biotechnology 'Vector', Genomic Research/State research Center of Virology and Biotechnology 'Vector', Genomic Research; Institute of Fundamental Medicine and Biology - Kazan Federal University, OpenLab 'Gene and Cell Technolo…"
+    },
+    {
+     "file": "Hantas.csv",
+     "column": "Isolate",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: LT16/Br_42/LT16/BR_42; LT18/Kal_13/LT18/KAL_13; LT18/Nar_10/LT18/NAR_10; Ufa97.11/UFA97.11"
+    },
+    {
+     "file": "Hantas.csv",
+     "column": "Segment",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: large/Large; S/s; small/Small; Medium/medium"
+    },
+    {
+     "file": "Hantas.csv",
+     "column": "Geo_Location",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Russia: Novosibirsk Region/Russia: Novosibirsk region; France: Mayotte island, Indian Ocean/France: Mayotte Island, Indian Ocean; China: Jiangxi Province/China: Jiangxi province; China: Shandong Province/China: Shandong province; Argentina: North region, Salta Pro…"
+    },
+    {
+     "file": "2024-02-01_data.rds",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-02-01_data.rds",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-02-01_data.rds",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-02-01_data.rds",
+     "column": "note",
+     "label": "Empty column",
+     "detail": "Column is empty: all 25151 values are missing."
+    },
+    {
+     "file": "2024-03-26_data.rds",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-03-26_data.rds",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-03-26_data.rds",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-05-01_data.rds",
+     "column": "original_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Wenzhou virus/Wenzhou Virus; Sin Nombre Virus/Sin Nombre virus"
+    },
+    {
+     "file": "2024-05-01_data.rds",
+     "column": "original_assay",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: pcr/PCR"
+    },
+    {
+     "file": "2024-05-01_data.rds",
+     "column": "host",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon montensis/akodon montensis"
+    },
+    {
+     "file": "2024-05-01_data.rds",
+     "column": "verbatimLocality",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: village/Village; Forest/forest"
+    },
+    {
+     "file": "2024-05-01_data.rds",
+     "column": "coordinate_resolution",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: verbatimLocality/VerbatimLocality"
+    },
+    {
+     "file": "2024-05-01_data.rds",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-05-01_data.rds",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-05-01_data.rds",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-08-14_data.rds",
+     "column": "study_id",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 9 values cannot be parsed: \"ds_96\", \"ds_97\", \"ds_98\", \"ds_99\", \"ds_100\", \"ds_101\", \"ds_102\", \"ds_103\", \"#N/A\""
+    },
+    {
+     "file": "2024-08-14_data.rds",
+     "column": "original_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Wenzhou virus/Wenzhou Virus; Sin Nombre Virus/Sin Nombre virus"
+    },
+    {
+     "file": "2024-08-14_data.rds",
+     "column": "original_assay",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: pcr/PCR"
+    },
+    {
+     "file": "2024-08-14_data.rds",
+     "column": "host",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon montensis/akodon montensis"
+    },
+    {
+     "file": "2024-08-14_data.rds",
+     "column": "verbatimLocality",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: village/Village; Forest/forest"
+    },
+    {
+     "file": "2024-08-14_data.rds",
+     "column": "coordinate_resolution",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: verbatimLocality/VerbatimLocality"
+    },
+    {
+     "file": "2024-08-14_data.rds",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-08-14_data.rds",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-08-14_data.rds",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-10-04_data.rds",
+     "column": "study_id",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 15 values cannot be parsed: \"ds_96\", \"ds_97\", \"ds_98\", \"ds_99\", \"ds_100\", \"ds_101\", \"ds_102\", \"ds_103\", \"ds_104\", \"ds_105\""
+    },
+    {
+     "file": "2024-10-04_data.rds",
+     "column": "original_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Wenzhou virus/Wenzhou Virus; Sin Nombre Virus/Sin Nombre virus"
+    },
+    {
+     "file": "2024-10-04_data.rds",
+     "column": "original_assay",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: pcr/PCR"
+    },
+    {
+     "file": "2024-10-04_data.rds",
+     "column": "verbatimLocality",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: village/Village; Forest/forest"
+    },
+    {
+     "file": "2024-10-04_data.rds",
+     "column": "coordinate_resolution",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: verbatimLocality/VerbatimLocality"
+    },
+    {
+     "file": "2024-10-04_data.rds",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-10-04_data.rds",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-10-04_data.rds",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data/corrections/coordinate_reviews.csv",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data/corrections/coordinate_reviews.csv",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data/corrections/field_corrections.csv",
+     "column": "source",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (8 values, 0%). Review before sharing."
+    },
+    {
+     "file": "data/corrections/rows_added/v2_sequences.csv",
+     "column": "method",
+     "label": "Empty column",
+     "detail": "Column is empty: all 149 values are missing."
+    },
+    {
+     "file": "data/corrections/rows_added/v2_sequences.csv",
+     "column": "date_sampled",
+     "label": "Empty column",
+     "detail": "Column is empty: all 149 values are missing."
+    },
+    {
+     "file": "data/corrections/rows_added/v2_sequences.csv",
+     "column": "sample_location",
+     "label": "Empty column",
+     "detail": "Column is empty: all 149 values are missing."
+    },
+    {
+     "file": "data/corrections/rows_added/v3_pathogen.csv",
+     "column": "number_inconclusive",
+     "label": "Empty column",
+     "detail": "Column is empty: all 86 values are missing."
+    },
+    {
+     "file": "data/corrections/rows_added/v3_rodent.csv",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data/corrections/rows_added/v3_rodent.csv",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data/corrections/rows_added/v3_rodent.csv",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data/corrections/rows_added/v3_sequences.csv",
+     "column": "method",
+     "label": "Empty column",
+     "detail": "Column is empty: all 10 values are missing."
+    },
+    {
+     "file": "data/corrections/rows_added/v3_sequences.csv",
+     "column": "date_sampled",
+     "label": "Empty column",
+     "detail": "Column is empty: all 10 values are missing."
+    },
+    {
+     "file": "data/corrections/rows_added/v3_sequences.csv",
+     "column": "sample_location",
+     "label": "Empty column",
+     "detail": "Column is empty: all 10 values are missing."
+    },
+    {
+     "file": "prevalence.csv",
+     "column": "virus_clean",
+     "label": "Mixed encoding",
+     "detail": "4 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "ft_105_processed.txt",
+     "column": "locality",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1016 values are missing."
+    },
+    {
+     "file": "ft_105_supp.xlsx [Firedata]",
+     "column": "Weight",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "ft_105_supp.xlsx [Firedata]",
+     "column": "Age.Months.Viro",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "ft_114_processed.txt",
+     "column": "...6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "ft_115_rodent_processed.txt",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_115_rodent_processed.txt",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_115_supp.xlsx",
+     "column": "Cyt-b\r\naccession No.",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "ft_115_supp.xlsx",
+     "column": "CO1\r\naccession No.",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "ft_115_supp.xlsx",
+     "column": "RAG1\r\naccession No.",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "ft_115_supp.xlsx",
+     "column": "Collection_date",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 5 values cannot be parsed: \"January_2013\", \"Apr-2009_\", \"2011_\", \"2013_\", \"NR\""
+    },
+    {
+     "file": "ft_115_supp.xlsx",
+     "column": "State/Province/Disrict/Prefecture/Governorate",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "ft_115_supp.xlsx",
+     "column": "Lat,Lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_124_pathogen_processed.txt",
+     "column": "scientificName",
+     "label": "Empty column",
+     "detail": "Column is empty: all 848 values are missing."
+    },
+    {
+     "file": "ft_124_processed.txt",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_124_processed.txt",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_124_supp_1.csv",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_124_supp_1.csv",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_124_supp_2.csv",
+     "column": "22_IFA_1:10",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "ft_124_supp_2.csv",
+     "column": "23_IFA_1:32",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "ft_124_supp_2.csv",
+     "column": "26_Comments",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Moribund/moribund"
+    },
+    {
+     "file": "ft_19_supp_2.xlsx [2014]",
+     "column": "Genus",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon/akodon"
+    },
+    {
+     "file": "ft_19_supp_2.xlsx [2014]",
+     "column": "Collect_Point or Line",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 2 values cannot be parsed: \"D. SAGE\", \"C. J.\""
+    },
+    {
+     "file": "ft_19_supp_2.xlsx [2014]",
+     "column": "Collect_Station",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"J.J.03\", \"J.J.12\""
+    },
+    {
+     "file": "ft_19_supp_2.xlsx [2014]",
+     "column": "Fl_cont.",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"59?\""
+    },
+    {
+     "file": "ft_19_supp_2.xlsx [2014]",
+     "column": "Measure RepCond",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: T= 12 x 6/T= 12 X 6; T= 3 x 2/T= 3 X 2; T= 9 x 5/T= 9 X 5; T= 4 x 2/T= 4 X 2; T= 8 x 4/T= 8 X 4"
+    },
+    {
+     "file": "ft_19_supp_2.xlsx [2014]",
+     "column": "Total Length",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 14 values cannot be parsed: \"[145]\", \"[165]\", \"[203]\", \"[164]\", \"15 1\", \"[181]\", \"[152]\", \"[154]\", \"[189]\", \"[166]\""
+    },
+    {
+     "file": "ft_19_supp_2.xlsx [2014]",
+     "column": "Tail Length",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 14 values cannot be parsed: \"[24]\", \"[54]\", \"[72]\", \"[58]\", \"[71]\", \"[44]\", \"[46]\", \"[75]\", \"[66]\", \"[80]\""
+    },
+    {
+     "file": "ft_19_supp_2.xlsx [2014]",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_19_supp_2.xlsx [2014]",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_19_supp_2.xlsx [2014]",
+     "column": "Elevation",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"160 m\", \"185 m\""
+    },
+    {
+     "file": "ft_19_supp_2.xlsx [Codes]",
+     "column": "...3",
+     "label": "Empty column",
+     "detail": "Column is empty: all 54 values are missing."
+    },
+    {
+     "file": "ft_19_supp_2.xlsx [Codes]",
+     "column": "...4",
+     "label": "Empty column",
+     "detail": "Column is empty: all 54 values are missing."
+    },
+    {
+     "file": "ft_19_supp_2.xlsx [Codes]",
+     "column": "...5",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"IFA Titer\""
+    },
+    {
+     "file": "ft_21_supp_1.xlsx [Database]",
+     "column": "Leish Code",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "ft_21_supp_1.xlsx [Database]",
+     "column": "Trap Height",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "ft_21_supp_1.xlsx [Database]",
+     "column": "Age",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "ft_21_supp_1.xlsx [Database]",
+     "column": "Sex",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "ft_21_supp_1.xlsx [Database]",
+     "column": "Reproductive Condition",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "ft_21_supp_1.xlsx [Database]",
+     "column": "Reproductive Status",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "ft_21_supp_1.xlsx [Database]",
+     "column": "Weight (g)",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "ft_48_processed.txt",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_48_processed.txt",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_48_supp_1.xlsx [Screening]",
+     "column": "Coordinates",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_48_supp_1.xlsx [Cytb confirmed individuals]",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_48_supp_1.xlsx [Cytb confirmed individuals]",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_64_locations.xlsx",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_64_locations.xlsx",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_64_locations.xlsx",
+     "column": "Collection",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"2018, 2019\""
+    },
+    {
+     "file": "ft_64_samples.xlsx",
+     "column": "Year of collection",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"2018/2019\""
+    },
+    {
+     "file": "ft_66_locations.csv",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_66_locations.csv",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_66_locations.xlsx",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_66_locations.xlsx",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_66_processed.txt",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_66_processed.txt",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_67_pathogen_processed.txt",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_67_pathogen_processed.txt",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_67_rodent_processed.txt",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_67_rodent_processed.txt",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_67_supp_1.csv",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_67_supp_1.csv",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_67_supp_2.csv",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_67_supp_2.csv",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_67_supp_3.csv",
+     "column": "Trapping\rlocation",
+     "label": "Problematic column name",
+     "detail": "Column name has 1 control character (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "ft_67_supp_3.csv",
+     "column": "Collection\rdate",
+     "label": "Problematic column name",
+     "detail": "Column name has 1 control character (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "ft_m_8_locations.csv",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_m_8_locations.csv",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_m_8_processed.txt",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ft_m_8_processed.txt",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "gadm41_ALB_1_pk.rds",
+     "column": "NL_NAME_1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 12 values are missing."
+    },
+    {
+     "file": "gadm41_ALB_2_pk.rds",
+     "column": "NL_NAME_1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "gadm41_ALB_2_pk.rds",
+     "column": "VARNAME_2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "gadm41_ALB_2_pk.rds",
+     "column": "NL_NAME_2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "gadm41_ALB_2_pk.rds",
+     "column": "TYPE_2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "gadm41_ALB_2_pk.rds",
+     "column": "ENGTYPE_2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "gadm41_ALB_2_pk.rds",
+     "column": "CC_2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "gadm41_ALB_2_pk.rds",
+     "column": "HASC_2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 37 values are missing."
+    },
+    {
+     "file": "Project_ArHa_database_2025-08-20.rds",
+     "column": "latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Project_ArHa_database_2025-08-20.rds",
+     "column": "longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Project_ArHa_database_2025-08-20.rds",
+     "column": "locality_raw",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Kosice region/Kosice Region; Zhejiang province/Zhejiang Province; Vasterbotten county/Vasterbotten County; Elan forest/Elan Forest; Croix-Scaille forest/Croix-Scaille Forest; Paraje El contra/Paraje el contra/Paraje el Contra/Paraje El Contra; Chos malal/Chos Mala…"
+    },
+    {
+     "file": "Project_ArHa_database_2025-08-20.rds",
+     "column": "verbatim_locality_raw",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: village/Village; Forest/forest; site 1/Site 1; site 2/Site 2; Fields/fields; Residential/residential; Field/field; House/house; Urban area/urban area; peridomestic/Peridomestic; woodland/Woodland; Semidesert/semidesert; site A/Site A; site B/Site B; suburban/Subur…"
+    },
+    {
+     "file": "Project_ArHa_database_2025-08-25.rds",
+     "column": "latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Project_ArHa_database_2025-08-25.rds",
+     "column": "longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Project_ArHa_database_2025-08-25.rds",
+     "column": "locality_raw",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Kosice region/Kosice Region; Zhejiang province/Zhejiang Province; Vasterbotten county/Vasterbotten County; Elan forest/Elan Forest; Croix-Scaille forest/Croix-Scaille Forest; Paraje El contra/Paraje el contra/Paraje el Contra/Paraje El Contra; Chos malal/Chos Mala…"
+    },
+    {
+     "file": "Project_ArHa_database_2025-08-25.rds",
+     "column": "verbatim_locality_raw",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: village/Village; Forest/forest; site 1/Site 1; site 2/Site 2; Fields/fields; Residential/residential; Field/field; House/house; Urban area/urban area; peridomestic/Peridomestic; woodland/Woodland; Semidesert/semidesert; site A/Site A; site B/Site B; suburban/Subur…"
+    },
+    {
+     "file": "data/matching/arenaviridae_ncbi_taxonomy_lookup.tsv",
+     "column": "taxid",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: taxid). Review before sharing."
+    },
+    {
+     "file": "data/matching/hantaviridae_ncbi_taxonomy_lookup.tsv",
+     "column": "taxid",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: taxid). Review before sharing."
+    },
+    {
+     "file": "data/matching/pathogen_to_ictv.csv",
+     "column": "virus",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Andes Virus/Andes virus; Araraquara Virus/Araraquara virus; Asama Virus/Asama virus; Catarina Virus/Catarina virus; Guanarito Virus/Guanarito virus; Hantaan Virus/Hantaan virus; Isla Vista Virus/Isla Vista virus; Jabora Virus/Jabora virus; Junin Virus/Junin virus;…"
+    },
+    {
+     "file": "data/matching/pathogen_to_ictv.csv",
+     "column": "virus",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "arenaviridae_ncbi_03062025.csv",
+     "column": "Organism_Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Tavallinen suomalainen mies virus 2/tavallinen suomalainen mies virus 2"
+    },
+    {
+     "file": "arenaviridae_ncbi_03062025.csv",
+     "column": "Submitters",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Ly,H., Liang,Y./LY,H., LIANG,Y."
+    },
+    {
+     "file": "arenaviridae_ncbi_03062025.csv",
+     "column": "Organization",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Kenema Government Hospital, Viral Hemorrhagic Fever (VHF) Laborarory/Kenema Government Hospital, Viral Hemorrhagic Fever (Vhf) Laborarory; Instituto Oswaldo Cruz - FIOCRUZ, Laboratorio de Hantaviroses e Rickettsioses/Instituto Oswaldo Cruz - Fiocruz, Laboratorio d…"
+    },
+    {
+     "file": "arenaviridae_ncbi_03062025.csv",
+     "column": "Genotype",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6010 values are missing."
+    },
+    {
+     "file": "arenaviridae_ncbi_03062025.csv",
+     "column": "Geo_Location",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Nigeria: Nasarawa/Nigeria: NASARAWA; Nigeria: Bauchi/Nigeria: BAUCHI; Nigeria: Imo/Nigeria: IMO; Nigeria: Owo/Nigeria: OWO; Nigeria: Ondo/Nigeria: ONDO; Nigeria: Delta/Nigeria: DELTA; Nigeria: Ebonyi/Nigeria: EBONYI; Nigeria: Kogi/Nigeria: KOGI; Nigeria: Ekiti/Nig…"
+    },
+    {
+     "file": "arha.csv",
+     "column": "original_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Jabora virus/Jabora Virus; Laguna Negra virus/Laguna Negra Virus; Muju Virus/Muju virus; Limestone Canyon Virus/Limestone Canyon virus; Seewis virus/Seewis Virus; Pergamino virus/Pergamino Virus; Juquitiba virus/Juquitiba Virus; Araraquara virus/Araraquara Virus; …"
+    },
+    {
+     "file": "arha.csv",
+     "column": "coordinate_resolution",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: town/Town; region/Region; area/Area; country/Country; city/City; county/County; national reserve/National Reserve; province/Province; Given site/Given Site; Estimated Locality/Estimated locality"
+    },
+    {
+     "file": "arha.csv",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "arha.csv",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "arha.csv",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "arha_enriched.csv",
+     "column": "coordinate_resolution",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: province/Province; Area/area; county/County; Estimated Locality/Estimated locality; region/Region; country/Country; city/City; national reserve/National Reserve; town/Town; Given site/Given Site"
+    },
+    {
+     "file": "arha_enriched.csv",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "arha_enriched.csv",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "arha_enriched.csv",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "arha_enriched.csv",
+     "column": "genbank_title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Bermejo virus isolate Hu52635 glycoprotein precursor, gene, partial cds/Bermejo virus isolate HU52635 glycoprotein precursor, gene, partial cds"
+    },
+    {
+     "file": "arha_enriched.csv",
+     "column": "isolate",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hu52635/HU52635; LT16/BR_42/LT16/Br_42; LT18/KAL_13/LT18/Kal_13; LT18/NAR_10/LT18/Nar_10"
+    },
+    {
+     "file": "arha_enriched.csv",
+     "column": "organization",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Graduate School of Veterinary Medicine; Kita-18, Nishi-9, Kita-ku, Sapporo, Hokkaido 060-0818/Graduate School of Veterinary Medicine; Kita-18, Nishi-9, Kita-Ku, Sapporo, Hokkaido 060-0818; Center for Disease Control and Prevention of Zhejiang Province, Institute o…"
+    },
+    {
+     "file": "arha_enriched.csv",
+     "column": "original_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Juquitiba virus/Juquitiba Virus; Araraquara virus/Araraquara Virus; Jabora virus/Jabora Virus; Catarina virus/Catarina Virus; Seewis Virus/Seewis virus; Muju Virus/Muju virus; Laguna Negra Virus/Laguna Negra virus; Limestone Canyon virus/Limestone Canyon Virus; Pe…"
+    },
+    {
+     "file": "arha_enriched.csv",
+     "column": "sra_accession",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5810 values are missing."
+    },
+    {
+     "file": "hantaviridae_ncbi_03062025.csv",
+     "column": "Submitters",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Souza,P.J., Fernandes,J., Coelho,T.A., Cosentino,M., D'Arc,M., Alves,P.D.G., Guterres,A., Vilar,E.M., De Lemos,E.R.S., Cordeiro-Estrela,P., Santos,A.F.A., De Oliveira,R.C./Souza,P.J., Fernandes,J., Coelho,T.A., Cosentino,M., D'arc,M., Alves,P.D.G., Guterres,A., Vi…"
+    },
+    {
+     "file": "hantaviridae_ncbi_03062025.csv",
+     "column": "Organization",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Institut Pasteur du Laos, Virology Laboratory/Institut Pasteur du Laos, Virology laboratory; Jiangxi Provincial Center for Disease Control and Prevention, Disease Detection/Jiangxi Provincial Center for Disease Control and Prevention, Disease detection; State rese…"
+    },
+    {
+     "file": "hantaviridae_ncbi_03062025.csv",
+     "column": "Isolate",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: LT16/Br_42/LT16/BR_42; LT18/Kal_13/LT18/KAL_13; LT18/Nar_10/LT18/NAR_10; Hu52635/HU52635; Ufa97.11/UFA97.11"
+    },
+    {
+     "file": "hantaviridae_ncbi_03062025.csv",
+     "column": "Segment",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: small/Small; large/Large; S/s; Medium/medium"
+    },
+    {
+     "file": "hantaviridae_ncbi_03062025.csv",
+     "column": "Geo_Location",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Russia: The Republic of Tatarstan/Russia: the Republic of Tatarstan; China: Jiangxi province/China: Jiangxi Province; Russia: Novosibirsk region/Russia: Novosibirsk Region; France: Mayotte island, Indian Ocean/France: Mayotte Island, Indian Ocean; China: Shandong …"
+    },
+    {
+     "file": "hantaviridae_ncbi_03062025.csv",
+     "column": "GenBank_Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Bermejo virus isolate Hu52635 glycoprotein precursor, gene, partial cds/Bermejo virus isolate HU52635 glycoprotein precursor, gene, partial cds"
+    },
+    {
+     "file": "mammarena_ncbi_03062025.csv",
+     "column": "Submitters",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Ly,H., Liang,Y./LY,H., LIANG,Y."
+    },
+    {
+     "file": "mammarena_ncbi_03062025.csv",
+     "column": "Organization",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Kenema Government Hospital, Viral Hemorrhagic Fever (VHF) Laborarory/Kenema Government Hospital, Viral Hemorrhagic Fever (Vhf) Laborarory; Instituto Oswaldo Cruz - FIOCRUZ, Laboratorio de Hantaviroses e Rickettsioses/Instituto Oswaldo Cruz - Fiocruz, Laboratorio d…"
+    },
+    {
+     "file": "mammarena_ncbi_03062025.csv",
+     "column": "Genotype",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5183 values are missing."
+    },
+    {
+     "file": "mammarena_ncbi_03062025.csv",
+     "column": "Geo_Location",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Nigeria: Nasarawa/Nigeria: NASARAWA; Nigeria: Bauchi/Nigeria: BAUCHI; Nigeria: Imo/Nigeria: IMO; Nigeria: Owo/Nigeria: OWO; Nigeria: Ondo/Nigeria: ONDO; Nigeria: Delta/Nigeria: DELTA; Nigeria: Ebonyi/Nigeria: EBONYI; Nigeria: Kogi/Nigeria: KOGI; Nigeria: Ekiti/Nig…"
+    },
+    {
+     "file": "orthohantavirus_ncbi_03062025.csv",
+     "column": "Submitters",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hewson,R., Dowall,S., Kennedy,E., Carroll,M./HEWSON,R., DOWALL,S., KENNEDY,E., CARROLL,M.; Beuret,C.M., Siegrist,D./Beuret,c.M., Siegrist,D.; Ya,H., Zhang,Y./Ya,H., zhang,Y."
+    },
+    {
+     "file": "orthohantavirus_ncbi_03062025.csv",
+     "column": "Organization",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Jiangxi Provincial Center for Disease Control and Prevention, Disease Detection/Jiangxi Provincial Center for Disease Control and Prevention, Disease detection; State research Center of Virology and Biotechnology 'Vector', Genomic Research/State Research Center of…"
+    },
+    {
+     "file": "orthohantavirus_ncbi_03062025.csv",
+     "column": "Isolate",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: LT16/Br_42/LT16/BR_42; LT18/Kal_13/LT18/KAL_13; LT18/Nar_10/LT18/NAR_10; Hu52635/HU52635; Ufa97.11/UFA97.11"
+    },
+    {
+     "file": "orthohantavirus_ncbi_03062025.csv",
+     "column": "Segment",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: small/Small; large/Large; S/s; Medium/medium"
+    },
+    {
+     "file": "orthohantavirus_ncbi_03062025.csv",
+     "column": "Geo_Location",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Russia: The Republic of Tatarstan/Russia: the Republic of Tatarstan; China: Jiangxi province/China: Jiangxi Province; Russia: Novosibirsk region/Russia: Novosibirsk Region; France: Mayotte island, Indian Ocean/France: Mayotte Island, Indian Ocean; China: Shandong …"
+    },
+    {
+     "file": "orthohantavirus_ncbi_03062025.csv",
+     "column": "GenBank_Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Bermejo virus isolate Hu52635 glycoprotein precursor, gene, partial cds/Bermejo virus isolate HU52635 glycoprotein precursor, gene, partial cds"
+    },
+    {
+     "file": "parallel_data.csv",
+     "column": "percentage_coordinates",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "viruses_ncbi.csv",
+     "column": "sra_accession",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5356 values are missing."
+    },
+    {
+     "file": "viruses_ncbi.csv",
+     "column": "organization",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: John A. Burns School of Medicine, University of Hawaii at Manoa, Department of Tropical Medicine and Medical Microbiology and Pediatrics/John a. Burns School of Medicine, University of Hawaii at Manoa, Department of Tropical Medicine and Medical Microbiology and P…"
+    },
+    {
+     "file": "viruses_ncbi.csv",
+     "column": "isolate",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: LT16/Br_42/LT16/BR_42; LT18/Kal_13/LT18/KAL_13; LT18/Nar_10/LT18/NAR_10; Hu52635/HU52635"
+    },
+    {
+     "file": "viruses_ncbi.csv",
+     "column": "genbank_title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Bermejo virus isolate Hu52635 glycoprotein precursor, gene, partial cds/Bermejo virus isolate HU52635 glycoprotein precursor, gene, partial cds"
+    },
+    {
+     "file": "2023-08-24_data.rds",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2023-08-24_data.rds",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2023-08-24_data.rds",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2023-08-24_data.rds",
+     "column": "identificationRemarks",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: pcr/PCR"
+    },
+    {
+     "file": "2023-08-24_data.rds",
+     "column": "occurrenceRemarks",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"missing\""
+    },
+    {
+     "file": "2023-08-24_data.rds",
+     "column": "number_negative",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"missing\""
+    },
+    {
+     "file": "2023-08-24_data.rds",
+     "column": "number_inconclusive",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"missing\""
+    },
+    {
+     "file": "2023-08-24_data.xlsx [inclusion_full_text]",
+     "column": "...1",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 6 values cannot be parsed: \"m_1\", \"m_2\", \"m_3\", \"m_4\", \"m_5\", \"m_6\""
+    },
+    {
+     "file": "2023-08-24_data.xlsx [inclusion_full_text]",
+     "column": "Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Outbreak of Seoul Virus Among Rats and Rat Owners - United States and Canada, 2017./Outbreak of Seoul virus among rats and rat owners - United States and Canada, 2017.; Hantavirus (Bunyaviridae) infections in rodents from Orange and San Diego counties, California.…"
+    },
+    {
+     "file": "2023-08-24_data.xlsx [inclusion_full_text]",
+     "column": "Publication Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Chinese medical journal/CHINESE MEDICAL JOURNAL; Microbiology and immunology/MICROBIOLOGY AND IMMUNOLOGY; Virus research/VIRUS RESEARCH; Transboundary and emerging diseases/TRANSBOUNDARY AND EMERGING DISEASES; Acta tropica/ACTA TROPICA; Epidemiology and infection/…"
+    },
+    {
+     "file": "2023-08-24_data.xlsx [inclusion_full_text]",
+     "column": "Issue",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 12 values cannot be parsed: \"Pt 4\", \"Pt 10\", \"Pt 9\", \"Pt 1\", \"Pt 6\", \"Pt 8\", \"Pt 5\", \"Pt 11\", \"07N08\", \"S\""
+    },
+    {
+     "file": "2023-08-24_data.xlsx [inclusion_full_text]",
+     "column": "Volume",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 6 values cannot be parsed: \"8 Suppl 1\", \"76 ( Pt 12)\", \"80 ( Pt 2)\", \"77 ( Pt 12)\", \"69 ( Pt 6)\", \"58 Suppl 1\""
+    },
+    {
+     "file": "2023-08-24_data.xlsx [inclusion_full_text]",
+     "column": "Rights",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 1%). Review before sharing."
+    },
+    {
+     "file": "2023-08-24_data.xlsx [inclusion_full_text]",
+     "column": "Notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 912 values are missing."
+    },
+    {
+     "file": "2023-08-24_data.xlsx [inclusion_full_text]",
+     "column": "File Attachments",
+     "label": "Empty column",
+     "detail": "Column is empty: all 912 values are missing."
+    },
+    {
+     "file": "2023-08-24_data.xlsx [descriptive]",
+     "column": "data_checker",
+     "label": "Empty column",
+     "detail": "Column is empty: all 15 values are missing."
+    },
+    {
+     "file": "2023-08-24_data.xlsx [rodent]",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2023-08-24_data.xlsx [rodent]",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2023-08-24_data.xlsx [rodent]",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2023-08-24_data.xlsx [rodent]",
+     "column": "individualCount",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"missing\""
+    },
+    {
+     "file": "2023-08-24_data.xlsx [rodent]",
+     "column": "trapEffort",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 2 values cannot be parsed: \"4800-6240\", \"1600-2712\""
+    },
+    {
+     "file": "2023-08-24_data.xlsx [pathogen]",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2023-08-24_data.xlsx [pathogen]",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2023-08-24_data.xlsx [pathogen]",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2023-08-24_data.xlsx [pathogen]",
+     "column": "identificationRemarks",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: pcr/PCR"
+    },
+    {
+     "file": "2023-08-24_data.xlsx [pathogen]",
+     "column": "occurrenceRemarks",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"missing\""
+    },
+    {
+     "file": "2023-08-24_data.xlsx [pathogen]",
+     "column": "number_negative",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"missing\""
+    },
+    {
+     "file": "2023-08-24_data.xlsx [pathogen]",
+     "column": "number_inconclusive",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"missing\""
+    },
+    {
+     "file": "2023-08-24_data.xlsx [sequences]",
+     "column": "method",
+     "label": "Empty column",
+     "detail": "Column is empty: all 58 values are missing."
+    },
+    {
+     "file": "2024-01-30_data.xlsx [inclusion_full_text]",
+     "column": "record_number",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 7 values cannot be parsed: \"m_1\", \"m_2\", \"m_3\", \"m_4\", \"m_5\", \"m_6\", \"m_7\""
+    },
+    {
+     "file": "2024-01-30_data.xlsx [inclusion_full_text]",
+     "column": "Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Outbreak of Seoul Virus Among Rats and Rat Owners - United States and Canada, 2017./Outbreak of Seoul virus among rats and rat owners - United States and Canada, 2017.; Hantavirus (Bunyaviridae) infections in rodents from Orange and San Diego counties, California.…"
+    },
+    {
+     "file": "2024-01-30_data.xlsx [inclusion_full_text]",
+     "column": "Publication Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Chinese medical journal/CHINESE MEDICAL JOURNAL; Microbiology and immunology/MICROBIOLOGY AND IMMUNOLOGY; Virus research/VIRUS RESEARCH; Transboundary and emerging diseases/TRANSBOUNDARY AND EMERGING DISEASES; Acta tropica/ACTA TROPICA; Epidemiology and infection/…"
+    },
+    {
+     "file": "2024-01-30_data.xlsx [inclusion_full_text]",
+     "column": "Issue",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 12 values cannot be parsed: \"Pt 4\", \"Pt 10\", \"Pt 9\", \"Pt 1\", \"Pt 6\", \"Pt 8\", \"Pt 5\", \"Pt 11\", \"07N08\", \"S\""
+    },
+    {
+     "file": "2024-01-30_data.xlsx [inclusion_full_text]",
+     "column": "Volume",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 6 values cannot be parsed: \"8 Suppl 1\", \"76 ( Pt 12)\", \"80 ( Pt 2)\", \"77 ( Pt 12)\", \"69 ( Pt 6)\", \"58 Suppl 1\""
+    },
+    {
+     "file": "2024-01-30_data.xlsx [inclusion_full_text]",
+     "column": "Rights",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 1%). Review before sharing."
+    },
+    {
+     "file": "2024-01-30_data.xlsx [inclusion_full_text]",
+     "column": "Notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 913 values are missing."
+    },
+    {
+     "file": "2024-01-30_data.xlsx [inclusion_full_text]",
+     "column": "File Attachments",
+     "label": "Empty column",
+     "detail": "Column is empty: all 913 values are missing."
+    },
+    {
+     "file": "2024-01-30_data.xlsx [descriptive]",
+     "column": "data_checker",
+     "label": "Empty column",
+     "detail": "Column is empty: all 57 values are missing."
+    },
+    {
+     "file": "2024-01-30_data.xlsx [rodent]",
+     "column": "eventDate",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 142 values cannot be parsed: \"1995/1997\", \"1988/1997\", \"1997/1998\", \"1998-08-01/1998-12-01\", \"2004-04-01/30\", \"2006-10-01/2008-04-30\", \"2001-05-01/2005-12-31\", \"2011-09-01/2012-08-31\", \"2014-04-01/2016-02-29\", \"03/1988-07/1990\""
+    },
+    {
+     "file": "2024-01-30_data.xlsx [rodent]",
+     "column": "genus",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon/akodon"
+    },
+    {
+     "file": "2024-01-30_data.xlsx [rodent]",
+     "column": "scientificName",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon montensis/akodon montensis"
+    },
+    {
+     "file": "2024-01-30_data.xlsx [rodent]",
+     "column": "verbatimLocality",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: village/Village"
+    },
+    {
+     "file": "2024-01-30_data.xlsx [rodent]",
+     "column": "coordinate_resolution",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: verbatimLocality/VerbatimLocality"
+    },
+    {
+     "file": "2024-01-30_data.xlsx [rodent]",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-01-30_data.xlsx [rodent]",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-01-30_data.xlsx [rodent]",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-01-30_data.xlsx [rodent]",
+     "column": "individualCount",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"missing\""
+    },
+    {
+     "file": "2024-01-30_data.xlsx [rodent]",
+     "column": "trapEffort",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 3 values cannot be parsed: \"4800-6240\", \"1600-2712\", \"NA\""
+    },
+    {
+     "file": "2024-01-30_data.xlsx [pathogen]",
+     "column": "host_genus",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon/akodon"
+    },
+    {
+     "file": "2024-01-30_data.xlsx [pathogen]",
+     "column": "associatedTaxa",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon montensis/akodon montensis"
+    },
+    {
+     "file": "2024-01-30_data.xlsx [pathogen]",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-01-30_data.xlsx [pathogen]",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-01-30_data.xlsx [pathogen]",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-01-30_data.xlsx [pathogen]",
+     "column": "scientificName",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Wenzhou virus/Wenzhou Virus"
+    },
+    {
+     "file": "2024-01-30_data.xlsx [pathogen]",
+     "column": "identificationRemarks",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: pcr/PCR"
+    },
+    {
+     "file": "2024-01-30_data.xlsx [pathogen]",
+     "column": "occurrenceRemarks",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"missing\", \"NA\""
+    },
+    {
+     "file": "2024-01-30_data.xlsx [pathogen]",
+     "column": "number_negative",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 2 values cannot be parsed: \"missing\", \"NA\""
+    },
+    {
+     "file": "2024-01-30_data.xlsx [pathogen]",
+     "column": "number_inconclusive",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"missing\""
+    },
+    {
+     "file": "2024-01-30_data.xlsx [pathogen]",
+     "column": "note",
+     "label": "Empty column",
+     "detail": "Column is empty: all 25151 values are missing."
+    },
+    {
+     "file": "2024-01-30_data.xlsx [sequences]",
+     "column": "method",
+     "label": "Empty column",
+     "detail": "Column is empty: all 670 values are missing."
+    },
+    {
+     "file": "2024-03-06_data.xlsx [inclusion_full_text]",
+     "column": "record_number",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 7 values cannot be parsed: \"m_1\", \"m_2\", \"m_3\", \"m_4\", \"m_5\", \"m_6\", \"m_7\""
+    },
+    {
+     "file": "2024-03-06_data.xlsx [inclusion_full_text]",
+     "column": "Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Outbreak of Seoul Virus Among Rats and Rat Owners - United States and Canada, 2017./Outbreak of Seoul virus among rats and rat owners - United States and Canada, 2017.; Hantavirus (Bunyaviridae) infections in rodents from Orange and San Diego counties, California.…"
+    },
+    {
+     "file": "2024-03-06_data.xlsx [inclusion_full_text]",
+     "column": "Publication Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Chinese medical journal/CHINESE MEDICAL JOURNAL; Microbiology and immunology/MICROBIOLOGY AND IMMUNOLOGY; Virus research/VIRUS RESEARCH; Transboundary and emerging diseases/TRANSBOUNDARY AND EMERGING DISEASES; Acta tropica/ACTA TROPICA; Epidemiology and infection/…"
+    },
+    {
+     "file": "2024-03-06_data.xlsx [inclusion_full_text]",
+     "column": "Issue",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 12 values cannot be parsed: \"Pt 4\", \"Pt 10\", \"Pt 9\", \"Pt 1\", \"Pt 6\", \"Pt 8\", \"Pt 5\", \"Pt 11\", \"07N08\", \"S\""
+    },
+    {
+     "file": "2024-03-06_data.xlsx [inclusion_full_text]",
+     "column": "Volume",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 6 values cannot be parsed: \"8 Suppl 1\", \"76 ( Pt 12)\", \"80 ( Pt 2)\", \"77 ( Pt 12)\", \"69 ( Pt 6)\", \"58 Suppl 1\""
+    },
+    {
+     "file": "2024-03-06_data.xlsx [inclusion_full_text]",
+     "column": "Rights",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 1%). Review before sharing."
+    },
+    {
+     "file": "2024-03-06_data.xlsx [inclusion_full_text]",
+     "column": "Notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 914 values are missing."
+    },
+    {
+     "file": "2024-03-06_data.xlsx [inclusion_full_text]",
+     "column": "File Attachments",
+     "label": "Empty column",
+     "detail": "Column is empty: all 914 values are missing."
+    },
+    {
+     "file": "2024-03-06_data.xlsx [descriptive]",
+     "column": "data_checker",
+     "label": "Empty column",
+     "detail": "Column is empty: all 81 values are missing."
+    },
+    {
+     "file": "2024-03-06_data.xlsx [rodent]",
+     "column": "eventDate",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 154 values cannot be parsed: \"1995/1997\", \"1988/1997\", \"1997/1998\", \"1998-08-01/1998-12-01\", \"2004-04-01/30\", \"2006-10-01/2008-04-30\", \"2001-05-01/2005-12-31\", \"2011-09-01/2012-08-31\", \"2014-04-01/2016-02-29\", \"03/1988-07/1990\""
+    },
+    {
+     "file": "2024-03-06_data.xlsx [rodent]",
+     "column": "genus",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon/akodon"
+    },
+    {
+     "file": "2024-03-06_data.xlsx [rodent]",
+     "column": "scientificName",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon montensis/akodon montensis"
+    },
+    {
+     "file": "2024-03-06_data.xlsx [rodent]",
+     "column": "verbatimLocality",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: village/Village"
+    },
+    {
+     "file": "2024-03-06_data.xlsx [rodent]",
+     "column": "coordinate_resolution",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: verbatimLocality/VerbatimLocality"
+    },
+    {
+     "file": "2024-03-06_data.xlsx [rodent]",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-03-06_data.xlsx [rodent]",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-03-06_data.xlsx [rodent]",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-03-06_data.xlsx [rodent]",
+     "column": "individualCount",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"missing\""
+    },
+    {
+     "file": "2024-03-06_data.xlsx [rodent]",
+     "column": "trapEffort",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 3 values cannot be parsed: \"4800-6240\", \"1600-2712\", \"NA\""
+    },
+    {
+     "file": "2024-03-06_data.xlsx [pathogen]",
+     "column": "host_genus",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon/akodon"
+    },
+    {
+     "file": "2024-03-06_data.xlsx [pathogen]",
+     "column": "associatedTaxa",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon montensis/akodon montensis"
+    },
+    {
+     "file": "2024-03-06_data.xlsx [pathogen]",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-03-06_data.xlsx [pathogen]",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-03-06_data.xlsx [pathogen]",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-03-06_data.xlsx [pathogen]",
+     "column": "scientificName",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Wenzhou virus/Wenzhou Virus; Sin Nombre Virus/Sin Nombre virus"
+    },
+    {
+     "file": "2024-03-06_data.xlsx [pathogen]",
+     "column": "identificationRemarks",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: pcr/PCR"
+    },
+    {
+     "file": "2024-03-06_data.xlsx [pathogen]",
+     "column": "occurrenceRemarks",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"missing\", \"NA\""
+    },
+    {
+     "file": "2024-03-06_data.xlsx [pathogen]",
+     "column": "number_negative",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 2 values cannot be parsed: \"missing\", \"NA\""
+    },
+    {
+     "file": "2024-03-06_data.xlsx [pathogen]",
+     "column": "number_inconclusive",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"missing\""
+    },
+    {
+     "file": "2024-03-06_data.xlsx [sequences]",
+     "column": "method",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1005 values are missing."
+    },
+    {
+     "file": "2024-03-21_data.xlsx [inclusion_full_text]",
+     "column": "record_number",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 7 values cannot be parsed: \"m_1\", \"m_2\", \"m_3\", \"m_4\", \"m_5\", \"m_6\", \"m_7\""
+    },
+    {
+     "file": "2024-03-21_data.xlsx [inclusion_full_text]",
+     "column": "Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Outbreak of Seoul Virus Among Rats and Rat Owners - United States and Canada, 2017./Outbreak of Seoul virus among rats and rat owners - United States and Canada, 2017.; Hantavirus (Bunyaviridae) infections in rodents from Orange and San Diego counties, California.…"
+    },
+    {
+     "file": "2024-03-21_data.xlsx [inclusion_full_text]",
+     "column": "Publication Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Chinese medical journal/CHINESE MEDICAL JOURNAL; Microbiology and immunology/MICROBIOLOGY AND IMMUNOLOGY; Virus research/VIRUS RESEARCH; Transboundary and emerging diseases/TRANSBOUNDARY AND EMERGING DISEASES; Acta tropica/ACTA TROPICA; Epidemiology and infection/…"
+    },
+    {
+     "file": "2024-03-21_data.xlsx [inclusion_full_text]",
+     "column": "Issue",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 12 values cannot be parsed: \"Pt 4\", \"Pt 10\", \"Pt 9\", \"Pt 1\", \"Pt 6\", \"Pt 8\", \"Pt 5\", \"Pt 11\", \"07N08\", \"S\""
+    },
+    {
+     "file": "2024-03-21_data.xlsx [inclusion_full_text]",
+     "column": "Volume",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 6 values cannot be parsed: \"8 Suppl 1\", \"76 ( Pt 12)\", \"80 ( Pt 2)\", \"77 ( Pt 12)\", \"69 ( Pt 6)\", \"58 Suppl 1\""
+    },
+    {
+     "file": "2024-03-21_data.xlsx [inclusion_full_text]",
+     "column": "Rights",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 1%). Review before sharing."
+    },
+    {
+     "file": "2024-03-21_data.xlsx [inclusion_full_text]",
+     "column": "Notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 915 values are missing."
+    },
+    {
+     "file": "2024-03-21_data.xlsx [inclusion_full_text]",
+     "column": "File Attachments",
+     "label": "Empty column",
+     "detail": "Column is empty: all 915 values are missing."
+    },
+    {
+     "file": "2024-03-21_data.xlsx [descriptive]",
+     "column": "data_checker",
+     "label": "Empty column",
+     "detail": "Column is empty: all 81 values are missing."
+    },
+    {
+     "file": "2024-03-21_data.xlsx [rodent]",
+     "column": "eventDate",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 154 values cannot be parsed: \"1995/1997\", \"1988/1997\", \"1997/1998\", \"1998-08-01/1998-12-01\", \"2004-04-01/30\", \"2006-10-01/2008-04-30\", \"2001-05-01/2005-12-31\", \"2011-09-01/2012-08-31\", \"2014-04-01/2016-02-29\", \"03/1988-07/1990\""
+    },
+    {
+     "file": "2024-03-21_data.xlsx [rodent]",
+     "column": "genus",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon/akodon"
+    },
+    {
+     "file": "2024-03-21_data.xlsx [rodent]",
+     "column": "scientificName",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon montensis/akodon montensis"
+    },
+    {
+     "file": "2024-03-21_data.xlsx [rodent]",
+     "column": "verbatimLocality",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: village/Village"
+    },
+    {
+     "file": "2024-03-21_data.xlsx [rodent]",
+     "column": "coordinate_resolution",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: verbatimLocality/VerbatimLocality"
+    },
+    {
+     "file": "2024-03-21_data.xlsx [rodent]",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-03-21_data.xlsx [rodent]",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-03-21_data.xlsx [rodent]",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-03-21_data.xlsx [rodent]",
+     "column": "individualCount",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"missing\""
+    },
+    {
+     "file": "2024-03-21_data.xlsx [rodent]",
+     "column": "trapEffort",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 3 values cannot be parsed: \"4800-6240\", \"1600-2712\", \"NA\""
+    },
+    {
+     "file": "2024-03-21_data.xlsx [pathogen]",
+     "column": "host_genus",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon/akodon"
+    },
+    {
+     "file": "2024-03-21_data.xlsx [pathogen]",
+     "column": "associatedTaxa",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon montensis/akodon montensis"
+    },
+    {
+     "file": "2024-03-21_data.xlsx [pathogen]",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-03-21_data.xlsx [pathogen]",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-03-21_data.xlsx [pathogen]",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-03-21_data.xlsx [pathogen]",
+     "column": "scientificName",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Wenzhou virus/Wenzhou Virus; Sin Nombre Virus/Sin Nombre virus"
+    },
+    {
+     "file": "2024-03-21_data.xlsx [pathogen]",
+     "column": "identificationRemarks",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: pcr/PCR"
+    },
+    {
+     "file": "2024-03-21_data.xlsx [pathogen]",
+     "column": "occurrenceRemarks",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"missing\", \"NA\""
+    },
+    {
+     "file": "2024-03-21_data.xlsx [pathogen]",
+     "column": "number_negative",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 2 values cannot be parsed: \"missing\", \"NA\""
+    },
+    {
+     "file": "2024-03-21_data.xlsx [pathogen]",
+     "column": "number_inconclusive",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"missing\""
+    },
+    {
+     "file": "2024-03-21_data.xlsx [sequences]",
+     "column": "method",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1005 values are missing."
+    },
+    {
+     "file": "2024-04-19_data.xlsx [inclusion_full_text]",
+     "column": "record_number",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 7 values cannot be parsed: \"m_1\", \"m_2\", \"m_3\", \"m_4\", \"m_5\", \"m_6\", \"m_7\""
+    },
+    {
+     "file": "2024-04-19_data.xlsx [inclusion_full_text]",
+     "column": "Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Outbreak of Seoul Virus Among Rats and Rat Owners - United States and Canada, 2017./Outbreak of Seoul virus among rats and rat owners - United States and Canada, 2017.; Hantavirus (Bunyaviridae) infections in rodents from Orange and San Diego counties, California.…"
+    },
+    {
+     "file": "2024-04-19_data.xlsx [inclusion_full_text]",
+     "column": "Publication Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Chinese medical journal/CHINESE MEDICAL JOURNAL; Microbiology and immunology/MICROBIOLOGY AND IMMUNOLOGY; Virus research/VIRUS RESEARCH; Transboundary and emerging diseases/TRANSBOUNDARY AND EMERGING DISEASES; Acta tropica/ACTA TROPICA; Epidemiology and infection/…"
+    },
+    {
+     "file": "2024-04-19_data.xlsx [inclusion_full_text]",
+     "column": "Issue",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 12 values cannot be parsed: \"Pt 4\", \"Pt 10\", \"Pt 9\", \"Pt 1\", \"Pt 6\", \"Pt 8\", \"Pt 5\", \"Pt 11\", \"07N08\", \"S\""
+    },
+    {
+     "file": "2024-04-19_data.xlsx [inclusion_full_text]",
+     "column": "Volume",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 6 values cannot be parsed: \"8 Suppl 1\", \"76 ( Pt 12)\", \"80 ( Pt 2)\", \"77 ( Pt 12)\", \"69 ( Pt 6)\", \"58 Suppl 1\""
+    },
+    {
+     "file": "2024-04-19_data.xlsx [inclusion_full_text]",
+     "column": "Rights",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 1%). Review before sharing."
+    },
+    {
+     "file": "2024-04-19_data.xlsx [inclusion_full_text]",
+     "column": "Notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 915 values are missing."
+    },
+    {
+     "file": "2024-04-19_data.xlsx [inclusion_full_text]",
+     "column": "File Attachments",
+     "label": "Empty column",
+     "detail": "Column is empty: all 915 values are missing."
+    },
+    {
+     "file": "2024-04-19_data.xlsx [descriptive]",
+     "column": "data_checker",
+     "label": "Empty column",
+     "detail": "Column is empty: all 81 values are missing."
+    },
+    {
+     "file": "2024-04-19_data.xlsx [rodent]",
+     "column": "eventDate",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 154 values cannot be parsed: \"1995/1997\", \"1988/1997\", \"1997/1998\", \"1998-08-01/1998-12-01\", \"2004-04-01/30\", \"2006-10-01/2008-04-30\", \"2001-05-01/2005-12-31\", \"2011-09-01/2012-08-31\", \"2014-04-01/2016-02-29\", \"03/1988-07/1990\""
+    },
+    {
+     "file": "2024-04-19_data.xlsx [rodent]",
+     "column": "genus",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon/akodon"
+    },
+    {
+     "file": "2024-04-19_data.xlsx [rodent]",
+     "column": "scientificName",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon montensis/akodon montensis"
+    },
+    {
+     "file": "2024-04-19_data.xlsx [rodent]",
+     "column": "verbatimLocality",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: village/Village"
+    },
+    {
+     "file": "2024-04-19_data.xlsx [rodent]",
+     "column": "coordinate_resolution",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: verbatimLocality/VerbatimLocality"
+    },
+    {
+     "file": "2024-04-19_data.xlsx [rodent]",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-04-19_data.xlsx [rodent]",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-04-19_data.xlsx [rodent]",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-04-19_data.xlsx [rodent]",
+     "column": "individualCount",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"missing\""
+    },
+    {
+     "file": "2024-04-19_data.xlsx [rodent]",
+     "column": "trapEffort",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 3 values cannot be parsed: \"4800-6240\", \"1600-2712\", \"NA\""
+    },
+    {
+     "file": "2024-04-19_data.xlsx [pathogen]",
+     "column": "host_genus",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon/akodon"
+    },
+    {
+     "file": "2024-04-19_data.xlsx [pathogen]",
+     "column": "associatedTaxa",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon montensis/akodon montensis"
+    },
+    {
+     "file": "2024-04-19_data.xlsx [pathogen]",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-04-19_data.xlsx [pathogen]",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-04-19_data.xlsx [pathogen]",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-04-19_data.xlsx [pathogen]",
+     "column": "scientificName",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Wenzhou virus/Wenzhou Virus; Sin Nombre Virus/Sin Nombre virus"
+    },
+    {
+     "file": "2024-04-19_data.xlsx [pathogen]",
+     "column": "identificationRemarks",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: pcr/PCR"
+    },
+    {
+     "file": "2024-04-19_data.xlsx [pathogen]",
+     "column": "occurrenceRemarks",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"missing\", \"NA\""
+    },
+    {
+     "file": "2024-04-19_data.xlsx [pathogen]",
+     "column": "number_negative",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 2 values cannot be parsed: \"missing\", \"NA\""
+    },
+    {
+     "file": "2024-04-19_data.xlsx [pathogen]",
+     "column": "number_inconclusive",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"missing\""
+    },
+    {
+     "file": "2024-04-19_data.xlsx [sequences]",
+     "column": "method",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1005 values are missing."
+    },
+    {
+     "file": "2024-04-19_v2_descriptive.csv",
+     "column": "data_checker",
+     "label": "Empty column",
+     "detail": "Column is empty: all 81 values are missing."
+    },
+    {
+     "file": "2024-04-19_v2_inclusion_full_text.csv",
+     "column": "record_number",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 7 values cannot be parsed: \"m_1\", \"m_2\", \"m_3\", \"m_4\", \"m_5\", \"m_6\", \"m_7\""
+    },
+    {
+     "file": "2024-04-19_v2_inclusion_full_text.csv",
+     "column": "Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Outbreak of Seoul Virus Among Rats and Rat Owners - United States and Canada, 2017./Outbreak of Seoul virus among rats and rat owners - United States and Canada, 2017.; Hantavirus (Bunyaviridae) infections in rodents from Orange and San Diego counties, California.…"
+    },
+    {
+     "file": "2024-04-19_v2_inclusion_full_text.csv",
+     "column": "Publication Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Chinese medical journal/CHINESE MEDICAL JOURNAL; Microbiology and immunology/MICROBIOLOGY AND IMMUNOLOGY; Virus research/VIRUS RESEARCH; Transboundary and emerging diseases/TRANSBOUNDARY AND EMERGING DISEASES; Acta tropica/ACTA TROPICA; Epidemiology and infection/…"
+    },
+    {
+     "file": "2024-04-19_v2_inclusion_full_text.csv",
+     "column": "Issue",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 19 values cannot be parsed: \"Pt 4\", \"Pt 10\", \"Pt 9\", \"Pt 1\", \"03-Apr\", \"09-Oct\", \"Pt 6\", \"01-Feb\", \"Pt 8\", \"Pt 5\""
+    },
+    {
+     "file": "2024-04-19_v2_inclusion_full_text.csv",
+     "column": "Volume",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 6 values cannot be parsed: \"8 Suppl 1\", \"76 ( Pt 12)\", \"80 ( Pt 2)\", \"77 ( Pt 12)\", \"69 ( Pt 6)\", \"58 Suppl 1\""
+    },
+    {
+     "file": "2024-04-19_v2_inclusion_full_text.csv",
+     "column": "Rights",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 1%). Review before sharing."
+    },
+    {
+     "file": "2024-04-19_v2_inclusion_full_text.csv",
+     "column": "Notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 915 values are missing."
+    },
+    {
+     "file": "2024-04-19_v2_inclusion_full_text.csv",
+     "column": "File Attachments",
+     "label": "Empty column",
+     "detail": "Column is empty: all 915 values are missing."
+    },
+    {
+     "file": "2024-04-19_v3_data.rds",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-04-19_v3_data.rds",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-04-19_v3_data.rds",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-04-19_v3_data.xlsx [inclusion_full_text]",
+     "column": "Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Outbreak of Seoul Virus Among Rats and Rat Owners - United States and Canada, 2017./Outbreak of Seoul virus among rats and rat owners - United States and Canada, 2017.; Hantavirus (Bunyaviridae) infections in rodents from Orange and San Diego counties, California.…"
+    },
+    {
+     "file": "2024-04-19_v3_data.xlsx [inclusion_full_text]",
+     "column": "Publication Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Chinese medical journal/CHINESE MEDICAL JOURNAL; Microbiology and immunology/MICROBIOLOGY AND IMMUNOLOGY; Virus research/VIRUS RESEARCH; Transboundary and emerging diseases/TRANSBOUNDARY AND EMERGING DISEASES; Acta tropica/ACTA TROPICA; Epidemiology and infection/…"
+    },
+    {
+     "file": "2024-04-19_v3_data.xlsx [inclusion_full_text]",
+     "column": "Issue",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 12 values cannot be parsed: \"Pt 4\", \"Pt 10\", \"Pt 9\", \"Pt 1\", \"Pt 6\", \"Pt 8\", \"Pt 5\", \"Pt 11\", \"07N08\", \"S\""
+    },
+    {
+     "file": "2024-04-19_v3_data.xlsx [inclusion_full_text]",
+     "column": "Volume",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 6 values cannot be parsed: \"8 Suppl 1\", \"76 ( Pt 12)\", \"80 ( Pt 2)\", \"77 ( Pt 12)\", \"69 ( Pt 6)\", \"58 Suppl 1\""
+    },
+    {
+     "file": "2024-04-19_v3_data.xlsx [inclusion_full_text]",
+     "column": "Rights",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 1%). Review before sharing."
+    },
+    {
+     "file": "2024-04-19_v3_data.xlsx [inclusion_full_text]",
+     "column": "Notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 917 values are missing."
+    },
+    {
+     "file": "2024-04-19_v3_data.xlsx [inclusion_full_text]",
+     "column": "File Attachments",
+     "label": "Empty column",
+     "detail": "Column is empty: all 917 values are missing."
+    },
+    {
+     "file": "2024-04-19_v3_data.xlsx [descriptive]",
+     "column": "linked_manuscripts",
+     "label": "Empty column",
+     "detail": "Column is empty: all 81 values are missing."
+    },
+    {
+     "file": "2024-04-19_v3_data.xlsx [rodent]",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-04-19_v3_data.xlsx [rodent]",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-04-19_v3_data.xlsx [rodent]",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-04-19_v3_data.xlsx [pathogen]",
+     "column": "number_inconclusive",
+     "label": "Empty column",
+     "detail": "Column is empty: all 13101 values are missing."
+    },
+    {
+     "file": "2024-04-19_v3_data.xlsx [sequences]",
+     "column": "method",
+     "label": "Empty column",
+     "detail": "Column is empty: all 998 values are missing."
+    },
+    {
+     "file": "2024-04-19_v3_data.xlsx [sequences]",
+     "column": "note",
+     "label": "Empty column",
+     "detail": "Column is empty: all 998 values are missing."
+    },
+    {
+     "file": "2024-04-19_v3_data.xlsx [sequences]",
+     "column": "date_sampled",
+     "label": "Empty column",
+     "detail": "Column is empty: all 998 values are missing."
+    },
+    {
+     "file": "2024-04-19_v3_data.xlsx [sequences]",
+     "column": "sample_location",
+     "label": "Empty column",
+     "detail": "Column is empty: all 998 values are missing."
+    },
+    {
+     "file": "2024-04-19_v3_descriptive.csv",
+     "column": "linked_manuscripts",
+     "label": "Empty column",
+     "detail": "Column is empty: all 13 values are missing."
+    },
+    {
+     "file": "2024-04-19_v3_pathogen.csv",
+     "column": "number_inconclusive",
+     "label": "Empty column",
+     "detail": "Column is empty: all 12618 values are missing."
+    },
+    {
+     "file": "2024-04-19_v3_rodent.csv",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-04-19_v3_rodent.csv",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-04-19_v3_rodent.csv",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-04-19_v3_sequences.csv",
+     "column": "method",
+     "label": "Empty column",
+     "detail": "Column is empty: all 81 values are missing."
+    },
+    {
+     "file": "2024-04-19_v3_sequences.csv",
+     "column": "note",
+     "label": "Empty column",
+     "detail": "Column is empty: all 81 values are missing."
+    },
+    {
+     "file": "2024-04-19_v3_sequences.csv",
+     "column": "date_sampled",
+     "label": "Empty column",
+     "detail": "Column is empty: all 81 values are missing."
+    },
+    {
+     "file": "2024-04-19_v3_sequences.csv",
+     "column": "sample_location",
+     "label": "Empty column",
+     "detail": "Column is empty: all 81 values are missing."
+    },
+    {
+     "file": "2024-05-01_v2_data.rds",
+     "column": "host_genus",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon/akodon"
+    },
+    {
+     "file": "2024-05-01_v2_data.rds",
+     "column": "associatedTaxa",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon montensis/akodon montensis"
+    },
+    {
+     "file": "2024-05-01_v2_data.rds",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-05-01_v2_data.rds",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-05-01_v2_data.rds",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-05-01_v2_data.rds",
+     "column": "scientificName",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Wenzhou virus/Wenzhou Virus; Sin Nombre Virus/Sin Nombre virus"
+    },
+    {
+     "file": "2024-05-01_v2_data.rds",
+     "column": "identificationRemarks",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: pcr/PCR"
+    },
+    {
+     "file": "2024-05-01_v2_descriptive.csv",
+     "column": "data_checker",
+     "label": "Empty column",
+     "detail": "Column is empty: all 81 values are missing."
+    },
+    {
+     "file": "2024-05-01_v2_inclusion_full_text.csv",
+     "column": "record_number",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 7 values cannot be parsed: \"m_1\", \"m_2\", \"m_3\", \"m_4\", \"m_5\", \"m_6\", \"m_7\""
+    },
+    {
+     "file": "2024-05-01_v2_inclusion_full_text.csv",
+     "column": "Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Outbreak of Seoul Virus Among Rats and Rat Owners - United States and Canada, 2017./Outbreak of Seoul virus among rats and rat owners - United States and Canada, 2017.; Hantavirus (Bunyaviridae) infections in rodents from Orange and San Diego counties, California.…"
+    },
+    {
+     "file": "2024-05-01_v2_inclusion_full_text.csv",
+     "column": "Publication Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Chinese medical journal/CHINESE MEDICAL JOURNAL; Microbiology and immunology/MICROBIOLOGY AND IMMUNOLOGY; Virus research/VIRUS RESEARCH; Transboundary and emerging diseases/TRANSBOUNDARY AND EMERGING DISEASES; Acta tropica/ACTA TROPICA; Epidemiology and infection/…"
+    },
+    {
+     "file": "2024-05-01_v2_inclusion_full_text.csv",
+     "column": "Issue",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 19 values cannot be parsed: \"Pt 4\", \"Pt 10\", \"Pt 9\", \"Pt 1\", \"03-Apr\", \"09-Oct\", \"Pt 6\", \"01-Feb\", \"Pt 8\", \"Pt 5\""
+    },
+    {
+     "file": "2024-05-01_v2_inclusion_full_text.csv",
+     "column": "Volume",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 6 values cannot be parsed: \"8 Suppl 1\", \"76 ( Pt 12)\", \"80 ( Pt 2)\", \"77 ( Pt 12)\", \"69 ( Pt 6)\", \"58 Suppl 1\""
+    },
+    {
+     "file": "2024-05-01_v2_inclusion_full_text.csv",
+     "column": "Rights",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 1%). Review before sharing."
+    },
+    {
+     "file": "2024-05-01_v2_inclusion_full_text.csv",
+     "column": "Notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 915 values are missing."
+    },
+    {
+     "file": "2024-05-01_v2_inclusion_full_text.csv",
+     "column": "File Attachments",
+     "label": "Empty column",
+     "detail": "Column is empty: all 915 values are missing."
+    },
+    {
+     "file": "2024-05-01_v2_pathogen.csv",
+     "column": "host_genus",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon/akodon"
+    },
+    {
+     "file": "2024-05-01_v2_pathogen.csv",
+     "column": "associatedTaxa",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon montensis/akodon montensis"
+    },
+    {
+     "file": "2024-05-01_v2_pathogen.csv",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-05-01_v2_pathogen.csv",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-05-01_v2_pathogen.csv",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-05-01_v2_pathogen.csv",
+     "column": "scientificName",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Wenzhou virus/Wenzhou Virus; Sin Nombre Virus/Sin Nombre virus"
+    },
+    {
+     "file": "2024-05-01_v2_pathogen.csv",
+     "column": "identificationRemarks",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: pcr/PCR"
+    },
+    {
+     "file": "2024-05-01_v2_rodent.csv",
+     "column": "genus",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon/akodon"
+    },
+    {
+     "file": "2024-05-01_v2_rodent.csv",
+     "column": "scientificName",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon montensis/akodon montensis"
+    },
+    {
+     "file": "2024-05-01_v2_rodent.csv",
+     "column": "verbatimLocality",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: village/Village"
+    },
+    {
+     "file": "2024-05-01_v2_rodent.csv",
+     "column": "coordinate_resolution",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: verbatimLocality/VerbatimLocality"
+    },
+    {
+     "file": "2024-05-01_v2_rodent.csv",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-05-01_v2_rodent.csv",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-05-01_v2_rodent.csv",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-05-01_v2_rodent.csv",
+     "column": "trapEffort",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 2 values cannot be parsed: \"4800-6240\", \"1600-2712\""
+    },
+    {
+     "file": "2024-05-01_v2_sequences.csv",
+     "column": "method",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1005 values are missing."
+    },
+    {
+     "file": "2024-05-01_v3_data.rds",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-05-01_v3_data.rds",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-05-01_v3_data.rds",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-05-01_v3_descriptive.csv",
+     "column": "study_id",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"ds_96\""
+    },
+    {
+     "file": "2024-05-01_v3_descriptive.csv",
+     "column": "linked_manuscripts",
+     "label": "Empty column",
+     "detail": "Column is empty: all 16 values are missing."
+    },
+    {
+     "file": "2024-05-01_v3_pathogen.csv",
+     "column": "number_inconclusive",
+     "label": "Empty column",
+     "detail": "Column is empty: all 12620 values are missing."
+    },
+    {
+     "file": "2024-05-01_v3_rodent.csv",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-05-01_v3_rodent.csv",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-05-01_v3_rodent.csv",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2024-05-01_v3_sequences.csv",
+     "column": "method",
+     "label": "Empty column",
+     "detail": "Column is empty: all 81 values are missing."
+    },
+    {
+     "file": "2024-05-01_v3_sequences.csv",
+     "column": "note",
+     "label": "Empty column",
+     "detail": "Column is empty: all 81 values are missing."
+    },
+    {
+     "file": "2024-05-01_v3_sequences.csv",
+     "column": "date_sampled",
+     "label": "Empty column",
+     "detail": "Column is empty: all 81 values are missing."
+    },
+    {
+     "file": "2024-05-01_v3_sequences.csv",
+     "column": "sample_location",
+     "label": "Empty column",
+     "detail": "Column is empty: all 81 values are missing."
+    },
+    {
+     "file": "accession_number.csv",
+     "column": "virus_clean",
+     "label": "Mixed encoding",
+     "detail": "4 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "accession_number.csv",
+     "column": "matched_virus",
+     "label": "Mixed encoding",
+     "detail": "4 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "accession_number.csv",
+     "column": "original_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Jabora virus/Jabora Virus; Laguna Negra virus/Laguna Negra Virus; Muju Virus/Muju virus; Limestone Canyon Virus/Limestone Canyon virus; Seewis virus/Seewis Virus; Pergamino virus/Pergamino Virus; Juquitiba virus/Juquitiba Virus; Araraquara virus/Araraquara Virus; …"
+    },
+    {
+     "file": "accession_number.csv",
+     "column": "coordinate_resolution",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: town/Town; region/Region; area/Area; country/Country; city/City; county/County; national reserve/National Reserve; province/Province; Given site/Given Site; Estimated Locality/Estimated locality"
+    },
+    {
+     "file": "accession_number.csv",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "accession_number.csv",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "accession_number.csv",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "data/raw_data/gbif_genus_names.rds",
+     "column": "current_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: akodon/Akodon"
+    },
+    {
+     "file": "data/raw_data/gbif_species_names.rds",
+     "column": "current_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: akodon montensis/Akodon montensis"
+    },
+    {
+     "file": "citations_2023-01-06.rds",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Outbreak of Seoul Virus Among Rats and Rat Owners - United States and Canada, 2017./Outbreak of Seoul virus among rats and rat owners - United States and Canada, 2017.; Hantavirus (Bunyaviridae) infections in rodents from Orange and San Diego Counties, California.…"
+    },
+    {
+     "file": "citations_2023-01-06.rds",
+     "column": "abstract",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hemorrhagic fever with renal syndrome (HFRS) and h/Hemorrhagic fever with renal syndrome (HFRS) and H; Hantavirus Pulmonary Syndrome (HPS) was first reco/Hantavirus pulmonary syndrome (HPS) was first reco; Hantavirus cardiopulmonary syndrome (HCPS) is an i/Hantavi…"
+    },
+    {
+     "file": "citations_2023-01-06.rds",
+     "column": "abstract",
+     "label": "Whitespace",
+     "detail": "255 values with leading/trailing whitespace: \"We present the first case of Hantavirus pulmonary \", \"A long-term monitoring program begun 1 year after \", \"Specific features of hantavirus infection in bank \", \"Hantaviruses include serious human pathogens that \", \"Puumala is the most common hantavirus…"
+    },
+    {
+     "file": "citations_2023-01-06.rds",
+     "column": "keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1821 values are missing."
+    },
+    {
+     "file": "citations_2023-01-06.rds",
+     "column": "lastname",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: McCAUGHEY/McCaughey"
+    },
+    {
+     "file": "citations_2023-01-06.rds",
+     "column": "lastname",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: lastname). Review before sharing."
+    },
+    {
+     "file": "citations_2023-01-06.rds",
+     "column": "firstname",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Yong-Zhen/Yong-zhen; Jia-fu/Jia-Fu"
+    },
+    {
+     "file": "citations_2023-01-06.rds",
+     "column": "firstname",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: firstname). Review before sharing."
+    },
+    {
+     "file": "citations_2023-01-06.rds",
+     "column": "address",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Research Laboratory for Vector-borne Diseases, Queen Astrid Military Hospital, Brussels, Belgium/Research Laboratory for Vector-Borne Diseases, Queen Astrid Military Hospital, Brussels, Belgium; Department of Microbiology, College of Medicine, and Institute for Vi…"
+    },
+    {
+     "file": "citations_2023-01-06.rds",
+     "column": "address",
+     "label": "Whitespace",
+     "detail": "47 values with leading/trailing whitespace: \"Division of Nephrology, Sao Jose do Rio Preto Medical School, Sao Jose do Rio Preto, Sao Paulo, Brazil.. Electronic address: \", \"Biorisk Reduction for Dangerous Pathogens, Department of Epidemic and Pandemic Alert and Response, World Health Organization,…"
+    },
+    {
+     "file": "citations_2023-01-06.rds",
+     "column": "address",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "citations_2023-01-06.rds",
+     "column": "address",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: address). Review before sharing."
+    },
+    {
+     "file": "citations_2023-01-06.rds",
+     "column": "email",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akuenzi@mtech.edu/akuenzi@mtech.edu; sophie.escutenaire@ulg.ac.be/Sophie.Escutenaire@ulg.ac.be; Alexander.Plyusnin@helsinki.fi/alexander.plyusnin@helsinki.fi; RDouglass@mtech.edu/rdouglass@mtech.edu; jmills@cdc.gov/JMills@cdc.gov; Olli.Vapalahti@helsinki.fi/olli.v…"
+    },
+    {
+     "file": "citations_2023-01-06.rds",
+     "column": "email",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (553 values, 100%). Review before sharing."
+    },
+    {
+     "file": "citations_2023-01-06.rds",
+     "column": "email",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: email). Review before sharing."
+    },
+    {
+     "file": "ArHa_dwca.zip/occurrence.txt",
+     "column": "verbatimLocality",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Forest/forest; Village/village; site 1/Site 1; site 2/Site 2; Fields/fields; Residential/residential; Field/field; House/house; Urban area/urban area; peridomestic/Peridomestic; woodland/Woodland; Semidesert/semidesert; site A/Site A; site B/Site B; urban/Urban; R…"
+    },
+    {
+     "file": "ArHa_dwca.zip/occurrence.txt",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ArHa_dwca.zip/occurrence.txt",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ArHa_dwca.zip/extendedmeasurementorfact.txt",
+     "column": "measurementRemarks",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Number tested: 2 | Verbatim pathogen: Dobrava-Belgrade orthohantavirus | Verbatim assay: pcr | Notes: NA/Number tested: 2 | Verbatim pathogen: Dobrava-Belgrade orthohantavirus | Verbatim assay: PCR | Notes: NA; Number tested: 0 | Verbatim pathogen: Lassa mammarena…"
+    },
+    {
+     "file": "host_occurrences.csv",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "host_occurrences.csv",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "host_occurrences.csv",
+     "column": "verbatimLocality",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Forest/forest; Village/village; site 1/Site 1; site 2/Site 2; Fields/fields; Residential/residential; Field/field; House/house; Urban area/urban area; peridomestic/Peridomestic; woodland/Woodland; Semidesert/semidesert; site A/Site A; site B/Site B; urban/Urban; R…"
+    },
+    {
+     "file": "host_occurrences.csv",
+     "column": "coordinate_resolution_processed",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "pathogen_mof.csv",
+     "column": "measurementRemarks",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Number tested: 2 | Verbatim pathogen: Dobrava-Belgrade orthohantavirus | Verbatim assay: pcr | Notes: NA/Number tested: 2 | Verbatim pathogen: Dobrava-Belgrade orthohantavirus | Verbatim assay: PCR | Notes: NA; Number tested: 0 | Verbatim pathogen: Lassa mammarena…"
+    },
+    {
+     "file": "pathogen_mof.csv",
+     "column": "taxonID_pathogen",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 29 values cannot be parsed: \"3052493;3052503\", \"3052498;3052480\", \"3052329;3052300\", \"3052476;3052485\", \"3052480;3052493;3052477\", \"3052498;3052477;3052493\", \"3052331;3052296\", \"3052480;3052498;3052493\", \"3052480;3052498\", \"3052480;3052498;3052484\""
+    },
+    {
+     "file": "resource_relationships.csv",
+     "column": "gene_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: cytb/Cytb/cytB; rag1/RAG1; N/n; GPC/gpc"
+    },
+    {
+     "file": "ArHa_v1.2_dwca.zip/occurrence.txt",
+     "column": "verbatimLocality",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Forest/forest; Village/village; site 1/Site 1; site 2/Site 2; Fields/fields; Residential/residential; Field/field; House/house; Urban area/urban area; peridomestic/Peridomestic; woodland/Woodland; Semidesert/semidesert; site A/Site A; site B/Site B; urban/Urban; R…"
+    },
+    {
+     "file": "ArHa_v1.2_dwca.zip/occurrence.txt",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ArHa_v1.2_dwca.zip/occurrence.txt",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ArHa_v1.2_dwca.zip/extendedmeasurementorfact.txt",
+     "column": "measurementRemarks",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Number tested: 2 | Verbatim pathogen: Dobrava-Belgrade orthohantavirus | Verbatim assay: pcr | Notes: NA/Number tested: 2 | Verbatim pathogen: Dobrava-Belgrade orthohantavirus | Verbatim assay: PCR | Notes: NA; Number tested: 0 | Verbatim pathogen: Lassa mammarena…"
+    },
+    {
+     "file": "ArHa_v1.2_pipeline.zip/arenavirus_hantavirus-v1.2/data/corrections/coordinate_reviews.csv",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ArHa_v1.2_pipeline.zip/arenavirus_hantavirus-v1.2/data/corrections/coordinate_reviews.csv",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ArHa_v1.2_pipeline.zip/arenavirus_hantavirus-v1.2/data/corrections/field_corrections.csv",
+     "column": "source",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (8 values, 0%). Review before sharing."
+    },
+    {
+     "file": "ArHa_v1.2_pipeline.zip/arenavirus_hantavirus-v1.2/data/corrections/rows_added/v2_sequences.csv",
+     "column": "method",
+     "label": "Empty column",
+     "detail": "Column is empty: all 149 values are missing."
+    },
+    {
+     "file": "ArHa_v1.2_pipeline.zip/arenavirus_hantavirus-v1.2/data/corrections/rows_added/v2_sequences.csv",
+     "column": "date_sampled",
+     "label": "Empty column",
+     "detail": "Column is empty: all 149 values are missing."
+    },
+    {
+     "file": "ArHa_v1.2_pipeline.zip/arenavirus_hantavirus-v1.2/data/corrections/rows_added/v2_sequences.csv",
+     "column": "sample_location",
+     "label": "Empty column",
+     "detail": "Column is empty: all 149 values are missing."
+    },
+    {
+     "file": "ArHa_v1.2_pipeline.zip/arenavirus_hantavirus-v1.2/data/corrections/rows_added/v3_pathogen.csv",
+     "column": "number_inconclusive",
+     "label": "Empty column",
+     "detail": "Column is empty: all 86 values are missing."
+    },
+    {
+     "file": "ArHa_v1.2_pipeline.zip/arenavirus_hantavirus-v1.2/data/corrections/rows_added/v3_rodent.csv",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ArHa_v1.2_pipeline.zip/arenavirus_hantavirus-v1.2/data/corrections/rows_added/v3_rodent.csv",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ArHa_v1.2_pipeline.zip/arenavirus_hantavirus-v1.2/data/corrections/rows_added/v3_rodent.csv",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "ArHa_v1.2_pipeline.zip/arenavirus_hantavirus-v1.2/data/corrections/rows_added/v3_sequences.csv",
+     "column": "method",
+     "label": "Empty column",
+     "detail": "Column is empty: all 10 values are missing."
+    },
+    {
+     "file": "ArHa_v1.2_pipeline.zip/arenavirus_hantavirus-v1.2/data/corrections/rows_added/v3_sequences.csv",
+     "column": "date_sampled",
+     "label": "Empty column",
+     "detail": "Column is empty: all 10 values are missing."
+    },
+    {
+     "file": "ArHa_v1.2_pipeline.zip/arenavirus_hantavirus-v1.2/data/corrections/rows_added/v3_sequences.csv",
+     "column": "sample_location",
+     "label": "Empty column",
+     "detail": "Column is empty: all 10 values are missing."
+    },
+    {
+     "file": "ArHa_v1.2_pipeline.zip/arenavirus_hantavirus-v1.2/data/matching/arenaviridae_ncbi_taxonomy_lookup.tsv",
+     "column": "taxid",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: taxid). Review before sharing."
+    },
+    {
+     "file": "ArHa_v1.2_pipeline.zip/arenavirus_hantavirus-v1.2/data/matching/hantaviridae_ncbi_taxonomy_lookup.tsv",
+     "column": "taxid",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: taxid). Review before sharing."
+    },
+    {
+     "file": "ArHa_v1.2_pipeline.zip/arenavirus_hantavirus-v1.2/data/matching/pathogen_to_ictv.csv",
+     "column": "virus",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Andes Virus/Andes virus; Araraquara Virus/Araraquara virus; Asama Virus/Asama virus; Catarina Virus/Catarina virus; Guanarito Virus/Guanarito virus; Hantaan Virus/Hantaan virus; Isla Vista Virus/Isla Vista virus; Jabora Virus/Jabora virus; Junin Virus/Junin virus;…"
+    },
+    {
+     "file": "ArHa_v1.2_pipeline.zip/arenavirus_hantavirus-v1.2/data/matching/pathogen_to_ictv.csv",
+     "column": "virus",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "2026-10-20_column_types.csv",
+     "column": "column",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Notes/notes; Country/country"
+    },
+    {
+     "file": "2026-10-20_v2_descriptive.csv",
+     "column": "data_checker",
+     "label": "Empty column",
+     "detail": "Column is empty: all 80 values are missing."
+    },
+    {
+     "file": "2026-10-20_v2_inclusion_full_text.csv",
+     "column": "record_number",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 2 values cannot be parsed: \"m_5\", \"m_6\""
+    },
+    {
+     "file": "2026-10-20_v2_inclusion_full_text.csv",
+     "column": "Rights",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 6%). Review before sharing."
+    },
+    {
+     "file": "2026-10-20_v2_inclusion_full_text.csv",
+     "column": "Notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 87 values are missing."
+    },
+    {
+     "file": "2026-10-20_v2_inclusion_full_text.csv",
+     "column": "File Attachments",
+     "label": "Empty column",
+     "detail": "Column is empty: all 87 values are missing."
+    },
+    {
+     "file": "2026-10-20_v2_inclusion_full_text.csv",
+     "column": "Link Attachments",
+     "label": "Empty column",
+     "detail": "Column is empty: all 87 values are missing."
+    },
+    {
+     "file": "2026-10-20_v2_pathogen.csv",
+     "column": "host_genus",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon/akodon"
+    },
+    {
+     "file": "2026-10-20_v2_pathogen.csv",
+     "column": "associatedTaxa",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon montensis/akodon montensis"
+    },
+    {
+     "file": "2026-10-20_v2_pathogen.csv",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2026-10-20_v2_pathogen.csv",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2026-10-20_v2_pathogen.csv",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2026-10-20_v2_pathogen.csv",
+     "column": "scientificName",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Wenzhou virus/Wenzhou Virus; Sin Nombre Virus/Sin Nombre virus"
+    },
+    {
+     "file": "2026-10-20_v2_pathogen.csv",
+     "column": "identificationRemarks",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: pcr/PCR"
+    },
+    {
+     "file": "2026-10-20_v2_rodent.csv",
+     "column": "genus",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon/akodon"
+    },
+    {
+     "file": "2026-10-20_v2_rodent.csv",
+     "column": "scientificName",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Akodon montensis/akodon montensis"
+    },
+    {
+     "file": "2026-10-20_v2_rodent.csv",
+     "column": "verbatimLocality",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: village/Village"
+    },
+    {
+     "file": "2026-10-20_v2_rodent.csv",
+     "column": "coordinate_resolution",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: verbatimLocality/VerbatimLocality"
+    },
+    {
+     "file": "2026-10-20_v2_rodent.csv",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2026-10-20_v2_rodent.csv",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2026-10-20_v2_rodent.csv",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2026-10-20_v2_rodent.csv",
+     "column": "trapEffort",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 3 values cannot be parsed: \"4800-6240\", \"1600-2712\", \"5953 trap nights\""
+    },
+    {
+     "file": "2026-10-20_v2_sequences.csv",
+     "column": "method",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1005 values are missing."
+    },
+    {
+     "file": "2026-10-20_v3_descriptive.csv",
+     "column": "data_access",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: individual/Individual; summarized/Summarized"
+    },
+    {
+     "file": "2026-10-20_v3_descriptive.csv",
+     "column": "data_resolution",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: region/Region; location/Location"
+    },
+    {
+     "file": "2026-10-20_v3_inclusion_full_text.csv",
+     "column": "processed",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: y/Y"
+    },
+    {
+     "file": "2026-10-20_v3_inclusion_full_text.csv",
+     "column": "extractor",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: grant/Grant"
+    },
+    {
+     "file": "2026-10-20_v3_inclusion_full_text.csv",
+     "column": "decision",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Exclude - Full Text/Exclude - Full text; Exclude - No Capture data/Exclude - no capture data"
+    },
+    {
+     "file": "2026-10-20_v3_inclusion_full_text.csv",
+     "column": "reason",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: No data/no data; No rodent data/no rodent data; no pathogen testing/No pathogen testing; No testing data/no testing data"
+    },
+    {
+     "file": "2026-10-20_v3_inclusion_full_text.csv",
+     "column": "Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Outbreak of Seoul Virus Among Rats and Rat Owners - United States and Canada, 2017./Outbreak of Seoul virus among rats and rat owners - United States and Canada, 2017.; Hantavirus (Bunyaviridae) infections in rodents from Orange and San Diego counties, California.…"
+    },
+    {
+     "file": "2026-10-20_v3_inclusion_full_text.csv",
+     "column": "Publication Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Chinese medical journal/CHINESE MEDICAL JOURNAL; Microbiology and immunology/MICROBIOLOGY AND IMMUNOLOGY; Virus research/VIRUS RESEARCH; Transboundary and emerging diseases/TRANSBOUNDARY AND EMERGING DISEASES; Acta tropica/ACTA TROPICA; Epidemiology and infection/…"
+    },
+    {
+     "file": "2026-10-20_v3_inclusion_full_text.csv",
+     "column": "Issue",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 19 values cannot be parsed: \"Pt 4\", \"Pt 10\", \"Pt 9\", \"Pt 1\", \"03-Apr\", \"09-Oct\", \"Pt 6\", \"01-Feb\", \"Pt 8\", \"Pt 5\""
+    },
+    {
+     "file": "2026-10-20_v3_inclusion_full_text.csv",
+     "column": "Volume",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 6 values cannot be parsed: \"8 Suppl 1\", \"76 ( Pt 12)\", \"80 ( Pt 2)\", \"77 ( Pt 12)\", \"69 ( Pt 6)\", \"58 Suppl 1\""
+    },
+    {
+     "file": "2026-10-20_v3_inclusion_full_text.csv",
+     "column": "Rights",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 1%). Review before sharing."
+    },
+    {
+     "file": "2026-10-20_v3_pathogen.csv",
+     "column": "associatedTaxa",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Microtus arvalis/microtus arvalis; Mus spretus/mus spretus; Mus musculus/Mus Musculus/mus musculus; Rattus rattus/Rattus Rattus; Sorex minutus/Sorex Minutus/sorex minutus; Neotoma fuscipes/Neotoma Fuscipes; Rattus norvegicus/Rattus Norvegicus/rattus norvegicus; So…"
+    },
+    {
+     "file": "2026-10-20_v3_pathogen.csv",
+     "column": "scientificName",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Araraquara virus/Araraquara Virus; Laguna Negra virus/Laguna Negra Virus; Muju Virus/Muju virus; Rio Mamore Virus/Rio Mamore virus; Thottapalayam virus/Thottapalayam Virus; Sin Nombre virus/Sin Nombre Virus; Guanarito virus/Guanarito Virus; Pirital virus/Pirital V…"
+    },
+    {
+     "file": "2026-10-20_v3_pathogen.csv",
+     "column": "assay",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Serology/serology"
+    },
+    {
+     "file": "2026-10-20_v3_pathogen.csv",
+     "column": "note",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: spleen/Spleen"
+    },
+    {
+     "file": "2026-10-20_v3_rodent.csv",
+     "column": "scientificName",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Microtus arvalis/microtus arvalis; Mus spretus/mus spretus; Mus musculus/Mus Musculus/mus musculus; Rattus rattus/Rattus Rattus; Sorex minutus/Sorex Minutus/sorex minutus; Neotoma fuscipes/Neotoma Fuscipes; Rattus norvegicus/Rattus Norvegicus/rattus norvegicus; So…"
+    },
+    {
+     "file": "2026-10-20_v3_rodent.csv",
+     "column": "locality",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Zhejiang province/Zhejiang Province; Elan forest/Elan Forest; Croix-Scaille forest/Croix-Scaille Forest; Paraje El contra/Paraje el contra/Paraje el Contra/Paraje El Contra; Chos malal/Chos Malal; Villa la angostura/Villa la Angostura; Cassia dos Coqueiros/Cassia …"
+    },
+    {
+     "file": "2026-10-20_v3_rodent.csv",
+     "column": "verbatimLocality",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: House/house; Site 2/site 2; forest/Forest; fields/Fields; peridomestic/Peridomestic; woodland/Woodland; site A/Site A; site B/Site B; Site 1/site 1; suburban/Suburban; urban/Urban; Rural/rural; city/City; region/Region; site/Site; county/County; Sampling sites/Sam…"
+    },
+    {
+     "file": "2026-10-20_v3_rodent.csv",
+     "column": "coordinate_resolution",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: city/City; country/Country; area/Area; department/Department; site/Site; region/Region; town/Town; district/District; reserve/Reserve; prefecture/Prefecture; county/County; mountain range/Mountain Range; province/Province; municipality/Municipality; national reser…"
+    },
+    {
+     "file": "2026-10-20_v3_rodent.csv",
+     "column": "coordinate_resolution",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2026-10-20_v3_rodent.csv",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2026-10-20_v3_rodent.csv",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "2026-10-20_v3_rodent.csv",
+     "column": "trapEffort",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 18 values cannot be parsed: \"11300 trap nights\", \"During 5 years of trapping, 75,933 effective trap-nights yielded 3,446 individuals belonging to 14 species in 4 rodent families:\", \"of 175 trapping sessions.\", \"6,032 trap-nights\", \"1,100 trap nights\", \"8820 nights\", \"1 nig…"
+    },
+    {
+     "file": "2026-10-20_v3_rodent.csv",
+     "column": "trapEffortResolution",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: trap nights/Trap Nights"
+    },
+    {
+     "file": "2026-10-20_v3_sequences.csv",
+     "column": "associatedTaxa",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Rattus norvegicus/Rattus Norvegicus"
+    },
+    {
+     "file": "2026-10-20_v3_sequences.csv",
+     "column": "scientificName",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Laguna Negra virus/Laguna Negra Virus; Muju Virus/Muju virus; Jabora Virus/Jabora virus; Guanarito virus/Guanarito Virus; Seewis virus/Seewis Virus; Pergamino virus/Pergamino Virus; Juquitiba virus/Juquitiba Virus; Araraquara virus/Araraquara Virus; Catarina virus…"
+    },
+    {
+     "file": "2026-10-20_v3_sequences.csv",
+     "column": "method",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: M Segment partial/M Segment Partial"
+    },
+    {
+     "file": "2026-10-20_v3_sequences.csv",
+     "column": "note",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: S segment isolate/S Segment isolate; L segment lung/L Segment Lung; S segment Lung/S Segment Lung; S Segment/S segment; M Segment/M segment; L Segment/L segment"
+    },
+    {
+     "file": "ft_105_supp.xlsx",
+     "column": null,
+     "label": "5-graded scale",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "ft_12_mod_t2.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "55 merged ranges (A112:A116, B112:B116, A117:A118, B117:B118, A119:A120) break the rectangular grid."
+    },
+    {
+     "file": "ft_19_supp_2.xlsx",
+     "column": null,
+     "label": "Codes",
+     "detail": "8 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "ft_19_supp_2.xlsx",
+     "column": null,
+     "label": "Codes",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "ft_21_supp_1.xlsx",
+     "column": null,
+     "label": "Codes",
+     "detail": "10 fully empty rows inside the data range."
+    },
+    {
+     "file": "ft_21_supp_1.xlsx",
+     "column": null,
+     "label": "Codes",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "ft_45_supp.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "8 columns are empty or have a blank header."
+    },
+    {
+     "file": "ft_48_supp_1.xlsx",
+     "column": null,
+     "label": "Screening",
+     "detail": "133 merged ranges (C41:C42, C43:C44, B45:B46, D60:D61, C58:C59) break the rectangular grid."
+    },
+    {
+     "file": "2023-08-24_data.xlsx",
+     "column": null,
+     "label": "inclusion_full_text",
+     "detail": "842 merged ranges (R197:U197, R198:U198, R199:U199, R200:U200, R201:U201) break the rectangular grid."
+    },
+    {
+     "file": "2023-08-24_data.xlsx",
+     "column": null,
+     "label": "inclusion_full_text",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "2023-08-24_data.xlsx",
+     "column": null,
+     "label": "descriptive",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "2023-08-24_data.xlsx",
+     "column": null,
+     "label": "sequences",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "2024-01-30_data.xlsx",
+     "column": null,
+     "label": "inclusion_full_text",
+     "detail": "842 merged ranges (S197:V197, S198:V198, S199:V199, S200:V200, S201:V201) break the rectangular grid."
+    },
+    {
+     "file": "2024-01-30_data.xlsx",
+     "column": null,
+     "label": "inclusion_full_text",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "2024-01-30_data.xlsx",
+     "column": null,
+     "label": "descriptive",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "2024-01-30_data.xlsx",
+     "column": null,
+     "label": "rodent",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "2024-01-30_data.xlsx",
+     "column": null,
+     "label": "sequences",
+     "detail": "6 columns are empty or have a blank header."
+    },
+    {
+     "file": "2024-03-06_data.xlsx",
+     "column": null,
+     "label": "inclusion_full_text",
+     "detail": "842 merged ranges (S197:V197, S198:V198, S199:V199, S200:V200, S201:V201) break the rectangular grid."
+    },
+    {
+     "file": "2024-03-06_data.xlsx",
+     "column": null,
+     "label": "inclusion_full_text",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "2024-03-06_data.xlsx",
+     "column": null,
+     "label": "descriptive",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "2024-03-06_data.xlsx",
+     "column": null,
+     "label": "rodent",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "2024-03-06_data.xlsx",
+     "column": null,
+     "label": "sequences",
+     "detail": "6 columns are empty or have a blank header."
+    },
+    {
+     "file": "2024-03-21_data.xlsx",
+     "column": null,
+     "label": "inclusion_full_text",
+     "detail": "842 merged ranges (S197:V197, S198:V198, S199:V199, S200:V200, S201:V201) break the rectangular grid."
+    },
+    {
+     "file": "2024-03-21_data.xlsx",
+     "column": null,
+     "label": "inclusion_full_text",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "2024-03-21_data.xlsx",
+     "column": null,
+     "label": "descriptive",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "2024-03-21_data.xlsx",
+     "column": null,
+     "label": "rodent",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "2024-03-21_data.xlsx",
+     "column": null,
+     "label": "sequences",
+     "detail": "6 columns are empty or have a blank header."
+    },
+    {
+     "file": "2024-04-19_data.xlsx",
+     "column": null,
+     "label": "inclusion_full_text",
+     "detail": "842 merged ranges (S197:V197, S198:V198, S199:V199, S200:V200, S201:V201) break the rectangular grid."
+    },
+    {
+     "file": "2024-04-19_data.xlsx",
+     "column": null,
+     "label": "inclusion_full_text",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "2024-04-19_data.xlsx",
+     "column": null,
+     "label": "descriptive",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "2024-04-19_data.xlsx",
+     "column": null,
+     "label": "rodent",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "2024-04-19_data.xlsx",
+     "column": null,
+     "label": "sequences",
+     "detail": "6 columns are empty or have a blank header."
+    },
+    {
+     "file": "2024-04-19_v3_data.xlsx",
+     "column": null,
+     "label": "inclusion_full_text",
+     "detail": "842 merged ranges (R197:U197, R198:U198, R199:U199, R200:U200, R201:U201) break the rectangular grid."
+    },
+    {
+     "file": "2024-04-19_v3_data.xlsx",
+     "column": null,
+     "label": "inclusion_full_text",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "2024-04-19_v3_data.xlsx",
+     "column": null,
+     "label": "descriptive",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "2024-04-19_v3_data.xlsx",
+     "column": null,
+     "label": "pathogen",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "2024-04-19_v3_data.xlsx",
+     "column": null,
+     "label": "sequences",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "2024-02-01_data.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `pathogen` (one of 6 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "2024-03-26_data.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `pathogen` (one of 6 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "2024-05-01_data.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `pathogen` (one of 4 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "2024-08-14_data.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `pathogen` (one of 4 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "2024-10-04_data.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `pathogen` (one of 4 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "gadm41_ALB_1_pk.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an object of class PackedSpatVector from the R package terra, which was not installed where the check ran. metacheck read the table at `@attributes` (one of 3 tables found in the file); nothing else in the file was checked. …"
+    },
+    {
+     "file": "gadm41_ALB_2_pk.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an object of class PackedSpatVector from the R package terra, which was not installed where the check ran. metacheck read the table at `@attributes` (one of 3 tables found in the file); nothing else in the file was checked. …"
+    },
+    {
+     "file": "Project_ArHa_database_2025-08-20.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `host` (one of 5 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "Project_ArHa_database_2025-08-25.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `host` (one of 5 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "gadm36_adm0_r3_pk.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an object of class PackedSpatVector from the R package terra, which was not installed where the check ran. metacheck read the table at `@attributes` (one of 3 tables found in the file); nothing else in the file was checked. …"
+    },
+    {
+     "file": "gadm36_adm0_r5_pk.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an object of class PackedSpatVector from the R package terra, which was not installed where the check ran. metacheck read the table at `@attributes` (one of 3 tables found in the file); nothing else in the file was checked. …"
+    },
+    {
+     "file": "2023-08-24_data.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `pathogen` (one of 6 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "2024-04-19_v3_data.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `host` (one of 4 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "2024-05-01_v2_data.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `pathogen` (one of 6 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "2024-05-01_v3_data.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `host` (one of 4 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    }
+   ]
   },
   {
    "id": "15711_v1",
