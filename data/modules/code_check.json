@@ -9,6 +9,7 @@
   "15554_v2",
   "15564_v1",
   "15625_v4",
+  "15627_v5",
   "15644_v4",
   "15646_v1",
   "15670_v2",
@@ -1384,6 +1385,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 1 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code file.\n-  We could not list every file of 1 repository, so the checks did not see all its files: OSF.IO/BFWMY (could not be listed: private).\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "15627_v5",
+   "title": "The e14 cryptic prophage belongs to a temperate phage lineage distributed across <i>Escherichia</i> and retains genes with potential anti-phage defence functions",
+   "url": "https://ecoevorxiv.org/repository/view/15627/",
+   "published": "2026-10-22T16:05:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 7 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in 06_phylogeny.py.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   }
  ]

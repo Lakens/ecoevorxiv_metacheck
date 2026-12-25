@@ -9,6 +9,7 @@
   "15554_v2",
   "15564_v1",
   "15625_v4",
+  "15627_v5",
   "15644_v4",
   "15646_v1",
   "15670_v2",
@@ -1234,6 +1235,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 3 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "15627_v5",
+   "title": "The e14 cryptic prophage belongs to a temperate phage lineage distributed across <i>Escherichia</i> and retains genes with potential anti-phage defence functions",
+   "url": "https://ecoevorxiv.org/repository/view/15627/",
+   "published": "2026-10-22T16:05:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We parsed 8 variable definitions from codebook/README files.\n-  2 of 192 data columns (1%) are documented in a codebook; 190 are not.\n-  A codebook was found and parsed (8 variable definitions), but its variable names do not match the data columns, so the documentation could not be linked automatically (only 1% of columns matched). For example, the codebook documents ``label``, ``organism``, ``accession`` while the data has `label`, `organism`, `accession`. This often means the data holds computed scores or subscales while the codebook lists the underlying items. To make the codebook usable automatically, document variables under the exact names used in the data file (one row per data column), with a label and, for rating items, the response scale.",
    "findings": []
   }
  ]

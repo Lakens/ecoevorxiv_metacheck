@@ -9,6 +9,7 @@
   "15554_v2",
   "15564_v1",
   "15625_v4",
+  "15627_v5",
   "15644_v4",
   "15646_v1",
   "15670_v2",
@@ -50617,6 +50618,29 @@
    "light": "yellow",
    "summary": "-  We could not list every file of 1 repository, so the checks did not see all its files: OSF.IO/BFWMY (could not be listed: private).\n-  We classified 5 files: 1 data, 2 code, 2 documentation.\n-  We found 1 tabular data file and extracted 3 columns from 1 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 3 columns and found no issues.",
    "findings": []
+  },
+  {
+   "id": "15627_v5",
+   "title": "The e14 cryptic prophage belongs to a temperate phage lineage distributed across <i>Escherichia</i> and retains genes with potential anti-phage defence functions",
+   "url": "https://ecoevorxiv.org/repository/view/15627/",
+   "published": "2026-10-22T16:05:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  **We found 1 key** (such as an API key or an access token) in 1 file. Anyone who downloads this file can use the service at the authors' cost.\n-  We classified 30 files: 6 data, 14 code, 2 documentation, 8 unknown.\n-  We found 6 tabular data files and extracted 192 columns from 6 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 192 columns; 1 column has at least one potential issue (1 column with no observed values (entirely empty)). 1 of 4 spreadsheet files has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "tree_phage_metadata.tsv",
+     "column": "Low Coding Capacity Warning",
+     "label": "Empty column",
+     "detail": "Column is empty: all 14 values are missing."
+    },
+    {
+     "file": "Supplementary-File-1_2026-10-15_boundaries-results.xlsx",
+     "column": null,
+     "label": "Emarmotae_CP173213_boundary_can",
+     "detail": "11 columns are empty or have a blank header."
+    }
+   ]
   }
  ]
 }

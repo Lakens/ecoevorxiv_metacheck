@@ -9,6 +9,7 @@
   "15554_v2",
   "15564_v1",
   "15625_v4",
+  "15627_v5",
   "15644_v4",
   "15646_v1",
   "15670_v2",
@@ -8111,6 +8112,65 @@
     }
    ],
    "scripts": 9
+  },
+  {
+   "id": "15627_v5",
+   "title": "The e14 cryptic prophage belongs to a temperate phage lineage distributed across <i>Escherichia</i> and retains genes with potential anti-phage defence functions",
+   "url": "https://ecoevorxiv.org/repository/view/15627/",
+   "published": "2026-10-22T16:05:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "02_find_boundaries.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: Missing /sandbox/genomes/Ecoli_K12_e14/Ecoli_K12_e14.fna; run 01_download.sh first",
+     "missing_files": "e14_reference_hsp.tsv"
+    },
+    {
+     "file": "04_pairwise_similarity.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: Missing /sandbox/prophages/Ecoli_K12_e14/Ecoli_K12_e14.fna. Run/review stage 02 before stage 04.",
+     "missing_files": null
+    },
+    {
+     "file": "05_augment_manifest_MG1655.py",
+     "outcome": "errored",
+     "reason": "settings",
+     "message": "KeyError: 'BASE_MANIFEST'",
+     "missing_files": null
+    },
+    {
+     "file": "05_finalize.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "05_finalize.py: error: the following arguments are required: mode",
+     "missing_files": null
+    },
+    {
+     "file": "05_relabel_clinker_reviewed.py",
+     "outcome": "errored",
+     "reason": "settings",
+     "message": "KeyError: 'GROUPS_TSV'",
+     "missing_files": null
+    },
+    {
+     "file": "06_phylogeny.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "06_phylogeny.py: error: the following arguments are required: cmd",
+     "missing_files": null
+    },
+    {
+     "file": "compare_e14_annotations.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "compare_e14_annotations.py: error: the following arguments are required: --pharokka-gbk",
+     "missing_files": null
+    }
+   ],
+   "scripts": 7
   }
  ]
 }
