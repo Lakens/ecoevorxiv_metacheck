@@ -14,6 +14,7 @@
   "15684_v1",
   "15688_v1",
   "15690_v2",
+  "15711_v1",
   "15716_v1",
   "15718_v1",
   "15722_v1",
@@ -44307,6 +44308,2837 @@
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://figshare.com/s/2a54afd1445027b6450d (could not be listed: private share link (figshare.com/s/...) cannot be resolved without a browser).",
    "findings": []
+  },
+  {
+   "id": "15711_v1",
+   "title": "Oak gall wasps lack conserved microbial symbionts",
+   "url": "https://ecoevorxiv.org/repository/view/15711/",
+   "published": "2026-10-23T12:10:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We classified 1 file: 1 data.\n-  We found 1 tabular data file and extracted 1439 columns from 1 of them.\n-  We grouped the files into 1 study group (ex1). We ran automated data-quality checks on 1439 columns; 424 columns have at least one potential issue (407 columns with numeric values stored as text; 14 columns with no observed values (entirely empty); 2 columns that look like geographic coordinates; 1 column whose name contains file-illegal characters or is excessively long). 1 of 1 spreadsheet file has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S1-Sampling sites]",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S1-Sampling sites]",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S2-Sample metadata]",
+     "column": "Population",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 2 values cannot be parsed: \"commercial culture\", \"laboratory culture\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S2-Sample metadata]",
+     "column": "16s_reads_raw",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"N/A\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S2-Sample metadata]",
+     "column": "16s_reads_clean",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"N/A\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S2-Sample metadata]",
+     "column": "16s_spikein_reads",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"N/A\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S2-Sample metadata]",
+     "column": "ITS1_reads_raw",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"N/A\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S2-Sample metadata]",
+     "column": "ITS1_reads_clean",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"N/A\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S2-Sample metadata]",
+     "column": "ITS2_reads_raw",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"N/A\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S2-Sample metadata]",
+     "column": "ITS2_reads_clean",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"N/A\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S3-PCR conditionsSets of primer]",
+     "column": "...3",
+     "label": "Empty column",
+     "detail": "Column is empty: all 38 values are missing."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S3-PCR conditionsSets of primer]",
+     "column": "...4",
+     "label": "Empty column",
+     "detail": "Column is empty: all 38 values are missing."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S3-PCR conditionsSets of primer]",
+     "column": "...6",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 1 value cannot be parsed: \"x1 (ul)\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S3-PCR conditionsSets of primer]",
+     "column": "...7",
+     "label": "Empty column",
+     "detail": "Column is empty: all 38 values are missing."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S3-PCR conditionsSets of primer]",
+     "column": "...10",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 1 value cannot be parsed: \"Temp. (°C)\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "a. metadata/barcode",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "sample_id",
+     "label": "Numeric as text",
+     "detail": "Column is 81% numeric but 13 values cannot be parsed: \"location\", \"population\", \"Class\", \"Order\", \"Genus\", \"Genus%\", \"Sequence\", \"Barcode\", \"barc_zotu\", \"barc_otu\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0101",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 9 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAATT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0104",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 9 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAATT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0107",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 9 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAATT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0110",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 9 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAATT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0113",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 9 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAATT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0118",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 9 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAATT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0122",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 9 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Torymus\", \"AATAAATAATATGAGTTTTTGATTATTACCTCCTAGAATTATTTTATTAATTTCTAGAATATTTGTAGGGTCAGGAACGGGAACTGGTTGAACTGTTTATCCTCCTTTATCTGGCAATTTATCTCATGGGGGTCCGTCAGTTGATTTATCAATTTTTTCTTTACATGTTGCTGGACTTTCATCTATTATAGGATCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0125",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 9 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAATT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0128",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 9 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAATT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0131",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 9 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAATT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0134",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 9 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCCTCTTTGTTTTTATTATTAGCTGGAATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAATT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0137",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 9 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGAATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAATT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0140",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 9 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAATT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0144",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 9 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATATCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAATT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0147",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 9 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Torymus\", \"AATAAATAATATGAGTTTTTGATTATTACCACCTAGAATTATTTTATTAATTTCTAGAATATTTGTAGGGTCAGGAACGGGAACTGGTTGAACTGTTTATCCTCCTTTATCTGGCAATTTATCTCACGGGGGTCCGTCAGTTGATTTATCAATTTTTTCTTTACATGTTGCTGGACTTTCATCTATTATAGGATCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0150",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 9 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATATCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAATT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0153",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 9 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATATCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAATT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0156",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 9 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATATCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAATT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0159",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0162",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGAATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0165",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Torymus\", \"AATAAATAATATGAGTTTTTGATTATTACCCCCTAGAATTATTTTATTAATTTTTAGAATATTTGTAGGGTCAGGAACGGGAACTGGTTGAACTGTTTATCCTCCATTATCTGGCAATTTATCTCATGGGGGTCCGTCAGTTGATTTATCAATTTTTTCTTTACATGTTGCTGGACTTTCATCTATTATAGGATCAA…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0169",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGCTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0170",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGAATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0173",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Torymus\", \"AATAAATAATATGAGTTTTTGATTATTACCCCCTAGAATTATTTTATTAATTTTTAGAATATTTGTAGGGTCAGGAACGGGAACTGGTTGAACTGTTTATCCTCCATTATCTGGCAATTTATCTCATGGGGGTCCGTCAGTTGATTTATCAATTTTTTCTTTACATGTTGCTGGACTTTCATCTATTATAGGATCAA…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0176",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATATCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0179",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Torymus\", \"AATAAATAATATGAGTTTTTGATTATTACCTCCTAGAATTATTTTATTAATTTCTAGAATATTTGTAGGGTCAGGAACGGGAACTGGTTGAACTGTTTACCCTCCTTTATCTGGCAATTTATCTCATGGGGGTCCGTCAGTTGATTTATCAATTTTTTCTTTACATGTTGCTGGACTTTCATCTATTATAGGATCAA…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0182",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGGACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0185",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGAATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0186",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0189",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Torymus\", \"AATAAATAATATGAGTTTTTGATTATTACCCCCTAGAATTATTTTATTAATTTCTAGAATATTTGTAGGGTCAGGAACGGGAACTGGTTGAACTGTTTATCCTCCTTTATCTGGCAATTTATCTCATGGGGGTCCGTCAGTTGATTTATCAATTTTTTCTTTACATGTTGCTGGACTTTCATCTATTATAGGATCAA…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0201",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0204",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGCCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0207",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGCCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0210",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTATTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0213",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0216",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0220",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0223",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0226",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0229",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0232",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0235",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0238",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGCCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0241",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0245",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0248",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0251",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGCCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0254",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGCCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0257",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0260",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0263",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0266",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0270",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0273",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0279",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0282",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "GWP0288",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 10 values cannot be parsed: \"krakow\", \"Insecta\", \"Hymenoptera\", \"Cynips\", \"ATTAAATAATATAAGATATTGACTTTTAATCCCTTCTTTGTTTTTATTATTAGCTGGGATATTAGTTGATCAAGGGGCTGGAACAGGATGAACTGTATACCCTCCTTTATCTTCAAATTTAGGTCACCCAGGAATTTCTGTTGATTTAACAATTTATTCTTTACATTTAACAGGGATTTCTTCTATTTTAGGTTCAAT…"
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "...64",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"GWP0279\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "...65",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"GWP0282\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "...66",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"GWP0288\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S4-COI_zOTU_tables]",
+     "column": "...67",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"Pos_PCR\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0101",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0101\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0102",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0102\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0103",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0103\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0104",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0104\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0105",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0105\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0106",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0106\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0107",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0107\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0108",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0108\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0110",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0110\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0111",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0111\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0112",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0112\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0113",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0113\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0114",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0114\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0116",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0116\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0117",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0117\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0118",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0118\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0120",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0120\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0121",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0121\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0122",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Larvae\", \"GWP0122\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0123",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0123\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0124",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0124\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0125",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0125\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0126",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0126\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0127",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0127\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0128",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0128\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0129",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0129\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0130",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0130\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0131",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0131\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0132",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0132\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0133",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0133\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0134",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0134\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0135",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0135\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0136",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0136\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0138",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0138\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0139",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0139\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0140",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0140\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0141",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0141\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0142",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0142\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0144",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0144\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0145",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0145\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0146",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0146\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0147",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Larvae\", \"GWP0147\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0148",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0148\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0149",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0149\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0150",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0150\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0151",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0151\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0152",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0152\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0153",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0153\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0154",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0154\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0155",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0155\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0156",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0156\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0157",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0157\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0158",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0158\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0159",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0159\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0160",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0160\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0161",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0161\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0162",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0162\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0163",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0163\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0164",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0164\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0165",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Larvae\", \"GWP0165\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0166",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0166\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0168",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0168\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0169",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0169\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0170",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0170\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0171",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0171\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0172",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0172\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0174",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0174\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0175",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0175\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0176",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0176\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0177",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0177\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0178",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0178\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0179",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Larvae\", \"GWP0179\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0180",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0180\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0181",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0181\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0182",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0182\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0183",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0183\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0184",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0184\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0185",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0185\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0186",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0186\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0187",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0187\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0188",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0188\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0189",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Larvae\", \"GWP0189\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0190",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0190\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0191",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0191\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0201",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0201\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0202",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0202\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0204",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0204\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0207",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0207\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0208",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0208\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0209",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0209\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0210",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0210\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0211",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0211\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0213",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0213\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0216",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0216\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0217",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0217\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0218",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0218\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0220",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0220\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0222",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0222\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0223",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0223\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0224",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0224\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0225",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0225\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0226",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0226\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0227",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0227\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0228",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0228\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0229",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0229\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0231",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0231\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0232",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0232\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0233",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0233\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0235",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0235\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0236",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0236\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0238",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0238\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0241",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0241\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0245",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0245\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0246",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0246\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0247",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0247\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0248",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0248\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0250",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0250\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0251",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0251\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0255",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0255\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0256",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0256\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0257",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0257\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0258",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0258\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0259",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0259\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0260",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0260\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0261",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0261\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0263",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0263\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0264",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0264\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0268",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0268\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0270",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0270\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0273",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0273\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0276",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0276\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0279",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0279\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0280",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0280\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0281",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0281\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0282",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0282\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0288",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Insect\", \"GWP0288\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S6_16s_ZOTU_Table_clean]",
+     "column": "GWP0291",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Gall Tissue\", \"GWP0291\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S8_16s_CONTROLS_raw_reads]",
+     "column": "b. zotu_table_raw",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3619 values are missing."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "sample-ids",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"sample_type\", \"Pop\", \"Total\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0101",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0101\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0102",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0102\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0103",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0103\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0104",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0104\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0105",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0105\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0106",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0106\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0107",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0107\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0108",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0108\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0113",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0113\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0114",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0114\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0118",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0118\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0120",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0120\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0121",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0121\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0122",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0134\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0123",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0135\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0124",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0136\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0134",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0140\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0135",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0141\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0136",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0142\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0140",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0150\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0141",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0151\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0142",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0152\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0150",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0153\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0151",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0154\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0152",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0155\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0153",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0156\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0154",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0157\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0155",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0158\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0156",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0162\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0157",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0163\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0158",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0164\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0162",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0169\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0163",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0182\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0164",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0183\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0169",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0184\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0179",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0185\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0180",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0186\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0181",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0187\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0182",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0188\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0183",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0201\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0184",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0202\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0185",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0204\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0186",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0210\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0187",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0211\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0188",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0213\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0189",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0216\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0190",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0218\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0191",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0226\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0201",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_02\", \"GWP0227\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0202",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_02\", \"GWP0228\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0204",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_02\", \"GWP0232\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0210",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_02\", \"GWP0233\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0211",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_02\", \"GWP0241\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0213",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_02\", \"GWP0245\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0216",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_02\", \"GWP0246\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0218",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_02\", \"GWP0247\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0226",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_02\", \"GWP0248\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0227",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_02\", \"GWP0250\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0228",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_02\", \"GWP0251\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0232",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_02\", \"GWP0257\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0233",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_02\", \"GWP0258\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0241",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_02\", \"GWP0259\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0245",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_02\", \"GWP0260\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0246",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_02\", \"GWP0261\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0247",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_02\", \"GWP0263\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0248",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_03\", \"GWP0264\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0250",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_03\", \"GWP0270\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0251",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_03\", \"GWP0273\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0257",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_03\", \"GWP0276\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0258",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_03\", \"GWP0279\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0259",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_03\", \"GWP0282\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0260",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_03\", \"GWP0288\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0261",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_03\", \"GWP0291\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0263",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_03\", \"GWP0122\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0264",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_03\", \"GWP0123\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0270",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_03\", \"GWP0124\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0273",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_03\", \"GWP0179\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0276",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_03\", \"GWP0180\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0279",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_03\", \"GWP0181\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0282",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_03\", \"GWP0189\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0288",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_03\", \"GWP0190\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S13_ITS1-ZOTU_Relative_abundanc]",
+     "column": "GWP0291",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_03\", \"GWP0191\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0101",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0101\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0102",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0102\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0103",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0103\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0104",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0104\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0105",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0105\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0106",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0106\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0107",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0107\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0108",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0108\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0113",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0113\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0114",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0114\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0118",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0118\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0120",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0120\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0121",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0121\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0122",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0131\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0123",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0132\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0124",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0133\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0131",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0134\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0132",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0135\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0133",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0136\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0134",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0140\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0135",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0141\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0136",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0142\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0140",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0144\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0141",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0150\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0142",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0151\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0144",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0152\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0147",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0153\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0148",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0154\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0149",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0155\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0150",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0156\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0151",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0157\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0152",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0158\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0153",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0162\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0154",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0163\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0155",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0164\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0156",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0169\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0157",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0182\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0158",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0183\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0162",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0184\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0163",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0185\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0164",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0186\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0169",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0187\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0179",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0188\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0180",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0201\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0181",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0202\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0182",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0204\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0183",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0210\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0184",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0211\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0185",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0213\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0186",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0216\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0187",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0217\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0188",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0218\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0189",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_01\", \"GWP0226\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0190",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0227\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0191",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_01\", \"GWP0228\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0201",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_02\", \"GWP0232\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0202",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_02\", \"GWP0233\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0204",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_02\", \"GWP0241\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0210",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_02\", \"GWP0245\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0211",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_02\", \"GWP0246\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0213",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_02\", \"GWP0247\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0216",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_02\", \"GWP0248\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0217",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_02\", \"GWP0250\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0218",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_02\", \"GWP0251\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0226",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_02\", \"GWP0257\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0227",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_02\", \"GWP0258\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0228",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_02\", \"GWP0259\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0232",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_02\", \"GWP0260\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0233",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_02\", \"GWP0261\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0241",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_02\", \"GWP0263\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0245",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_02\", \"GWP0264\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0246",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_02\", \"GWP0270\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0247",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_02\", \"GWP0273\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0248",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_03\", \"GWP0276\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0250",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_03\", \"GWP0279\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0251",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_03\", \"GWP0282\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0257",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_03\", \"GWP0288\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0258",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_03\", \"GWP0291\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0259",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_03\", \"GWP0122\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0260",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_03\", \"GWP0123\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0261",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_03\", \"GWP0124\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0263",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_03\", \"GWP0147\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0264",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Gall\", \"Pop_03\", \"GWP0148\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0270",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_03\", \"GWP0149\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0273",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_03\", \"GWP0179\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0276",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_03\", \"GWP0180\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0279",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_03\", \"GWP0181\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0282",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_03\", \"GWP0189\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0288",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_03\", \"GWP0190\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S16-ITS2_ZOTU-Relative_abu]",
+     "column": "GWP0291",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"Insect\", \"Pop_03\", \"GWP0191\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S18-Global ANCOM-BC2_Cynips_pop]",
+     "column": "W",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S19-Pairwise ANCOMBC2_Cynipspop]",
+     "column": "lfc_PopultionPop_02",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S19-Pairwise ANCOMBC2_Cynipspop]",
+     "column": "lfc_PopultionPop_03",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S19-Pairwise ANCOMBC2_Cynipspop]",
+     "column": "lfc_PopultionPop_03_PopultionPop_02",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S19-Pairwise ANCOMBC2_Cynipspop]",
+     "column": "se_PopultionPop_02",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S19-Pairwise ANCOMBC2_Cynipspop]",
+     "column": "se_PopultionPop_03",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S19-Pairwise ANCOMBC2_Cynipspop]",
+     "column": "se_PopultionPop_03_PopultionPop_02",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S19-Pairwise ANCOMBC2_Cynipspop]",
+     "column": "W_PopultionPop_02",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S19-Pairwise ANCOMBC2_Cynipspop]",
+     "column": "W_PopultionPop_03",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S19-Pairwise ANCOMBC2_Cynipspop]",
+     "column": "W_PopultionPop_03_PopultionPop_02",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S20-Insect–gall-bray-curtis]",
+     "column": "Section a — Matched vs non-matched Bray–Curtis distances",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"Pair_ID\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S20-Insect–gall-bray-curtis]",
+     "column": "...2",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"Matched_BrayCurtis\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S20-Insect–gall-bray-curtis]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"Nonmatched_BrayCurtis\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S20-Insect–gall-bray-curtis]",
+     "column": "...4",
+     "label": "Empty column",
+     "detail": "Column is empty: all 34 values are missing."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S20-Insect–gall-bray-curtis]",
+     "column": "...5",
+     "label": "Empty column",
+     "detail": "Column is empty: all 34 values are missing."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S20-Insect–gall-bray-curtis]",
+     "column": "...6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 34 values are missing."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S20-Insect–gall-bray-curtis]",
+     "column": "...8",
+     "label": "Empty column",
+     "detail": "Column is empty: all 34 values are missing."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S20-Insect–gall-bray-curtis]",
+     "column": "...9",
+     "label": "Empty column",
+     "detail": "Column is empty: all 34 values are missing."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S20-Insect–gall-bray-curtis]",
+     "column": "...10",
+     "label": "Empty column",
+     "detail": "Column is empty: all 34 values are missing."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S20-Insect–gall-bray-curtis]",
+     "column": "...11",
+     "label": "Empty column",
+     "detail": "Column is empty: all 34 values are missing."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S20-Insect–gall-bray-curtis]",
+     "column": "...12",
+     "label": "Empty column",
+     "detail": "Column is empty: all 34 values are missing."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S20-Insect–gall-bray-curtis]",
+     "column": "...13",
+     "label": "Empty column",
+     "detail": "Column is empty: all 34 values are missing."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S20-Insect–gall-bray-curtis]",
+     "column": "...14",
+     "label": "Empty column",
+     "detail": "Column is empty: all 34 values are missing."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S21-ANCOMBS-INSECT-GALL]",
+     "column": "lfc_(Intercept)",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S21-ANCOMBS-INSECT-GALL]",
+     "column": "lfc_TypeInsect",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S21-ANCOMBS-INSECT-GALL]",
+     "column": "lfc_PopulationPop_02",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S21-ANCOMBS-INSECT-GALL]",
+     "column": "lfc_PopulationPop_03",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S21-ANCOMBS-INSECT-GALL]",
+     "column": "se_(Intercept)",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S21-ANCOMBS-INSECT-GALL]",
+     "column": "se_TypeInsect",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S21-ANCOMBS-INSECT-GALL]",
+     "column": "se_PopulationPop_02",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S21-ANCOMBS-INSECT-GALL]",
+     "column": "se_PopulationPop_03",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S21-ANCOMBS-INSECT-GALL]",
+     "column": "W_(Intercept)",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S21-ANCOMBS-INSECT-GALL]",
+     "column": "W_TypeInsect",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S21-ANCOMBS-INSECT-GALL]",
+     "column": "W_PopulationPop_02",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx [S21-ANCOMBS-INSECT-GALL]",
+     "column": "W_PopulationPop_03",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "Description ",
+     "detail": "4 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "Description ",
+     "detail": "8 merged ranges (C20:C23, D20:D23, B20:B23, A20:A23, A2:A7) break the rectangular grid."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "Description ",
+     "detail": "3 fully empty rows inside the data range."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S1-Sampling sites",
+     "detail": "6 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S1-Sampling sites",
+     "detail": "2 merged ranges (A1:E1, G5:S5) break the rectangular grid."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S1-Sampling sites",
+     "detail": "18 columns are empty or have a blank header."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S2-Sample metadata",
+     "detail": "15 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S2-Sample metadata",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S3-PCR conditionsSets of primer",
+     "detail": "44 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S3-PCR conditionsSets of primer",
+     "detail": "60 merged ranges (B16:E16, H16:I16, B17:E17, H17:I17, B2:D2) break the rectangular grid."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S3-PCR conditionsSets of primer",
+     "detail": "5 fully empty rows inside the data range."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S3-PCR conditionsSets of primer",
+     "detail": "10 columns are empty or have a blank header."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S4-COI_zOTU_tables",
+     "detail": "186 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S4-COI_zOTU_tables",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S4-COI_zOTU_tables",
+     "detail": "8 columns are empty or have a blank header."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S5_16s_zOTU_raw",
+     "detail": "153 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S6_16s_ZOTU_Table_clean",
+     "detail": "145 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S6_16s_ZOTU_Table_clean",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S7_16s_ZOTU_Table_absolute_abun",
+     "detail": "118 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S8_16s_CONTROLS_raw_reads",
+     "detail": "68 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S8_16s_CONTROLS_raw_reads",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S9_16s_CONTROLS_clean_reads",
+     "detail": "28 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S10_16s_CONTROLS_absolute_abund",
+     "detail": "26 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S11_ITS1_ZOTU_reads_raw",
+     "detail": "294 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S12_ITS1-ZOTU_reads_clean",
+     "detail": "133 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S13_ITS1-ZOTU_Relative_abundanc",
+     "detail": "170 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S13_ITS1-ZOTU_Relative_abundanc",
+     "detail": "5 columns are empty or have a blank header."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S14-ITS2_ZOTU_reads_raw",
+     "detail": "143 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S15-ITS2_ZOTU_reads_clean",
+     "detail": "128 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S16-ITS2_ZOTU-Relative_abu",
+     "detail": "188 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S16-ITS2_ZOTU-Relative_abu",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S16-ITS2_ZOTU-Relative_abu",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S17-Permanova_cynips_pops",
+     "detail": "5 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S17-Permanova_cynips_pops",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S17-Permanova_cynips_pops",
+     "detail": "5 columns are empty or have a blank header."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S18-Global ANCOM-BC2_Cynips_pop",
+     "detail": "28 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S19-Pairwise ANCOMBC2_Cynipspop",
+     "detail": "25 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S20-Insect–gall-bray-curtis",
+     "detail": "5 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S20-Insect–gall-bray-curtis",
+     "detail": "1 merged range (G5:M5) breaks the rectangular grid."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S20-Insect–gall-bray-curtis",
+     "detail": "10 columns are empty or have a blank header."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S21-ANCOMBS-INSECT-GALL",
+     "detail": "33 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S22-Significant ANCOMBC-INS-GAL",
+     "detail": "25 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S23-Fungal_population_compariso",
+     "detail": "19 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S23-Fungal_population_compariso",
+     "detail": "4 merged ranges (M1:S1, L4:S4, A4:H4, L27:W27) break the rectangular grid."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S23-Fungal_population_compariso",
+     "detail": "3 fully empty rows inside the data range."
+    },
+    {
+     "file": "Supplementary_data_SN_Final.xlsx",
+     "column": null,
+     "label": "S23-Fungal_population_compariso",
+     "detail": "21 columns are empty or have a blank header."
+    }
+   ]
   }
  ]
 }
