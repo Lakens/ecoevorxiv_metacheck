@@ -25,6 +25,7 @@
   "15768_v1",
   "15777_v2",
   "15780_v2",
+  "15785_v2",
   "15788_v2",
   "15807_v1",
   "15808_v1",
@@ -1332,6 +1333,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://figshare.com/s/2a54afd1445027b6450d (could not be listed: private share link (figshare.com/s/...) cannot be resolved without a browser).",
+   "findings": []
+  },
+  {
+   "id": "15785_v2",
+   "title": "Rapid health assessment of coral reefs: a standardised, quick, and reliable tool developed and tested during the 2024/25 global bleaching event",
+   "url": "https://ecoevorxiv.org/repository/view/15785/",
+   "published": "2026-10-27T15:47:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 1 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code file.\n-  All your code files had comments.\n-  install.packages() calls were found.\n-  All libraries/imports were loaded in one block.\n-  A pinned R/package environment was found (sessionInfo).",
    "findings": []
   }
  ]

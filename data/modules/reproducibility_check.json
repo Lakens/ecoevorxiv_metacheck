@@ -25,6 +25,7 @@
   "15768_v1",
   "15777_v2",
   "15780_v2",
+  "15785_v2",
   "15788_v2",
   "15807_v1",
   "15808_v1",
@@ -7726,6 +7727,23 @@
     }
    ],
    "scripts": 15
+  },
+  {
+   "id": "15785_v2",
+   "title": "Rapid health assessment of coral reefs: a standardised, quick, and reliable tool developed and tested during the 2024/25 global bleaching event",
+   "url": "https://ecoevorxiv.org/repository/view/15785/",
+   "published": "2026-10-27T15:47:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "analysis.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(\"cmdstanr\") : there is no package called ‘cmdstanr’",
+     "missing_files": null
+    }
+   ],
+   "scripts": 1
   }
  ]
 }
