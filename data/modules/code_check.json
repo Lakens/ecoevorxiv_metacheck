@@ -19,6 +19,7 @@
   "15678_v1",
   "15679_v2",
   "15681_v1",
+  "15682_v1",
   "15684_v1",
   "15688_v1",
   "15690_v2",
@@ -1398,6 +1399,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 7 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in 06_phylogeny.py.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "15682_v1",
+   "title": "Gaps and biases in the ecological evidence underlying global biodiversity impact assessments",
+   "url": "https://ecoevorxiv.org/repository/view/15682/",
+   "published": "2026-10-22T15:44:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 15 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  7 files could not be downloaded, so the checks did not see them.\n-  1 code file (PBL_plots_SI.R) had no comments.\n-  All libraries/imports were loaded in one block.\n-  A pinned R/package environment was found (sessionInfo).",
    "findings": []
   },
   {

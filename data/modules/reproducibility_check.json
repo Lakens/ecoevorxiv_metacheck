@@ -19,6 +19,7 @@
   "15678_v1",
   "15679_v2",
   "15681_v1",
+  "15682_v1",
   "15684_v1",
   "15688_v1",
   "15690_v2",
@@ -8174,6 +8175,51 @@
     }
    ],
    "scripts": 7
+  },
+  {
+   "id": "15682_v1",
+   "title": "Gaps and biases in the ecological evidence underlying global biodiversity impact assessments",
+   "url": "https://ecoevorxiv.org/repository/view/15682/",
+   "published": "2026-10-22T15:44:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "EXTRA_cloud_plot.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'dat' not found",
+     "missing_files": null
+    },
+    {
+     "file": "EXTRA_stats_hierarchical.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'dat' not found",
+     "missing_files": null
+    },
+    {
+     "file": "EXTRA_stats_n_weighted.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'dat' not found",
+     "missing_files": null
+    },
+    {
+     "file": "run_all.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in `map()`: ℹ In index: 1. Caused by error in `select()`: ! Can't select columns that don't exist. ✖ Column `lower.CL` doesn't exist.",
+     "missing_files": null
+    },
+    {
+     "file": "supplementary_info.qmd",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in test_pub_bias$beta_similarity_funnel + test_pub_bias$beta_structure_funnel + : non-numeric argument to binary operator",
+     "missing_files": null
+    }
+   ],
+   "scripts": 15
   }
  ]
 }

@@ -19,6 +19,7 @@
   "15678_v1",
   "15679_v2",
   "15681_v1",
+  "15682_v1",
   "15684_v1",
   "15688_v1",
   "15690_v2",
@@ -50642,6 +50643,131 @@
      "column": null,
      "label": "Emarmotae_CP173213_boundary_can",
      "detail": "11 columns are empty or have a blank header."
+    }
+   ]
+  },
+  {
+   "id": "15682_v1",
+   "title": "Gaps and biases in the ecological evidence underlying global biodiversity impact assessments",
+   "url": "https://ecoevorxiv.org/repository/view/15682/",
+   "published": "2026-10-22T15:44:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  7 files could not be downloaded, so the checks did not see them.\n-  We classified 88 files: 28 data, 15 code, 13 documentation, 29 materials, 1 output, 2 unknown.\n-  We found 23 tabular data files and extracted 364 columns from 19 of them.\n-  We grouped the files into 3 study groups (ex1, ex2, ex3), plus 2 collection-level files (README/ro-crate metadata).\n-  4 tabular data files could not be read because they were not downloaded. This can happen for private repositories or failed downloads; you can also pass `local_path` to point at a local copy. We ran automated data-quality checks on 364 columns; 17 columns have at least one potential issue (6 columns with values in a legacy (non-UTF-8) encoding; 4 columns that look like geographic coordinates; 3 columns with no observed values (entirely empty); 2 columns with leading/trailing whitespace; 1 column with inconsistent category casing; 1 column with numeric values stored as text). 2 R files hold an R object, not a table, so metacheck read a table it found inside them; share the data as CSV: sim_beta.rds, test_pub_bias.rds.",
+   "findings": [
+    {
+     "file": "CF_kingdom_country.csv",
+     "column": "romnam",
+     "label": "Mixed encoding",
+     "detail": "30 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "CF_country.csv",
+     "column": "romnam",
+     "label": "Mixed encoding",
+     "detail": "62 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "CF_domain_country.csv",
+     "column": "romnam",
+     "label": "Mixed encoding",
+     "detail": "15 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "CF_domain_country.csv",
+     "column": "kingdom",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3075 values are missing."
+    },
+    {
+     "file": "CF.csv",
+     "column": "eco_name",
+     "label": "Mixed encoding",
+     "detail": "1984 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encodin…"
+    },
+    {
+     "file": "CF_domain_global.csv",
+     "column": "kingdom",
+     "label": "Empty column",
+     "detail": "Column is empty: all 45 values are missing."
+    },
+    {
+     "file": "CF_kingdom.csv",
+     "column": "eco_name",
+     "label": "Mixed encoding",
+     "detail": "960 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "CF_domain.csv",
+     "column": "eco_name",
+     "label": "Mixed encoding",
+     "detail": "480 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "CF_domain.csv",
+     "column": "kingdom",
+     "label": "Empty column",
+     "detail": "Column is empty: all 12375 values are missing."
+    },
+    {
+     "file": "dat.rds",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "dat.rds",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "test_pub_bias.rds",
+     "column": "Longitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "test_pub_bias.rds",
+     "column": "Latitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "CI_geo_distances.csv",
+     "column": "Coords_Ref",
+     "label": "Whitespace",
+     "detail": "161 values with leading/trailing whitespace: \"1.476681812183916, 2.09107755000143 1.4310112406730733, 2.0961520579470796 1.243254446684053, 2.5325597412729106 1.2026583831188593, 2.552857773055507 2.2277089881399967, 2.938520376924846 2.1617403848465573, 3.1313516788595153 \", \"2.9308408809563185, 4…"
+    },
+    {
+     "file": "CI_geo_distances.csv",
+     "column": "Coords_Impact",
+     "label": "Whitespace",
+     "detail": "163 values with leading/trailing whitespace: \"2.1109953053900656, 2.0707795182188335 1.9587600670205896, 2.0403324705449384 1.963834574966239, 1.933767803686305 1.9283130193466944, 1.8830227242298132 1.3599681294339845, 2.0251089467079906 1.3041485420318433, 2.086003042055781 0.6495370170430971, 1.…"
+    },
+    {
+     "file": "publications_metadata.csv",
+     "column": "Authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Mcgee, CF; Storey, S; Clipson, N; Doyle, E/McGee, CF; Storey, S; Clipson, N; Doyle, E"
+    },
+    {
+     "file": "publications_metadata.csv",
+     "column": "Issue",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 15 values cannot be parsed: \"5-6\", \"6-7\", \"1-3\", \"1-2\", \"3-4\", \"41-42\", \"1-4\", \"PT A\", \"6A\", \"1-6\""
+    },
+    {
+     "file": "sim_beta.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `[[1]]` (one of 9999 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "test_pub_bias.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `beta_similarity_funnel$data` (one of 3 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
     }
    ]
   },
