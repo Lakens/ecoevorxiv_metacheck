@@ -3,6 +3,7 @@
  "module": "reproducibility_check",
  "looked_at": [
   "15075_v1",
+  "15354_v5",
   "15448_v1",
   "15450_v1",
   "15477_v1",
@@ -9492,6 +9493,30 @@
     }
    ],
    "scripts": 10
+  },
+  {
+   "id": "15354_v5",
+   "title": "The Openness–Constraint Spectrum: Module Integrity and the Evolutionary Reversibility of Fungal Traits",
+   "url": "https://ecoevorxiv.org/repository/view/15354/",
+   "published": "2026-10-15T09:25:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "sensitivity_scan.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "sensitivity_scan.py: error: the following arguments are required: --outdir",
+     "missing_files": null
+    },
+    {
+     "file": "somatic_ibm.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "somatic_ibm.py: error: the following arguments are required: cmd",
+     "missing_files": null
+    }
+   ],
+   "scripts": 5
   }
  ]
 }

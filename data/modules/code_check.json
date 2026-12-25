@@ -3,6 +3,7 @@
  "module": "code_check",
  "looked_at": [
   "15075_v1",
+  "15354_v5",
   "15448_v1",
   "15450_v1",
   "15477_v1",
@@ -1556,6 +1557,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 10 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  1 code file (export_dataset.py) had no comments.\n-  Libraries/imports were loaded in multiple places in thermometry_analysis.py, xenocanto_test.py, paper_figures.py.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "15354_v5",
+   "title": "The Openness–Constraint Spectrum: Module Integrity and the Evolutionary Reversibility of Fungal Traits",
+   "url": "https://ecoevorxiv.org/repository/view/15354/",
+   "published": "2026-10-15T09:25:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 10 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  A list of Python packages was found (requirements.txt, requirements.txt).",
    "findings": []
   }
  ]
