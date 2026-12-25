@@ -7,6 +7,7 @@
   "15354_v5",
   "15438_v1",
   "15439_v1",
+  "15440_v1",
   "15444_v1",
   "15448_v1",
   "15450_v1",
@@ -10176,6 +10177,58 @@
     }
    ],
    "scripts": 18
+  },
+  {
+   "id": "15440_v1",
+   "title": "Genomic variation in Sydowia polyspora in relation to geography and host symptom severity",
+   "url": "https://ecoevorxiv.org/repository/view/15440/",
+   "published": "2026-10-13T12:45:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "BSNBdraft.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(ei, envir) : object 'data_filtered' not found",
+     "missing_files": null
+    },
+    {
+     "file": "Blastscript.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "WorkingscriptITS.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'data_filtered' not found",
+     "missing_files": null
+    },
+    {
+     "file": "ITS_script/ab1processngscript.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(DECIPHER) : there is no package called ‘DECIPHER’",
+     "missing_files": null
+    },
+    {
+     "file": "SydowiaGeneticdivesitymetrics.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "pi_5000bp.windowed.pi"
+    },
+    {
+     "file": "ab1processngscript.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(DECIPHER) : there is no package called ‘DECIPHER’",
+     "missing_files": null
+    }
+   ],
+   "scripts": 6
   }
  ]
 }

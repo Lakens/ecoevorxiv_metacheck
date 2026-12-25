@@ -7,6 +7,7 @@
   "15354_v5",
   "15438_v1",
   "15439_v1",
+  "15440_v1",
   "15444_v1",
   "15448_v1",
   "15450_v1",
@@ -52154,6 +52155,47 @@
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://github.com/MariaVoigt/ETA (could not be listed: invalid or inaccessible GitHub repository).",
    "findings": []
+  },
+  {
+   "id": "15440_v1",
+   "title": "Genomic variation in Sydowia polyspora in relation to geography and host symptom severity",
+   "url": "https://ecoevorxiv.org/repository/view/15440/",
+   "published": "2026-10-13T12:45:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 29 files: 2 data, 23 code, 2 documentation, 2 unknown.\n-  We found 2 tabular data files and extracted 42 columns from 2 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 42 columns; 4 columns have at least one potential issue (2 columns with numeric values stored as text; 1 column whose names become identical when special characters are removed; 1 column whose name contains file-illegal characters or is excessively long).",
+   "findings": [
+    {
+     "file": "data3.csv",
+     "column": "Plot",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"OA\""
+    },
+    {
+     "file": "data3.csv",
+     "column": "staxids",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 2 values cannot be parsed: \"929348;929349\", \"1542483;1542484;1542485\""
+    },
+    {
+     "file": "data3.csv",
+     "column": "species",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"species\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "data3.csv",
+     "column": "species",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"species\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "data3.csv",
+     "column": "Lineage/class",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    }
+   ]
   },
   {
    "id": "15438_v1",
