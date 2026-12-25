@@ -1,8 +1,13 @@
 {
- "newest": "2026-12-25T20:15:22Z",
+ "newest": "2026-12-25T20:40:53Z",
  "backfill_day": "2026-10-11",
  "backfill_sent": 261,
  "queue": [
+  {
+   "id": "16906_v1",
+   "published": "2026-12-26T07:26:00Z",
+   "source": "new"
+  },
   {
    "id": "15472_v1",
    "published": null,
@@ -17,7 +22,10 @@
  "tries": {},
  "skipped": {},
  "failed": {},
- "listed": {},
+ "listed": {
+  "16906": "2026-12-25T21:26:00Z",
+  "16936": "2026-12-25T21:30:00Z"
+ },
  "rerun_failed": {},
  "again": {},
  "again_search": 2,
