@@ -314,6 +314,7 @@
   "16700_v1",
   "16701_v1",
   "16702_v1",
+  "16710_v1",
   "16711_v1",
   "16713_v1",
   "16726_v1",
@@ -379,6 +380,30 @@
   "16994_v1"
  ],
  "papers": [
+  {
+   "id": "16710_v1",
+   "title": "Is the Evidence Base Ready for Biodiversity-Conscious Offshore Wind Expansion? A Global Systematic Map Using Essential Biodiversity Variables",
+   "url": "https://ecoevorxiv.org/repository/view/16710/",
+   "published": "2026-12-31T14:24:00Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "Code_S2_Evidence_Base_Analyses_Rscript.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Code_S1_Kappa_test_Rscript.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘PATHtoDATA/Kappa_Data_R.xlsx’",
+     "missing_files": "kappa_data_r.xlsx"
+    }
+   ],
+   "scripts": 2
+  },
   {
    "id": "16994_v1",
    "title": "Rainfall pulses and temperature drive population dynamics across dung beetle species in a dryland",
