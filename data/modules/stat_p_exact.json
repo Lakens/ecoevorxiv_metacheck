@@ -378,9 +378,31 @@
   "16987_v1",
   "16989_v1",
   "16994_v1",
+  "17016_v1",
   "17021_v1"
  ],
  "papers": [
+  {
+   "id": "17016_v1",
+   "title": "The orangutan paradox: rethinking comparative evidence for language evolution and beyond",
+   "url": "https://ecoevorxiv.org/repository/view/17016/",
+   "published": "2026-12-31T14:29:00Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 imprecise *p* values out of 7 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Binomial logistic regressions detected no significant directional change between 2005 and 2025 in the proportion of studies covering vocal, gestural or facial signals (Holm-adjusted P ≥ 0.607; Fig. S2A), nor in the proportion of multimodal studies (LR χ²(1) = 0.67, P = 0.412; OR = 1.018 per year, 95% CI = 0.975-1.063; Fig. S2B).",
+     "mark": "P ≥ 0.607",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "These results remained non-significant when each publication year was excluded in turn (Holm-adjusted P ≥ 0.133 for individual signal categories; P = 0.126-0.833 for multimodality).",
+     "mark": "P ≥ 0.133",
+     "note": "imprecise"
+    }
+   ]
+  },
   {
    "id": "16989_v1",
    "title": "Adaptive temporal matching of mate search effort to reproductive pulses in termites",
