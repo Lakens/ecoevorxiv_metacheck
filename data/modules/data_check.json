@@ -377,7 +377,8 @@
   "16962_v1",
   "16987_v1",
   "16989_v1",
-  "16994_v1"
+  "16994_v1",
+  "17021_v1"
  ],
  "papers": [
   {
@@ -5206,6 +5207,35 @@
      "column": null,
      "label": "Column_coding_error_rate",
      "detail": "88 columns are empty or have a blank header."
+    }
+   ]
+  },
+  {
+   "id": "17021_v1",
+   "title": "Enhanced Species Knowledge as a Foundation for the Conservation of Marine Biodiversity in Areas beyond National Jurisdiction",
+   "url": "https://ecoevorxiv.org/repository/view/17021/",
+   "published": "2026-12-31T14:16:00Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 2 files: 2 data.\n-  We found 2 tabular data files and extracted 17 columns from 2 of them.\n-  We grouped the files into 1 study group (ex1). We ran automated data-quality checks on 17 columns; 3 columns have at least one potential issue (2 columns that look like geographic coordinates; 1 column with inconsistent category casing).",
+   "findings": [
+    {
+     "file": "AtlanticOceanSpecies_WoRMS_export_copy.xlsx",
+     "column": "Authority",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: (delle Chiaje, 1822)/(Delle Chiaje, 1822); (Mcintosh, 1874)/(McIntosh, 1874)"
+    },
+    {
+     "file": "highseas_nocpr_points.csv",
+     "column": "decimalLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "highseas_nocpr_points.csv",
+     "column": "decimalLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
     }
    ]
   },
